@@ -502,3 +502,7 @@ Phase 164 reproduced an important dense QHD penalty after a moderate predecessor
 ## Phases 171–180 architecture campaign (2026-12-03)
 
 The dense QHD history comparison reproduced larger warm penalties in some replacement blocks. Reconstructing the renderer reset reserve and reduced timing spread without isolating root cause. Opt-in telemetry, resource rejection and replay verified 65 fresh API contracts and 116 protected frame pairs. Near-plane culling, approximate LOD and host hierarchy remain research. [Consolidated report](SPLAT_APPLE_PHASE171_180_ARCHITECTURAL_ENGINEERING_REPORT.md).
+
+## Phase 181 — dense QHD matched capacity
+
+Four seed blocks isolated the first-frame native retry and worker-local MLX cache history against both frozen adapters. Phase 155's retry with retained cache changed the first correct dense frame by +499.924 ms. The audit verified 32 workers and 168 exact RGB pairs. The production source and defaults retain their existing scope. [Phase 181 decision](PHASE181_DENSE_QHD_MATCHED_CAPACITY.md).

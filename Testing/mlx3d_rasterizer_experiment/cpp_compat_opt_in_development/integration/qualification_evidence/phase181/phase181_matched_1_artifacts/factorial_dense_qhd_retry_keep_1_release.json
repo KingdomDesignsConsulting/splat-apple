@@ -1,0 +1,319 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "factorial",
+    "workload": "dense_qhd",
+    "density": "retry_keep",
+    "block": 1,
+    "mode": "release",
+    "seed": 19142,
+    "prior": 54431776,
+    "active": 65405072,
+    "target": 68676349,
+    "gpu_ceiling": 35
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T19:50:40.714465+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "frames": [
+    {
+      "tag": "dense_first",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 1272.966707998421,
+      "submit_ms": 1272.9499580018455,
+      "before": 54431776,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6716052000,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54431776,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    },
+    {
+      "tag": "dense_1",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 687.2228330030339,
+      "submit_ms": 687.2071670077275,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6626707836,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    },
+    {
+      "tag": "dense_2",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 657.4684579973109,
+      "submit_ms": 657.4543750029989,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6526454200,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    },
+    {
+      "tag": "dense_3",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 680.5941250058822,
+      "submit_ms": 680.5716250091791,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6400952920,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    },
+    {
+      "tag": "dense_4",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 673.3041249972302,
+      "submit_ms": 673.2902920048218,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6443174480,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    },
+    {
+      "tag": "dense_5",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 685.6106670020381,
+      "submit_ms": 685.5983339919476,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282688,
+        "cache": 6240176728,
+        "rss": 270024704
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ]
+    }
+  ],
+  "history": [
+    {
+      "tag": "moderate_0",
+      "rgb": null,
+      "wall_ms": 552.4829170026351,
+      "submit_ms": 552.4656670022523,
+      "before": 0,
+      "after": 54431776,
+      "counts": {
+        "active": 51838812,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937656,
+        "cache": 3819148160,
+        "rss": 180060160
+      }
+    },
+    {
+      "tag": "moderate_1",
+      "rgb": null,
+      "wall_ms": 503.70829200255685,
+      "submit_ms": 503.69554199278355,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51838812,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 143032388,
+        "peak": 3778937656,
+        "cache": 3804402556,
+        "rss": 180600832
+      }
+    },
+    {
+      "tag": "moderate_2",
+      "rgb": null,
+      "wall_ms": 511.48049999028444,
+      "submit_ms": 511.4560419897316,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51815490,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937656,
+        "cache": 3819148160,
+        "rss": 180912128
+      }
+    },
+    {
+      "tag": "moderate_3",
+      "rgb": null,
+      "wall_ms": 507.33583301189356,
+      "submit_ms": 507.3239170014858,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51815490,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937656,
+        "cache": 3819148160,
+        "rss": 181190656
+      }
+    },
+    {
+      "tag": "moderate_4",
+      "rgb": null,
+      "wall_ms": 514.222832993255,
+      "submit_ms": 514.2086669948185,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51805324,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 143032388,
+        "peak": 3778937656,
+        "cache": 3804402556,
+        "rss": 181354496
+      }
+    }
+  ],
+  "output_checksums": {
+    "dense_first": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_1": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_2": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_3": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_4": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_5": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec"
+  },
+  "before_intervention": {
+    "active": 58834960,
+    "peak": 3778937656,
+    "cache": 3916616624,
+    "rss": 181420032
+  },
+  "after_intervention": {
+    "active": 58834960,
+    "peak": 3778937656,
+    "cache": 3916616624,
+    "rss": 181420032
+  },
+  "intervention_ms": 0.02229199162684381,
+  "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+}
