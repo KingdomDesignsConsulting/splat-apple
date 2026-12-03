@@ -58,3 +58,7 @@ No other hardware, Python release or package-version combination is qualified.
 ## Experimental M4 integration
 
 The Phase 150 and 154 launchers use `splat_apple` only to start the qualification parent. The parent creates the independent pinned wheel environment. Use the [qualification guide](RENDERER_QUALIFICATION_GUIDE.md) for the exact commands, lock, and resume details, and the [Phase 155 decision](PHASE155_FINAL_INTEGRATION_AND_RELEASE_DECISION.md) for the distinction between fresh candidate execution and retained installation evidence.
+
+### Local experimental forward artifact
+
+Use the Phase 169 launcher in the [qualification guide](RENDERER_QUALIFICATION_GUIDE.md) to build a separate wheel from the protected files. The recipe verifies the verified MLX3D wheel and carries its license. The package has its own distribution name and does not build the legacy native extension. Run the independent installed-wheel gate before using a fresh build. The project checkout has no top-level distribution license file, so the artifact is for local qualification.

@@ -1,0 +1,7 @@
+# Phase 165 rank8 eligibility
+
+**Rejected for final integration.** Ordinary ranks are exclusive within 256 lanes, bounding them at 255 even for a full single-digit group. Partial groups cannot increase the bound. The derived snapshot leaves histogram totals, prefix offsets, stable ordering, sentinel handling and the specialized Full HD pass intact. Its attested auto route is restricted to 2560×1440, 14,400 tiles and 53–56 million sorted slots. Explicit modes preserve the standard route.
+
+Retained Phase 158 evidence has 396 stable fixtures. Phase 163 independently exercised the source-bound snapshot using other seeds, including endpoint, fallback, and transition checks. Moderate high-resolution warmed median improved by 75.094 ms and target peak fell 622.97 MiB. Dense fallback retained radix4 and incurred a +41.837 ms median delay versus Phase 155, with material slowing in two blocks. Startup to first useful frame increased 18.659 ms and end-of-sequence cache increased 66.69 MiB. The new Phase 164 comparison did not establish an integration mechanism that eliminates those penalties. More measurements of the unchanged rank8 configuration would not resolve the integration risk. Preserve it at `b2fae3f`, outside the release candidate.
+
+Native experiment digest `a49953c1a18e84096ca08e5b386024cf17c8f524f740a0ba9e906516cc47b978`. [Retained Phase 163 audit](https://github.com/KingdomDesignsConsulting/splat-apple/commit/b2fae3f2baf04f81f0db697b294b4ad3f99c3eb7).

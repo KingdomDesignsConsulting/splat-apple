@@ -1,0 +1,300 @@
+{
+  "phase": "169",
+  "status": "PASS",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 66074,
+      "utc": "2026-12-03T08:47:46.121130+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 66074,
+      "utc": "2026-12-03T08:48:28.019002+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T08:48:13.715210+00:00",
+        "utilization_pct": 18
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T08:48:15.808048+00:00",
+        "utilization_pct": 30
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "wheel_installed_small_0_phase155",
+      "checkpoint": {
+        "job": {
+          "kind": "wheel",
+          "workload": "installed",
+          "density": "small",
+          "block": 0,
+          "mode": "phase155",
+          "seed": 8670,
+          "wheel_sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de"
+        },
+        "manifest": {
+          "phase": "169",
+          "jobs": [
+            {
+              "kind": "wheel",
+              "workload": "installed",
+              "density": "small",
+              "block": 0,
+              "mode": "phase155",
+              "seed": 8670,
+              "wheel_sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+            "run_phase169_install.py": "b7eba3b248608f820691e7b4e79a09f2dfaaecaf4b0907f25e15de2c1c7aa402"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 30,
+          "utc": "2026-12-03T08:48:15.808048+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T08:48:13.715210+00:00",
+              "utilization_pct": 18
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T08:48:15.808048+00:00",
+              "utilization_pct": 30
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T08:48:13.715210+00:00",
+              "utilization_pct": 18
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T08:48:15.808048+00:00",
+              "utilization_pct": 30
+            }
+          ]
+        },
+        "free_memory_pct": 63,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T08:48:27.203912+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase164-dense-fallback/phase169_install_2_artifacts",
+        "report_sha": "5185d4cb04c625ffc23614547cd34c34ebea45ec10d1c427fe9160d71cf743a3",
+        "log_sha": "8110d3a40e8ad4d066076287bf7e357b91d36706a36434ae0767a37b539b7f3a"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "wheel",
+          "workload": "installed",
+          "density": "small",
+          "block": 0,
+          "mode": "phase155",
+          "seed": 8670,
+          "wheel_sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T08:48:27.057201+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "artifact": {
+          "sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de",
+          "files": [
+            "Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/mlx3d/splatting/fast.py",
+            "mlx_gs/renderer/experimental_m4.py",
+            "mlx_gs/renderer/mlx3d_cpp_compat.py",
+            "splat_apple_forward_experimental-0.1.0.dist-info/METADATA",
+            "splat_apple_forward_experimental-0.1.0.dist-info/RECORD",
+            "splat_apple_forward_experimental-0.1.0.dist-info/WHEEL",
+            "splat_apple_forward_experimental-0.1.0.dist-info/licenses/LICENSE_MLX3D_0",
+            "splat_apple_forward_experimental-0.1.0.dist-info/licenses/NOTICE",
+            "splat_apple_forward_experimental-0.1.0.dist-info/top_level.txt"
+          ],
+          "licenses": [
+            "splat_apple_forward_experimental-0.1.0.dist-info/licenses/LICENSE_MLX3D_0",
+            "splat_apple_forward_experimental-0.1.0.dist-info/licenses/NOTICE"
+          ]
+        },
+        "frames": [
+          {
+            "tag": "installed",
+            "rgb": "48e5bb5cbf6565c6af55a4b1119d18446512851646df0b45f249011e4604375d",
+            "wall_ms": 1032.5857499992708,
+            "submit_ms": 1032.5728340030764,
+            "before": 0,
+            "after": 2002,
+            "counts": {
+              "active": 578,
+              "capacity": 2002,
+              "sorted": 2002
+            },
+            "memory": {
+              "active": 11059536,
+              "peak": 14813058,
+              "cache": 3753918,
+              "rss": 96731136
+            }
+          },
+          {
+            "tag": "valid_retry",
+            "rgb": "48e5bb5cbf6565c6af55a4b1119d18446512851646df0b45f249011e4604375d",
+            "wall_ms": 2.8725839947583154,
+            "submit_ms": 2.8575420001288876,
+            "before": 2002,
+            "after": 2002,
+            "counts": {
+              "active": 578,
+              "capacity": 2002,
+              "sorted": 2002
+            },
+            "memory": {
+              "active": 11059552,
+              "peak": 14813142,
+              "cache": 3753934,
+              "rss": 102301696
+            }
+          }
+        ],
+        "output_checksums": {
+          "installed": "48e5bb5cbf6565c6af55a4b1119d18446512851646df0b45f249011e4604375d",
+          "valid_retry": "48e5bb5cbf6565c6af55a4b1119d18446512851646df0b45f249011e4604375d"
+        }
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase164-dense-fallback/phase169_install_2_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T08:47:45.886309+00:00"
+  },
+  "manifest": {
+    "phase": "169",
+    "jobs": [
+      {
+        "kind": "wheel",
+        "workload": "installed",
+        "density": "small",
+        "block": 0,
+        "mode": "phase155",
+        "seed": 8670,
+        "wheel_sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de"
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+      "run_phase169_install.py": "b7eba3b248608f820691e7b4e79a09f2dfaaecaf4b0907f25e15de2c1c7aa402"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "wheel_installed_small_0_phase155",
+    "returncode": 0
+  },
+  "matrix": [
+    {
+      "artifact": {
+        "sha256": "6dd943074202abc85636001e29cb0d8c96e60ea34de625745bb7f1437b1c43de",
+        "files": [
+          "Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/mlx3d/splatting/fast.py",
+          "mlx_gs/renderer/experimental_m4.py",
+          "mlx_gs/renderer/mlx3d_cpp_compat.py",
+          "splat_apple_forward_experimental-0.1.0.dist-info/METADATA",
+          "splat_apple_forward_experimental-0.1.0.dist-info/RECORD",
+          "splat_apple_forward_experimental-0.1.0.dist-info/WHEEL",
+          "splat_apple_forward_experimental-0.1.0.dist-info/licenses/LICENSE_MLX3D_0",
+          "splat_apple_forward_experimental-0.1.0.dist-info/licenses/NOTICE",
+          "splat_apple_forward_experimental-0.1.0.dist-info/top_level.txt"
+        ],
+        "licenses": [
+          "splat_apple_forward_experimental-0.1.0.dist-info/licenses/LICENSE_MLX3D_0",
+          "splat_apple_forward_experimental-0.1.0.dist-info/licenses/NOTICE"
+        ]
+      },
+      "checks": [
+        "installed",
+        "valid_retry"
+      ]
+    }
+  ],
+  "reused": 0,
+  "executed_verified": 1,
+  "cooldown_events": 0,
+  "peak_admitted_pct": 30
+}

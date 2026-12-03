@@ -147,3 +147,7 @@ renderer.update(replacement_gaussians)
 ```
 
 Supply `supported_device=True` only on the qualified Mac mini M4. Both policies require that attestation and can be disabled individually. Explicit sort settings take precedence. For diagnostics, inspect `last_sort_decisions` and `last_reserve_reset` after rendering. [Qualification and exact scope](PHASE155_FINAL_INTEGRATION_AND_RELEASE_DECISION.md).
+
+### Final forward-renderer scope
+
+The Phase 170 decision keeps the Phase 155 opt-in API and original release defaults. Dense high-resolution scene and resolution transitions remain a measured limitation. The separate local wheel exposes only the two source-verified forward modules. See the [final release decision](PHASE170_FINAL_FORWARD_RENDERER_RELEASE_DECISION.md) for workload and hardware coverage.

@@ -28,3 +28,19 @@ bash "$B/run_phase147_155.sh" profile --out phase154_policy_NEW.json
 ```
 
 Resume with `--resume-from` and the artifact directory from the previous invocation, using a new `--out` name. Each parent holds the machine-wide lease and verifies two GPU readings at or below 30%, at least 20% free memory, and post-worker settling. See the [engineering report](SPLAT_APPLE_PHASE147_155_ENGINEERING_REPORT.md) for evidence and known limits.
+
+## Final forward qualification campaign
+
+Set `SPLAT_CONDA_EXE` if Conda is unavailable on PATH. For the local camera suite, set `SPLAT_SCENE_ROOT` to the root matching `phase166_scene_manifest.json`. Scene files stay outside the archived campaign.
+
+```sh
+B=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+bash "$B/run_phase164_170.sh" 164 --out dense_NEW.json
+bash "$B/run_phase164_170.sh" 166 --out real_NEW.json
+bash "$B/run_phase164_170.sh" 167 --out soak_NEW.json
+bash "$B/run_phase164_170.sh" 168 --out scale_NEW.json
+bash "$B/run_phase164_170.sh" 169-build --out wheel_build_NEW.json
+bash "$B/run_phase164_170.sh" 169 --out wheel_install_NEW.json --wheel wheel_build_NEW_artifacts/wheel/splat_apple_forward_experimental-0.1.0-py3-none-any.whl
+```
+
+Use a different output filename and `--resume-from` with the preceding state folder for an interrupted matrix. A completed sustained process is one checkpoint. Its segment files provide partial visibility and are not resumable into the same renderer state.

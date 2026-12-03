@@ -1,0 +1,7 @@
+COMMAND: /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_7x1z4v92/venv/bin/python -I -c 'import importlib.util; assert importlib.util.find_spec('"'"'mlx3d'"'"') is None
+from mlx_gs.renderer import mlx3d_cpp_compat as adapter
+assert callable(adapter.render_cpp_compat)
+try: adapter._renderer_class()
+except ModuleNotFoundError as exc: assert exc.name == '"'"'mlx3d'"'"'
+else: raise AssertionError('"'"'Missing optional runtime was accepted'"'"')
+'
