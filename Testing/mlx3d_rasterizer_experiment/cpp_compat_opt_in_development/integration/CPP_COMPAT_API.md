@@ -155,3 +155,7 @@ The Phase 170 decision keeps the Phase 155 opt-in API and original release defau
 ### Experimental workload budgeting
 
 With the integration folder on PYTHONPATH, use `workload_telemetry_experiment.BudgetedM4Renderer` and an optional `workload_budgets.WorkloadBudget`. The explicit wrapper keeps exact rendering, supports `telemetry=True`, and raises `WorkloadLimitError` for configured limits. Only the optional projected duplicate limit adds a readback. These experiments are available from source and remain separate from the existing opt-in wheel. [Budget and telemetry contract](PHASE174_RUNTIME_TELEMETRY_AND_RESOURCE_SAFEGUARDS.md).
+
+### Capacity preflight and visibility studies
+
+Phase 155 is the recommended experimental forward API. Phase 182 is a source-checkout transition study with a strong first-frame benefit on the tested dense QHD fixtures and slower 100-frame synchronized render totals against Phase 155. The reconstructed-scene replay found retries outside its existing scope. Phase 185 qualifies experimental allocation checks and recovery, with the bounded count reduction rejected on timing. Phases 187–189 qualify the visibility components and exact prototype separately. The full culling path was slower in both behind-camera stress blocks. [Campaign scope and disposition](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).

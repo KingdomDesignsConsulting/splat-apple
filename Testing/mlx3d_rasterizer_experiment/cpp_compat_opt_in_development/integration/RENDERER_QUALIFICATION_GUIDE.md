@@ -56,3 +56,15 @@ bash "$B/run_phase171_180.sh" 180 --out architecture_NEW.json
 ```
 
 Use `--resume-from` and a fresh report filename for incomplete workers. No partial persistent replay is treated as resumed renderer state.
+
+## Adaptive capacity and GPU visibility campaign
+
+Run each numbered phase under the machine-wide GPU lease in the experimental worktree. The launcher uses `SPLAT_CONDA_EXE`, `CONDA_EXE`, or `conda` on PATH and defaults to the `splat_apple` environment.
+
+~~~sh
+B=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+bash "$B/run_phase183_190.sh" 183 --attest-m4 --out phase183_lifecycle_NEW.json
+bash "$B/run_phase183_190.sh" 190 --attest-m4 --out phase190_contracts_NEW.json
+~~~
+
+The new workers require two consecutive GPU readings at or below 35% at least two seconds apart, at least 20% free memory, and post-worker settling. Use fresh output filenames and `--resume-from` for missing whole workers. Earlier 30% evidence retains its original gate. The existing Phase 170 local wheel retains its original package and hardware scope. [All phases and reproduction commands](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).

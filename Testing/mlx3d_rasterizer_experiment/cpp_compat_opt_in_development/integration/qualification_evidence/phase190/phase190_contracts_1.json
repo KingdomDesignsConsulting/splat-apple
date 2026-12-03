@@ -1,0 +1,1561 @@
+{
+  "phase": "190",
+  "status": "PASS",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 93773,
+      "utc": "2026-12-03T23:53:06.344373+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 93773,
+      "utc": "2026-12-03T23:53:50.583087+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-03T23:53:31.201666+00:00",
+        "utilization_pct": 4,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-03T23:53:33.377499+00:00",
+        "utilization_pct": 0,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-03T23:53:46.095875+00:00",
+        "utilization_pct": 0,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-03T23:53:48.274564+00:00",
+        "utilization_pct": 0,
+        "status": "PASS"
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "contracts_api_contract_0_adapter",
+      "checkpoint": {
+        "job": {
+          "kind": "contracts",
+          "workload": "api",
+          "density": "contract",
+          "block": 0,
+          "mode": "adapter",
+          "seed": 0,
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "190",
+          "jobs": [
+            {
+              "kind": "contracts",
+              "workload": "api",
+              "density": "contract",
+              "block": 0,
+              "mode": "adapter",
+              "seed": 0,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "contracts",
+              "workload": "api",
+              "density": "contract",
+              "block": 0,
+              "mode": "phase155",
+              "seed": 0,
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+            "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+            "run_phase183_preflight_lifecycle.py": "cb85a4f66519fc1aed48df46e110bf94009a96f0a1ee75ea291445385756b4ba",
+            "run_phase190_final_contracts.py": "046f788b9acc533c96bab69f97236806643f29daeb6f974f1e0fcd263ac66066"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 0,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-03T23:53:31.201666+00:00",
+              "utilization_pct": 4,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-03T23:53:33.377499+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-03T23:53:31.201666+00:00",
+              "utilization_pct": 4,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-03T23:53:33.377499+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 65,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T23:53:42.017730+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase183-lifecycle/phase190_contracts_1_artifacts",
+        "report_sha": "ff987227933a6318c20d3ab0f8e641badce1b318c236e212ca885edd8857b3dc",
+        "log_sha": "7162378788876701e0f9a5328dc3e1ec0504494ab010d9a41fe90585c804e896"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "contracts",
+          "workload": "api",
+          "density": "contract",
+          "block": 0,
+          "mode": "adapter",
+          "seed": 0,
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T23:53:41.924001+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "gpu_ceiling": 35,
+        "contracts": {
+          "status": "PASS",
+          "checks": [
+            {
+              "name": "float32_dict",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "attribute_object",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "float16_scene",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "integer_means",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "vector_opacity",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "higher_sh_ignored",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "zero_quaternions",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "transparent_logits",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "zero_activated_scales",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "empty_scene",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_vector",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_row",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_column",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "one_shot_missing_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "KeyError",
+                "message": "'means'"
+              }
+            },
+            {
+              "name": "update_missing_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "KeyError",
+                "message": "'means'"
+              }
+            },
+            {
+              "name": "one_shot_none_field",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian scales must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "update_none_field",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian scales must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "one_shot_wrong_mean_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means must have shape (N,3)"
+              }
+            },
+            {
+              "name": "update_wrong_mean_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means must have shape (N,3)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_scales_rows",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian scales must have shape (16, 3)"
+              }
+            },
+            {
+              "name": "update_wrong_scales_rows",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian scales must have shape (16, 3)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_quaternion_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian quaternions must have shape (16, 4)"
+              }
+            },
+            {
+              "name": "update_wrong_quaternion_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian quaternions must have shape (16, 4)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_opacity_shape",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian opacities must have shape (N,) or (N,1)"
+              }
+            },
+            {
+              "name": "update_wrong_opacity_shape",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian opacities must have shape (N,) or (N,1)"
+              }
+            },
+            {
+              "name": "one_shot_missing_sh_dc",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "update_missing_sh_dc",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "one_shot_wrong_sh_channels",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "update_wrong_sh_channels",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "one_shot_complex_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian means must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "update_complex_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian means must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "one_shot_nan_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "update_nan_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "one_shot_overflow_scales",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian activated scales contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "update_overflow_scales",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian activated scales contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "one_shot_camera_zero_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_zero_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_negative_height",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera H must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_negative_height",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera H must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_fractional_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Camera W must be a positive integer"
+              }
+            },
+            {
+              "name": "persistent_camera_fractional_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Camera W must be a positive integer"
+              }
+            },
+            {
+              "name": "one_shot_camera_wrong_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must have shape (4,4)"
+              }
+            },
+            {
+              "name": "persistent_camera_wrong_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must have shape (4,4)"
+              }
+            },
+            {
+              "name": "one_shot_camera_nan_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must be finite"
+              }
+            },
+            {
+              "name": "persistent_camera_nan_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must be finite"
+              }
+            },
+            {
+              "name": "one_shot_camera_zero_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera focal lengths must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_zero_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera focal lengths must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_nan_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera intrinsics must be finite"
+              }
+            },
+            {
+              "name": "persistent_camera_nan_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera intrinsics must be finite"
+              }
+            },
+            {
+              "name": "one_shot_camera_missing_intrinsic",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "AttributeError",
+                "message": "'types.SimpleNamespace' object has no attribute 'cx'"
+              }
+            },
+            {
+              "name": "persistent_camera_missing_intrinsic",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "AttributeError",
+                "message": "'types.SimpleNamespace' object has no attribute 'cx'"
+              }
+            },
+            {
+              "name": "one_shot_wrong_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "persistent_wrong_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "one_shot_nan_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must be finite"
+              }
+            },
+            {
+              "name": "persistent_nan_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must be finite"
+              }
+            },
+            {
+              "name": "one_shot_batch_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "persistent_batch_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "invalid_one_shot_tile_sort_impl",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_sort_impl must be mlx, radix4, auto, selective_final3 or selective_final3_scatter512"
+              }
+            },
+            {
+              "name": "invalid_persistent_tile_sort_impl",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_sort_impl must be mlx, radix4, auto, selective_final3 or selective_final3_scatter512"
+              }
+            },
+            {
+              "name": "invalid_one_shot_tile_range_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_range_mode must be scan, binary or auto"
+              }
+            },
+            {
+              "name": "invalid_persistent_tile_range_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_range_mode must be scan, binary or auto"
+              }
+            },
+            {
+              "name": "invalid_one_shot_duplicate_sort_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "duplicate_sort_mode must be capacity, active, bucketed, adaptive, auto or guarded"
+              }
+            },
+            {
+              "name": "invalid_persistent_duplicate_sort_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "duplicate_sort_mode must be capacity, active, bucketed, adaptive, auto or guarded"
+              }
+            },
+            {
+              "name": "rejected_update_atomicity_and_recovery",
+              "kind": "state_recovery",
+              "status": "PASS",
+              "details": {
+                "rejected_scene_unchanged": true,
+                "valid_update_recovered": true
+              }
+            },
+            {
+              "name": "rejected_render_then_valid_replacement",
+              "kind": "state_recovery",
+              "status": "PASS",
+              "details": {
+                "repeated_render_and_replacement_recovered": true
+              }
+            }
+          ],
+          "count": 65,
+          "reference_adapter_sha256": "3a6561c50f9bde1f1f1921a3065ae41c307a41d79e8a5f6747fcd0f02b3b3c3b",
+          "installed_fast_sha256": "4ef36ac2cea20b52c5b72684b18cdcedea24c472b73a6326a26027e402fdbcbc",
+          "scope": "Positive cases use actual kernels/reference adapter. Unsafe malformed cases must be rejected before a guarded native boundary."
+        },
+        "output_checksums": {
+          "contract_detail": "b989d5fb6e5a41eb929f899a2046f06360873c355d5f6535ead1c04ed782c7f2"
+        }
+      }
+    },
+    {
+      "name": "contracts_api_contract_0_phase155",
+      "checkpoint": {
+        "job": {
+          "kind": "contracts",
+          "workload": "api",
+          "density": "contract",
+          "block": 0,
+          "mode": "phase155",
+          "seed": 0,
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "190",
+          "jobs": [
+            {
+              "kind": "contracts",
+              "workload": "api",
+              "density": "contract",
+              "block": 0,
+              "mode": "adapter",
+              "seed": 0,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "contracts",
+              "workload": "api",
+              "density": "contract",
+              "block": 0,
+              "mode": "phase155",
+              "seed": 0,
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+            "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+            "run_phase183_preflight_lifecycle.py": "cb85a4f66519fc1aed48df46e110bf94009a96f0a1ee75ea291445385756b4ba",
+            "run_phase190_final_contracts.py": "046f788b9acc533c96bab69f97236806643f29daeb6f974f1e0fcd263ac66066"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 0,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-03T23:53:46.095875+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-03T23:53:48.274564+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-03T23:53:46.095875+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-03T23:53:48.274564+00:00",
+              "utilization_pct": 0,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 65,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T23:53:49.823178+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase183-lifecycle/phase190_contracts_1_artifacts",
+        "report_sha": "0bcf9612f3283aaf24623cae8604d624782f95521100f07422092c4e141f0b90",
+        "log_sha": "d2afa03c31586af5fd6373df2a50c79c6264f3b058d6000174cdb89a12761946"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "contracts",
+          "workload": "api",
+          "density": "contract",
+          "block": 0,
+          "mode": "phase155",
+          "seed": 0,
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T23:53:49.714278+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "gpu_ceiling": 35,
+        "contracts": {
+          "status": "PASS",
+          "checks": [
+            {
+              "name": "float32_dict",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "attribute_object",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "float16_scene",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "integer_means",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "vector_opacity",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "higher_sh_ignored",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "zero_quaternions",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "transparent_logits",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "zero_activated_scales",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "empty_scene",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_vector",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_row",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "background_column",
+              "kind": "supported",
+              "status": "PASS",
+              "details": {
+                "one_shot_persistent_reference_bitwise": true
+              }
+            },
+            {
+              "name": "one_shot_missing_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "KeyError",
+                "message": "'means'"
+              }
+            },
+            {
+              "name": "update_missing_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "KeyError",
+                "message": "'means'"
+              }
+            },
+            {
+              "name": "one_shot_none_field",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian scales must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "update_none_field",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian scales must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "one_shot_wrong_mean_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means must have shape (N,3)"
+              }
+            },
+            {
+              "name": "update_wrong_mean_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means must have shape (N,3)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_scales_rows",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian scales must have shape (16, 3)"
+              }
+            },
+            {
+              "name": "update_wrong_scales_rows",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian scales must have shape (16, 3)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_quaternion_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian quaternions must have shape (16, 4)"
+              }
+            },
+            {
+              "name": "update_wrong_quaternion_columns",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian quaternions must have shape (16, 4)"
+              }
+            },
+            {
+              "name": "one_shot_wrong_opacity_shape",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian opacities must have shape (N,) or (N,1)"
+              }
+            },
+            {
+              "name": "update_wrong_opacity_shape",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian opacities must have shape (N,) or (N,1)"
+              }
+            },
+            {
+              "name": "one_shot_missing_sh_dc",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "update_missing_sh_dc",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "one_shot_wrong_sh_channels",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "update_wrong_sh_channels",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian sh_coeffs must have shape (N,K,3), K>=1"
+              }
+            },
+            {
+              "name": "one_shot_complex_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian means must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "update_complex_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Gaussian means must be a real numeric MLX array"
+              }
+            },
+            {
+              "name": "one_shot_nan_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "update_nan_means",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian means contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "one_shot_overflow_scales",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian activated scales contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "update_overflow_scales",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Gaussian activated scales contain unsupported non-finite values"
+              }
+            },
+            {
+              "name": "one_shot_camera_zero_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_zero_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_negative_height",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera H must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_negative_height",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera H must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_fractional_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Camera W must be a positive integer"
+              }
+            },
+            {
+              "name": "persistent_camera_fractional_width",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "TypeError",
+                "message": "Camera W must be a positive integer"
+              }
+            },
+            {
+              "name": "one_shot_camera_wrong_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must have shape (4,4)"
+              }
+            },
+            {
+              "name": "persistent_camera_wrong_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must have shape (4,4)"
+              }
+            },
+            {
+              "name": "one_shot_camera_nan_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must be finite"
+              }
+            },
+            {
+              "name": "persistent_camera_nan_matrix",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera W2C must be finite"
+              }
+            },
+            {
+              "name": "one_shot_camera_zero_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera focal lengths must be positive"
+              }
+            },
+            {
+              "name": "persistent_camera_zero_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera focal lengths must be positive"
+              }
+            },
+            {
+              "name": "one_shot_camera_nan_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera intrinsics must be finite"
+              }
+            },
+            {
+              "name": "persistent_camera_nan_focal",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Camera intrinsics must be finite"
+              }
+            },
+            {
+              "name": "one_shot_camera_missing_intrinsic",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "AttributeError",
+                "message": "'types.SimpleNamespace' object has no attribute 'cx'"
+              }
+            },
+            {
+              "name": "persistent_camera_missing_intrinsic",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "AttributeError",
+                "message": "'types.SimpleNamespace' object has no attribute 'cx'"
+              }
+            },
+            {
+              "name": "one_shot_wrong_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "persistent_wrong_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "one_shot_nan_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must be finite"
+              }
+            },
+            {
+              "name": "persistent_nan_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must be finite"
+              }
+            },
+            {
+              "name": "one_shot_batch_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "persistent_batch_background",
+              "kind": "negative_boundary",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "Background must have shape (3,), (1,3), or (3,1)"
+              }
+            },
+            {
+              "name": "invalid_one_shot_tile_sort_impl",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_sort_impl must be mlx, radix4, auto, selective_final3 or selective_final3_scatter512"
+              }
+            },
+            {
+              "name": "invalid_persistent_tile_sort_impl",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_sort_impl must be mlx, radix4, auto, selective_final3 or selective_final3_scatter512"
+              }
+            },
+            {
+              "name": "invalid_one_shot_tile_range_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_range_mode must be scan, binary or auto"
+              }
+            },
+            {
+              "name": "invalid_persistent_tile_range_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "tile_range_mode must be scan, binary or auto"
+              }
+            },
+            {
+              "name": "invalid_one_shot_duplicate_sort_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "duplicate_sort_mode must be capacity, active, bucketed, adaptive, auto or guarded"
+              }
+            },
+            {
+              "name": "invalid_persistent_duplicate_sort_mode",
+              "kind": "negative_mode",
+              "status": "PASS",
+              "details": {
+                "exception": "ValueError",
+                "message": "duplicate_sort_mode must be capacity, active, bucketed, adaptive, auto or guarded"
+              }
+            },
+            {
+              "name": "rejected_update_atomicity_and_recovery",
+              "kind": "state_recovery",
+              "status": "PASS",
+              "details": {
+                "rejected_scene_unchanged": true,
+                "valid_update_recovered": true
+              }
+            },
+            {
+              "name": "rejected_render_then_valid_replacement",
+              "kind": "state_recovery",
+              "status": "PASS",
+              "details": {
+                "repeated_render_and_replacement_recovered": true
+              }
+            }
+          ],
+          "count": 65,
+          "reference_adapter_sha256": "3a6561c50f9bde1f1f1921a3065ae41c307a41d79e8a5f6747fcd0f02b3b3c3b",
+          "installed_fast_sha256": "4ef36ac2cea20b52c5b72684b18cdcedea24c472b73a6326a26027e402fdbcbc",
+          "scope": "Positive cases use actual kernels/reference adapter. Unsafe malformed cases must be rejected before a guarded native boundary."
+        },
+        "output_checksums": {
+          "contract_detail": "b989d5fb6e5a41eb929f899a2046f06360873c355d5f6535ead1c04ed782c7f2"
+        }
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase183-lifecycle/phase190_contracts_1_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T23:53:06.143968+00:00"
+  },
+  "manifest": {
+    "phase": "190",
+    "jobs": [
+      {
+        "kind": "contracts",
+        "workload": "api",
+        "density": "contract",
+        "block": 0,
+        "mode": "adapter",
+        "seed": 0,
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "contracts",
+        "workload": "api",
+        "density": "contract",
+        "block": 0,
+        "mode": "phase155",
+        "seed": 0,
+        "gpu_ceiling": 35
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+      "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+      "run_phase183_preflight_lifecycle.py": "cb85a4f66519fc1aed48df46e110bf94009a96f0a1ee75ea291445385756b4ba",
+      "run_phase190_final_contracts.py": "046f788b9acc533c96bab69f97236806643f29daeb6f974f1e0fcd263ac66066"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "contracts_api_contract_0_phase155",
+    "returncode": 0
+  },
+  "matrix": [
+    {
+      "mode": "adapter",
+      "contracts": 65,
+      "status": "PASS",
+      "detail_sha": "b989d5fb6e5a41eb929f899a2046f06360873c355d5f6535ead1c04ed782c7f2"
+    },
+    {
+      "mode": "phase155",
+      "contracts": 65,
+      "status": "PASS",
+      "detail_sha": "b989d5fb6e5a41eb929f899a2046f06360873c355d5f6535ead1c04ed782c7f2"
+    }
+  ],
+  "reused": 0,
+  "executed_verified": 2,
+  "cooldown_events": 0,
+  "peak_admitted_pct": 4
+}

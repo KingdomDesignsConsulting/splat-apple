@@ -538,3 +538,7 @@ Both GPU workers preserved exact original indices across 110 mask cases. Separat
 ## Phase 189 — Exact hierarchical render path
 
 All 168 RGB comparisons matched bitwise, including tied depths and anisotropic border support. The full path was slower in both behind-camera blocks versus Phase 155 and reached no compaction on either reconstructed scene. Integration is rejected. [Phase 189 report](PHASE189_EXACT_HIERARCHICAL_CULLING_QUALIFICATION.md).
+
+## Phase 190 — Final architecture and release decision
+
+The retained adapter and Phase 155 each passed 65 fresh original API contracts. Phase 155 remains the recommended experimental forward renderer, with the Phase 180 tooling independently opt-in. [Final qualification](PHASE190_FINAL_ARCHITECTURAL_QUALIFICATION.md) · [Phases 183–190 engineering report](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).
