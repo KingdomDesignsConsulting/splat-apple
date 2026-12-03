@@ -526,3 +526,7 @@ The candidate passed 65 contracts, 200 bitwise comparisons, and exact recovery a
 ## Phase 186 — Reconstructed-scene transition replay
 
 Both registered scenes and both start orders passed 96 bitwise comparisons. All three modes retried on the same 19 frames. Phase 182 activated three times on frames that already fit and prevented none of those retries. [Phase 186 report](PHASE186_REAL_SCENE_PREFLIGHT_VALIDATION.md).
+
+## Phase 187 — GPU-resident Morton clusters
+
+The prototype passed conservative-bound checks across 126 leaf/view fixtures and reproduced real-scene masks. Pruning was substantial for the behind-camera stress scene and limited on Bonsai and Fern. [Phase 187 report](PHASE187_GPU_RESIDENT_HIERARCHY_TRAVERSAL.md).

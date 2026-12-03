@@ -144,7 +144,19 @@ def compaction(results):
                          f"{median(c['kept'] for c in group):.0f} |")
     lines += ["", "The measured boundary includes converting the mask, a GPU prefix sum, a scalar "
               "readback for output size, stable index scatter where needed, and output evaluation. "
-              "The renderer must recover these costs through avoided downstream work.", ""]
+              "The renderer must recover these costs through avoided downstream work.", "",
+              "| Visibility at 500k | Index bytes median | Attribute bytes median | Index-only ms | Repeated gather ms | Same evaluated mask reuse ms |",
+              "|---:|---:|---:|---:|---:|---:|"]
+    movement = [item for r in results for item in r["results"]["attribute_movement"]]
+    for fraction in (.25,.75):
+        group = [r for r in movement if r["fraction"]==fraction]
+        sizes = [median(r[key] for r in group) for key in ("index_bytes","attribute_bytes")]
+        clocks = [median(r[key] for r in group) for key in
+                  ("index_median_ms","gather_median_ms","same_mask_reuse_median_ms")]
+        lines.append(f"| {fraction:.0%} | {sizes[0]:.0f} | {sizes[1]:.0f} | " +
+                     " | ".join(f"{x:.4f}" for x in clocks) + " |")
+    lines += ["", "Reuse times apply when both the visibility set and source attributes are identical. "
+              "The gather samples materialize the five attribute arrays in original Gaussian order.", ""]
     return lines
 
 

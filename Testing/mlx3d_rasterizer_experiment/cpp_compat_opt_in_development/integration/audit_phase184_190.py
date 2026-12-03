@@ -20,8 +20,10 @@ def methods(phase):
         from run_phase185_adaptive_capacity import jobs, summarize
     elif phase=="186":
         from run_phase186_scene_transitions import jobs, summarize
-    elif phase in ("187","188"):
+    elif phase=="187":
         from run_phase187_188_gpu_geometry import jobs, summarize
+    elif phase=="188":
+        from run_phase188_compaction_transfer import jobs, summarize
     elif phase=="189":
         from run_phase189_exact_culling import jobs, summarize
     elif phase=="190":
