@@ -17,7 +17,7 @@ Candidate minus baseline in milliseconds. Negative values favor preflight. Each 
 | 50 | +503.2 (-421.6 to +2914.7), 1/4 | -834.3 (-2265.6 to +439.7), 3/4 | -709.0 (-16353.7 to +11205.7), 2/4 | +1239.2 (-640.9 to +6218.1), 2/4 |
 | 100 | +1981.5 (+794.3 to +4737.0), 0/4 | -656.5 (-2180.9 to +2416.0), 3/4 | -979.0 (-19816.8 to +22031.2), 2/4 | +3871.2 (-567.2 to +15526.0), 2/4 |
 
-With scene setup, initialization, all five predecessor renders and scene update included, paired render totals at 100 frames were +1126.2 (+797.7 to +1842.8), 0/4 ms versus phase155 and -783.9 (-11701.5 to +4759.4), 3/4 ms versus release.
+With scene setup, initialization, all five predecessor renders and scene update included, paired render totals at 100 frames were +1126.2 ms (+797.7 to +1842.8 ms), 0/4 versus phase155 and -783.9 ms (-11701.5 to +4759.4 ms), 3/4 versus release.
 
 | Seed | Phase 155 cumulative crossings | Release cumulative crossings |
 |---:|---|---|
@@ -40,9 +40,9 @@ Exact preflight cost was 5.277 ms median (4.266 to 15.889 ms), including materia
 
 ## Decision
 
-Keep the first-frame benefit scoped to short or transition-heavy workloads. All four 100-frame sequences favored Phase 155. The timing bands and observed crossings are specific to this synthetic M4 QHD fixture and its allocator history. Phase 184 tests whether count reduction or synchronization contributes to the warmed penalty at identical native dispatch and capacity.
+Keep the first-frame benefit scoped to short or transition-heavy workloads. All four 100-frame synchronized render totals favored Phase 155. Sequence elapsed time including verification overhead was mixed. The timing bands and observed crossings are specific to this synthetic M4 QHD fixture and its allocator history. Phase 184 tests whether count reduction or synchronization contributes to the warmed penalty at identical native dispatch and capacity.
 
-At 100 frames, paired render delta versus the frozen release was -656.5 (-2180.9 to +2416.0), 3/4 ms. The corresponding Phase 155 result determines whether the experiment improves on the current opt-in recommendation.
+At 100 frames, paired render delta versus the frozen release was -656.5 ms (-2180.9 to +2416.0 ms), 3/4. The corresponding Phase 155 result determines whether the experiment improves on the current opt-in recommendation.
 
 
 The audit verified 12 new and 0 reused complete workers. Maximum admitted GPU use was 33%. Free memory stayed at or above 58% at admission and 35% at in-worker checks. Every worker had two consecutive admission readings at or below 35%, at least two seconds apart.

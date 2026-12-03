@@ -49,8 +49,8 @@ def audit(path):
     )
 
 
-def stats(values):
-    return f"{median(values):+.1f} ({min(values):+.1f} to {max(values):+.1f}), {sum(v<0 for v in values)}/4"
+def stats(values, unit=""):
+    return f"{median(values):+.1f}{unit} ({min(values):+.1f} to {max(values):+.1f}{unit}), {sum(v<0 for v in values)}/4"
 
 
 def markdown(data, raw_path):
@@ -78,7 +78,7 @@ def markdown(data, raw_path):
         output.append(f"| {i} | " + " | ".join(paired) + " |")
     output += ["", "With scene setup, initialization, all five predecessor renders and scene update "
                "included, paired render totals at 100 frames were " +
-               " and ".join(f"{stats([b['paired'][ref]['with_setup_ms']['100'] for b in blocks])} ms versus {ref}"
+               " and ".join(f"{stats([b['paired'][ref]['with_setup_ms']['100'] for b in blocks], ' ms')} versus {ref}"
                             for ref in modes) + ".", "",
                "| Seed | Phase 155 cumulative crossings | Release cumulative crossings |",
                "|---:|---|---|"]
@@ -115,11 +115,12 @@ def markdown(data, raw_path):
                "of the geometry required for the projected count.", "", "## Decision", ""]
     if all(value>0 for value in phase155_end):
         output += ["Keep the first-frame benefit scoped to short or transition-heavy workloads. "
-                   "All four 100-frame sequences favored Phase 155. The timing bands and observed "
+                   "All four 100-frame synchronized render totals favored Phase 155. "
+                   "Sequence elapsed time including verification overhead was mixed. The timing bands and observed "
                    "crossings are specific to this synthetic M4 QHD fixture and its allocator history. "
                    "Phase 184 tests whether count reduction or synchronization contributes to the "
                    "warmed penalty at identical native dispatch and capacity.", ""]
-    output += [f"At 100 frames, paired render delta versus the frozen release was {stats(release_end)} ms. "
+    output += [f"At 100 frames, paired render delta versus the frozen release was {stats(release_end, ' ms')}. "
                "The corresponding Phase 155 result determines whether the experiment improves on the "
                "current opt-in recommendation.", ""]
     output += ["", f"The audit verified {data['executed']} new and {data['reused']} reused complete "

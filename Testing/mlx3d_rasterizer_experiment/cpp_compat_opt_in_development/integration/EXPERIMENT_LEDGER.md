@@ -514,3 +514,7 @@ The explicit first-replacement preflight avoided all four dense QHD retries whil
 ## Phase 183 — Extended preflight lifecycle
 
 The exact Phase 182 path avoided four dense QHD retries and passed 800 bitwise RGB comparisons. Against Phase 155 it saved 1.07 seconds on the median first frame and cost 1.98 seconds cumulatively at frame 100. The benefit remains scoped to short or transition-heavy sessions. [Phase 183 report](PHASE183_PREFLIGHT_EXTENDED_LIFECYCLE.md).
+
+## Phase 184 — Matched allocator-history controls
+
+Matched count-read controls passed 200 bitwise RGB comparisons. Phase 182 was 16.30 ms slower at the paired warmed median than synchronized counts alone. Geometry synchronization by itself gave no consistent warmed penalty. Phase 185 evaluates an exact reduction with smaller intermediate storage. [Phase 184 decision](PHASE184_WARMED_ALLOCATION_HISTORY_DECISION.md).
