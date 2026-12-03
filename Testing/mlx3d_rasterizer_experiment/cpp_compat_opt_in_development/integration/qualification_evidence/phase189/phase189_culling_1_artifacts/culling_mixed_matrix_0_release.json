@@ -1,0 +1,1317 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "culling",
+    "workload": "mixed",
+    "density": "matrix",
+    "block": 0,
+    "mode": "release",
+    "seed": 18901,
+    "gpu_ceiling": 35,
+    "asset_manifest_sha": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920"
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T23:50:36.383238+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "gpu_ceiling": 35,
+  "scenes": [
+    {
+      "scene": "behind",
+      "population": 500000,
+      "setup_ms": 4108.24537499866,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "behind_0",
+          "rgb": "5776b1029482966f9b6d306f20083539cc2abec7b40fd81ea25a5d0748dc2bc7",
+          "wall_ms": 48.865000004298054,
+          "submit_ms": 48.857957997825,
+          "before": 0,
+          "after": 1954135,
+          "counts": {
+            "active": 1860106,
+            "capacity": 1954135,
+            "sorted": 1954135
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 163239712,
+            "cache": 179413032,
+            "rss": 176046080
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.006249989382922649,
+          "routes": []
+        },
+        {
+          "tag": "behind_1",
+          "rgb": "a6ecbc5b6bcf491c5b7ede0dd5011a534dca31522ff8a99e821c22211eea145a",
+          "wall_ms": 142.01445800426882,
+          "submit_ms": 142.0053750043735,
+          "before": 1954135,
+          "after": 5889720,
+          "counts": {
+            "active": 5608282,
+            "capacity": 5889720,
+            "sorted": 5889720
+          },
+          "memory": {
+            "active": 72991104,
+            "peak": 510149792,
+            "cache": 588669500,
+            "rss": 225984512
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.00595799065195024,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 5889720,
+              "tiles": 8160,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "behind_2",
+          "rgb": "4fa84a8aaa0f1b68091f143339fa6daddd7eb9e0115e599075d2d43f175cfc69",
+          "wall_ms": 186.00733298808336,
+          "submit_ms": 186.00062499172054,
+          "before": 5889720,
+          "after": 9689943,
+          "counts": {
+            "active": 9227542,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 790676640,
+            "cache": 1277764156,
+            "rss": 314802176
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003915993147529662,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 5889720,
+              "tiles": 14400,
+              "scatter_group": null
+            },
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "behind_3",
+          "rgb": "742ffe6664a6e7bf755752885ea7075a33dd435e6ef7e11dc631ac708d64b64c",
+          "wall_ms": 120.27624998881947,
+          "submit_ms": 120.26424999930896,
+          "before": 9689943,
+          "after": 9689943,
+          "counts": {
+            "active": 9230315,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 798739688,
+            "cache": 1277764156,
+            "rss": 314966016
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.005583991878665984,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "behind_4",
+          "rgb": "a60b802f419820c84688399cc65b24bed0eb153ba7d44499ffc5b000372267e5",
+          "wall_ms": 119.37237498932518,
+          "submit_ms": 119.36462498852052,
+          "before": 9689943,
+          "after": 9689943,
+          "counts": {
+            "active": 9220813,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 798739688,
+            "cache": 1277764156,
+            "rss": 314998784
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.00504200579598546,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "behind_5",
+          "rgb": "4cdcbaebc022dbdee2107fb55209769af6b8f5e8f8c7cf93e3a7ceaaf9aa9629",
+          "wall_ms": 35.35966599883977,
+          "submit_ms": 35.35395799553953,
+          "before": 9689943,
+          "after": 1953212,
+          "counts": {
+            "active": 1859227,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 798739688,
+            "cache": 1315775036,
+            "rss": 315015168
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0037909921957179904,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        }
+      ],
+      "allocator": {
+        "active": 48103808,
+        "peak": 798739688,
+        "cache": 1322000956,
+        "rss": 315015168
+      }
+    },
+    {
+      "scene": "lateral",
+      "population": 500000,
+      "setup_ms": 18.311834006453864,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "lateral_0",
+          "rgb": "5776b1029482966f9b6d306f20083539cc2abec7b40fd81ea25a5d0748dc2bc7",
+          "wall_ms": 31.955833997926675,
+          "submit_ms": 31.952291989000514,
+          "before": 1953212,
+          "after": 1953212,
+          "counts": {
+            "active": 1860106,
+            "capacity": 1953212,
+            "sorted": 1953212
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 798739688,
+            "cache": 1369481788,
+            "rss": 357187584
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003249995643272996,
+          "routes": []
+        },
+        {
+          "tag": "lateral_1",
+          "rgb": "a6ecbc5b6bcf491c5b7ede0dd5011a534dca31522ff8a99e821c22211eea145a",
+          "wall_ms": 123.52466600714251,
+          "submit_ms": 123.51450001006015,
+          "before": 1953212,
+          "after": 5889720,
+          "counts": {
+            "active": 5608282,
+            "capacity": 5889720,
+            "sorted": 5889720
+          },
+          "memory": {
+            "active": 72991104,
+            "peak": 798739688,
+            "cache": 1350820412,
+            "rss": 357203968
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003832989023067057,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 5889720,
+              "tiles": 8160,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "lateral_2",
+          "rgb": "4fa84a8aaa0f1b68091f143339fa6daddd7eb9e0115e599075d2d43f175cfc69",
+          "wall_ms": 158.25416700681672,
+          "submit_ms": 158.24425000755582,
+          "before": 5889720,
+          "after": 9689943,
+          "counts": {
+            "active": 9227542,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 798739688,
+            "cache": 1331470908,
+            "rss": 357203968
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.004708010237663984,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 5889720,
+              "tiles": 14400,
+              "scatter_group": null
+            },
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "lateral_3",
+          "rgb": "742ffe6664a6e7bf755752885ea7075a33dd435e6ef7e11dc631ac708d64b64c",
+          "wall_ms": 121.04787499993108,
+          "submit_ms": 121.04083300800994,
+          "before": 9689943,
+          "after": 9689943,
+          "counts": {
+            "active": 9230315,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 798739688,
+            "cache": 1331470908,
+            "rss": 357236736
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.005249996320344508,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "lateral_4",
+          "rgb": "a60b802f419820c84688399cc65b24bed0eb153ba7d44499ffc5b000372267e5",
+          "wall_ms": 78.55904201278463,
+          "submit_ms": 78.55425000889227,
+          "before": 9689943,
+          "after": 9689943,
+          "counts": {
+            "active": 9220813,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 798739688,
+            "cache": 1331470908,
+            "rss": 357236736
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003916997229680419,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "lateral_5",
+          "rgb": "4cdcbaebc022dbdee2107fb55209769af6b8f5e8f8c7cf93e3a7ceaaf9aa9629",
+          "wall_ms": 33.91495799587574,
+          "submit_ms": 33.90862500236835,
+          "before": 9689943,
+          "after": 1953212,
+          "counts": {
+            "active": 1859227,
+            "capacity": 9689943,
+            "sorted": 9689943
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 798739688,
+            "cache": 1369481788,
+            "rss": 357236736
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0053340045269578695,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 9689943,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        }
+      ],
+      "allocator": {
+        "active": 48103808,
+        "peak": 798739688,
+        "cache": 1375707708,
+        "rss": 357236736
+      }
+    },
+    {
+      "scene": "visible",
+      "population": 500000,
+      "setup_ms": 16.705792004358955,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "visible_0",
+          "rgb": "138777a14d6146725a2d4595d46b2df5f5da649dcac671582ce89e32d2c05e8b",
+          "wall_ms": 104.83379200741183,
+          "submit_ms": 104.83183400356211,
+          "before": 1953212,
+          "after": 7831531,
+          "counts": {
+            "active": 7457626,
+            "capacity": 7831531,
+            "sorted": 7831531
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 798739688,
+            "cache": 1786552892,
+            "rss": 367263744
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003749999450519681,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 7831531,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "visible_1",
+          "rgb": "292efdde47799452a5a2eb12f01c68a24f04f97f23b800283a1ca548ef78dc56",
+          "wall_ms": 329.33308300562203,
+          "submit_ms": 329.32562500354834,
+          "before": 7831531,
+          "after": 23625709,
+          "counts": {
+            "active": 22499700,
+            "capacity": 23625709,
+            "sorted": 23625709
+          },
+          "memory": {
+            "active": 72991104,
+            "peak": 1665287300,
+            "cache": 3448791612,
+            "rss": 367771648
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0037919962778687477,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 7831531,
+              "tiles": 8160,
+              "scatter_group": null
+            },
+            {
+              "route": "radix4",
+              "slots": 23625709,
+              "tiles": 8160,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "visible_2",
+          "rgb": "7e83727b4ef6cc5fb3358a128539871b9c6fed2bb3dd0bd376ec146dedf1f5ea",
+          "wall_ms": 505.5862500012154,
+          "submit_ms": 505.57854199723806,
+          "before": 23625709,
+          "after": 38883040,
+          "counts": {
+            "active": 37030492,
+            "capacity": 38883040,
+            "sorted": 38883040
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 2687517824,
+            "cache": 6034727484,
+            "rss": 367984640
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.003292007022537291,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 23625709,
+              "tiles": 14400,
+              "scatter_group": null
+            },
+            {
+              "route": "radix4",
+              "slots": 38883040,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "visible_3",
+          "rgb": "200141b70541d36a7a2a8c4ef8274d906963fa488a86fa41054a4800403ee3e3",
+          "wall_ms": 279.21854199666996,
+          "submit_ms": 279.2145419953158,
+          "before": 38883040,
+          "after": 38883040,
+          "counts": {
+            "active": 37024484,
+            "capacity": 38883040,
+            "sorted": 38883040
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 2687517824,
+            "cache": 6034727484,
+            "rss": 368033792
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0064589985413476825,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 38883040,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "visible_4",
+          "rgb": "8813d7a8ecfc774dab78fc8efb86e61cff9e90b064e7c6435389f72a9a140961",
+          "wall_ms": 310.7213749899529,
+          "submit_ms": 310.7109589909669,
+          "before": 38883040,
+          "after": 38883040,
+          "counts": {
+            "active": 36996652,
+            "capacity": 38883040,
+            "sorted": 38883040
+          },
+          "memory": {
+            "active": 92340608,
+            "peak": 2687517824,
+            "cache": 6034727484,
+            "rss": 368050176
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0038750004023313522,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 38883040,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "visible_5",
+          "rgb": "7694e1ed7b39bcd11b07408252c726b0adc9a4eed18064c4f5317ace8adda07d",
+          "wall_ms": 138.16754199797288,
+          "submit_ms": 138.16229200165253,
+          "before": 38883040,
+          "after": 7828948,
+          "counts": {
+            "active": 7455166,
+            "capacity": 38883040,
+            "sorted": 38883040
+          },
+          "memory": {
+            "active": 54329728,
+            "peak": 2687517824,
+            "cache": 6072738364,
+            "rss": 368066560
+          },
+          "kept": 500000,
+          "culled": false,
+          "filter_ms": 0.0033329997677356005,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 38883040,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        }
+      ],
+      "allocator": {
+        "active": 48103808,
+        "peak": 2687517824,
+        "cache": 6078964284,
+        "rss": 368066560
+      }
+    },
+    {
+      "scene": "ties",
+      "population": 3072,
+      "setup_ms": 6.074165998143144,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "ties_0",
+          "rgb": "dfb4a9c19f12ee6c6d5a9343e7490ac0161b593dc58f921b51833b6954413a74",
+          "wall_ms": 38.04504200525116,
+          "submit_ms": 38.04104200389702,
+          "before": 7828948,
+          "after": 27211,
+          "counts": {
+            "active": 24940,
+            "capacity": 7828948,
+            "sorted": 7828948
+          },
+          "memory": {
+            "active": 6582592,
+            "peak": 2687517824,
+            "cache": 6121498556,
+            "rss": 368476160
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.004250003257766366,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 7828948,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "ties_1",
+          "rgb": "23e40c8bb74e865fd2cf693b1577eb9ad5c26ca33b2df7ef2b9b64c187dcba2c",
+          "wall_ms": 12.116792000597343,
+          "submit_ms": 12.114124998333864,
+          "before": 27211,
+          "after": 96051,
+          "counts": {
+            "active": 76022,
+            "capacity": 96051,
+            "sorted": 96051
+          },
+          "memory": {
+            "active": 25243968,
+            "peak": 2687517824,
+            "cache": 6106884220,
+            "rss": 368492544
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.002540997229516506,
+          "routes": []
+        },
+        {
+          "tag": "ties_2",
+          "rgb": "0b08ba6cdc11e7d878895976062ffea0cda93223233ac01097284c5c95ae7a19",
+          "wall_ms": 9.27399999636691,
+          "submit_ms": 9.268374997191131,
+          "before": 96051,
+          "after": 157390,
+          "counts": {
+            "active": 125093,
+            "capacity": 157390,
+            "sorted": 157390
+          },
+          "memory": {
+            "active": 44593472,
+            "peak": 2687517824,
+            "cache": 6092810364,
+            "rss": 368492544
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.0027500063879415393,
+          "routes": []
+        },
+        {
+          "tag": "ties_3",
+          "rgb": "01e74c5134770265336c7c36cd6a00221f727d994bca168b072712c419bbdae3",
+          "wall_ms": 5.457584004034288,
+          "submit_ms": 5.452124998555519,
+          "before": 157390,
+          "after": 157390,
+          "counts": {
+            "active": 124805,
+            "capacity": 157390,
+            "sorted": 157390
+          },
+          "memory": {
+            "active": 44593472,
+            "peak": 2687517824,
+            "cache": 6092810364,
+            "rss": 368492544
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.0025000044843181968,
+          "routes": []
+        },
+        {
+          "tag": "ties_4",
+          "rgb": "ca150f67b0acabcde4f4c24fba8fdf34ac0c680c592409072fc676d20b140074",
+          "wall_ms": 5.423333990620449,
+          "submit_ms": 5.420624991529621,
+          "before": 157390,
+          "after": 157390,
+          "counts": {
+            "active": 125141,
+            "capacity": 157390,
+            "sorted": 157390
+          },
+          "memory": {
+            "active": 44593472,
+            "peak": 2687517824,
+            "cache": 6092810364,
+            "rss": 368492544
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.0016669946489855647,
+          "routes": []
+        },
+        {
+          "tag": "ties_5",
+          "rgb": "3a154cf95b13982194b629e5f6d07bc729ef63876eb86c23bbc27b57817e6925",
+          "wall_ms": 3.2747910008765757,
+          "submit_ms": 3.2697910064598545,
+          "before": 157390,
+          "after": 157390,
+          "counts": {
+            "active": 25002,
+            "capacity": 157390,
+            "sorted": 157390
+          },
+          "memory": {
+            "active": 6582592,
+            "peak": 2687517824,
+            "cache": 6130821244,
+            "rss": 368492544
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.0017080019460991025,
+          "routes": []
+        }
+      ],
+      "allocator": {
+        "active": 356672,
+        "peak": 2687517824,
+        "cache": 6137047164,
+        "rss": 368492544
+      }
+    },
+    {
+      "scene": "support",
+      "population": 3072,
+      "setup_ms": 3.695666993735358,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "support_0",
+          "rgb": "822e96ce3b1ac5ef46fa23ca423f0e70a94de609e4ac69c48868e97aa927ba07",
+          "wall_ms": 9.94504100526683,
+          "submit_ms": 9.944374993210658,
+          "before": 157390,
+          "after": 302822,
+          "counts": {
+            "active": 241439,
+            "capacity": 302822,
+            "sorted": 302822
+          },
+          "memory": {
+            "active": 6611328,
+            "peak": 2687517824,
+            "cache": 6140996240,
+            "rss": 368820224
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.0022909953258931637,
+          "routes": []
+        },
+        {
+          "tag": "support_1",
+          "rgb": "8cec35607ca033bf89d70b4d00c338f746a85ed3c79094fc64d871093738de7a",
+          "wall_ms": 27.358374994946644,
+          "submit_ms": 27.35333298915066,
+          "before": 302822,
+          "after": 1108435,
+          "counts": {
+            "active": 885929,
+            "capacity": 1108435,
+            "sorted": 1108435
+          },
+          "memory": {
+            "active": 25272704,
+            "peak": 2687517824,
+            "cache": 6158969488,
+            "rss": 368820224
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.001791995600797236,
+          "routes": []
+        },
+        {
+          "tag": "support_2",
+          "rgb": "3c96f36c7a47f64b001737d23d367d38b6fa4259ded277ce51dac1c38b175ccf",
+          "wall_ms": 48.26633300399408,
+          "submit_ms": 48.25629200786352,
+          "before": 1108435,
+          "after": 1599430,
+          "counts": {
+            "active": 1522292,
+            "capacity": 1599430,
+            "sorted": 1599430
+          },
+          "memory": {
+            "active": 44622208,
+            "peak": 2687517824,
+            "cache": 6192474768,
+            "rss": 368820224
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.003667009877972305,
+          "routes": []
+        },
+        {
+          "tag": "support_3",
+          "rgb": "987968de58c05910a95f26a024838760fae1ab452fec50653d1c2e9bd76ff8ae",
+          "wall_ms": 24.93341600347776,
+          "submit_ms": 24.9268750048941,
+          "before": 1599430,
+          "after": 1599430,
+          "counts": {
+            "active": 1518558,
+            "capacity": 1599430,
+            "sorted": 1599430
+          },
+          "memory": {
+            "active": 44622208,
+            "peak": 2687517824,
+            "cache": 6192474768,
+            "rss": 368820224
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.005583002348430455,
+          "routes": []
+        },
+        {
+          "tag": "support_4",
+          "rgb": "3c43cbb00b6ebd2b2906e8562dab3cf4957f80940cfa27a8770f6ebe06d3075c",
+          "wall_ms": 24.696416992810555,
+          "submit_ms": 24.68758399481885,
+          "before": 1599430,
+          "after": 1599430,
+          "counts": {
+            "active": 1513428,
+            "capacity": 1599430,
+            "sorted": 1599430
+          },
+          "memory": {
+            "active": 44622208,
+            "peak": 2687517824,
+            "cache": 6192474768,
+            "rss": 368820224
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.003583001671358943,
+          "routes": []
+        },
+        {
+          "tag": "support_5",
+          "rgb": "0cb26d1d3e6f6d991b3a487aa429e88b4e875dc62e107bfc690da7f02b3a9bd5",
+          "wall_ms": 9.534458004054613,
+          "submit_ms": 9.531167001114227,
+          "before": 1599430,
+          "after": 239813,
+          "counts": {
+            "active": 227419,
+            "capacity": 1599430,
+            "sorted": 1599430
+          },
+          "memory": {
+            "active": 6611328,
+            "peak": 2687517824,
+            "cache": 6230485648,
+            "rss": 375046144
+          },
+          "kept": 3072,
+          "culled": false,
+          "filter_ms": 0.003749999450519681,
+          "routes": []
+        }
+      ],
+      "allocator": {
+        "active": 385408,
+        "peak": 2687517824,
+        "cache": 6236711568,
+        "rss": 375046144
+      }
+    },
+    {
+      "scene": "fern",
+      "population": 10091,
+      "setup_ms": 5.139540997333825,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "fern_0",
+          "rgb": "5a5be996741fabcd7d196d4d45cc6dbb3f71d6c2168ddfeab637b67b83a9fe6a",
+          "wall_ms": 11.594083000090905,
+          "submit_ms": 11.590915994020179,
+          "before": 239813,
+          "after": 305550,
+          "counts": {
+            "active": 243621,
+            "capacity": 305550,
+            "sorted": 305550
+          },
+          "memory": {
+            "active": 7258496,
+            "peak": 2687517824,
+            "cache": 6250204420,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.00404199818149209,
+          "routes": []
+        },
+        {
+          "tag": "fern_1",
+          "rgb": "bcb78461da394142d9ba687fd0bfa5c1536ec4de4982dda95c41d6b85d943bc5",
+          "wall_ms": 26.386541008832864,
+          "submit_ms": 26.383000003988855,
+          "before": 305550,
+          "after": 1060234,
+          "counts": {
+            "active": 847368,
+            "capacity": 1060234,
+            "sorted": 1060234
+          },
+          "memory": {
+            "active": 25919872,
+            "peak": 2687517824,
+            "cache": 6266555652,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.0025000044843181968,
+          "routes": []
+        },
+        {
+          "tag": "fern_2",
+          "rgb": "9927ccdb5df563eb6a3ea3bb5d691178718de84a56f9e7edb16057976522428c",
+          "wall_ms": 46.70962499221787,
+          "submit_ms": 46.70162498950958,
+          "before": 1060234,
+          "after": 1448297,
+          "counts": {
+            "active": 1378356,
+            "capacity": 1448297,
+            "sorted": 1448297
+          },
+          "memory": {
+            "active": 45269376,
+            "peak": 2687517824,
+            "cache": 6293736708,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.0029170041671022773,
+          "routes": []
+        },
+        {
+          "tag": "fern_3",
+          "rgb": "e94b1ceefe3772571d782d8f67c3fd91a80763abdb8ccfcc15a21a1207e4b2d4",
+          "wall_ms": 16.91320800455287,
+          "submit_ms": 16.910082995309494,
+          "before": 1448297,
+          "after": 883091,
+          "counts": {
+            "active": 840064,
+            "capacity": 1448297,
+            "sorted": 1448297
+          },
+          "memory": {
+            "active": 25919872,
+            "peak": 2687517824,
+            "cache": 6313086212,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.0029999937396496534,
+          "routes": []
+        },
+        {
+          "tag": "fern_4",
+          "rgb": "e7378257d54187297b1230ad082ab39e6d3bbe083bde8fb3befb0c59be49f49c",
+          "wall_ms": 44.03299999830779,
+          "submit_ms": 44.03062499477528,
+          "before": 883091,
+          "after": 1433369,
+          "counts": {
+            "active": 1364139,
+            "capacity": 1433369,
+            "sorted": 1433369
+          },
+          "memory": {
+            "active": 45269376,
+            "peak": 2687517824,
+            "cache": 6370251720,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.002874992787837982,
+          "routes": []
+        },
+        {
+          "tag": "fern_5",
+          "rgb": "aedb41ea6a96eee9ad9cddef72991138d414ed38d9de1309db010347f7e46e81",
+          "wall_ms": 9.797124992473982,
+          "submit_ms": 9.789082992938347,
+          "before": 1433369,
+          "after": 259013,
+          "counts": {
+            "active": 245704,
+            "capacity": 1433369,
+            "sorted": 1433369
+          },
+          "memory": {
+            "active": 7258496,
+            "peak": 2687517824,
+            "cache": 6408262600,
+            "rss": 375717888
+          },
+          "kept": 10091,
+          "culled": false,
+          "filter_ms": 0.0023750035325065255,
+          "routes": []
+        }
+      ],
+      "allocator": {
+        "active": 1032576,
+        "peak": 2687517824,
+        "cache": 6414488520,
+        "rss": 375717888
+      }
+    },
+    {
+      "scene": "bonsai",
+      "population": 206613,
+      "setup_ms": 11.143166993861087,
+      "hierarchy_bytes": 0,
+      "frames": [
+        {
+          "tag": "bonsai_0",
+          "rgb": "7114268a3aa102bb9ff2706f6f0a59c2601db3d9fcc1414e663211c86f3e6a63",
+          "wall_ms": 32.5736670056358,
+          "submit_ms": 32.56641700863838,
+          "before": 259013,
+          "after": 1525691,
+          "counts": {
+            "active": 1452064,
+            "capacity": 1525691,
+            "sorted": 1525691
+          },
+          "memory": {
+            "active": 26132864,
+            "peak": 2687517824,
+            "cache": 6447465608,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.004874993464909494,
+          "routes": []
+        },
+        {
+          "tag": "bonsai_1",
+          "rgb": "0c635c695152044109bcf7961d1ebbb96dc92cf627ed78d0544928de413f049e",
+          "wall_ms": 91.87237500736956,
+          "submit_ms": 91.86316600244027,
+          "before": 1525691,
+          "after": 4181320,
+          "counts": {
+            "active": 3981235,
+            "capacity": 4181320,
+            "sorted": 4181320
+          },
+          "memory": {
+            "active": 44794240,
+            "peak": 2687517824,
+            "cache": 6449467236,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.0036669953260570765,
+          "routes": []
+        },
+        {
+          "tag": "bonsai_2",
+          "rgb": "ded189c09b91995d2158d66cf05a3f992f11164e77b360a561f433e168a112bd",
+          "wall_ms": 128.15637500898447,
+          "submit_ms": 128.1490420078626,
+          "before": 4181320,
+          "after": 6731119,
+          "counts": {
+            "active": 6409615,
+            "capacity": 6731119,
+            "sorted": 6731119
+          },
+          "memory": {
+            "active": 64143744,
+            "peak": 2687517824,
+            "cache": 6461721912,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.0045000051613897085,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 6731119,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "bonsai_3",
+          "rgb": "aeb5e3ff11c9f6b022bfea56927ad1060d2be5245f2d81e6294a570efce6b1b6",
+          "wall_ms": 52.60462500154972,
+          "submit_ms": 52.59729099634569,
+          "before": 6731119,
+          "after": 4255095,
+          "counts": {
+            "active": 4051497,
+            "capacity": 6731119,
+            "sorted": 6731119
+          },
+          "memory": {
+            "active": 44794240,
+            "peak": 2687517824,
+            "cache": 6443339332,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.0040000013541430235,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 6731119,
+              "tiles": 8160,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "bonsai_4",
+          "rgb": "c72b77d0b3dc505925cd356b62312e77488ad7b093cd51963e63483dee32d303",
+          "wall_ms": 145.36712499102578,
+          "submit_ms": 145.3625839931192,
+          "before": 4255095,
+          "after": 6865876,
+          "counts": {
+            "active": 6537955,
+            "capacity": 6865876,
+            "sorted": 6865876
+          },
+          "memory": {
+            "active": 64143744,
+            "peak": 2687517824,
+            "cache": 6460344556,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.00316700607072562,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 4255095,
+              "tiles": 14400,
+              "scatter_group": null
+            },
+            {
+              "route": "radix4",
+              "slots": 6865876,
+              "tiles": 14400,
+              "scatter_group": null
+            }
+          ]
+        },
+        {
+          "tag": "bonsai_5",
+          "rgb": "ac6b4231ab9448187eb15cec5cb00068d18b4677e5c2dc5be82703b5eb38a54e",
+          "wall_ms": 35.88204200787004,
+          "submit_ms": 35.87645800143946,
+          "before": 6865876,
+          "after": 1560565,
+          "counts": {
+            "active": 1485278,
+            "capacity": 6865876,
+            "sorted": 6865876
+          },
+          "memory": {
+            "active": 26132864,
+            "peak": 2687517824,
+            "cache": 6469176264,
+            "rss": 458260480
+          },
+          "kept": 206613,
+          "culled": false,
+          "filter_ms": 0.0061250029830262065,
+          "routes": [
+            {
+              "route": "radix4",
+              "slots": 6865876,
+              "tiles": 2040,
+              "scatter_group": null
+            }
+          ]
+        }
+      ],
+      "allocator": {
+        "active": 19906944,
+        "peak": 2687517824,
+        "cache": 6469176264,
+        "rss": 458260480
+      }
+    }
+  ],
+  "output_checksums": {
+    "behind_0": "5776b1029482966f9b6d306f20083539cc2abec7b40fd81ea25a5d0748dc2bc7",
+    "behind_1": "a6ecbc5b6bcf491c5b7ede0dd5011a534dca31522ff8a99e821c22211eea145a",
+    "behind_2": "4fa84a8aaa0f1b68091f143339fa6daddd7eb9e0115e599075d2d43f175cfc69",
+    "behind_3": "742ffe6664a6e7bf755752885ea7075a33dd435e6ef7e11dc631ac708d64b64c",
+    "behind_4": "a60b802f419820c84688399cc65b24bed0eb153ba7d44499ffc5b000372267e5",
+    "behind_5": "4cdcbaebc022dbdee2107fb55209769af6b8f5e8f8c7cf93e3a7ceaaf9aa9629",
+    "lateral_0": "5776b1029482966f9b6d306f20083539cc2abec7b40fd81ea25a5d0748dc2bc7",
+    "lateral_1": "a6ecbc5b6bcf491c5b7ede0dd5011a534dca31522ff8a99e821c22211eea145a",
+    "lateral_2": "4fa84a8aaa0f1b68091f143339fa6daddd7eb9e0115e599075d2d43f175cfc69",
+    "lateral_3": "742ffe6664a6e7bf755752885ea7075a33dd435e6ef7e11dc631ac708d64b64c",
+    "lateral_4": "a60b802f419820c84688399cc65b24bed0eb153ba7d44499ffc5b000372267e5",
+    "lateral_5": "4cdcbaebc022dbdee2107fb55209769af6b8f5e8f8c7cf93e3a7ceaaf9aa9629",
+    "visible_0": "138777a14d6146725a2d4595d46b2df5f5da649dcac671582ce89e32d2c05e8b",
+    "visible_1": "292efdde47799452a5a2eb12f01c68a24f04f97f23b800283a1ca548ef78dc56",
+    "visible_2": "7e83727b4ef6cc5fb3358a128539871b9c6fed2bb3dd0bd376ec146dedf1f5ea",
+    "visible_3": "200141b70541d36a7a2a8c4ef8274d906963fa488a86fa41054a4800403ee3e3",
+    "visible_4": "8813d7a8ecfc774dab78fc8efb86e61cff9e90b064e7c6435389f72a9a140961",
+    "visible_5": "7694e1ed7b39bcd11b07408252c726b0adc9a4eed18064c4f5317ace8adda07d",
+    "ties_0": "dfb4a9c19f12ee6c6d5a9343e7490ac0161b593dc58f921b51833b6954413a74",
+    "ties_1": "23e40c8bb74e865fd2cf693b1577eb9ad5c26ca33b2df7ef2b9b64c187dcba2c",
+    "ties_2": "0b08ba6cdc11e7d878895976062ffea0cda93223233ac01097284c5c95ae7a19",
+    "ties_3": "01e74c5134770265336c7c36cd6a00221f727d994bca168b072712c419bbdae3",
+    "ties_4": "ca150f67b0acabcde4f4c24fba8fdf34ac0c680c592409072fc676d20b140074",
+    "ties_5": "3a154cf95b13982194b629e5f6d07bc729ef63876eb86c23bbc27b57817e6925",
+    "support_0": "822e96ce3b1ac5ef46fa23ca423f0e70a94de609e4ac69c48868e97aa927ba07",
+    "support_1": "8cec35607ca033bf89d70b4d00c338f746a85ed3c79094fc64d871093738de7a",
+    "support_2": "3c96f36c7a47f64b001737d23d367d38b6fa4259ded277ce51dac1c38b175ccf",
+    "support_3": "987968de58c05910a95f26a024838760fae1ab452fec50653d1c2e9bd76ff8ae",
+    "support_4": "3c43cbb00b6ebd2b2906e8562dab3cf4957f80940cfa27a8770f6ebe06d3075c",
+    "support_5": "0cb26d1d3e6f6d991b3a487aa429e88b4e875dc62e107bfc690da7f02b3a9bd5",
+    "fern_0": "5a5be996741fabcd7d196d4d45cc6dbb3f71d6c2168ddfeab637b67b83a9fe6a",
+    "fern_1": "bcb78461da394142d9ba687fd0bfa5c1536ec4de4982dda95c41d6b85d943bc5",
+    "fern_2": "9927ccdb5df563eb6a3ea3bb5d691178718de84a56f9e7edb16057976522428c",
+    "fern_3": "e94b1ceefe3772571d782d8f67c3fd91a80763abdb8ccfcc15a21a1207e4b2d4",
+    "fern_4": "e7378257d54187297b1230ad082ab39e6d3bbe083bde8fb3befb0c59be49f49c",
+    "fern_5": "aedb41ea6a96eee9ad9cddef72991138d414ed38d9de1309db010347f7e46e81",
+    "bonsai_0": "7114268a3aa102bb9ff2706f6f0a59c2601db3d9fcc1414e663211c86f3e6a63",
+    "bonsai_1": "0c635c695152044109bcf7961d1ebbb96dc92cf627ed78d0544928de413f049e",
+    "bonsai_2": "ded189c09b91995d2158d66cf05a3f992f11164e77b360a561f433e168a112bd",
+    "bonsai_3": "aeb5e3ff11c9f6b022bfea56927ad1060d2be5245f2d81e6294a570efce6b1b6",
+    "bonsai_4": "c72b77d0b3dc505925cd356b62312e77488ad7b093cd51963e63483dee32d303",
+    "bonsai_5": "ac6b4231ab9448187eb15cec5cb00068d18b4677e5c2dc5be82703b5eb38a54e"
+  },
+  "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+}

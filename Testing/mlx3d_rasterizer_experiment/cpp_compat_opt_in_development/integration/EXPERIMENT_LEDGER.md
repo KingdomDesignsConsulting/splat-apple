@@ -534,3 +534,7 @@ The prototype passed conservative-bound checks across 126 leaf/view fixtures and
 ## Phase 188 — Stable GPU visibility compaction
 
 Both GPU workers preserved exact original indices across 110 mask cases. Separate measurements quantify stable index selection, full attribute gathers, and reuse of an identical evaluated workspace. [Phase 188 report](PHASE188_GPU_STABLE_VISIBILITY_COMPACTION.md).
+
+## Phase 189 — Exact hierarchical render path
+
+All 168 RGB comparisons matched bitwise, including tied depths and anisotropic border support. The full path was slower in both behind-camera blocks versus Phase 155 and reached no compaction on either reconstructed scene. Integration is rejected. [Phase 189 report](PHASE189_EXACT_HIERARCHICAL_CULLING_QUALIFICATION.md).
