@@ -1,0 +1,5069 @@
+{
+  "phase": "158",
+  "status": "PASS",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 55856,
+      "utc": "2026-12-03T05:59:51.152032+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 55856,
+      "utc": "2026-12-03T06:02:33.789942+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T06:00:25.690882+00:00",
+        "utilization_pct": 15
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T06:00:27.780870+00:00",
+        "utilization_pct": 14
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T06:00:48.766815+00:00",
+        "utilization_pct": 15
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T06:00:50.849088+00:00",
+        "utilization_pct": 15
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:06.779554+00:00",
+        "utilization_pct": 17
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:08.857490+00:00",
+        "utilization_pct": 25
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:27.507684+00:00",
+        "utilization_pct": 29
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:29.582821+00:00",
+        "utilization_pct": 14
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:35.563116+00:00",
+        "utilization_pct": 15
+      },
+      {
+        "attempt": 2,
+        "status": "PASS",
+        "utc": "2026-12-03T06:01:37.637960+00:00",
+        "utilization_pct": 15
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "status": "BUSY",
+        "message": "GPU test blocked: utilization ['36']; limit 30%",
+        "utc": "2026-12-03T06:01:53.495372+00:00"
+      },
+      {
+        "attempt": 2,
+        "status": "BUSY",
+        "message": "GPU test blocked: utilization ['33']; limit 30%",
+        "utc": "2026-12-03T06:02:03.569658+00:00"
+      },
+      {
+        "attempt": 3,
+        "status": "PASS",
+        "utc": "2026-12-03T06:02:13.658309+00:00",
+        "utilization_pct": 17
+      },
+      {
+        "attempt": 4,
+        "status": "PASS",
+        "utc": "2026-12-03T06:02:15.745808+00:00",
+        "utilization_pct": 18
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "rank_width_small_moderate_0_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "small",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 14,
+          "utc": "2026-12-03T06:00:27.780870+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:25.690882+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:27.780870+00:00",
+              "utilization_pct": 14
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:25.690882+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:27.780870+00:00",
+              "utilization_pct": 14
+            }
+          ]
+        },
+        "free_memory_pct": 60,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:00:44.682509+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "0eaa3b04d4a230f04b5cd2194e9147f04899330d1768bddfc7ca1e6e641c5f00",
+        "log_sha": "49c193f3db0131374de9a0db80f3c213d7e1a7c1a22f9aeb9cda4bc41815d021"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "small",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:00:44.495498+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_1": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_2": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_3": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_4": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_5": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_6": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "frame_7": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "frame_8": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "255/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/31/mixed": "6e7dd4cf94feaa06002118d1e3a40cf9d9ed34beaf4498b41bc81762230d18d6",
+          "255/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "255/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "255/32/mixed": "90c9cd1940a55c85b83e520f4904628eef19962045499283a8ccfa4c7dc37993",
+          "255/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "255/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "255/255/mixed": "f49a29609779e093b4fef044e0f02fe0d79e710fb668bbeda1883fc6e3c62aeb",
+          "255/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "255/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "255/256/mixed": "82802b0567275b02b1190a50e3b43543e60f622f1532afa20aca36ba41c51a5e",
+          "255/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "255/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "255/257/mixed": "d8f658e9ce90d40d7043a3b96609ac2b5ce8ab553bca2a4311d89ee142dd67a9",
+          "255/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "255/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "255/511/mixed": "c36249f0df4904b7c8d3b8166e017deef1f76939c988312747973e457219109a",
+          "255/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "255/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "255/512/mixed": "a0b42b2c85daff4c4a7b1a37ee0995565fde154d3a1b82b31b2bb37bb63cb468",
+          "255/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "255/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "255/513/mixed": "052674aba44b7c3c90b58a5a5159cfb12f79b49b79c2bf9e18d2a8b58f5336b3",
+          "255/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "255/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "255/4097/mixed": "2c6771264d52afc7318f5af4b9ff64247d75d28c3d67b2b43fe3b815499cfa76",
+          "255/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "255/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "256/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/31/mixed": "4d79c147f128263f94d60e43af6d287db1a98f1351d10f816e6f90138724fca6",
+          "256/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "256/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "256/32/mixed": "f7da3a1cfec60147ff9cc9e375b0d28bf4cad3f165d1d53a97efdfc666ba55c9",
+          "256/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "256/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "256/255/mixed": "72480a2da251c4548301887d1267f8e6cc2b9f15b2f9bae2c93b67a46e334fa9",
+          "256/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "256/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "256/256/mixed": "eb8339b9a945a17ab49674a30a44462e35ae0f81c8225d1de1f872eca4f03d22",
+          "256/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "256/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "256/257/mixed": "4b3f50e3c131089dbda54579bb49b9301358e499f9fe5e165e1b7ab75bf068ed",
+          "256/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "256/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "256/511/mixed": "168fe929b133e1c9b472d54910ba8dd821688486c15723b9c33816fb49531777",
+          "256/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "256/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "256/512/mixed": "44913e41287a3b2262a08bddf5ab9fc2fe3b1103a5e11ceb4fd223def3391be0",
+          "256/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "256/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "256/513/mixed": "1fe199c546c1f2d160b725c46603166d09bf97c401a97667b6cc61744cadc625",
+          "256/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "256/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "256/4097/mixed": "a668bfca6338cc40d75087f29b3022fccdee5daa5c111560da5eb1523665d591",
+          "256/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "256/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4095/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/31/mixed": "e147b30ec1ebd1e6e63e27beb06c4f8171bc564f7ce44c4b0beaaf581e5d6e1c",
+          "4095/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4095/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4095/32/mixed": "e3af9ea77d463e1f0945809f5439a4578831e4dcea0f2ba20f066dea0d93472d",
+          "4095/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4095/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4095/255/mixed": "278eb059530b30d3e1735eac79e781e65b18cea4101b734aaa37dc9b71547cd2",
+          "4095/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4095/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4095/256/mixed": "304860003cb6b7cf303c6bb1ad8369dbed639c23e355a7bcfbfd35a3480232ff",
+          "4095/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4095/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4095/257/mixed": "a9ee27b90b95d85fcdbd1e64249ee5ffe57f4b2626136b0f67208607b298218a",
+          "4095/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4095/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4095/511/mixed": "52b0d015d400e07dc46aa7925a7b21c09a93c18681bc610bbe94ed92f7c3d6d6",
+          "4095/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4095/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4095/512/mixed": "5b774e168b3bc6eabe5059a6421afb24782da895e4ee71841ce639bd54929748",
+          "4095/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4095/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4095/513/mixed": "49b7f7a0017b10c5b65de8cc883ee879c2fa2adc0ae5b532e9adaf6584f57ea6",
+          "4095/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4095/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4095/4097/mixed": "d736a52882403c1f8416e22c88e4f12d2384c4fbdc4e3331a3614397c2067aee",
+          "4095/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4095/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4096/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/31/mixed": "5bd2511d1a7c655be2e7baad01be38edb640dbfc877579bb94da717a26799cb6",
+          "4096/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4096/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4096/32/mixed": "77450ac4bb1c1e61adb1d587d21f026426ef9c38fdc64664e839365d9ffa8890",
+          "4096/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4096/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4096/255/mixed": "32671668214e2010e8f8c39e2fcc0552fc684620caad1e5bac91d28226d8b1bb",
+          "4096/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4096/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4096/256/mixed": "e49be3d3e496ee621b9c7f037481a45107e840f6416b79d3e91cd3447ee5b591",
+          "4096/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4096/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4096/257/mixed": "0867a7d9e72a7a34eb3ddd695439d91ff0486c32b4111a7c9ae52d681713bf3b",
+          "4096/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4096/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4096/511/mixed": "403da35571d24a86b15de0bb8f0faef38bd872fba36e13589eaf1be06c4ecd91",
+          "4096/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4096/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4096/512/mixed": "17f6e484682eb5dbbcbbedcdbef1a30aef2b8c386e86e4633abae7ff2bfadb6c",
+          "4096/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4096/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4096/513/mixed": "d71e473927cf712ba81b4289c5a742b88e638676fd4424c68c5d5d9fa4bb645d",
+          "4096/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4096/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4096/4097/mixed": "812573c35e60b9b6c7859a406d51ee9f22d97cb9f35aef1cdbff53ee7db422ba",
+          "4096/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4096/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8160/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/31/mixed": "5134b0b86434e4fd16aa3b3b4ddad74bc14fd065d46febbd697c79248083ca45",
+          "8160/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8160/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8160/32/mixed": "7b4e079121669b7703c2fb5b53730e33bd1396441589a0c2626c1ca7d10a08b1",
+          "8160/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8160/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8160/255/mixed": "197fe66615e68e8a785ec5fee1d77ee9147f51dc989f7c4889b9ae9f2f539102",
+          "8160/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8160/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8160/256/mixed": "d75c22b391cdc01652b12dd62eb1d3a81ca8d45e6325d297edc902f91acb5028",
+          "8160/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8160/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8160/257/mixed": "b3e917d368cdf8949108de42fd80dac3a79cbf9536e78bf0a4c0a58894a9f09a",
+          "8160/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8160/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8160/511/mixed": "6d409e97edf30f7b6d958b315a6858fb19c86a4b2b41f2e645bf3a56e0794f53",
+          "8160/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8160/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8160/512/mixed": "716f65171d649be0507be683e8626e292d41aa4fd2dca751a011f0ac17ae765c",
+          "8160/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8160/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8160/513/mixed": "c2f37d4b53d0ff72781da46caa7b7a05f8d0e0f0ef4dd70af99ea1f5e0390e8e",
+          "8160/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8160/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8160/4097/mixed": "569479687f6fe840732670c8c3b1b2efaf7da0ac7a1b64c6b171e8f9ff8102c2",
+          "8160/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8160/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8193/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/31/mixed": "14c43d374438174da2b0466e1ec94f6768c5d144663ea74af19bcd0af270783b",
+          "8193/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8193/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8193/32/mixed": "369d41a9e7c90fba465a87a4c3912f87c8f48c0a1205c25330f0d18ebafaa808",
+          "8193/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8193/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8193/255/mixed": "81bcc6e80e0461e237a2f2203543b5677fef2c8b12ac676eea9ace42ae507bbe",
+          "8193/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8193/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8193/256/mixed": "3f92b840215430cae34fbe91747de53c593bb14f86cc1809d903eb877f913781",
+          "8193/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8193/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8193/257/mixed": "a7d5396a8feec3ff0cc6d26326638ba5e96feb215c585446935175831da91e63",
+          "8193/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8193/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8193/511/mixed": "a036536f3f883fac1b5c3725988a404f45aef80bea7c980766744583dca9fbc5",
+          "8193/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8193/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8193/512/mixed": "cc560baa469eff78fb36f0fb033af7c45a960d8472120edc3f610741f529a6a4",
+          "8193/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8193/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8193/513/mixed": "7c71284e4fcfa41d05fd8a9c0448b5ec2fc99950ad284a24693c91bd51c9b4ed",
+          "8193/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8193/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8193/4097/mixed": "3745213f64fdabf4dbd962f2a1ffcd2dfca9daf796dd3706eb595d96b532d5b7",
+          "8193/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8193/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+        },
+        "sort_cases": 198,
+        "timing": {
+          "warm_delta": -0.8449375018244609,
+          "warm_range": [
+            -1.760791004926432,
+            0.708041996404063
+          ],
+          "samples": [
+            {
+              "rank32": {
+                "ms": 27.27745800075354,
+                "memory": {
+                  "active": 3276880,
+                  "peak": 6189516,
+                  "cache": 3458528,
+                  "rss": 79511552
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 4.847791999054607,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007548,
+                  "cache": 6227504,
+                  "rss": 82477056
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 4.720749995613005,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 86016000
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 4.012707999208942,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 86016000
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 4.029042000183836,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89489408
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.465084002527874,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 90406912
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 3.689791999931913,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 90603520
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 4.050916999403853,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 90734592
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 5.0397080049151555,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 90750976
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.577041999960784,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 93519872
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 3.989208002167288,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 93536256
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 3.283707999798935,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 93536256
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 7.79920800414402,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 93552640
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 6.0384169992175885,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 93552640
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 4.1266659973189235,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 94355456
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 5.252583003311884,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 97140736
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 5.279499993775971,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 100630528
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.755292003916111,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 100630528
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 0,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    },
+    {
+      "name": "rank_width_fullhd_moderate_0_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "fullhd",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 15,
+          "utc": "2026-12-03T06:00:50.849088+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:48.766815+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:50.849088+00:00",
+              "utilization_pct": 15
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:48.766815+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:00:50.849088+00:00",
+              "utilization_pct": 15
+            }
+          ]
+        },
+        "free_memory_pct": 66,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:01:02.691800+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "6319a507186014e202e6fed883118600bea09f873c7418da1eff09ffa8e4c007",
+        "log_sha": "838aba670d66095a6b3f246526b4d8b2bb8fc95f5c49664048386956a414c911"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "fullhd",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:01:02.580550+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "2e3553b6d195cd5324fdd5b0d8b1475469c7ccb21a66eb969501135dc49cc584",
+          "frame_1": "2e3553b6d195cd5324fdd5b0d8b1475469c7ccb21a66eb969501135dc49cc584",
+          "frame_2": "2e3553b6d195cd5324fdd5b0d8b1475469c7ccb21a66eb969501135dc49cc584",
+          "frame_3": "9e79b1f76e90ba21eaa0f98560a227236d218da0a8a1ff353866dea10b10d99b",
+          "frame_4": "9e79b1f76e90ba21eaa0f98560a227236d218da0a8a1ff353866dea10b10d99b",
+          "frame_5": "9e79b1f76e90ba21eaa0f98560a227236d218da0a8a1ff353866dea10b10d99b",
+          "frame_6": "cb12bd94de99039953b24a87ffc203a4a9260959672e9ede7302f11238f46774",
+          "frame_7": "cb12bd94de99039953b24a87ffc203a4a9260959672e9ede7302f11238f46774",
+          "frame_8": "cb12bd94de99039953b24a87ffc203a4a9260959672e9ede7302f11238f46774"
+        },
+        "sort_cases": 0,
+        "timing": {
+          "warm_delta": -62.13133349956479,
+          "warm_range": [
+            -329.34237500012387,
+            64.32400000630878
+          ],
+          "samples": [
+            {
+              "rank32": {
+                "ms": 695.6030410001404,
+                "memory": {
+                  "active": 111738960,
+                  "peak": 2217036008,
+                  "cache": 2236732172,
+                  "rss": 230965248
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank8": {
+                "ms": 304.41383400466293,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2217036008,
+                  "cache": 2360906524,
+                  "rss": 262373376
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 286.9197920008446,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2217036008,
+                  "cache": 2360906524,
+                  "rss": 262651904
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank32": {
+                "ms": 285.92762499465607,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 262930432
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 300.9390409933985,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 262995968
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank8": {
+                "ms": 365.2630409997073,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 269238272
+                },
+                "counts": {
+                  "active": 31512004,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 896.5617499998189,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 269287424
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank32": {
+                "ms": 1225.9041249999427,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 275513344
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 502.1500829971046,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 281722880
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank8": {
+                "ms": 353.3479170000646,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 287981568
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 377.96195799455745,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 287981568
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank32": {
+                "ms": 373.65166599920485,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288178176
+                },
+                "counts": {
+                  "active": 31503520,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 383.684833002917,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288194560
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank8": {
+                "ms": 384.21604099858087,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288194560
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 463.6169579971465,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288194560
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank32": {
+                "ms": 784.7011670019128,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288194560
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 581.4767499978188,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288194560
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              },
+              "rank8": {
+                "ms": 456.6828750030254,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2239185620,
+                  "cache": 2360906524,
+                  "rss": 288276480
+                },
+                "counts": {
+                  "active": 31477414,
+                  "capacity": 33088628,
+                  "sorted": 33088628
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 595595304,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    },
+    {
+      "name": "rank_width_highres_moderate_0_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "highres",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 25,
+          "utc": "2026-12-03T06:01:08.857490+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:06.779554+00:00",
+              "utilization_pct": 17
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:08.857490+00:00",
+              "utilization_pct": 25
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:06.779554+00:00",
+              "utilization_pct": 17
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:08.857490+00:00",
+              "utilization_pct": 25
+            }
+          ]
+        },
+        "free_memory_pct": 62,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:01:23.424390+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "49a8918dddadcfcaf3330457d426570dec8e9b2ca588f574c0a7553abc92645b",
+        "log_sha": "4b35b286c75272c00fb17e5e39333add23fa1f0bcc066ccff79fafe185cce695"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "highres",
+          "density": "moderate",
+          "block": 0,
+          "seed": 8210,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:01:23.257958+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "8573dedd67be731a8312246dcc0b78a0c9759642c70028a3d9fd828957d4347c",
+          "frame_1": "8573dedd67be731a8312246dcc0b78a0c9759642c70028a3d9fd828957d4347c",
+          "frame_2": "8573dedd67be731a8312246dcc0b78a0c9759642c70028a3d9fd828957d4347c",
+          "frame_3": "1e39231c21193b384d340d18c01d42d5375b2b891c248afde45e29eaef863886",
+          "frame_4": "1e39231c21193b384d340d18c01d42d5375b2b891c248afde45e29eaef863886",
+          "frame_5": "1e39231c21193b384d340d18c01d42d5375b2b891c248afde45e29eaef863886",
+          "frame_6": "97d585973153ccb66e14976c80e0db6c8557d5ea333a4b0c855c4a3afb238516",
+          "frame_7": "97d585973153ccb66e14976c80e0db6c8557d5ea333a4b0c855c4a3afb238516",
+          "frame_8": "97d585973153ccb66e14976c80e0db6c8557d5ea333a4b0c855c4a3afb238516"
+        },
+        "sort_cases": 0,
+        "timing": {
+          "warm_delta": -33.46737500032759,
+          "warm_range": [
+            -282.83654199913144,
+            21.838667002157308
+          ],
+          "samples": [
+            {
+              "rank32": {
+                "ms": 1138.0024169993703,
+                "memory": {
+                  "active": 131088464,
+                  "peak": 3782001468,
+                  "cache": 3819410292,
+                  "rss": 269877248
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank8": {
+                "ms": 503.7434170008055,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3782001468,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 500.1524579929537,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3782001468,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank32": {
+                "ms": 516.1830419965554,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 511.26591700449353,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank8": {
+                "ms": 505.1237090010545,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51844949,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 482.16025000147056,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank32": {
+                "ms": 519.7413749992847,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 505.9360419982113,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank8": {
+                "ms": 527.7747090003686,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 596.778291001101,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank32": {
+                "ms": 879.6148330002325,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51808579,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 685.4177080022055,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank8": {
+                "ms": 634.0930840015062,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 646.4594999997644,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank32": {
+                "ms": 681.6199579989188,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 662.3089589993469,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              },
+              "rank8": {
+                "ms": 630.5346669978462,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3834643244,
+                  "cache": 4081423236,
+                  "rss": 270057472
+                },
+                "counts": {
+                  "active": 51804970,
+                  "capacity": 54438220,
+                  "sorted": 54438220
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 1306517280,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    },
+    {
+      "name": "rank_width_small_moderate_1_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "small",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 14,
+          "utc": "2026-12-03T06:01:29.582821+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:27.507684+00:00",
+              "utilization_pct": 29
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:29.582821+00:00",
+              "utilization_pct": 14
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:27.507684+00:00",
+              "utilization_pct": 29
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:29.582821+00:00",
+              "utilization_pct": 14
+            }
+          ]
+        },
+        "free_memory_pct": 55,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:01:31.470488+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "bcf90ec6b09d277996a45bf2d6e465278b063101001d566257c848f89b8457d2",
+        "log_sha": "192dae14e3e253d88a16bf6bda9a5f38ccf0f1d89a82d123ddb2f31d5f7ff8e4"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "small",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:01:31.376445+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_1": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_2": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+          "frame_3": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_4": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_5": "f8149bf195d6313748ac48e72540454ebbd24f7aba36c0afdd8f66339e6831ba",
+          "frame_6": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "frame_7": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "frame_8": "62a6938c3738b8b35f263fef2c4bda62389a97757f7800d83ba851254f209b0e",
+          "255/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "255/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "255/31/mixed": "4e9c5e50658bab979afca2c19bcc6fa3fc65262a40479e1ad475739b1a7a80ae",
+          "255/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "255/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "255/32/mixed": "ad4982f0e06fcf53d4e0918771f5bbb1a9b9b88c2fb5e39ee11e3e0ac102a887",
+          "255/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "255/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "255/255/mixed": "0d0c4321b96abd8fec23281e6a438610b1e31befa9f8cb397a2d2d28f5a8bb78",
+          "255/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "255/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "255/256/mixed": "9fbfb3fb87b55d1304abf06e49b164a02de5a72ab2f5bc95a794b873b642578a",
+          "255/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "255/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "255/257/mixed": "074eabcc32f78f16647e86f68965a4f2955c74ee77aea3b98d65b68c68986174",
+          "255/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "255/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "255/511/mixed": "714fdb1d7ec1ae464e955d4ddb41fd1fa32145c89505a0c916f4c971241356b2",
+          "255/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "255/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "255/512/mixed": "ecff2352e6b582655aaf09944a934ea5e76ab018cb0286515f4ae81befbd34db",
+          "255/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "255/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "255/513/mixed": "f5219422a7a47acf42165b0fbd2a046fcf4a8fbbbc96955c5461ff3da1cea517",
+          "255/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "255/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "255/4097/mixed": "6199e775a3f305b81a923a67541476647fffc69ac47b49f12c1f45091aed36e4",
+          "255/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "255/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "256/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "256/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "256/31/mixed": "73f56f82d4a7464dcf6b6df44e588be2b830675e6471cd18ab6f7826cdb98c5e",
+          "256/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "256/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "256/32/mixed": "e8582c3e197945c2cdcdd2bc7830f0abd63e792d15b9f5c09fe903c51f268187",
+          "256/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "256/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "256/255/mixed": "95588bb6d78391b099dd2572f8d7f85b26f7b58d3c6eabd8ae65275e07917836",
+          "256/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "256/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "256/256/mixed": "acb45a6096744dc50512ce6b53eddffe62541d41888030033fb2f9e1aeb27c78",
+          "256/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "256/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "256/257/mixed": "44fb58c95edb6a8fa776d418f69c2f1acf9eb97aeb43f6bcb51cc53a98f77993",
+          "256/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "256/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "256/511/mixed": "ccad463d1a7399b96e6a843d89044331f9c591b0828c7669320b0c4d2bcd04b1",
+          "256/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "256/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "256/512/mixed": "2e73ac93bdbb81ca5bbeb6302f1c35d9db34cebf78162241443feb85bdd43f9d",
+          "256/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "256/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "256/513/mixed": "adaa31cbe729ee3684effc922da27a8dc8026ac5db38d1358a2f25666cf06a2b",
+          "256/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "256/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "256/4097/mixed": "37a18d5c38c427c2dc5b226eb5b07dbcf19b82398262f5336eba710071cc1a04",
+          "256/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "256/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4095/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4095/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4095/31/mixed": "e7baa66f67aeaa44d7599482c66a4e35eab4761c986cc8b043b3c158297eab54",
+          "4095/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4095/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4095/32/mixed": "7cbf9150779a6bdb9522b0618b251d1aad1404a85a4f365e990232a2e002eca8",
+          "4095/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4095/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4095/255/mixed": "a23ecdb8fd7ed70fa1d4f3930a5d3e23145c46de7aeb70615193904cbe651f01",
+          "4095/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4095/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4095/256/mixed": "4deb5284a5f7c5020ad698a521cdab8206f7d406353a13d3dec6fe8b56ecda16",
+          "4095/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4095/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4095/257/mixed": "73866f603398e7226f84bd5fcd66b144968c63d96411c6f2bb1e9e36ac4c5878",
+          "4095/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4095/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4095/511/mixed": "7d0b4fec8af8f5f30be8d2b47f592653baeb3aada1a98ebfd71d2768c916db84",
+          "4095/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4095/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4095/512/mixed": "3794a7c347fb3df287196175d3b7a45f78ee5f16c8be73bf1d174229c427c623",
+          "4095/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4095/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4095/513/mixed": "de7a80d5f16a3dffe8395a7fd8842fc7c4022f386018f879f3a7cbabb0e679e6",
+          "4095/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4095/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4095/4097/mixed": "289f04331ad4067748d498aaa81047b64364705a6292df3663cbf53dd9731bcc",
+          "4095/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4095/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4096/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "4096/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "4096/31/mixed": "f97afcb20ce4020c0e886aa61988c2b7b008db81500783adb1403b10d058a313",
+          "4096/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4096/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "4096/32/mixed": "7af955ccef17468ff6ae5fbb15c7cad16865e30945962097bb5abe072740e408",
+          "4096/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4096/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "4096/255/mixed": "8a1e1b223996145be69ba05f4abfde35a9bd62f914debe3b93bd4f9321ee6aac",
+          "4096/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4096/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "4096/256/mixed": "15e00a3973372eb3e40ffddcd0cb1838b09e355c8ae49fa50b8e8176a888af50",
+          "4096/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4096/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "4096/257/mixed": "cb0938789d56d97b953e877daeb669c5031177ec76d2f0060d709e9af12615f3",
+          "4096/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4096/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "4096/511/mixed": "9aca8e27ab7ff27bae72ec7c62b497623c7dc5373f805920dd5251fb1287ae37",
+          "4096/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4096/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "4096/512/mixed": "f4de12628c900388272a39bf358d50c940a23adf6e8e311e6b21420b2c3ab247",
+          "4096/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4096/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "4096/513/mixed": "3fb939caae502ede1ed286142b18a07178b1e68a8c4602ca7d14c057817969c4",
+          "4096/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4096/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "4096/4097/mixed": "bf5bde52a457790e92629cf549768a399476d91f5e610fa723f56e47d2fb7a13",
+          "4096/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "4096/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8160/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8160/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8160/31/mixed": "6b0c4a3f2f323155d7c0514cf81e890f86d38fe8f25fa1ad24dd21cc515a9098",
+          "8160/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8160/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8160/32/mixed": "3cc1a647fa7b661e47600865abc7b4e532bd66c38eccb6f04eb7e1f656348ba6",
+          "8160/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8160/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8160/255/mixed": "3892e519f4e376c074163d4c90d4d6ce7132f8b9cc481d9008de2f727e0326ec",
+          "8160/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8160/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8160/256/mixed": "53e7c1eabf66512626fa75bb5db2548900c353e102c36b226a698bd6ca068bb3",
+          "8160/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8160/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8160/257/mixed": "d3d6557a07eb46e852f46bc8e71855738fffba6ffc56696dced209a684d7ee1a",
+          "8160/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8160/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8160/511/mixed": "ede7ef9bc9d8a3eec8b97553ccb03ae0f16890295a27d18adbfbe2d6a5bf2f8f",
+          "8160/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8160/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8160/512/mixed": "642b377b15e6829198c7df00a5716da12a8b7d22ae59804e45c9977a81ab615c",
+          "8160/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8160/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8160/513/mixed": "81e5a11ea6eba36681f505437ed45ea1b2842502deb1863f6c207395a94ae916",
+          "8160/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8160/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8160/4097/mixed": "7f2d29d607e6a815190f9f385073299bb782ae0a040fc7fccd613df5aab94625",
+          "8160/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8160/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8193/0/mixed": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/0/ones": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/0/sentinels": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "8193/1/mixed": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/1/ones": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/1/sentinels": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+          "8193/31/mixed": "2ba16206d4045bc1c1f9fc8a5982f9c0a6483aef9444c707a681771c0bc5dced",
+          "8193/31/ones": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8193/31/sentinels": "1e767793061af18bb39b3d8d931b564ddcdbce13d47c4c542fe8cbbf32df9aff",
+          "8193/32/mixed": "420eaaacf4b9263efd0567bd8f7b67952355397afdb596864b44abc2c67178dd",
+          "8193/32/ones": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8193/32/sentinels": "afbc67011b6f94a508935ad8edcbdd3c9b56c4db336f8d3847a8a1815183828f",
+          "8193/255/mixed": "94c24f4a6609a79917f9fa8fc4185611671ec173cdd23d2abf2955612493e889",
+          "8193/255/ones": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8193/255/sentinels": "aaa7683d97ba59cd01d14cd6c60bbc34187f8794cb3bf2b522077dd5dad2da8d",
+          "8193/256/mixed": "e4f5376202830c883034f5b5bed9d8950bd058720bff696affa53191a99b9c67",
+          "8193/256/ones": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8193/256/sentinels": "8808405eec6fbe306fe3369f88daed79dd5613ddbb5e801f632b01d6218c5f08",
+          "8193/257/mixed": "da4f5bc39403713acef977371ce68044c05221a10a95de3269fc32c3538f3b17",
+          "8193/257/ones": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8193/257/sentinels": "05b4f1100dddcd0cc66fbee1e81c95d80cdecc7237babc1fd6a6e143f251ad75",
+          "8193/511/mixed": "c51432a176232cc27fd990ce3ac5cd0760e7afab744933bf4d9a538b5b2f3e4e",
+          "8193/511/ones": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8193/511/sentinels": "eda3b8c086b641aa3cdfc2deccbdb52b7f409b0b9a39bc7775b97389ef0374ad",
+          "8193/512/mixed": "8bf6e2820bb9b381ca9ad84dc0c26eac380c5be81d25ae8dd0c02b6e92f2a9cd",
+          "8193/512/ones": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8193/512/sentinels": "d1db81dae1e4b4104680a50b8db0a91c7880c6cdc0040917d5a8a168a0e44439",
+          "8193/513/mixed": "ce9ae74108aff5e66766b073a18f055c8a5f6c3b1378d26ce70f863b29ce50fc",
+          "8193/513/ones": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8193/513/sentinels": "3bec2bc0662b1bd967d88930ba4aa1d565be7a1e994c87c4c7dfaa4c5e62d082",
+          "8193/4097/mixed": "f21b1f12a34bfab8680fca186565cc8d3f8331fdac06847deeb0b719be5ae6b1",
+          "8193/4097/ones": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7",
+          "8193/4097/sentinels": "d698c2f876bbcbfb2dfd012e687a874484caf1528e4ad6a5c12acaa856f078d7"
+        },
+        "sort_cases": 198,
+        "timing": {
+          "warm_delta": 0.13812600445817225,
+          "warm_range": [
+            -0.682792000588961,
+            0.6871669975225814
+          ],
+          "samples": [
+            {
+              "rank8": {
+                "ms": 13.840833998983726,
+                "memory": {
+                  "active": 3276880,
+                  "peak": 6189516,
+                  "cache": 3458528,
+                  "rss": 79134720
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 4.236749999108724,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007548,
+                  "cache": 6227504,
+                  "rss": 81985536
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 2.607207999972161,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 85458944
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.122832997178193,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 85737472
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 2.8341670040390454,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 85753856
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 2.7277909975964576,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 85753856
+                },
+                "counts": {
+                  "active": 35314,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 2.4833749994286336,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 86458368
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 2.865291004127357,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89260032
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 2.961917001812253,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 2.8889579989481717,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 2.5184580008499324,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.205624998372514,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35392,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 2.7184589998796582,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 2.5485829974059016,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 89473024
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 4.138791999139357,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 92946432
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank8": {
+                "ms": 3.4559999985503964,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 92946432
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 2.7784580015577376,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 92962816
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              },
+              "rank32": {
+                "ms": 3.116583000519313,
+                "memory": {
+                  "active": 3326016,
+                  "peak": 9007616,
+                  "cache": 6227504,
+                  "rss": 92962816
+                },
+                "counts": {
+                  "active": 35288,
+                  "capacity": 45422,
+                  "sorted": 45422
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 0,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    },
+    {
+      "name": "rank_width_fullhd_moderate_1_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "fullhd",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 15,
+          "utc": "2026-12-03T06:01:37.637960+00:00",
+          "confirmations": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:35.563116+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:37.637960+00:00",
+              "utilization_pct": 15
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:35.563116+00:00",
+              "utilization_pct": 15
+            },
+            {
+              "attempt": 2,
+              "status": "PASS",
+              "utc": "2026-12-03T06:01:37.637960+00:00",
+              "utilization_pct": 15
+            }
+          ]
+        },
+        "free_memory_pct": 63,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:01:49.413921+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "e416b917822bc4ba87834ccc4fcdaaf1f1f966d0295d44d8f83000296fe53372",
+        "log_sha": "d2e3f23928fbc0c1cb5687b47c32a2fd831dbcef0da29a5f52055d07adb0a4a3"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "fullhd",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:01:49.198911+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "faef6b8418b370e6f93770fdb64cf84d73452948c35c6a978c952a9f904f6429",
+          "frame_1": "faef6b8418b370e6f93770fdb64cf84d73452948c35c6a978c952a9f904f6429",
+          "frame_2": "faef6b8418b370e6f93770fdb64cf84d73452948c35c6a978c952a9f904f6429",
+          "frame_3": "ac8709ee51360e2e04838fa19864a1f4b8631d11575a94aec66227d02bb2e369",
+          "frame_4": "ac8709ee51360e2e04838fa19864a1f4b8631d11575a94aec66227d02bb2e369",
+          "frame_5": "ac8709ee51360e2e04838fa19864a1f4b8631d11575a94aec66227d02bb2e369",
+          "frame_6": "2b53db555fde34ed4c9402a64e4d4126be98cfd51d80071bf6d8b5a5f811bec8",
+          "frame_7": "2b53db555fde34ed4c9402a64e4d4126be98cfd51d80071bf6d8b5a5f811bec8",
+          "frame_8": "2b53db555fde34ed4c9402a64e4d4126be98cfd51d80071bf6d8b5a5f811bec8"
+        },
+        "sort_cases": 0,
+        "timing": {
+          "warm_delta": 9.115333505178569,
+          "warm_range": [
+            -136.75400099600665,
+            222.6153330047964
+          ],
+          "samples": [
+            {
+              "rank8": {
+                "ms": 800.3734160010936,
+                "memory": {
+                  "active": 111738960,
+                  "peak": 1777861352,
+                  "cache": 1775506188,
+                  "rss": 243957760
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank32": {
+                "ms": 303.337166995334,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2330514204,
+                  "rss": 275759104
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 320.3053329998511,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2330514204,
+                  "rss": 276119552
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank8": {
+                "ms": 282.2224580013426,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 276283392
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 281.57241699955193,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 276332544
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank32": {
+                "ms": 290.71879199909745,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 282443776
+                },
+                "counts": {
+                  "active": 31552085,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 284.2122090005432,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 282443776
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank8": {
+                "ms": 296.12891700526234,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 282476544
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 298.3870409952942,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 282673152
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank32": {
+                "ms": 282.2022909967927,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 288866304
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 301.0167079992243,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 288915456
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank8": {
+                "ms": 523.6320410040207,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 288915456
+                },
+                "counts": {
+                  "active": 31545785,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 1343.175665999297,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 288931840
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank32": {
+                "ms": 1279.8249999977998,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 295124992
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 434.03270899580093,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 295190528
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank8": {
+                "ms": 297.2787079997943,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 295288832
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 298.2170000032056,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 295321600
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              },
+              "rank32": {
+                "ms": 291.9030409975676,
+                "memory": {
+                  "active": 120143936,
+                  "peak": 2252933336,
+                  "cache": 2363659036,
+                  "rss": 301580288
+                },
+                "counts": {
+                  "active": 31522428,
+                  "capacity": 33130713,
+                  "sorted": 33130713
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 596352834,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    },
+    {
+      "name": "rank_width_highres_moderate_1_paired",
+      "checkpoint": {
+        "job": {
+          "kind": "rank_width",
+          "workload": "highres",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "manifest": {
+          "phase": "158",
+          "jobs": [
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 0,
+              "seed": 8210,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "small",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "fullhd",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            },
+            {
+              "kind": "rank_width",
+              "workload": "highres",
+              "density": "moderate",
+              "block": 1,
+              "seed": 8211,
+              "mode": "paired"
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 18,
+          "utc": "2026-12-03T06:02:15.745808+00:00",
+          "confirmations": [
+            {
+              "attempt": 3,
+              "status": "PASS",
+              "utc": "2026-12-03T06:02:13.658309+00:00",
+              "utilization_pct": 17
+            },
+            {
+              "attempt": 4,
+              "status": "PASS",
+              "utc": "2026-12-03T06:02:15.745808+00:00",
+              "utilization_pct": 18
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "status": "BUSY",
+              "message": "GPU test blocked: utilization ['36']; limit 30%",
+              "utc": "2026-12-03T06:01:53.495372+00:00"
+            },
+            {
+              "attempt": 2,
+              "status": "BUSY",
+              "message": "GPU test blocked: utilization ['33']; limit 30%",
+              "utc": "2026-12-03T06:02:03.569658+00:00"
+            },
+            {
+              "attempt": 3,
+              "status": "PASS",
+              "utc": "2026-12-03T06:02:13.658309+00:00",
+              "utilization_pct": 17
+            },
+            {
+              "attempt": 4,
+              "status": "PASS",
+              "utc": "2026-12-03T06:02:15.745808+00:00",
+              "utilization_pct": 18
+            }
+          ]
+        },
+        "free_memory_pct": 62,
+        "returncode": 0,
+        "completed_utc": "2026-12-03T06:02:32.769362+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+        "report_sha": "f105dc0c38afcd18bb0d132c02b35a3e30cc5f400324400339991cd433fe4ff5",
+        "log_sha": "7b32b3f563498ce34d6290d4e5b47fc0deb9274d5a7bdf58c037c268d8dbf2f3"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "rank_width",
+          "workload": "highres",
+          "density": "moderate",
+          "block": 1,
+          "seed": 8211,
+          "mode": "paired"
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-03T06:02:32.544704+00:00"
+        },
+        "output_checksums": {
+          "frame_0": "1c8fa24156b2abb3c34ed1cb3152a46365c58b6a85d6ddb20da786cc2d870f7f",
+          "frame_1": "1c8fa24156b2abb3c34ed1cb3152a46365c58b6a85d6ddb20da786cc2d870f7f",
+          "frame_2": "1c8fa24156b2abb3c34ed1cb3152a46365c58b6a85d6ddb20da786cc2d870f7f",
+          "frame_3": "568e98cf4de4dce879f2bb61b2851b84781ac38f32812851390eb6ef98c94518",
+          "frame_4": "568e98cf4de4dce879f2bb61b2851b84781ac38f32812851390eb6ef98c94518",
+          "frame_5": "568e98cf4de4dce879f2bb61b2851b84781ac38f32812851390eb6ef98c94518",
+          "frame_6": "1eea63ed6359103ef1a2222af37ae4219148b0adc5a249ea653b60a576ce405a",
+          "frame_7": "1eea63ed6359103ef1a2222af37ae4219148b0adc5a249ea653b60a576ce405a",
+          "frame_8": "1eea63ed6359103ef1a2222af37ae4219148b0adc5a249ea653b60a576ce405a"
+        },
+        "sort_cases": 0,
+        "timing": {
+          "warm_delta": -25.567062501067994,
+          "warm_range": [
+            -44.34220799157629,
+            25.06108200032031
+          ],
+          "samples": [
+            {
+              "rank8": {
+                "ms": 829.7630829983973,
+                "memory": {
+                  "active": 131088464,
+                  "peak": 3131949884,
+                  "cache": 3169358708,
+                  "rss": 275791872
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank32": {
+                "ms": 666.1224159979611,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 320585728
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 673.4365830052411,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 320864256
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank8": {
+                "ms": 645.197999998345,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 320929792
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 705.9610409996822,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321028096
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank32": {
+                "ms": 680.8999589993618,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321093632
+                },
+                "counts": {
+                  "active": 51897317,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 682.545958996343,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321126400
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank8": {
+                "ms": 670.2987919998122,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321257472
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 677.1430839944514,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321257472
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank32": {
+                "ms": 713.4929579988238,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 696.9062079951982,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank8": {
+                "ms": 652.5640000036219,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51871126,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 662.1645830018679,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank32": {
+                "ms": 680.7977499993285,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank32": {
+                "ms": 689.5634169995901,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank8": {
+                "ms": 666.6678750043502,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            },
+            {
+              "rank8": {
+                "ms": 674.9816250012373,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              },
+              "rank32": {
+                "ms": 712.8999589986051,
+                "memory": {
+                  "active": 139493440,
+                  "peak": 3838509868,
+                  "cache": 4085552004,
+                  "rss": 321470464
+                },
+                "counts": {
+                  "active": 51859573,
+                  "capacity": 54493206,
+                  "sorted": 54493206
+                }
+              }
+            }
+          ]
+        },
+        "rank_logical_bytes_saved": 1307836944,
+        "accounting": "Three fewer bytes written and read for each stored ordinary-pass rank"
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase156-fallback/phase158_rank_1_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T05:59:50.903246+00:00"
+  },
+  "manifest": {
+    "phase": "158",
+    "jobs": [
+      {
+        "kind": "rank_width",
+        "workload": "small",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      {
+        "kind": "rank_width",
+        "workload": "fullhd",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      {
+        "kind": "rank_width",
+        "workload": "highres",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      {
+        "kind": "rank_width",
+        "workload": "small",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      },
+      {
+        "kind": "rank_width",
+        "workload": "fullhd",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      },
+      {
+        "kind": "rank_width",
+        "workload": "highres",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase156_157_isolated.py": "fa302b29558e0853584be1e37d5e7dccac2f25f82a7eb8ba6acae8ea27f4a9f6",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "run_phase158_rank_width.py": "88c1aa214028d5ae9b15b71a58a9854a1e23a5b99364ba3b4a3c42e5abe537f4"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "rank_width_highres_moderate_1_paired",
+    "returncode": 0
+  },
+  "matrix": [
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "small",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      "cases": 198,
+      "timing": {
+        "warm_delta": -0.8449375018244609,
+        "warm_range": [
+          -1.760791004926432,
+          0.708041996404063
+        ],
+        "samples": [
+          {
+            "rank32": {
+              "ms": 27.27745800075354,
+              "memory": {
+                "active": 3276880,
+                "peak": 6189516,
+                "cache": 3458528,
+                "rss": 79511552
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 4.847791999054607,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007548,
+                "cache": 6227504,
+                "rss": 82477056
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 4.720749995613005,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 86016000
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 4.012707999208942,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 86016000
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 4.029042000183836,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89489408
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.465084002527874,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 90406912
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 3.689791999931913,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 90603520
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 4.050916999403853,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 90734592
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 5.0397080049151555,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 90750976
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.577041999960784,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 93519872
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 3.989208002167288,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 93536256
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 3.283707999798935,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 93536256
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 7.79920800414402,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 93552640
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 6.0384169992175885,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 93552640
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 4.1266659973189235,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 94355456
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 5.252583003311884,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 97140736
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 5.279499993775971,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 100630528
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.755292003916111,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 100630528
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 0
+    },
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "fullhd",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      "cases": 0,
+      "timing": {
+        "warm_delta": -62.13133349956479,
+        "warm_range": [
+          -329.34237500012387,
+          64.32400000630878
+        ],
+        "samples": [
+          {
+            "rank32": {
+              "ms": 695.6030410001404,
+              "memory": {
+                "active": 111738960,
+                "peak": 2217036008,
+                "cache": 2236732172,
+                "rss": 230965248
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank8": {
+              "ms": 304.41383400466293,
+              "memory": {
+                "active": 120143936,
+                "peak": 2217036008,
+                "cache": 2360906524,
+                "rss": 262373376
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 286.9197920008446,
+              "memory": {
+                "active": 120143936,
+                "peak": 2217036008,
+                "cache": 2360906524,
+                "rss": 262651904
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank32": {
+              "ms": 285.92762499465607,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 262930432
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 300.9390409933985,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 262995968
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank8": {
+              "ms": 365.2630409997073,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 269238272
+              },
+              "counts": {
+                "active": 31512004,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 896.5617499998189,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 269287424
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank32": {
+              "ms": 1225.9041249999427,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 275513344
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 502.1500829971046,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 281722880
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank8": {
+              "ms": 353.3479170000646,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 287981568
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 377.96195799455745,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 287981568
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank32": {
+              "ms": 373.65166599920485,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288178176
+              },
+              "counts": {
+                "active": 31503520,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 383.684833002917,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288194560
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank8": {
+              "ms": 384.21604099858087,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288194560
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 463.6169579971465,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288194560
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank32": {
+              "ms": 784.7011670019128,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288194560
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 581.4767499978188,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288194560
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            },
+            "rank8": {
+              "ms": 456.6828750030254,
+              "memory": {
+                "active": 120143936,
+                "peak": 2239185620,
+                "cache": 2360906524,
+                "rss": 288276480
+              },
+              "counts": {
+                "active": 31477414,
+                "capacity": 33088628,
+                "sorted": 33088628
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 595595304
+    },
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "highres",
+        "density": "moderate",
+        "block": 0,
+        "seed": 8210,
+        "mode": "paired"
+      },
+      "cases": 0,
+      "timing": {
+        "warm_delta": -33.46737500032759,
+        "warm_range": [
+          -282.83654199913144,
+          21.838667002157308
+        ],
+        "samples": [
+          {
+            "rank32": {
+              "ms": 1138.0024169993703,
+              "memory": {
+                "active": 131088464,
+                "peak": 3782001468,
+                "cache": 3819410292,
+                "rss": 269877248
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank8": {
+              "ms": 503.7434170008055,
+              "memory": {
+                "active": 139493440,
+                "peak": 3782001468,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 500.1524579929537,
+              "memory": {
+                "active": 139493440,
+                "peak": 3782001468,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank32": {
+              "ms": 516.1830419965554,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 511.26591700449353,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank8": {
+              "ms": 505.1237090010545,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51844949,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 482.16025000147056,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank32": {
+              "ms": 519.7413749992847,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 505.9360419982113,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank8": {
+              "ms": 527.7747090003686,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 596.778291001101,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank32": {
+              "ms": 879.6148330002325,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51808579,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 685.4177080022055,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank8": {
+              "ms": 634.0930840015062,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 646.4594999997644,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank32": {
+              "ms": 681.6199579989188,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 662.3089589993469,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            },
+            "rank8": {
+              "ms": 630.5346669978462,
+              "memory": {
+                "active": 139493440,
+                "peak": 3834643244,
+                "cache": 4081423236,
+                "rss": 270057472
+              },
+              "counts": {
+                "active": 51804970,
+                "capacity": 54438220,
+                "sorted": 54438220
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 1306517280
+    },
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "small",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      },
+      "cases": 198,
+      "timing": {
+        "warm_delta": 0.13812600445817225,
+        "warm_range": [
+          -0.682792000588961,
+          0.6871669975225814
+        ],
+        "samples": [
+          {
+            "rank8": {
+              "ms": 13.840833998983726,
+              "memory": {
+                "active": 3276880,
+                "peak": 6189516,
+                "cache": 3458528,
+                "rss": 79134720
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 4.236749999108724,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007548,
+                "cache": 6227504,
+                "rss": 81985536
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 2.607207999972161,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 85458944
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.122832997178193,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 85737472
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 2.8341670040390454,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 85753856
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 2.7277909975964576,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 85753856
+              },
+              "counts": {
+                "active": 35314,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 2.4833749994286336,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 86458368
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 2.865291004127357,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89260032
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 2.961917001812253,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 2.8889579989481717,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 2.5184580008499324,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.205624998372514,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35392,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 2.7184589998796582,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 2.5485829974059016,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 89473024
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 4.138791999139357,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 92946432
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank8": {
+              "ms": 3.4559999985503964,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 92946432
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 2.7784580015577376,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 92962816
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            },
+            "rank32": {
+              "ms": 3.116583000519313,
+              "memory": {
+                "active": 3326016,
+                "peak": 9007616,
+                "cache": 6227504,
+                "rss": 92962816
+              },
+              "counts": {
+                "active": 35288,
+                "capacity": 45422,
+                "sorted": 45422
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 0
+    },
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "fullhd",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      },
+      "cases": 0,
+      "timing": {
+        "warm_delta": 9.115333505178569,
+        "warm_range": [
+          -136.75400099600665,
+          222.6153330047964
+        ],
+        "samples": [
+          {
+            "rank8": {
+              "ms": 800.3734160010936,
+              "memory": {
+                "active": 111738960,
+                "peak": 1777861352,
+                "cache": 1775506188,
+                "rss": 243957760
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank32": {
+              "ms": 303.337166995334,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2330514204,
+                "rss": 275759104
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 320.3053329998511,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2330514204,
+                "rss": 276119552
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank8": {
+              "ms": 282.2224580013426,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 276283392
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 281.57241699955193,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 276332544
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank32": {
+              "ms": 290.71879199909745,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 282443776
+              },
+              "counts": {
+                "active": 31552085,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 284.2122090005432,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 282443776
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank8": {
+              "ms": 296.12891700526234,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 282476544
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 298.3870409952942,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 282673152
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank32": {
+              "ms": 282.2022909967927,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 288866304
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 301.0167079992243,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 288915456
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank8": {
+              "ms": 523.6320410040207,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 288915456
+              },
+              "counts": {
+                "active": 31545785,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 1343.175665999297,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 288931840
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank32": {
+              "ms": 1279.8249999977998,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 295124992
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 434.03270899580093,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 295190528
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank8": {
+              "ms": 297.2787079997943,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 295288832
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 298.2170000032056,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 295321600
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            },
+            "rank32": {
+              "ms": 291.9030409975676,
+              "memory": {
+                "active": 120143936,
+                "peak": 2252933336,
+                "cache": 2363659036,
+                "rss": 301580288
+              },
+              "counts": {
+                "active": 31522428,
+                "capacity": 33130713,
+                "sorted": 33130713
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 596352834
+    },
+    {
+      "job": {
+        "kind": "rank_width",
+        "workload": "highres",
+        "density": "moderate",
+        "block": 1,
+        "seed": 8211,
+        "mode": "paired"
+      },
+      "cases": 0,
+      "timing": {
+        "warm_delta": -25.567062501067994,
+        "warm_range": [
+          -44.34220799157629,
+          25.06108200032031
+        ],
+        "samples": [
+          {
+            "rank8": {
+              "ms": 829.7630829983973,
+              "memory": {
+                "active": 131088464,
+                "peak": 3131949884,
+                "cache": 3169358708,
+                "rss": 275791872
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank32": {
+              "ms": 666.1224159979611,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 320585728
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 673.4365830052411,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 320864256
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank8": {
+              "ms": 645.197999998345,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 320929792
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 705.9610409996822,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321028096
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank32": {
+              "ms": 680.8999589993618,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321093632
+              },
+              "counts": {
+                "active": 51897317,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 682.545958996343,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321126400
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank8": {
+              "ms": 670.2987919998122,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321257472
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 677.1430839944514,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321257472
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank32": {
+              "ms": 713.4929579988238,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 696.9062079951982,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank8": {
+              "ms": 652.5640000036219,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51871126,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 662.1645830018679,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank32": {
+              "ms": 680.7977499993285,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank32": {
+              "ms": 689.5634169995901,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank8": {
+              "ms": 666.6678750043502,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          },
+          {
+            "rank8": {
+              "ms": 674.9816250012373,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            },
+            "rank32": {
+              "ms": 712.8999589986051,
+              "memory": {
+                "active": 139493440,
+                "peak": 3838509868,
+                "cache": 4085552004,
+                "rss": 321470464
+              },
+              "counts": {
+                "active": 51859573,
+                "capacity": 54493206,
+                "sorted": 54493206
+              }
+            }
+          }
+        ]
+      },
+      "rank_logical_bytes_saved": 1307836944
+    }
+  ],
+  "reused": 0,
+  "executed_verified": 6,
+  "cooldown_events": 2,
+  "peak_admitted_pct": 29
+}

@@ -494,3 +494,7 @@ Created distinct branch `experiment/m4-phase147-transition-boundary-audit` from 
 The CPU boundary audit recovered nine Phase 146 GPU checkpoints without repeating them. The original failed aggregate and corrected derivation are archived separately. Fresh experimental verification retained 18 policy comparison and 9 integration workers. All 65 API contracts, five native boundaries, 124 transition pairs, 504 cross-mode frames and 18 instrumented frames passed. Maximum accepted GPU was 30%. Minimum free system memory was 51%.
 
 The scoped opt-in keeps host camera validation, scatter512 for the existing Full HD window, and transactional reserve reset for eligible scene replacements. The moderate Full HD warmed median was -28.149 ms versus the frozen release, with 4/4 favorable blocks. Active sizing remains disabled as an automatic policy. No additional sort kernel was accepted. [Consolidated report](SPLAT_APPLE_PHASE147_155_ENGINEERING_REPORT.md).
+
+## Phases 156–163 — M4 regression and lifecycle campaign (2026-12-02)
+
+Sparse fallback: **Not reproduced**, warmed paired blocks -3.751 (-9.989 to +4.532) ms vs release. Prior selector: **Not reproduced in the fresh-process screen**, -0.337 (-2.336 to +3.407) ms. Rank byte temporary: **Rejected for integration after isolated qualification**. Retain the exact Phase 155 opt-in runtime. 51 fresh verified workers, 880 fresh RGB pairs. Drive remains blocked by the earlier review. [Engineering report](SPLAT_APPLE_PHASE156_163_ENGINEERING_REPORT.md).

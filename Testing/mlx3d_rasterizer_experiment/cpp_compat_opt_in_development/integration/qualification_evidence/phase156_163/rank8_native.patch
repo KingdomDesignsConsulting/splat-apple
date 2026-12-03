@@ -1,0 +1,11 @@
+--- fast.py
++++ fast.rank8-experimental.py
+@@ -436 +436 @@
+-def _radix_tile_argsort(keys, num_tiles):
++def _radix_tile_argsort(keys, num_tiles, *, rank8=False):
+@@ -453 +453 @@
+-            output_dtypes=[mx.int32, mx.int32],
++            output_dtypes=[mx.uint8 if rank8 else mx.int32, mx.int32],
+@@ -985 +985 @@
+-                    else _radix_tile_argsort(keys, num_tiles) if use_radix
++                    else _radix_tile_argsort(keys, num_tiles, rank8=_rank8_for_frame(self, w, h, num_tiles, capacity)) if use_radix

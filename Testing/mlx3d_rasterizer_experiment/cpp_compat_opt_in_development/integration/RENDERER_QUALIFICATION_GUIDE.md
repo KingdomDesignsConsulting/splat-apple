@@ -28,3 +28,17 @@ bash "$B/run_phase147_155.sh" profile --out phase154_policy_NEW.json
 ```
 
 Resume with `--resume-from` and the artifact directory from the previous invocation, using a new `--out` name. Each parent holds the machine-wide lease and verifies two GPU readings at or below 30%, at least 20% free memory, and post-worker settling. See the [engineering report](SPLAT_APPLE_PHASE147_155_ENGINEERING_REPORT.md) for evidence and known limits.
+
+## Phases 156–163 isolated qualification
+
+From the campaign branch, use a fresh report name for each command. The launcher's caller defaults to `splat_apple`. Set `SPLAT_CONDA_EXE` when Conda is unavailable on PATH.
+
+```sh
+B=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+bash "$B/run_phase156_163.sh" 156 --out phase156_sparse_NEW.json
+bash "$B/run_phase156_163.sh" 157 --out phase157_moderate_NEW.json
+bash "$B/run_phase156_163.sh" 158 --out phase158_rank_NEW.json
+bash "$B/run_phase156_163.sh" 163 --out phase163_lifecycle_NEW.json
+```
+
+Resume from the preceding artifact directory with `--resume-from` and a new report name. The machine-wide GPU lease, two admission readings and free-memory check apply before every worker.

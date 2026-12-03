@@ -1,0 +1,2747 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "persistent",
+    "workload": "lifecycle",
+    "density": "matrix",
+    "block": 0,
+    "seed": 19141,
+    "mode": "integrated"
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T06:08:34.953292+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "output_checksums": {
+    "startup": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "continuous_small_0": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "continuous_small_1": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "continuous_small_2": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "continuous_small_3": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "continuous_small_4": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+    "continuous_small_5": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+    "continuous_small_6": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+    "continuous_small_7": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+    "continuous_small_8": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+    "continuous_small_9": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+    "continuous_small_10": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+    "continuous_small_11": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+    "fullhd_sparse_0": "99c06d77830d6cee2395137e8e850f179259cc7a654439dc5dcb7c0b29062d2b",
+    "fullhd_sparse_1": "99c06d77830d6cee2395137e8e850f179259cc7a654439dc5dcb7c0b29062d2b",
+    "fullhd_sparse_2": "494e3421ab739acc5e5be4d61c2b34e24a284825b381b5904fc121df0da56996",
+    "fullhd_sparse_3": "494e3421ab739acc5e5be4d61c2b34e24a284825b381b5904fc121df0da56996",
+    "fullhd_sparse_4": "aef7f1e6230d1858503f5731db544ff88a655748be1d627e07ccc6fefd8cd722",
+    "fullhd_sparse_5": "aef7f1e6230d1858503f5731db544ff88a655748be1d627e07ccc6fefd8cd722",
+    "fullhd_sparse_6": "7729fe79f51ebf99d10257e11ab45261f2344cde18886e44c086d4b24830e5df",
+    "highres_sparse_0": "33e9b60c9c39266b5f9532630d7117b17e62e1ad7e946ddb507cc2c911d55571",
+    "highres_sparse_1": "33e9b60c9c39266b5f9532630d7117b17e62e1ad7e946ddb507cc2c911d55571",
+    "highres_sparse_2": "b007b04b2a0e52f52b16502658987f23c7922c0b53a026dfa21a11136f78564b",
+    "highres_sparse_3": "b007b04b2a0e52f52b16502658987f23c7922c0b53a026dfa21a11136f78564b",
+    "highres_sparse_4": "1afb8254621ac0684e43894d330c76858b567743c8a867eb690ecc965cc391b4",
+    "fullhd_moderate_0": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "fullhd_moderate_1": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "fullhd_moderate_2": "f7a9694ff24730fcfcc5269b26e16b005531e90b6b4d961b10830102869aa32d",
+    "fullhd_moderate_3": "f7a9694ff24730fcfcc5269b26e16b005531e90b6b4d961b10830102869aa32d",
+    "fullhd_moderate_4": "b452279be81fbacd517302cbefca5509f2b7198485a2d7711672e1b1b7a27e43",
+    "fullhd_moderate_5": "b452279be81fbacd517302cbefca5509f2b7198485a2d7711672e1b1b7a27e43",
+    "fullhd_moderate_6": "ced6b4b9a23dc0c139cce149e326f572ff317f650d58769ebced92897bda2d89",
+    "highres_moderate_0": "70ea3ad09f125e72d8a264351158b060427af6831b66b028cfb231e300a401f5",
+    "highres_moderate_1": "70ea3ad09f125e72d8a264351158b060427af6831b66b028cfb231e300a401f5",
+    "highres_moderate_2": "c3ea4922bcc773778e442739fb937198d2d7727579d70583b32ebd298eb02aa2",
+    "highres_moderate_3": "c3ea4922bcc773778e442739fb937198d2d7727579d70583b32ebd298eb02aa2",
+    "highres_moderate_4": "a9e17acca403477bf8bd1312eef016e53988c64be1bde8503c00bf8b4195e82c",
+    "fullhd_dense_0": "2bd8468bb4a533e32580057ab86352d5c649e02efdab0d6d1ffff4ac17e0c2f3",
+    "fullhd_dense_1": "2bd8468bb4a533e32580057ab86352d5c649e02efdab0d6d1ffff4ac17e0c2f3",
+    "fullhd_dense_2": "bfe90c88ad2d2a9ffb418e206b3296716b96d7deb86852cd11eb8c6db7c5ef5b",
+    "fullhd_dense_3": "bfe90c88ad2d2a9ffb418e206b3296716b96d7deb86852cd11eb8c6db7c5ef5b",
+    "fullhd_dense_4": "0dfd8ab1a040695324e5abb76bd863a0dbb89beef166af1bf57b6250d1e6afe5",
+    "fullhd_dense_5": "0dfd8ab1a040695324e5abb76bd863a0dbb89beef166af1bf57b6250d1e6afe5",
+    "fullhd_dense_6": "3657cc1058c1d45079f5c4f91c6287bf160c93d2a1f2c5ac2de22a74672f7757",
+    "highres_dense_0": "36758fe375cbdfb43cb53f78675850debfc5d8fcdb948ca745bb83c6e2ec5421",
+    "highres_dense_1": "36758fe375cbdfb43cb53f78675850debfc5d8fcdb948ca745bb83c6e2ec5421",
+    "highres_dense_2": "739eb9240e6c1960a93e53f42a5c09efbb17ac88882ccf1826054396bd5a6ef3",
+    "highres_dense_3": "739eb9240e6c1960a93e53f42a5c09efbb17ac88882ccf1826054396bd5a6ef3",
+    "highres_dense_4": "266118b48b7151c38f01258234900082f1cfbf175371b4ce58afef3aa8982f3c",
+    "large_0": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "small_first_0": "145529cf217e6bf15437d4659948d1ff6a774100ff3130354a0b5d26ab090a28",
+    "small_repeat_0": "145529cf217e6bf15437d4659948d1ff6a774100ff3130354a0b5d26ab090a28",
+    "resolution_0": "63f646b8b12eca75cdb9d3caef9796d74557feb706376f764b63e254bf4041ef",
+    "small_first_1": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+    "small_repeat_1": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+    "resolution_1": "d22eb5580c0d43f28ddd09ec330854c8c3617c2937bc8e8060bf7aeb9c5e493f",
+    "small_first_2": "1b7011ae96189e1c595ffdf91fe4369abdc0953021713469ecbd14bf125a7583",
+    "small_repeat_2": "1b7011ae96189e1c595ffdf91fe4369abdc0953021713469ecbd14bf125a7583",
+    "resolution_2": "8c89a18bef396848ed78f0e042bb1b0726fc4723e35541b5bbee87495413abc4",
+    "small_first_3": "4ba7627f2c0d7904adcc20cf4c5141b42c85254194ed18f1b079fff820942773",
+    "small_repeat_3": "4ba7627f2c0d7904adcc20cf4c5141b42c85254194ed18f1b079fff820942773",
+    "resolution_3": "5fc40562b323ccaf5ea1744f4c240074effbd2052bbe4c58c0ba8548126bfc22",
+    "large_4": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "small_first_4": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "small_repeat_4": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "resolution_4": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936",
+    "large_5": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "small_first_5": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "small_repeat_5": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "resolution_5": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936",
+    "large_6": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "small_first_6": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+    "small_repeat_6": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+    "resolution_6": "d22eb5580c0d43f28ddd09ec330854c8c3617c2937bc8e8060bf7aeb9c5e493f",
+    "large_7": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+    "small_first_7": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "small_repeat_7": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+    "resolution_7": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936"
+  },
+  "frames": [
+    {
+      "tag": "startup",
+      "segment": "startup",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 14.24116700218292,
+      "submit_ms": 14.228375002858229,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 0,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751630,
+        "cache": 1691926,
+        "rss": 248184832
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 0,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_0",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 2.460625000821892,
+      "submit_ms": 2.4469589989166707,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248266752
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_1",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 2.0674160041380674,
+      "submit_ms": 2.0597500042640604,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248315904
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_2",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 1.748292001138907,
+      "submit_ms": 1.7392920053680427,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248315904
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_3",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 1.988249998248648,
+      "submit_ms": 1.9800839945673943,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248332288
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_4",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        4
+      ],
+      "rgb": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+      "wall_ms": 2.0653329993365332,
+      "submit_ms": 2.058332996966783,
+      "counts": {
+        "active": 8718,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248332288
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_5",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        4
+      ],
+      "rgb": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+      "wall_ms": 2.015459001995623,
+      "submit_ms": 2.0072089973837137,
+      "counts": {
+        "active": 8718,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248332288
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_6",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        4
+      ],
+      "rgb": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+      "wall_ms": 2.117083997291047,
+      "submit_ms": 2.1110000016051345,
+      "counts": {
+        "active": 8718,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248332288
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_7",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        4
+      ],
+      "rgb": "3c1809f8497cf5b3e97896502ce717f79991efd8112a613c7b6cc32d5e984623",
+      "wall_ms": 2.409916000033263,
+      "submit_ms": 2.4021659992286004,
+      "counts": {
+        "active": 8718,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248332288
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_8",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        5
+      ],
+      "rgb": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+      "wall_ms": 2.0867920029559173,
+      "submit_ms": 2.0777500030817464,
+      "counts": {
+        "active": 8653,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248348672
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_9",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        5
+      ],
+      "rgb": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+      "wall_ms": 1.9216250002500601,
+      "submit_ms": 1.9146249978803098,
+      "counts": {
+        "active": 8653,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248348672
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_10",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        5
+      ],
+      "rgb": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+      "wall_ms": 2.2148749994812533,
+      "submit_ms": 2.205124997999519,
+      "counts": {
+        "active": 8653,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248348672
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "continuous_small_11",
+      "segment": "continuous_small",
+      "camera": [
+        640,
+        360,
+        5
+      ],
+      "rgb": "26c56cc5e5e8ee8adb8475e60bef881515b0a67bb7566fe315d4425d64905a4f",
+      "wall_ms": 1.865207996161189,
+      "submit_ms": 1.857041999755893,
+      "counts": {
+        "active": 8653,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 88751702,
+        "cache": 1691958,
+        "rss": 248348672
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "fullhd_sparse_0",
+      "segment": "fullhd_sparse_first",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "99c06d77830d6cee2395137e8e850f179259cc7a654439dc5dcb7c0b29062d2b",
+      "wall_ms": 147.2331250042771,
+      "submit_ms": 147.22099999926286,
+      "counts": {
+        "active": 9751919,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 12338,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 858710820,
+        "cache": 812983266,
+        "rss": 274432000
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_1",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "99c06d77830d6cee2395137e8e850f179259cc7a654439dc5dcb7c0b29062d2b",
+      "wall_ms": 133.92045799992047,
+      "submit_ms": 133.90741599869216,
+      "counts": {
+        "active": 9751919,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 274677760
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_2",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "494e3421ab739acc5e5be4d61c2b34e24a284825b381b5904fc121df0da56996",
+      "wall_ms": 136.2087919987971,
+      "submit_ms": 136.19474999723025,
+      "counts": {
+        "active": 9749214,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 274726912
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_3",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "494e3421ab739acc5e5be4d61c2b34e24a284825b381b5904fc121df0da56996",
+      "wall_ms": 146.51741600391688,
+      "submit_ms": 146.50650000112364,
+      "counts": {
+        "active": 9749214,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 274923520
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_4",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "aef7f1e6230d1858503f5731db544ff88a655748be1d627e07ccc6fefd8cd722",
+      "wall_ms": 293.9131660023122,
+      "submit_ms": 293.89670800446765,
+      "counts": {
+        "active": 9744671,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 274972672
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_5",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "aef7f1e6230d1858503f5731db544ff88a655748be1d627e07ccc6fefd8cd722",
+      "wall_ms": 621.4816670035361,
+      "submit_ms": 621.4671670022653,
+      "counts": {
+        "active": 9744671,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 275054592
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_sparse_6",
+      "segment": "fullhd_sparse",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "rgb": "7729fe79f51ebf99d10257e11ab45261f2344cde18886e44c086d4b24830e5df",
+      "wall_ms": 597.6369579948368,
+      "submit_ms": 597.6233330002287,
+      "counts": {
+        "active": 9742229,
+        "capacity": 10240538,
+        "sorted": 10240538
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 10240538,
+      "memory": {
+        "active": 129474624,
+        "peak": 866838892,
+        "cache": 812983266,
+        "rss": 275054592
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "highres_sparse_0",
+      "segment": "highres_sparse_first",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "33e9b60c9c39266b5f9532630d7117b17e62e1ad7e946ddb507cc2c911d55571",
+      "wall_ms": 512.2660409979289,
+      "submit_ms": 512.2457499965094,
+      "counts": {
+        "active": 15370975,
+        "capacity": 16140547,
+        "sorted": 16140547
+      },
+      "reserve_before": 10240538,
+      "reserve_after": 16140547,
+      "memory": {
+        "active": 148824128,
+        "peak": 1279746852,
+        "cache": 1934386146,
+        "rss": 319569920
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 10240538,
+        "gaussians": 504000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_sparse_1",
+      "segment": "highres_sparse",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "33e9b60c9c39266b5f9532630d7117b17e62e1ad7e946ddb507cc2c911d55571",
+      "wall_ms": 257.0369169989135,
+      "submit_ms": 257.02416699641617,
+      "counts": {
+        "active": 15370975,
+        "capacity": 16140547,
+        "sorted": 16140547
+      },
+      "reserve_before": 16140547,
+      "reserve_after": 16140547,
+      "memory": {
+        "active": 148824128,
+        "peak": 1287874924,
+        "cache": 1934386146,
+        "rss": 319602688
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 16140547,
+        "gaussians": 504000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_sparse_2",
+      "segment": "highres_sparse",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "b007b04b2a0e52f52b16502658987f23c7922c0b53a026dfa21a11136f78564b",
+      "wall_ms": 266.25445800164016,
+      "submit_ms": 266.2415000013425,
+      "counts": {
+        "active": 15362283,
+        "capacity": 16140547,
+        "sorted": 16140547
+      },
+      "reserve_before": 16140547,
+      "reserve_after": 16140547,
+      "memory": {
+        "active": 148824128,
+        "peak": 1287874924,
+        "cache": 1934386146,
+        "rss": 319619072
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 16140547,
+        "gaussians": 504000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_sparse_3",
+      "segment": "highres_sparse",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "b007b04b2a0e52f52b16502658987f23c7922c0b53a026dfa21a11136f78564b",
+      "wall_ms": 274.7762500002864,
+      "submit_ms": 274.7567499973229,
+      "counts": {
+        "active": 15362283,
+        "capacity": 16140547,
+        "sorted": 16140547
+      },
+      "reserve_before": 16140547,
+      "reserve_after": 16140547,
+      "memory": {
+        "active": 148824128,
+        "peak": 1287874924,
+        "cache": 1934386146,
+        "rss": 319619072
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 16140547,
+        "gaussians": 504000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_sparse_4",
+      "segment": "highres_sparse",
+      "camera": [
+        2560,
+        1440,
+        5
+      ],
+      "rgb": "1afb8254621ac0684e43894d330c76858b567743c8a867eb690ecc965cc391b4",
+      "wall_ms": 246.6313330005505,
+      "submit_ms": 246.61862500215648,
+      "counts": {
+        "active": 15364987,
+        "capacity": 16140547,
+        "sorted": 16140547
+      },
+      "reserve_before": 16140547,
+      "reserve_after": 16140547,
+      "memory": {
+        "active": 148824128,
+        "peak": 1287874924,
+        "cache": 1934386146,
+        "rss": 319700992
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 16140547,
+        "gaussians": 504000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "fullhd_moderate_0",
+      "segment": "fullhd_moderate_first",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 625.6349589966703,
+      "submit_ms": 625.6222090014489,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 16140547,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2232066720,
+        "cache": 4202914810,
+        "rss": 320159744
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 16140547,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_1",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 367.47175000346033,
+      "submit_ms": 367.4559999999474,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 320258048
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_2",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "f7a9694ff24730fcfcc5269b26e16b005531e90b6b4d961b10830102869aa32d",
+      "wall_ms": 381.2548749992857,
+      "submit_ms": 381.24004199926276,
+      "counts": {
+        "active": 31504360,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 320307200
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_3",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "f7a9694ff24730fcfcc5269b26e16b005531e90b6b4d961b10830102869aa32d",
+      "wall_ms": 367.4570410003071,
+      "submit_ms": 367.4387499995646,
+      "counts": {
+        "active": 31504360,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 320389120
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_4",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "b452279be81fbacd517302cbefca5509f2b7198485a2d7711672e1b1b7a27e43",
+      "wall_ms": 399.2902919999324,
+      "submit_ms": 399.2738340020878,
+      "counts": {
+        "active": 31483631,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 320552960
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_5",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "b452279be81fbacd517302cbefca5509f2b7198485a2d7711672e1b1b7a27e43",
+      "wall_ms": 364.9408749988652,
+      "submit_ms": 364.9175419996027,
+      "counts": {
+        "active": 31483631,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 320552960
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_moderate_6",
+      "segment": "fullhd_moderate",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "rgb": "ced6b4b9a23dc0c139cce149e326f572ff317f650d58769ebced92897bda2d89",
+      "wall_ms": 356.9581669944455,
+      "submit_ms": 356.9392919962411,
+      "counts": {
+        "active": 31498915,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 2240373412,
+        "cache": 4211221498,
+        "rss": 326778880
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "highres_moderate_0",
+      "segment": "highres_moderate_first",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "70ea3ad09f125e72d8a264351158b060427af6831b66b028cfb231e300a401f5",
+      "wall_ms": 1476.1648329949821,
+      "submit_ms": 1476.1427499979618,
+      "counts": {
+        "active": 51843351,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 54436542,
+      "memory": {
+        "active": 156639296,
+        "peak": 3594461964,
+        "cache": 6446471056,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_moderate_1",
+      "segment": "highres_moderate",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "70ea3ad09f125e72d8a264351158b060427af6831b66b028cfb231e300a401f5",
+      "wall_ms": 694.2310419981368,
+      "submit_ms": 694.2140419996576,
+      "counts": {
+        "active": 51843351,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 54436542,
+      "reserve_after": 54436542,
+      "memory": {
+        "active": 156639296,
+        "peak": 3594461972,
+        "cache": 6451631952,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 54436542,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_moderate_2",
+      "segment": "highres_moderate",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "c3ea4922bcc773778e442739fb937198d2d7727579d70583b32ebd298eb02aa2",
+      "wall_ms": 613.9807079962338,
+      "submit_ms": 613.7371669974527,
+      "counts": {
+        "active": 51814706,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 54436542,
+      "reserve_after": 54436542,
+      "memory": {
+        "active": 156639296,
+        "peak": 3807552252,
+        "cache": 6442784624,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 54436542,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_moderate_3",
+      "segment": "highres_moderate",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "c3ea4922bcc773778e442739fb937198d2d7727579d70583b32ebd298eb02aa2",
+      "wall_ms": 618.9685000063037,
+      "submit_ms": 618.9531250056461,
+      "counts": {
+        "active": 51814706,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 54436542,
+      "reserve_after": 54436542,
+      "memory": {
+        "active": 156639296,
+        "peak": 3807552252,
+        "cache": 6444323720,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 54436542,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_moderate_4",
+      "segment": "highres_moderate",
+      "camera": [
+        2560,
+        1440,
+        5
+      ],
+      "rgb": "a9e17acca403477bf8bd1312eef016e53988c64be1bde8503c00bf8b4195e82c",
+      "wall_ms": 632.7986660035094,
+      "submit_ms": 632.7749580013915,
+      "counts": {
+        "active": 51801444,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 54436542,
+      "reserve_after": 54436542,
+      "memory": {
+        "active": 156639296,
+        "peak": 3807552252,
+        "cache": 6446682380,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 54436542,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "fullhd_dense_0",
+      "segment": "fullhd_dense_first",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "2bd8468bb4a533e32580057ab86352d5c649e02efdab0d6d1ffff4ac17e0c2f3",
+      "wall_ms": 516.5130839959602,
+      "submit_ms": 516.4983750000829,
+      "counts": {
+        "active": 39394212,
+        "capacity": 54436542,
+        "sorted": 54436542
+      },
+      "reserve_before": 54436542,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6424728444,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 54436542,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_1",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "2bd8468bb4a533e32580057ab86352d5c649e02efdab0d6d1ffff4ac17e0c2f3",
+      "wall_ms": 1333.689624996623,
+      "submit_ms": 1333.2445419946453,
+      "counts": {
+        "active": 39394212,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6445650264,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_2",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "bfe90c88ad2d2a9ffb418e206b3296716b96d7deb86852cd11eb8c6db7c5ef5b",
+      "wall_ms": 645.1365000029909,
+      "submit_ms": 645.1101670027128,
+      "counts": {
+        "active": 39397520,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6585553344,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_3",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        4
+      ],
+      "rgb": "bfe90c88ad2d2a9ffb418e206b3296716b96d7deb86852cd11eb8c6db7c5ef5b",
+      "wall_ms": 634.2633749954985,
+      "submit_ms": 634.2472079995787,
+      "counts": {
+        "active": 39397520,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6579130652,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_4",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "0dfd8ab1a040695324e5abb76bd863a0dbb89beef166af1bf57b6250d1e6afe5",
+      "wall_ms": 581.2387919941102,
+      "submit_ms": 581.21429199673,
+      "counts": {
+        "active": 39398226,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6514626976,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_5",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        5
+      ],
+      "rgb": "0dfd8ab1a040695324e5abb76bd863a0dbb89beef166af1bf57b6250d1e6afe5",
+      "wall_ms": 600.1722910004901,
+      "submit_ms": 600.1461249979911,
+      "counts": {
+        "active": 39398226,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6418223536,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "fullhd_dense_6",
+      "segment": "fullhd_dense",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "rgb": "3657cc1058c1d45079f5c4f91c6287bf160c93d2a1f2c5ac2de22a74672f7757",
+      "wall_ms": 468.1572499976028,
+      "submit_ms": 468.13516700058244,
+      "counts": {
+        "active": 39404786,
+        "capacity": 41364946,
+        "sorted": 41364946
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 41364946,
+      "memory": {
+        "active": 137289792,
+        "peak": 3807552252,
+        "cache": 6444192308,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "highres_dense_0",
+      "segment": "highres_dense_first",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "36758fe375cbdfb43cb53f78675850debfc5d8fcdb948ca745bb83c6e2ec5421",
+      "wall_ms": 2359.759416001907,
+      "submit_ms": 2359.733416000381,
+      "counts": {
+        "active": 65401643,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 41364946,
+      "reserve_after": 68672749,
+      "memory": {
+        "active": 156639296,
+        "peak": 4545602368,
+        "cache": 6639521740,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 41364946,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_dense_1",
+      "segment": "highres_dense",
+      "camera": [
+        2560,
+        1440,
+        3
+      ],
+      "rgb": "36758fe375cbdfb43cb53f78675850debfc5d8fcdb948ca745bb83c6e2ec5421",
+      "wall_ms": 1007.9644169964013,
+      "submit_ms": 1007.9361249954673,
+      "counts": {
+        "active": 65401643,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 68672749,
+      "reserve_after": 68672749,
+      "memory": {
+        "active": 156639296,
+        "peak": 4545602368,
+        "cache": 6715248816,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 68672749,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_dense_2",
+      "segment": "highres_dense",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "739eb9240e6c1960a93e53f42a5c09efbb17ac88882ccf1826054396bd5a6ef3",
+      "wall_ms": 1043.9342910030973,
+      "submit_ms": 1043.9084160025232,
+      "counts": {
+        "active": 65390477,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 68672749,
+      "reserve_after": 68672749,
+      "memory": {
+        "active": 156639296,
+        "peak": 4761183020,
+        "cache": 6618140848,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 68672749,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_dense_3",
+      "segment": "highres_dense",
+      "camera": [
+        2560,
+        1440,
+        4
+      ],
+      "rgb": "739eb9240e6c1960a93e53f42a5c09efbb17ac88882ccf1826054396bd5a6ef3",
+      "wall_ms": 910.0860409962479,
+      "submit_ms": 910.0594159972388,
+      "counts": {
+        "active": 65390477,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 68672749,
+      "reserve_after": 68672749,
+      "memory": {
+        "active": 156639296,
+        "peak": 4761183020,
+        "cache": 6450155852,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 68672749,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "highres_dense_4",
+      "segment": "highres_dense",
+      "camera": [
+        2560,
+        1440,
+        5
+      ],
+      "rgb": "266118b48b7151c38f01258234900082f1cfbf175371b4ce58afef3aa8982f3c",
+      "wall_ms": 945.2167080016807,
+      "submit_ms": 945.1919170023757,
+      "counts": {
+        "active": 65400396,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 68672749,
+      "reserve_after": 68672749,
+      "memory": {
+        "active": 156639296,
+        "peak": 4761183020,
+        "cache": 6530797724,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 68672749,
+        "gaussians": 700000,
+        "width": 2560,
+        "height": 1440
+      }
+    },
+    {
+      "tag": "large_0",
+      "segment": "large_restore",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 567.9067500022938,
+      "submit_ms": 567.8718749986729,
+      "counts": {
+        "active": 31520459,
+        "capacity": 68672749,
+        "sorted": 68672749
+      },
+      "reserve_before": 68672749,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 4761183032,
+        "cache": 6675993152,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 68672749,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "small_first_0",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "145529cf217e6bf15437d4659948d1ff6a774100ff3130354a0b5d26ab090a28",
+      "wall_ms": 363.95816699950956,
+      "submit_ms": 363.90962499717716,
+      "counts": {
+        "active": 35095,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87433280,
+        "peak": 4761183032,
+        "cache": 6476980865,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 33097505,
+        "gaussians": 4097,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_0",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "145529cf217e6bf15437d4659948d1ff6a774100ff3130354a0b5d26ab090a28",
+      "wall_ms": 65.65129199589137,
+      "submit_ms": 65.63537500187522,
+      "counts": {
+        "active": 35095,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87433280,
+        "peak": 4761183032,
+        "cache": 6261695101,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 4097,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_0",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "63f646b8b12eca75cdb9d3caef9796d74557feb706376f764b63e254bf4041ef",
+      "wall_ms": 10.212000001047272,
+      "submit_ms": 10.194624999712687,
+      "counts": {
+        "active": 35266,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87466048,
+        "peak": 4761183032,
+        "cache": 6261662333,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 4097,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_first_1",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+      "wall_ms": 6.3555829983670264,
+      "submit_ms": 6.349540999508463,
+      "counts": {
+        "active": 35314,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87367744,
+        "peak": 4761183032,
+        "cache": 6262608537,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 4096,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_1",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+      "wall_ms": 4.119459001231007,
+      "submit_ms": 4.106041997147258,
+      "counts": {
+        "active": 35314,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87367744,
+        "peak": 4761183032,
+        "cache": 6262608537,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 4096,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_1",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "d22eb5580c0d43f28ddd09ec330854c8c3617c2937bc8e8060bf7aeb9c5e493f",
+      "wall_ms": 15.093124995473772,
+      "submit_ms": 15.075707997311838,
+      "counts": {
+        "active": 35414,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87400512,
+        "peak": 4761183032,
+        "cache": 6262575769,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 4096,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_first_2",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "1b7011ae96189e1c595ffdf91fe4369abdc0953021713469ecbd14bf125a7583",
+      "wall_ms": 6.499957999039907,
+      "submit_ms": 6.477208000433166,
+      "counts": {
+        "active": 26369,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87351360,
+        "peak": 4761183032,
+        "cache": 6262730585,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 3072,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_2",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "1b7011ae96189e1c595ffdf91fe4369abdc0953021713469ecbd14bf125a7583",
+      "wall_ms": 7.533750002039596,
+      "submit_ms": 7.5202910011284985,
+      "counts": {
+        "active": 26369,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87351360,
+        "peak": 4761183032,
+        "cache": 6262730585,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 3072,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_2",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "8c89a18bef396848ed78f0e042bb1b0726fc4723e35541b5bbee87495413abc4",
+      "wall_ms": 6.73516600363655,
+      "submit_ms": 6.71741599944653,
+      "counts": {
+        "active": 26359,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87384128,
+        "peak": 4761183032,
+        "cache": 6262705361,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 3072,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_first_3",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "4ba7627f2c0d7904adcc20cf4c5141b42c85254194ed18f1b079fff820942773",
+      "wall_ms": 82.36362499883398,
+      "submit_ms": 82.34829199500382,
+      "counts": {
+        "active": 17691,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87277632,
+        "peak": 4761183032,
+        "cache": 6263102689,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 2048,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_3",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "4ba7627f2c0d7904adcc20cf4c5141b42c85254194ed18f1b079fff820942773",
+      "wall_ms": 4.376584001875017,
+      "submit_ms": 4.361541999969631,
+      "counts": {
+        "active": 17691,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87277632,
+        "peak": 4761183032,
+        "cache": 6263102689,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 2048,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_3",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "5fc40562b323ccaf5ea1744f4c240074effbd2052bbe4c58c0ba8548126bfc22",
+      "wall_ms": 7.741708999674302,
+      "submit_ms": 7.7337499969871715,
+      "counts": {
+        "active": 17755,
+        "capacity": 37873,
+        "sorted": 37873
+      },
+      "reserve_before": 37873,
+      "reserve_after": 37873,
+      "memory": {
+        "active": 87310400,
+        "peak": 4761183032,
+        "cache": 6263069921,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 2048,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "large_4",
+      "segment": "large_restore",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 346.4547500043409,
+      "submit_ms": 346.43158300605137,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 37873,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 4761183032,
+        "cache": 6528155125,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 37873,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "small_first_4",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 8.517333000781946,
+      "submit_ms": 8.493125002132729,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 4761183032,
+        "cache": 6336634309,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": true,
+        "capacity_before": 33097505,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_4",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 3.264374994614627,
+      "submit_ms": 3.2524579946766607,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87203904,
+        "peak": 4761183032,
+        "cache": 6336634341,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_4",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936",
+      "wall_ms": 11.623374994087499,
+      "submit_ms": 11.558790996787138,
+      "counts": {
+        "active": 8690,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87236672,
+        "peak": 4761183032,
+        "cache": 6336601573,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "large_5",
+      "segment": "large_restore",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 332.40137500251876,
+      "submit_ms": 332.38170800177613,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 12338,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 4761183032,
+        "cache": 6523264421,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "small_first_5",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 5.189041999983601,
+      "submit_ms": 5.174291996809188,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87207352,
+        "peak": 4761183032,
+        "cache": 6362288177,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": true,
+        "capacity_before": 33097505,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_5",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 7.3842919955495745,
+      "submit_ms": 7.368041995505337,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87207352,
+        "peak": 4761183032,
+        "cache": 6362288177,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_5",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936",
+      "wall_ms": 4.96516699786298,
+      "submit_ms": 4.956832999596372,
+      "counts": {
+        "active": 8690,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87240120,
+        "peak": 4761183032,
+        "cache": 6362255409,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "large_6",
+      "segment": "large_restore",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 314.72000000212574,
+      "submit_ms": 314.70470799831674,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 12338,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 4761183032,
+        "cache": 6359523009,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "small_first_6",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+      "wall_ms": 7.67108299623942,
+      "submit_ms": 7.6509999998961575,
+      "counts": {
+        "active": 35314,
+        "capacity": 45422,
+        "sorted": 45422
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 45422,
+      "memory": {
+        "active": 87367744,
+        "peak": 4761183032,
+        "cache": 6411034317,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": true,
+        "capacity_before": 33097505,
+        "gaussians": 4096,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_6",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "77ee3b075acdcaec3c8d549fe1237044f6f43e114e7f0db16f69142642e40899",
+      "wall_ms": 5.069667000498157,
+      "submit_ms": 5.053249995398801,
+      "counts": {
+        "active": 35314,
+        "capacity": 45422,
+        "sorted": 45422
+      },
+      "reserve_before": 45422,
+      "reserve_after": 45422,
+      "memory": {
+        "active": 87367744,
+        "peak": 4761183032,
+        "cache": 6411034317,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 45422,
+        "gaussians": 4096,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_6",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "d22eb5580c0d43f28ddd09ec330854c8c3617c2937bc8e8060bf7aeb9c5e493f",
+      "wall_ms": 8.581792004406452,
+      "submit_ms": 8.575500003644265,
+      "counts": {
+        "active": 35414,
+        "capacity": 45422,
+        "sorted": 45422
+      },
+      "reserve_before": 45422,
+      "reserve_after": 45422,
+      "memory": {
+        "active": 87400512,
+        "peak": 4761183032,
+        "cache": 6411001549,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 45422,
+        "gaussians": 4096,
+        "width": 641,
+        "height": 360
+      }
+    },
+    {
+      "tag": "large_7",
+      "segment": "large_restore",
+      "camera": [
+        1920,
+        1080,
+        3
+      ],
+      "rgb": "3981688beb987388f83bf6774ad6fded988faee2a56eb5931d7960c9e6776b97",
+      "wall_ms": 297.09125000226777,
+      "submit_ms": 297.07416699966416,
+      "counts": {
+        "active": 31520459,
+        "capacity": 33097505,
+        "sorted": 33097505
+      },
+      "reserve_before": 45422,
+      "reserve_after": 33097505,
+      "memory": {
+        "active": 137289792,
+        "peak": 4761183032,
+        "cache": 6448094893,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 45422,
+        "gaussians": 700000,
+        "width": 1920,
+        "height": 1080
+      }
+    },
+    {
+      "tag": "small_first_7",
+      "segment": "small_transition",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 4.223958996590227,
+      "submit_ms": 4.197084002953488,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 33097505,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87207355,
+        "peak": 4761183032,
+        "cache": 6286254322,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": true,
+        "capacity_before": 33097505,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "small_repeat_7",
+      "segment": "small_transition_repeat",
+      "camera": [
+        640,
+        360,
+        3
+      ],
+      "rgb": "f40f613a799471c6c8f11c16bd3f15a64079d2e5969e36d37bbf78b0c58f0cc2",
+      "wall_ms": 3.0881249986123294,
+      "submit_ms": 3.0777919964748435,
+      "counts": {
+        "active": 8847,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87207355,
+        "peak": 4761183032,
+        "cache": 6286254322,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 640,
+        "height": 360
+      }
+    },
+    {
+      "tag": "resolution_7",
+      "segment": "resolution_change",
+      "camera": [
+        641,
+        360,
+        4
+      ],
+      "rgb": "6e0b31b1a409df799800d700428c0abd40f16839d20b7cbe8d9e161406112936",
+      "wall_ms": 3.127791002043523,
+      "submit_ms": 3.1222079996950924,
+      "counts": {
+        "active": 8690,
+        "capacity": 12338,
+        "sorted": 12338
+      },
+      "reserve_before": 12338,
+      "reserve_after": 12338,
+      "memory": {
+        "active": 87240123,
+        "peak": 4761183032,
+        "cache": 6286221554,
+        "rss": 333512704
+      },
+      "reserve_reset": {
+        "applied": false,
+        "capacity_before": 12338,
+        "gaussians": 1024,
+        "width": 641,
+        "height": 360
+      }
+    }
+  ],
+  "startup": {
+    "imports_ms": 791.4416670028004,
+    "reference_ms": 0.004666995664592832,
+    "scene_preparation_ms": 353.6576660044375,
+    "verified_load_ms": 189.4952079965151,
+    "construction_ms": 10.081917003844865,
+    "first_use_ms": 213.81829200254288
+  },
+  "memory": {
+    "initial": {
+      "active": 0,
+      "peak": 0,
+      "cache": 0,
+      "rss": 59195392
+    },
+    "scene_resident": {
+      "active": 84385808,
+      "peak": 84385808,
+      "cache": 0,
+      "rss": 235438080
+    },
+    "constructed": {
+      "active": 84422672,
+      "peak": 84570204,
+      "cache": 209756,
+      "rss": 244514816
+    },
+    "first_frame": {
+      "active": 84434944,
+      "peak": 88751630,
+      "cache": 4460886,
+      "rss": 248184832
+    },
+    "fullhd_sparse": {
+      "active": 104587264,
+      "peak": 866838892,
+      "cache": 837870626,
+      "rss": 275054592
+    },
+    "highres_sparse": {
+      "active": 104587264,
+      "peak": 1287874924,
+      "cache": 1978623010,
+      "rss": 319717376
+    },
+    "fullhd_moderate": {
+      "active": 112402432,
+      "peak": 2240373412,
+      "cache": 4236108858,
+      "rss": 333234176
+    },
+    "highres_moderate": {
+      "active": 112402432,
+      "peak": 3807552252,
+      "cache": 6576214188,
+      "rss": 333512704
+    },
+    "fullhd_dense": {
+      "active": 112402432,
+      "peak": 3807552252,
+      "cache": 6592401796,
+      "rss": 333512704
+    },
+    "highres_dense": {
+      "active": 112402432,
+      "peak": 4761183032,
+      "cache": 6483562876,
+      "rss": 333512704
+    },
+    "after_transitions": {
+      "active": 84438395,
+      "peak": 4761183032,
+      "cache": 6289023282,
+      "rss": 333512704
+    },
+    "released": {
+      "active": 39223296,
+      "peak": 4761183032,
+      "cache": 6334238381,
+      "rss": 333512704
+    },
+    "collected": {
+      "active": 39223296,
+      "peak": 4761183032,
+      "cache": 6334238381,
+      "rss": 333512704
+    }
+  },
+  "dispatch": {
+    "fullhd_sparse": [
+      {
+        "route": "radix4",
+        "slots": 10240538,
+        "tiles": 8160,
+        "scatter_group": null
+      }
+    ],
+    "highres_sparse": [
+      {
+        "route": "radix4",
+        "slots": 16140547,
+        "tiles": 14400,
+        "scatter_group": null
+      }
+    ],
+    "fullhd_moderate": [
+      {
+        "route": "final3",
+        "slots": 33097505,
+        "tiles": 8160,
+        "scatter_group": 512
+      }
+    ],
+    "highres_moderate": [
+      {
+        "route": "radix4",
+        "slots": 54436542,
+        "tiles": 14400,
+        "scatter_group": null
+      }
+    ],
+    "fullhd_dense": [
+      {
+        "route": "radix4",
+        "slots": 41364946,
+        "tiles": 8160,
+        "scatter_group": null
+      }
+    ],
+    "highres_dense": [
+      {
+        "route": "radix4",
+        "slots": 68672749,
+        "tiles": 14400,
+        "scatter_group": null
+      }
+    ]
+  },
+  "candidate_native_sha256": null,
+  "thermal": {
+    "before": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+    "after": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  }
+}

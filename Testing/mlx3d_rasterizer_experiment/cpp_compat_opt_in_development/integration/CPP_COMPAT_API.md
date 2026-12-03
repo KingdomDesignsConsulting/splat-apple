@@ -147,3 +147,7 @@ renderer.update(replacement_gaussians)
 ```
 
 Supply `supported_device=True` only on the qualified Mac mini M4. Both policies require that attestation and can be disabled individually. Explicit sort settings take precedence. For diagnostics, inspect `last_sort_decisions` and `last_reserve_reset` after rendering. [Qualification and exact scope](PHASE155_FINAL_INTEGRATION_AND_RELEASE_DECISION.md).
+
+### Phase 163 review
+
+The Phase 156–163 campaign retained the existing M4 API. A separate benchmark candidate uses the source-verified `Rank8M4Renderer` adapter with explicit device attestation. Campaign disposition: retain the exact Phase 155 opt-in runtime. [Measured fallback and release scope](PHASE163_FINAL_PERFORMANCE_AND_MEMORY_QUALIFICATION.md).
