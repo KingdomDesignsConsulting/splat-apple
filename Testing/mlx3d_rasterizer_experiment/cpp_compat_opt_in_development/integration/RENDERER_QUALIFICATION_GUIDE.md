@@ -44,3 +44,15 @@ bash "$B/run_phase164_170.sh" 169 --out wheel_install_NEW.json --wheel wheel_bui
 ```
 
 Use a different output filename and `--resume-from` with the preceding state folder for an interrupted matrix. A completed sustained process is one checkpoint. Its segment files provide partial visibility and are not resumable into the same renderer state.
+
+## Workload architecture campaign
+
+Use a fresh path for each report. `SPLAT_SCENE_ROOT` may point at the verified local asset layout. The launcher defaults to `splat_apple` and accepts `SPLAT_CONDA_EXE`.
+
+```sh
+B=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+bash "$B/run_phase171_180.sh" 171 --out history_NEW.json
+bash "$B/run_phase171_180.sh" 180 --out architecture_NEW.json
+```
+
+Use `--resume-from` and a fresh report filename for incomplete workers. No partial persistent replay is treated as resumed renderer state.

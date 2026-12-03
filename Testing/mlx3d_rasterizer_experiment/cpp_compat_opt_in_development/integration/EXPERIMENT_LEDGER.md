@@ -498,3 +498,7 @@ The scoped opt-in keeps host camera validation, scatter512 for the existing Full
 ## Phases 164–170 — forward release review (2026-12-03)
 
 Phase 164 reproduced an important dense QHD penalty after a moderate predecessor (+104.123 ms); fresh dense measurement was +5.992 ms with large variation. Rank8 remains excluded. Two reconstructed scenes passed paired output, and a bounded real-scene session and progressive scale sweep completed. Keep Phase 155 as the scoped experimental opt-in. 36 fresh GPU workers and 232 paired comparisons were verified. Local artifact: Qualified for local forward-only installation on the tested M4. [Campaign report](SPLAT_APPLE_PHASE164_170_ENGINEERING_REPORT.md).
+
+## Phases 171–180 architecture campaign (2026-12-03)
+
+The dense QHD history comparison reproduced larger warm penalties in some replacement blocks. Reconstructing the renderer reset reserve and reduced timing spread without isolating root cause. Opt-in telemetry, resource rejection and replay verified 65 fresh API contracts and 116 protected frame pairs. Near-plane culling, approximate LOD and host hierarchy remain research. [Consolidated report](SPLAT_APPLE_PHASE171_180_ARCHITECTURAL_ENGINEERING_REPORT.md).

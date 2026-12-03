@@ -1,0 +1,7 @@
+# Phase 173 scene, duplicate and memory model
+
+**Validated as a workload planning diagnostic.** Carrying forward the prior active-slot count on identical replay frames gave signed error +0.000 (+0.000 to +0.000)%. Across the moderate-to-dense history it gave -20.797 (-20.802 to -20.793)%. The first predictor requires the same replay state. Population and resolution do not establish projected duplicate count before geometry.
+
+The separate empirical radix model uses the median ratios from 4 retained Phase 168 operating points. It estimates peak as 71.30 bytes per sorted slot and latency as 9.85 ms per million sorted slots. The calibration range is 23,676,309–54,469,327 slots. Signed validation error inside that range was -3.738 (-6.830 to -0.093)% peak and +13.079 (-31.459 to +38.796)% latency across 10 samples. Outside it, 32 diagnostic samples had errors of +3.449 (-46.151 to +3.449)% peak and -15.949 (-71.039 to +15.090)% latency. Process peaks carry prior work and can differ from current-frame allocation.
+
+Logical workspace reports expanded keys and IDs, permutation, rank, histogram, and tile ranges separately. These sizes are useful for explicit limits and do not represent simultaneous physical memory. Live allocation, retained allocator cache and RSS remain separate counters. The empirical coefficients are excluded from allocation admission. The scene and pixel limits are available before construction or render, the duplicate check needs geometry, and native settled counters arrive after rendering.

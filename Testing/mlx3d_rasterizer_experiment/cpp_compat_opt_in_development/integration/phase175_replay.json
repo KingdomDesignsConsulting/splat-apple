@@ -1,0 +1,37 @@
+{
+  "version": 1,
+  "baseline": "c9e7c1aaa024260b423a4203ffbaf91d90d3294d",
+  "background": [0.02, 0.03, 0.04],
+  "scenarios": {
+    "bonsai": {"distribution": "real", "lod": true, "events": [
+      {"camera": [1280, 720, 0]}, {"camera": [1280, 720, 0]},
+      {"camera": [1280, 720, 1]}, {"camera": [1280, 720, 2]},
+      {"camera": [1920, 1080, 3]}, {"camera": [640, 360, 4], "replace": "small"},
+      {"camera": [2560, 1440, 0], "replace": "original", "idle_ms": 100}
+    ]},
+    "fern": {"distribution": "real", "lod": true, "events": [
+      {"camera": [1280, 720, 0]}, {"camera": [1280, 720, 0]},
+      {"camera": [1280, 720, 1]}, {"camera": [1280, 720, 2]},
+      {"camera": [2560, 1440, 3]}
+    ]},
+    "offscreen": {"distribution": "behind", "gaussians": 500000, "events": [
+      {"camera": [1920, 1080, 3]}, {"camera": [1920, 1080, 3]},
+      {"camera": [2560, 1440, 4]}, {"camera": [640, 360, 4], "replace": "small"},
+      {"camera": [1920, 1080, 3], "replace": "original"}
+    ]},
+    "visible": {"distribution": "moderate", "gaussians": 350000, "events": [
+      {"camera": [1920, 1080, 3]}, {"camera": [1920, 1080, 3]},
+      {"camera": [2560, 1440, 4]}, {"camera": [1920, 1080, 5]}
+    ]},
+    "dense": {"distribution": "dense", "gaussians": 500000, "events": [
+      {"camera": [1920, 1080, 3]}, {"camera": [1920, 1080, 3]},
+      {"camera": [2560, 1440, 4]}, {"camera": [2560, 1440, 5]}
+    ]},
+    "boundaries": {"distribution": "boundary", "gaussians": 4096, "events": [
+      {"camera": [640, 360, 3], "identity_pose": true},
+      {"camera": [640, 360, 3], "identity_pose": true},
+      {"camera": [641, 360, 3], "identity_pose": true},
+      {"camera": [640, 360, 3], "empty_view": true}
+    ]}
+  }
+}

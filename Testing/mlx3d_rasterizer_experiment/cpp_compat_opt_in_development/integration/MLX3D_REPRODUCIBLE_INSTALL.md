@@ -62,3 +62,7 @@ The Phase 150 and 154 launchers use `splat_apple` only to start the qualificatio
 ### Local experimental forward artifact
 
 Use the Phase 169 launcher in the [qualification guide](RENDERER_QUALIFICATION_GUIDE.md) to build a separate wheel from the protected files. The recipe verifies the verified MLX3D wheel and carries its license. The package has its own distribution name and does not build the legacy native extension. Run the independent installed-wheel gate before using a fresh build. The project checkout has no top-level distribution license file, so the artifact is for local qualification.
+
+### Workload architecture experiments
+
+The Phase 171–180 telemetry and budget wrapper is source-checkout-only. Use Python 3.13 from `splat_apple` for its CPU tests and replay audit. The previously qualified forward-only wheel keeps its original contents and scope. [Qualification commands](RENDERER_QUALIFICATION_GUIDE.md).

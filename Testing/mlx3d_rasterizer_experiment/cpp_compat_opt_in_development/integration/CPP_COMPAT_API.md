@@ -151,3 +151,7 @@ Supply `supported_device=True` only on the qualified Mac mini M4. Both policies 
 ### Final forward-renderer scope
 
 The Phase 170 decision keeps the Phase 155 opt-in API and original release defaults. Dense high-resolution scene and resolution transitions remain a measured limitation. The separate local wheel exposes only the two source-verified forward modules. See the [final release decision](PHASE170_FINAL_FORWARD_RENDERER_RELEASE_DECISION.md) for workload and hardware coverage.
+
+### Experimental workload budgeting
+
+With the integration folder on PYTHONPATH, use `workload_telemetry_experiment.BudgetedM4Renderer` and an optional `workload_budgets.WorkloadBudget`. The explicit wrapper keeps exact rendering, supports `telemetry=True`, and raises `WorkloadLimitError` for configured limits. Only the optional projected duplicate limit adds a readback. These experiments are available from source and remain separate from the existing opt-in wheel. [Budget and telemetry contract](PHASE174_RUNTIME_TELEMETRY_AND_RESOURCE_SAFEGUARDS.md).
