@@ -506,3 +506,7 @@ The dense QHD history comparison reproduced larger warm penalties in some replac
 ## Phase 181 — dense QHD matched capacity
 
 Four seed blocks isolated the first-frame native retry and worker-local MLX cache history against both frozen adapters. Phase 155's retry with retained cache changed the first correct dense frame by +499.924 ms. The audit verified 32 workers and 168 exact RGB pairs. The production source and defaults retain their existing scope. [Phase 181 decision](PHASE181_DENSE_QHD_MATCHED_CAPACITY.md).
+
+## Phase 182 — cache-retained dense QHD capacity preflight
+
+The explicit first-replacement preflight avoided all four dense QHD retries while keeping native RGB, slot counts and route consistent with the frozen baselines. Phase 155 first-frame paired delta was -640.266 ms. The audit verified 12 independently admitted workers and 48 RGB pairs. [Phase 182 report](PHASE182_DENSE_QHD_CAPACITY_PREFLIGHT.md).
