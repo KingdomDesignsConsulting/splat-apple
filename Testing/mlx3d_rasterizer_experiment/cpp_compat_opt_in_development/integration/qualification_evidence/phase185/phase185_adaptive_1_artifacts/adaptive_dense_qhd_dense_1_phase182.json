@@ -1,0 +1,879 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "adaptive",
+    "workload": "dense_qhd",
+    "density": "dense",
+    "block": 1,
+    "mode": "phase182",
+    "seed": 19142,
+    "prior": 54431776,
+    "active": 65405072,
+    "target": 68676349,
+    "gpu_ceiling": 35,
+    "frames": 25,
+    "camera": "qhd_3_fixed",
+    "cache_limit_bytes": 6442450944,
+    "observation_limit_bytes": 13958643712
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T23:32:34.673156+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "scene_identity": {
+    "moderate": "19e4e55febb888c81a4689105f4dec336ca8bc971a4fd973ffb0478c1afa0b70",
+    "dense": "abdcfcdc33b5f006e4f2e7e5ce7b7c929c43656cb4cc2874e4aabe1e550869ad"
+  },
+  "history": [
+    {
+      "tag": "moderate_0",
+      "rgb": null,
+      "wall_ms": 540.207999991253,
+      "submit_ms": 540.1967079960741,
+      "before": 0,
+      "after": 54431776,
+      "counts": {
+        "active": 51838812,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937644,
+        "cache": 3819148148,
+        "rss": 195510272
+      }
+    },
+    {
+      "tag": "moderate_1",
+      "rgb": null,
+      "wall_ms": 494.45524999464396,
+      "submit_ms": 494.4478329998674,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51838812,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937644,
+        "cache": 3819148148,
+        "rss": 195674112
+      }
+    },
+    {
+      "tag": "moderate_2",
+      "rgb": null,
+      "wall_ms": 494.9195410008542,
+      "submit_ms": 494.90995801170357,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51815490,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937644,
+        "cache": 3819148148,
+        "rss": 195690496
+      }
+    },
+    {
+      "tag": "moderate_3",
+      "rgb": null,
+      "wall_ms": 495.1894160039956,
+      "submit_ms": 495.1809580088593,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51815490,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937644,
+        "cache": 3819148148,
+        "rss": 195690496
+      }
+    },
+    {
+      "tag": "moderate_4",
+      "rgb": null,
+      "wall_ms": 490.50187499960884,
+      "submit_ms": 490.4901670088293,
+      "before": 54431776,
+      "after": 54431776,
+      "counts": {
+        "active": 51805324,
+        "capacity": 54431776,
+        "sorted": 54431776
+      },
+      "memory": {
+        "active": 128286784,
+        "peak": 3778937644,
+        "cache": 3819148148,
+        "rss": 195936256
+      }
+    }
+  ],
+  "gpu_ceiling": 35,
+  "frames": [
+    {
+      "tag": "dense_001",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 702.4358329945244,
+      "submit_ms": 702.4274580035126,
+      "before": 54431776,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282668,
+        "cache": 6508138964,
+        "rss": 284573696
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": {
+        "active": 65405072,
+        "before": 54431776,
+        "after": 68676349,
+        "ms": 4.0501250041415915
+      }
+    },
+    {
+      "tag": "dense_002",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 621.667334009544,
+      "submit_ms": 621.6571250115521,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6520312392,
+        "rss": 284573696
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_003",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 654.1501250030706,
+      "submit_ms": 654.1425409959629,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6618092072,
+        "rss": 284622848
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_004",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 627.8020830068272,
+      "submit_ms": 627.7950000076089,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6443307640,
+        "rss": 284721152
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_005",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 640.366208011983,
+      "submit_ms": 640.3604580118554,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6679319012,
+        "rss": 284753920
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_006",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 649.1505419980967,
+      "submit_ms": 649.1423340048641,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335418912,
+        "rss": 284819456
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_007",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 624.890167004196,
+      "submit_ms": 624.8780419991817,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284835840
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_008",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 611.5619159972994,
+      "submit_ms": 611.5520829916932,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284852224
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_009",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 612.842875008937,
+      "submit_ms": 612.8317500115372,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284852224
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_010",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 604.822334003984,
+      "submit_ms": 604.811791999964,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284983296
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_011",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 620.442291998188,
+      "submit_ms": 620.4314170026919,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284983296
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_012",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 623.2944580115145,
+      "submit_ms": 623.2845409977017,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 284983296
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_013",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 616.5122500096913,
+      "submit_ms": 616.5017090097535,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285016064
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_014",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 612.7997080038767,
+      "submit_ms": 612.7887909970013,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_015",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 614.7354580025421,
+      "submit_ms": 614.725958002964,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_016",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 613.0337079957826,
+      "submit_ms": 613.0229580012383,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_017",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 613.9303749951068,
+      "submit_ms": 613.9189160021488,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_018",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 611.9065419916296,
+      "submit_ms": 611.895750000258,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_019",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 606.0984999930952,
+      "submit_ms": 606.0874579998199,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_020",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 621.7674590006936,
+      "submit_ms": 621.758334003971,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_021",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 664.3479999911506,
+      "submit_ms": 664.3391249963315,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285032448
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_022",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 652.6965420052875,
+      "submit_ms": 652.6860840094741,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285048832
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_023",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 1753.925666998839,
+      "submit_ms": 1753.9124169998104,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285048832
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_024",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 1073.4581249998882,
+      "submit_ms": 1073.4452909964602,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285147136
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    },
+    {
+      "tag": "dense_025",
+      "rgb": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+      "wall_ms": 834.1015000041807,
+      "submit_ms": 834.0860419993987,
+      "before": 68676349,
+      "after": 68676349,
+      "counts": {
+        "active": 65405072,
+        "capacity": 68676349,
+        "sorted": 68676349
+      },
+      "memory": {
+        "active": 111476800,
+        "peak": 4716282680,
+        "cache": 6335549984,
+        "rss": 285147136
+      },
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 68676349,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "preflight": null
+    }
+  ],
+  "transition_memory": {
+    "active": 58834960,
+    "peak": 3778937644,
+    "cache": 3916616612,
+    "rss": 196001792
+  },
+  "output_checksums": {
+    "dense_001": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_002": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_003": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_004": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_005": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_006": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_007": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_008": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_009": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_010": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_011": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_012": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_013": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_014": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_015": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_016": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_017": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_018": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_019": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_020": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_021": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_022": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_023": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_024": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec",
+    "dense_025": "f15291cb86df869e321a3217f2f0392b97c95baf69b4733ad6cd04666a759dec"
+  },
+  "failures": [],
+  "system_free_pct": 39,
+  "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+}

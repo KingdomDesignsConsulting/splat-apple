@@ -55,7 +55,7 @@ def adaptive(result):
              "The opt-in policy checks the exact projected count, reserve growth, signed indexing, "
              "and caller-selected work limits before expansion. It sums bounded groups in native "
              "integer width and widens the partials for the exact 64-bit total. This avoids creating "
-             "one wide count per Gaussian. The initial deployment scope remains "
+             "one wide count per Gaussian. The qualification scope covers "
              "an attested M4 QHD replacement with automatic sorting, range and sizing and an existing "
              "radix reserve. Explicit modes and frames outside the eligibility guard follow the normal "
              "renderer. The separate work-budget option can still reject over-budget frames.", "",
@@ -65,9 +65,10 @@ def adaptive(result):
         cells = [delta([r["mode_metrics"]["adaptive"][m]-r["mode_metrics"][ref][m] for r in rows])
                  for m in ("first","warm","total")]
         lines.append(f"| {ref} | " + " | ".join(cells) + " |")
-    lines += ["", "Median exact-count planning overhead was " +
-              " and ".join(f"{median(r['mode_metrics'][m]['plan_ms'] for r in rows):.3f} ms for {m}"
-                           for m in ("adaptive","phase182")) + "."]
+    planning = {m:[r["mode_metrics"][m]["plan_ms"] for r in rows] for m in ("adaptive","phase182")}
+    lines += ["", "Exact-count planning overhead, shown as median and full range in milliseconds, was " +
+              " and ".join(f"{median(values):.3f} ({min(values):.3f} to {max(values):.3f}) for {mode}"
+                           for mode,values in planning.items()) + "."]
     lines += ["", f"{2*25*len(rows)} bitwise RGB comparisons passed at matched native work, plus "
               "the exact recovery render. Recovery covered " + ", ".join(result["recovery"]) + ".",
               "", "The adaptive candidate passed the original 65 API contracts under the existing contract harness. "
@@ -81,6 +82,8 @@ def adaptive(result):
 def replay(results):
     lines = ["# Phase 186 reconstructed-scene preflight validation", "",
              "Both registered scenes were loaded from checksum-verified local Gaussian exports. "
+             "The preflight comparison used exact Phase 182 after Phase 185's bounded reduction "
+             "failed to improve the 25-frame totals. "
              "The two replay blocks alternate scenes from both starting orders, use six registered "
              "views per visit, and include 540p, Full HD, and QHD renders. All scene replacements use "
              "the ordinary API, with retained allocator cache and normal native sizing.", "",

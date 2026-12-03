@@ -518,3 +518,7 @@ The exact Phase 182 path avoided four dense QHD retries and passed 800 bitwise R
 ## Phase 184 — Matched allocator-history controls
 
 Matched count-read controls passed 200 bitwise RGB comparisons. Phase 182 was 16.30 ms slower at the paired warmed median than synchronized counts alone. Geometry synchronization by itself gave no consistent warmed penalty. Phase 185 evaluates an exact reduction with smaller intermediate storage. [Phase 184 decision](PHASE184_WARMED_ALLOCATION_HISTORY_DECISION.md).
+
+## Phase 185 — Bounded adaptive capacity experiment
+
+The candidate passed 65 contracts, 200 bitwise comparisons, and exact recovery after four rejected or injected-failure paths. It eliminated the retry in all four seeds, but every 25-frame total was slower than exact Phase 182. Qualification evidence is retained and the performance substitution is rejected. [Phase 185 report](PHASE185_ADAPTIVE_CAPACITY_PREFLIGHT_QUALIFICATION.md).
