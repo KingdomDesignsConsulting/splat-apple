@@ -522,3 +522,7 @@ Matched count-read controls passed 200 bitwise RGB comparisons. Phase 182 was 16
 ## Phase 185 — Bounded adaptive capacity experiment
 
 The candidate passed 65 contracts, 200 bitwise comparisons, and exact recovery after four rejected or injected-failure paths. It eliminated the retry in all four seeds, but every 25-frame total was slower than exact Phase 182. Qualification evidence is retained and the performance substitution is rejected. [Phase 185 report](PHASE185_ADAPTIVE_CAPACITY_PREFLIGHT_QUALIFICATION.md).
+
+## Phase 186 — Reconstructed-scene transition replay
+
+Both registered scenes and both start orders passed 96 bitwise comparisons. All three modes retried on the same 19 frames. Phase 182 activated three times on frames that already fit and prevented none of those retries. [Phase 186 report](PHASE186_REAL_SCENE_PREFLIGHT_VALIDATION.md).
