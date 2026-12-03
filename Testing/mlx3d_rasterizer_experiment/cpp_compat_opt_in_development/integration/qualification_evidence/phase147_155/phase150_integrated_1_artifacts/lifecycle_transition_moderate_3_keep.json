@@ -1,0 +1,1088 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "lifecycle",
+    "workload": "transition",
+    "density": "moderate",
+    "mode": "keep",
+    "block": 3,
+    "seed": 12345
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T05:07:35.392143+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "initialization_ms": {
+    "import_libs": 152.23041599529097,
+    "verify_load": 175.05795900069643,
+    "construct": 44.743084006768186
+  },
+  "frames": [
+    {
+      "tag": "initial",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 583.3866660032072,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 0,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767100204,
+        "cache": 3824063348,
+        "rss": 231784448
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_0",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 187.98920799599728,
+      "counts": {
+        "active": 8625,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 10080,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 920,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42098752,
+        "peak": 3767100204,
+        "cache": 3897470388,
+        "rss": 235782144
+      },
+      "rgb": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5"
+    },
+    {
+      "tag": "small_warm_0",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 5.261624995910097,
+      "counts": {
+        "active": 8625,
+        "capacity": 10080,
+        "sorted": 10080
+      },
+      "inherited": 10080,
+      "active_after_frame_reserve": 10080,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 10080
+        }
+      ],
+      "memory": {
+        "active": 42098752,
+        "peak": 3767100204,
+        "cache": 3897873708,
+        "rss": 235962368
+      },
+      "rgb": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5"
+    },
+    {
+      "tag": "fullhd_restore_0",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 317.013957996096,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 10080,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92184640,
+        "peak": 3767100204,
+        "cache": 5954753872,
+        "rss": 267288576
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_0",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 787.4864580007852,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767100212,
+        "cache": 6084498768,
+        "rss": 267452416
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_0",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 1036.5009579982143,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767100212,
+        "cache": 6084498768,
+        "rss": 267468800
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_1",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 991.2429579999298,
+      "counts": {
+        "active": 35190,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 37973,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 920,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42442816,
+        "peak": 3767100212,
+        "cache": 6154511696,
+        "rss": 267763712
+      },
+      "rgb": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc"
+    },
+    {
+      "tag": "small_warm_1",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 13.84008300374262,
+      "counts": {
+        "active": 35190,
+        "capacity": 37973,
+        "sorted": 37973
+      },
+      "inherited": 37973,
+      "active_after_frame_reserve": 37973,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 37973
+        }
+      ],
+      "memory": {
+        "active": 42442816,
+        "peak": 3767100212,
+        "cache": 6155822416,
+        "rss": 267976704
+      },
+      "rgb": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc"
+    },
+    {
+      "tag": "fullhd_restore_1",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 734.2381249982282,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 37973,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92414016,
+        "peak": 3767100212,
+        "cache": 6105851216,
+        "rss": 268320768
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_1",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 1038.5787499981234,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111763520,
+        "peak": 3767100212,
+        "cache": 6086501712,
+        "rss": 268664832
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_1",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 619.500082997547,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111763520,
+        "peak": 3767329580,
+        "cache": 6086501712,
+        "rss": 268664832
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_2",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 268.8802089978708,
+      "counts": {
+        "active": 35396,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 38189,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 920,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42606656,
+        "peak": 3767329580,
+        "cache": 6156969296,
+        "rss": 269025280
+      },
+      "rgb": "eac514fb3cadf49fa5c235e4635247e40d21eb54ca25b96285b8f0ec720e751e"
+    },
+    {
+      "tag": "small_warm_2",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 3.663291994598694,
+      "counts": {
+        "active": 35396,
+        "capacity": 38189,
+        "sorted": 38189
+      },
+      "inherited": 38189,
+      "active_after_frame_reserve": 38189,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 38189
+        }
+      ],
+      "memory": {
+        "active": 42606656,
+        "peak": 3767329580,
+        "cache": 6156969296,
+        "rss": 269025280
+      },
+      "rgb": "eac514fb3cadf49fa5c235e4635247e40d21eb54ca25b96285b8f0ec720e751e"
+    },
+    {
+      "tag": "fullhd_restore_2",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 389.4303749984829,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 38189,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92512320,
+        "peak": 3767329580,
+        "cache": 6107063632,
+        "rss": 275251200
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_2",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 1367.8027499991003,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111861824,
+        "peak": 3767329580,
+        "cache": 6087714128,
+        "rss": 275349504
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_2",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 661.7943749952246,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111861824,
+        "peak": 3767427884,
+        "cache": 6087714128,
+        "rss": 275349504
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_3",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 256.81729200005066,
+      "counts": {
+        "active": 8625,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 10080,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 920,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42098752,
+        "peak": 3767427884,
+        "cache": 6157485392,
+        "rss": 275349504
+      },
+      "rgb": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5"
+    },
+    {
+      "tag": "small_warm_3",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 2.8879170058644377,
+      "counts": {
+        "active": 8625,
+        "capacity": 10080,
+        "sorted": 10080
+      },
+      "inherited": 10080,
+      "active_after_frame_reserve": 10080,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 10080
+        }
+      ],
+      "memory": {
+        "active": 42098752,
+        "peak": 3767427884,
+        "cache": 6157485392,
+        "rss": 275349504
+      },
+      "rgb": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5"
+    },
+    {
+      "tag": "fullhd_restore_3",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 384.0182919957442,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 10080,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92184640,
+        "peak": 3767427884,
+        "cache": 6107399504,
+        "rss": 281591808
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_3",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 1029.6095420053462,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767427884,
+        "cache": 6088050000,
+        "rss": 281706496
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_3",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 548.7778339957003,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767427884,
+        "cache": 6088050000,
+        "rss": 281755648
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_4",
+      "camera": [
+        641,
+        360,
+        6
+      ],
+      "wall_ms": 235.63450000074226,
+      "counts": {
+        "active": 8641,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 10097,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 943,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42131520,
+        "peak": 3767427884,
+        "cache": 6157452624,
+        "rss": 284540928
+      },
+      "rgb": "a2f70c8b924f786eb2cd804085c35b67e2b43fb145e73b0d469091d876ba364d"
+    },
+    {
+      "tag": "small_warm_4",
+      "camera": [
+        641,
+        360,
+        6
+      ],
+      "wall_ms": 3.0786249990342185,
+      "counts": {
+        "active": 8641,
+        "capacity": 10097,
+        "sorted": 10097
+      },
+      "inherited": 10097,
+      "active_after_frame_reserve": 10097,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 10097
+        }
+      ],
+      "memory": {
+        "active": 42131520,
+        "peak": 3767427884,
+        "cache": 6157452624,
+        "rss": 287326208
+      },
+      "rgb": "a2f70c8b924f786eb2cd804085c35b67e2b43fb145e73b0d469091d876ba364d"
+    },
+    {
+      "tag": "fullhd_restore_4",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 341.871832999459,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 10097,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92184640,
+        "peak": 3767427884,
+        "cache": 6107399504,
+        "rss": 287326208
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_4",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 1941.576042001543,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767427884,
+        "cache": 6088050000,
+        "rss": 287555584
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_4",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 647.8740839957027,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111534144,
+        "peak": 3767427884,
+        "cache": 6088050000,
+        "rss": 287768576
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "small_first_5",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 265.08633400226245,
+      "counts": {
+        "active": 35190,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 37973,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 920,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 42442816,
+        "peak": 3767427884,
+        "cache": 6157141328,
+        "rss": 287850496
+      },
+      "rgb": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc"
+    },
+    {
+      "tag": "small_warm_5",
+      "camera": [
+        640,
+        360,
+        6
+      ],
+      "wall_ms": 5.68908300192561,
+      "counts": {
+        "active": 35190,
+        "capacity": 37973,
+        "sorted": 37973
+      },
+      "inherited": 37973,
+      "active_after_frame_reserve": 37973,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "mlx",
+          "slots": 37973
+        }
+      ],
+      "memory": {
+        "active": 42442816,
+        "peak": 3767427884,
+        "cache": 6157141328,
+        "rss": 288555008
+      },
+      "rgb": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc"
+    },
+    {
+      "tag": "fullhd_restore_5",
+      "camera": [
+        1920,
+        1080,
+        6
+      ],
+      "wall_ms": 384.36437500058673,
+      "counts": {
+        "active": 31548954,
+        "capacity": 33127425,
+        "sorted": 33127425
+      },
+      "inherited": 37973,
+      "active_after_frame_reserve": 33127425,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "final3",
+          "slots": 33127425,
+          "tiles": 8160,
+          "scatter_group": 512
+        }
+      ],
+      "memory": {
+        "active": 92414016,
+        "peak": 3767427884,
+        "cache": 6107170128,
+        "rss": 288587776
+      },
+      "rgb": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059"
+    },
+    {
+      "tag": "highres_return_5",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 807.8067500027828,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 33127425,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 33127425,
+          "tiles": 14400,
+          "scatter_group": null
+        },
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111763520,
+        "peak": 3767427884,
+        "cache": 6087820624,
+        "rss": 288587776
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    },
+    {
+      "tag": "highres_warm_5",
+      "camera": [
+        2560,
+        1440,
+        6
+      ],
+      "wall_ms": 499.2316669959109,
+      "counts": {
+        "active": 51909168,
+        "capacity": 54505650,
+        "sorted": 54505650
+      },
+      "inherited": 54505650,
+      "active_after_frame_reserve": 54505650,
+      "guard_decision": null,
+      "routes": [
+        {
+          "route": "radix4",
+          "slots": 54505650,
+          "tiles": 14400,
+          "scatter_group": null
+        }
+      ],
+      "memory": {
+        "active": 111763520,
+        "peak": 3767427884,
+        "cache": 6087820624,
+        "rss": 288604160
+      },
+      "rgb": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+    }
+  ],
+  "after_release": {
+    "active": 39510016,
+    "peak": 3767427884,
+    "cache": 6160074128,
+    "rss": 291471360
+  },
+  "output_checksums": {
+    "initial": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_0": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5",
+    "small_warm_0": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5",
+    "fullhd_restore_0": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_0": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_0": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_1": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc",
+    "small_warm_1": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc",
+    "fullhd_restore_1": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_1": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_1": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_2": "eac514fb3cadf49fa5c235e4635247e40d21eb54ca25b96285b8f0ec720e751e",
+    "small_warm_2": "eac514fb3cadf49fa5c235e4635247e40d21eb54ca25b96285b8f0ec720e751e",
+    "fullhd_restore_2": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_2": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_2": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_3": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5",
+    "small_warm_3": "ef8826131a81f603ad4700b59f74ae332a7904a1ea552658b7e2389a6a7ef4d5",
+    "fullhd_restore_3": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_3": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_3": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_4": "a2f70c8b924f786eb2cd804085c35b67e2b43fb145e73b0d469091d876ba364d",
+    "small_warm_4": "a2f70c8b924f786eb2cd804085c35b67e2b43fb145e73b0d469091d876ba364d",
+    "fullhd_restore_4": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_4": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_4": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "small_first_5": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc",
+    "small_warm_5": "8e58d169edb546a3f9658dca8beab20e4791b0c765c9cd364e469059c744c0cc",
+    "fullhd_restore_5": "9c8466b743ab4d8f3d4cce651d324308638c0c25b7790531452a630a7f9bc059",
+    "highres_return_5": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f",
+    "highres_warm_5": "d5fab96bade5755e1aaaf34bbfa068f670d0ac90d1b1fb331f330f295087c22f"
+  }
+}
