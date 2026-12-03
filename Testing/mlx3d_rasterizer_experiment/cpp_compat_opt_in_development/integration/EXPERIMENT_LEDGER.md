@@ -510,3 +510,7 @@ Four seed blocks isolated the first-frame native retry and worker-local MLX cach
 ## Phase 182 — cache-retained dense QHD capacity preflight
 
 The explicit first-replacement preflight avoided all four dense QHD retries while keeping native RGB, slot counts and route consistent with the frozen baselines. Phase 155 first-frame paired delta was -640.266 ms. The audit verified 12 independently admitted workers and 48 RGB pairs. [Phase 182 report](PHASE182_DENSE_QHD_CAPACITY_PREFLIGHT.md).
+
+## Phase 183 — Extended preflight lifecycle
+
+The exact Phase 182 path avoided four dense QHD retries and passed 800 bitwise RGB comparisons. Against Phase 155 it saved 1.07 seconds on the median first frame and cost 1.98 seconds cumulatively at frame 100. The benefit remains scoped to short or transition-heavy sessions. [Phase 183 report](PHASE183_PREFLIGHT_EXTENDED_LIFECYCLE.md).
