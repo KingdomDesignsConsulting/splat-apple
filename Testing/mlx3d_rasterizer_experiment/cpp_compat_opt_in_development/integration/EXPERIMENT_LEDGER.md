@@ -530,3 +530,7 @@ Both registered scenes and both start orders passed 96 bitwise comparisons. All 
 ## Phase 187 — GPU-resident Morton clusters
 
 The prototype passed conservative-bound checks across 126 leaf/view fixtures and reproduced real-scene masks. Pruning was substantial for the behind-camera stress scene and limited on Bonsai and Fern. [Phase 187 report](PHASE187_GPU_RESIDENT_HIERARCHY_TRAVERSAL.md).
+
+## Phase 188 — Stable GPU visibility compaction
+
+Both GPU workers preserved exact original indices across 110 mask cases. Separate measurements quantify stable index selection, full attribute gathers, and reuse of an identical evaluated workspace. [Phase 188 report](PHASE188_GPU_STABLE_VISIBILITY_COMPACTION.md).

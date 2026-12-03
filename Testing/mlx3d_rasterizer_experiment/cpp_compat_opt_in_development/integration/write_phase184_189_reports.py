@@ -108,9 +108,9 @@ def traversal(results):
              "places all of its centers behind the native near plane. That native predicate is "
              "independent of covariance and support radius. Laterally offscreen geometry still flows "
              "through native visibility. Binary64 checks reject any false-negative result in these fixtures.", "",
-             "| Fixture | Points | Leaf size | Build ms median | Storage bytes | Mean rejection per view | "
+             "| Fixture | Points | Leaf size | Build ms median | Storage bytes | Nodes tested | Mean nodes rejected | Mean splats rejected | "
              "Median node-only ms | Median expanded ms | Median flat ms |",
-             "|---|---:|---:|---:|---:|---:|---:|---:|---:|"]
+             "|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
     for fixture in ("behind","lateral","visible","fern","bonsai"):
         groups = [r["results"] for r in results if r["job"]["workload"]==fixture]
         for leaf in (64,256,1024):
@@ -119,12 +119,15 @@ def traversal(results):
             times = [median(t for p in poses for t in p["times"][key])
                      for key in ("cluster_only","expanded","flat")]
             lines.append(f"| {fixture} | {groups[0]['population']} | {leaf} | "
-                         f"{median(b['build_ms'] for b in builds):.3f} | {builds[0]['bytes']} | "
+                         f"{median(b['build_ms'] for b in builds):.3f} | {builds[0]['bytes']} | {builds[0]['nodes']} | "
+                         f"{sum((p['rejected']+leaf-1)//leaf for p in poses)/len(poses):.1f} | "
                          f"{sum(p['rejected'] for p in poses)/len(poses):.0f} | "
                          + " | ".join(f"{t:.3f}" for t in times) + " |")
     lines += ["", "The node-only timing covers traversal of resident bounds. Expanded timing includes "
               "materializing the per-Gaussian visibility mask. Construction includes GPU sorting, grouping, "
-              "bound reduction and evaluating the stored mapping. Timings alone do not establish renderer speedup.", ""]
+               "bound reduction and evaluating the stored mapping. Node counts use the measured rejected "
+               "populations and the known leaf occupancy. Inputs were already resident. The prototype "
+               "does not upload a host-built hierarchy. Timings alone do not establish renderer speedup.", ""]
     return lines
 
 
@@ -163,7 +166,8 @@ def compaction(results):
 def culling(results):
     lines = ["# Phase 189 exact hierarchical culling qualification", "",
              "The experimental path filters only when a useful fraction of the scene is rejected. "
-             "The equality workload verifies stable ordering through tied depths. The matrix includes "
+             "The equality workload verifies stable ordering through tied depths. A support fixture "
+             "tests anisotropic offscreen-centered Gaussians, near-plane crossings, and tile boundaries. The matrix includes "
              "the lateral and fully visible fallback cases, mixed resolution, moving cameras, normal "
              "replacements, and reconstructed scenes. Total includes hierarchy construction, mask "
              "materialization, compaction, subset updates, and synchronized renders.", "",
@@ -174,7 +178,8 @@ def culling(results):
                               for b in results]) for ref in ("phase155","release")]
         applied = sum(b["modes"]["hierarchy"][name]["applied"] for b in results)
         lines.append(f"| {name} | " + " | ".join(differences) + f" | {applied} |")
-    lines += ["", f"All {len(results)*2*6*6} RGB comparisons matched bitwise and active projected "
+    frame_count = sum(len(scene["active"]) for b in results for scene in b["modes"]["hierarchy"].values())
+    lines += ["", f"All {frame_count*2} RGB comparisons matched bitwise and active projected "
               "duplicate counts matched. Capacity and memory measurements are recorded per mode. Scene "
               "population and image budgets are enforced before processing; duplicate growth limits "
               "were independently tested in Phase 185.", ""]
