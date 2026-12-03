@@ -1,0 +1,507 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "compare",
+    "workload": "highres",
+    "density": "dense",
+    "block": 5,
+    "mode": "matrix",
+    "seed": 12350
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T05:17:52.599273+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "release_adapter_sha": "e8f9079908e0d08b28f4af125ed544c76d25b23ed572a273b8b20316db7192ec",
+  "output_checksums": {
+    "initial": "2e660fbc14b14b8d5000c214c06bc0daa948754f2d6be438daad82c895186177",
+    "warm0": "2e660fbc14b14b8d5000c214c06bc0daa948754f2d6be438daad82c895186177",
+    "warm1": "2e660fbc14b14b8d5000c214c06bc0daa948754f2d6be438daad82c895186177",
+    "warm2": "3e761590c095bc8b3eb63fb49a6d89bd1dd75fb2b3703b2ef3309a262c84223f",
+    "warm3": "3e761590c095bc8b3eb63fb49a6d89bd1dd75fb2b3703b2ef3309a262c84223f",
+    "warm4": "7755b8c5b087d4e55e0b74b5ce676563cb279cf499e9a611247db75185855817",
+    "warm5": "7755b8c5b087d4e55e0b74b5ce676563cb279cf499e9a611247db75185855817",
+    "profile": "2e660fbc14b14b8d5000c214c06bc0daa948754f2d6be438daad82c895186177"
+  },
+  "paired": {
+    "release": {
+      "first_ms": 0.0,
+      "warm_ms": 0.0
+    },
+    "host": {
+      "first_ms": -3.763332999369595,
+      "warm_ms": 5.81118750051246
+    },
+    "explicit": {
+      "first_ms": 91.2096250031027,
+      "warm_ms": 4.760542000440182
+    },
+    "prior": {
+      "first_ms": 1342.1706250010175,
+      "warm_ms": 8.449854500213405
+    },
+    "integrated": {
+      "first_ms": 229.02395900746342,
+      "warm_ms": 11.618916501902277
+    }
+  },
+  "cold": {
+    "integrated": {
+      "construction_ms": 219.8992920020828,
+      "first_ms": 1113.687959004892
+    },
+    "prior": {
+      "construction_ms": 43.41037499398226,
+      "first_ms": 2226.834624998446
+    },
+    "explicit": {
+      "construction_ms": 117.9240409983322,
+      "first_ms": 975.8736250005313
+    },
+    "host": {
+      "construction_ms": 51.12104200088652,
+      "first_ms": 880.900666998059
+    },
+    "release": {
+      "construction_ms": 79.16754199686693,
+      "first_ms": 884.6639999974286
+    }
+  },
+  "samples": [
+    {
+      "order": [
+        "integrated",
+        "prior",
+        "explicit",
+        "host",
+        "release"
+      ],
+      "ms": {
+        "integrated": 881.4395829977002,
+        "prior": 875.0652090020594,
+        "explicit": 884.7668749949662,
+        "host": 881.6542499989737,
+        "release": 866.5943749947473
+      },
+      "lazy": false
+    },
+    {
+      "order": [
+        "release",
+        "host",
+        "explicit",
+        "prior",
+        "integrated"
+      ],
+      "ms": {
+        "release": 867.1217919982155,
+        "host": 870.4740419998416,
+        "explicit": 857.7986669988604,
+        "prior": 880.3767089993926,
+        "integrated": 877.5777500050026
+      },
+      "lazy": false
+    },
+    {
+      "order": [
+        "release",
+        "integrated",
+        "prior",
+        "explicit",
+        "host"
+      ],
+      "ms": {
+        "release": 871.3632079961826,
+        "integrated": 871.2897920049727,
+        "prior": 877.3910830059322,
+        "explicit": 881.715333001921,
+        "host": 870.9219170050346
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "host",
+        "explicit",
+        "prior",
+        "integrated",
+        "release"
+      ],
+      "ms": {
+        "host": 884.6100000009756,
+        "explicit": 884.4275840019691,
+        "prior": 899.2166249954607,
+        "integrated": 903.5696249993634,
+        "release": 890.787750002346
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "host",
+        "release",
+        "integrated",
+        "prior",
+        "explicit"
+      ],
+      "ms": {
+        "host": 891.6545000029146,
+        "release": 883.3843750035157,
+        "integrated": 904.4706249987939,
+        "prior": 883.2974169999943,
+        "explicit": 882.5533339986578
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "explicit",
+        "prior",
+        "integrated",
+        "release",
+        "host"
+      ],
+      "ms": {
+        "explicit": 883.7753330008127,
+        "prior": 890.6412920041475,
+        "integrated": 876.2537079965114,
+        "release": 867.2614999959478,
+        "host": 879.6833330052323
+      },
+      "lazy": true
+    }
+  ],
+  "memory": [
+    {
+      "mode": "integrated",
+      "tag": "first",
+      "active": 111476800,
+      "peak": 4710023980,
+      "cache": 4767044468,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "first",
+      "active": 139493440,
+      "peak": 4738040620,
+      "cache": 4767044468,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "first",
+      "active": 167510080,
+      "peak": 4738040620,
+      "cache": 4767044468,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "first",
+      "active": 195526720,
+      "peak": 4794073900,
+      "cache": 4767044468,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "first",
+      "active": 223543360,
+      "peak": 4822090540,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "prior",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "release",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "host",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 4822090604,
+      "cache": 4767044500,
+      "rss": 188612608
+    },
+    {
+      "mode": "integrated",
+      "tag": "profile",
+      "active": 223543488,
+      "peak": 4822090668,
+      "cache": 4767044500,
+      "rss": 188612608
+    }
+  ],
+  "policy_probe_us": 0.2754875000391621,
+  "actual_policy": [
+    {
+      "mode": "auto",
+      "capacity": 68581950,
+      "tiles": 14400
+    }
+  ],
+  "actual_routes": [
+    {
+      "kernel": "_radix_tile_argsort",
+      "slots": 68581950,
+      "tiles": 14400,
+      "scatter_group": null
+    }
+  ],
+  "profile": {
+    "instrumented_ms": 897.8685420006514,
+    "control_ms": 899.1886250005336,
+    "stages_ms": {
+      "geometry": 2.9441670048981905,
+      "depth_order_prefix_and_expand": 34.293584001716226,
+      "mask_and_key_input": 17.120542004704475,
+      "radix_histogram": 307.4007920004078,
+      "radix_scan": 13.355292001506314,
+      "radix_scatter": 109.70812400773866,
+      "tile_sort": 431.38487500254996,
+      "ranges": 3.1222079996950924,
+      "compositing": 408.13833299762337
+    },
+    "scope": "Host evaluation. Sort total includes nested histogram, scans and scatter; do not sum them."
+  }
+}

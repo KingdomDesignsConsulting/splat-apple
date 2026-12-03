@@ -54,3 +54,7 @@ Repository requirements/setup.py alone do not install this optional path.
 Do not overwrite site-packages or loosen source hashes. Source verification
 is initial-load only; immutable deployments and process restart are required.
 No other hardware, Python release or package-version combination is qualified.
+
+## Experimental M4 integration
+
+The Phase 150 and 154 launchers use `splat_apple` only to start the qualification parent. The parent creates the independent pinned wheel environment. Use the [qualification guide](RENDERER_QUALIFICATION_GUIDE.md) for the exact commands, lock, and resume details, and the [Phase 155 decision](PHASE155_FINAL_INTEGRATION_AND_RELEASE_DECISION.md) for the distinction between fresh candidate execution and retained installation evidence.

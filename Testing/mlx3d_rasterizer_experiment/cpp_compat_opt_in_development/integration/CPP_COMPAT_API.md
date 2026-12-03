@@ -133,3 +133,17 @@ remain fixed.
 ## Experimental qualification scope
 
 The optional host-camera and narrow Full HD selector studies are tracked separately from this release API. Automatic active sizing stays disabled for the experimental selector. The Phase 144 reserve reset is a transition benchmark prototype, with no new public API flag. The [Phase 145 decision](PHASE145_FINAL_INTEGRATION_DECISION.md) records the tested source and deployment scope.
+
+### Experimental M4 runtime on the qualification branch
+
+```python
+from mlx_gs.renderer.experimental_m4 import ExperimentalM4Renderer
+
+renderer = ExperimentalM4Renderer(
+    gaussians, supported_device=True, adaptive_sort=True, reserve_reset=True
+)
+image = renderer.render(camera, background)
+renderer.update(replacement_gaussians)
+```
+
+Supply `supported_device=True` only on the qualified Mac mini M4. Both policies require that attestation and can be disabled individually. Explicit sort settings take precedence. For diagnostics, inspect `last_sort_decisions` and `last_reserve_reset` after rendering. [Qualification and exact scope](PHASE155_FINAL_INTEGRATION_AND_RELEASE_DECISION.md).

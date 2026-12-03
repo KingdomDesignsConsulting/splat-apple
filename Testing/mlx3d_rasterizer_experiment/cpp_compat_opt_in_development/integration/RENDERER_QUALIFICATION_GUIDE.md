@@ -16,3 +16,15 @@ Resume using the same profile, workload flags and run directory, plus `--resume`
 Extended checks system memory pressure before each fresh GPU phase, and the Phase 125 runner checks it before every workload worker. Existing GPU runners use fresh ioreg readings with a hard 30% ceiling. Phase 125 uses bounded cooldown, records readings, and exits incomplete if unavailable. Workloads run sequentially. The memory check is a conservative host reading rather than a guarantee against allocation failure.
 
 A Phase 126 missing-evidence fixture exercises fail-closed reporting without GPU work. CHECKPOINT and report commands always use fresh output filenames.
+
+## Experimental M4 candidate, Phases 150 and 154
+
+Use the same experimental source snapshot and a fresh output name for each attempt. The launcher defaults to `splat_apple`. Set `SPLAT_CONDA_EXE` to an absolute executable path when Conda is unavailable on PATH.
+
+```sh
+B=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+bash "$B/run_phase147_155.sh" integrated --out phase150_integrated_NEW.json
+bash "$B/run_phase147_155.sh" profile --out phase154_policy_NEW.json
+```
+
+Resume with `--resume-from` and the artifact directory from the previous invocation, using a new `--out` name. Each parent holds the machine-wide lease and verifies two GPU readings at or below 30%, at least 20% free memory, and post-worker settling. See the [engineering report](SPLAT_APPLE_PHASE147_155_ENGINEERING_REPORT.md) for evidence and known limits.

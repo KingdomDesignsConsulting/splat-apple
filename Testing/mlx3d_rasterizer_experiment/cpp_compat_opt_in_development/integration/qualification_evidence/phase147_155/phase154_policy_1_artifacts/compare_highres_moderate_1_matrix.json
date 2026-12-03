@@ -1,0 +1,507 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "compare",
+    "workload": "highres",
+    "density": "moderate",
+    "block": 1,
+    "mode": "matrix",
+    "seed": 12346
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-03T05:15:29.991938+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "release_adapter_sha": "e8f9079908e0d08b28f4af125ed544c76d25b23ed572a273b8b20316db7192ec",
+  "output_checksums": {
+    "initial": "2234f098e36649a3e79afb7dc3634db4415a07e27a9743aae211c9e951d5162f",
+    "warm0": "2234f098e36649a3e79afb7dc3634db4415a07e27a9743aae211c9e951d5162f",
+    "warm1": "2234f098e36649a3e79afb7dc3634db4415a07e27a9743aae211c9e951d5162f",
+    "warm2": "4c93b93ed6b0b1c47d7e4d67458dc216ee45b16b814d5fcef8758f9c227eec92",
+    "warm3": "4c93b93ed6b0b1c47d7e4d67458dc216ee45b16b814d5fcef8758f9c227eec92",
+    "warm4": "93a8fbf6d6648eba95f23f38d3e1494b64a74ac610d372d3dcecb3d0a094fcfb",
+    "warm5": "93a8fbf6d6648eba95f23f38d3e1494b64a74ac610d372d3dcecb3d0a094fcfb",
+    "profile": "2234f098e36649a3e79afb7dc3634db4415a07e27a9743aae211c9e951d5162f"
+  },
+  "paired": {
+    "release": {
+      "first_ms": 0.0,
+      "warm_ms": 0.0
+    },
+    "host": {
+      "first_ms": -74.20420899870805,
+      "warm_ms": 9.365646008518524
+    },
+    "explicit": {
+      "first_ms": -40.68383300182177,
+      "warm_ms": 23.762562501360662
+    },
+    "prior": {
+      "first_ms": -38.03200000402285,
+      "warm_ms": 14.519791999191511
+    },
+    "integrated": {
+      "first_ms": -63.47004199778894,
+      "warm_ms": 7.787958500557579
+    }
+  },
+  "cold": {
+    "release": {
+      "construction_ms": 202.6841249971767,
+      "first_ms": 599.96775000036
+    },
+    "integrated": {
+      "construction_ms": 41.480207997665275,
+      "first_ms": 536.497708002571
+    },
+    "prior": {
+      "construction_ms": 33.13420899939956,
+      "first_ms": 561.9357499963371
+    },
+    "explicit": {
+      "construction_ms": 23.69149999867659,
+      "first_ms": 559.2839169985382
+    },
+    "host": {
+      "construction_ms": 24.59841699601384,
+      "first_ms": 525.7635410016519
+    }
+  },
+  "samples": [
+    {
+      "order": [
+        "release",
+        "integrated",
+        "prior",
+        "explicit",
+        "host"
+      ],
+      "ms": {
+        "release": 556.5661669970723,
+        "integrated": 570.5825830009417,
+        "prior": 546.8964999963646,
+        "explicit": 571.4207499986514,
+        "host": 556.4017920041806
+      },
+      "lazy": false
+    },
+    {
+      "order": [
+        "host",
+        "explicit",
+        "prior",
+        "integrated",
+        "release"
+      ],
+      "ms": {
+        "host": 540.8856249996461,
+        "explicit": 564.5661669987021,
+        "prior": 548.6164999965695,
+        "integrated": 571.1114590012585,
+        "release": 559.4835419979063
+      },
+      "lazy": false
+    },
+    {
+      "order": [
+        "host",
+        "release",
+        "integrated",
+        "prior",
+        "explicit"
+      ],
+      "ms": {
+        "host": 531.8179579990101,
+        "release": 553.8357080004062,
+        "integrated": 561.2211249972461,
+        "prior": 708.5143750009593,
+        "explicit": 730.3644999992684
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "explicit",
+        "prior",
+        "integrated",
+        "release",
+        "host"
+      ],
+      "ms": {
+        "explicit": 707.1973749989411,
+        "prior": 733.8111249991925,
+        "integrated": 689.9579590026406,
+        "release": 881.0693749983329,
+        "host": 1324.6999170005438
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "explicit",
+        "host",
+        "release",
+        "integrated",
+        "prior"
+      ],
+      "ms": {
+        "explicit": 750.8124580053845,
+        "host": 736.4525830053026,
+        "release": 717.5569159953739,
+        "integrated": 723.0470830036211,
+        "prior": 756.2661669944646
+      },
+      "lazy": true
+    },
+    {
+      "order": [
+        "prior",
+        "integrated",
+        "release",
+        "host",
+        "explicit"
+      ],
+      "ms": {
+        "prior": 1485.856874998717,
+        "integrated": 725.1260000048205,
+        "release": 716.9355000005453,
+        "host": 739.6783329968457,
+        "explicit": 749.6060420016875
+      },
+      "lazy": true
+    }
+  ],
+  "memory": [
+    {
+      "mode": "release",
+      "tag": "first",
+      "active": 111476800,
+      "peak": 3767321400,
+      "cache": 3824341888,
+      "rss": 232636416
+    },
+    {
+      "mode": "integrated",
+      "tag": "first",
+      "active": 139493440,
+      "peak": 3795338040,
+      "cache": 3824341888,
+      "rss": 233586688
+    },
+    {
+      "mode": "prior",
+      "tag": "first",
+      "active": 167510080,
+      "peak": 3823354680,
+      "cache": 3824341888,
+      "rss": 233701376
+    },
+    {
+      "mode": "explicit",
+      "tag": "first",
+      "active": 195526720,
+      "peak": 3851371320,
+      "cache": 3824341888,
+      "rss": 233734144
+    },
+    {
+      "mode": "host",
+      "tag": "first",
+      "active": 223543360,
+      "peak": 3879387960,
+      "cache": 3824341888,
+      "rss": 233783296
+    },
+    {
+      "mode": "release",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 233963520
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 233979904
+    },
+    {
+      "mode": "prior",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "host",
+      "tag": "warm0",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "host",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "prior",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "release",
+      "tag": "warm1",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "host",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "release",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "prior",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm2",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "prior",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "release",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "host",
+      "tag": "warm3",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234029056
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234323968
+    },
+    {
+      "mode": "host",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234323968
+    },
+    {
+      "mode": "release",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234340352
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234340352
+    },
+    {
+      "mode": "prior",
+      "tag": "warm4",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234340352
+    },
+    {
+      "mode": "prior",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234356736
+    },
+    {
+      "mode": "integrated",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234356736
+    },
+    {
+      "mode": "release",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234356736
+    },
+    {
+      "mode": "host",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234389504
+    },
+    {
+      "mode": "explicit",
+      "tag": "warm5",
+      "active": 223543424,
+      "peak": 3879388024,
+      "cache": 3824341888,
+      "rss": 234389504
+    },
+    {
+      "mode": "integrated",
+      "tag": "profile",
+      "active": 223543488,
+      "peak": 3879388088,
+      "cache": 3824341888,
+      "rss": 234389504
+    }
+  ],
+  "policy_probe_us": 0.19036669982597232,
+  "actual_policy": [
+    {
+      "mode": "auto",
+      "capacity": 54511288,
+      "tiles": 14400
+    }
+  ],
+  "actual_routes": [
+    {
+      "kernel": "_radix_tile_argsort",
+      "slots": 54511288,
+      "tiles": 14400,
+      "scatter_group": null
+    }
+  ],
+  "profile": {
+    "instrumented_ms": 741.5840409958037,
+    "control_ms": 745.3338749983232,
+    "stages_ms": {
+      "geometry": 2.9754169954685494,
+      "depth_order_prefix_and_expand": 39.7152500008815,
+      "mask_and_key_input": 19.63195799908135,
+      "radix_histogram": 271.9146270028432,
+      "radix_scan": 14.230749984562863,
+      "radix_scatter": 126.5789590033819,
+      "tile_sort": 413.5789170031785,
+      "ranges": 3.1271249972633086,
+      "compositing": 261.8267919970094
+    },
+    "scope": "Host evaluation. Sort total includes nested histogram, scans and scatter; do not sum them."
+  }
+}
