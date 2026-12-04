@@ -68,3 +68,7 @@ bash "$B/run_phase183_190.sh" 190 --attest-m4 --out phase190_contracts_NEW.json
 ~~~
 
 The new workers require two consecutive GPU readings at or below 35% at least two seconds apart, at least 20% free memory, and post-worker settling. Use fresh output filenames and `--resume-from` for missing whole workers. Earlier 30% evidence retains its original gate. The existing Phase 170 local wheel retains its original package and hardware scope. [All phases and reproduction commands](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).
+
+## Differentiable training campaign
+
+Use the [training launcher and pinned installation instructions](EXPERIMENTAL_TRAINING.md). The training experiments use the machine-wide lease, two consecutive GPU readings at or below 35% at least two seconds apart, post-worker settling, and the 20% system-memory floor. Forward-only qualification and its historical thresholds are recorded in their original evidence.

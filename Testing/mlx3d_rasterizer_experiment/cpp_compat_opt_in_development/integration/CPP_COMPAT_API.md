@@ -159,3 +159,7 @@ With the integration folder on PYTHONPATH, use `workload_telemetry_experiment.Bu
 ### Capacity preflight and visibility studies
 
 Phase 155 is the recommended experimental forward API. Phase 182 is a source-checkout transition study with a strong first-frame benefit on the tested dense QHD fixtures and slower 100-frame synchronized render totals against Phase 155. The reconstructed-scene replay found retries outside its existing scope. Phase 185 qualifies experimental allocation checks and recovery, with the bounded count reduction rejected on timing. Phases 187–189 qualify the visibility components and exact prototype separately. The full culling path was slower in both behind-camera stress blocks. [Campaign scope and disposition](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).
+
+### Separate differentiable training experiment
+
+The experimental fixed-population session has its own compositor and gradient contract. See the [source-only training API](EXPERIMENTAL_TRAINING.md) and [mathematical contract](PHASE193_DIFFERENTIABLE_RENDERING_MATHEMATICAL_CONTRACT.md).

@@ -1,0 +1,953 @@
+{
+  "phase": "192",
+  "status": "PASS",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 44472,
+      "utc": "2026-12-04T21:17:32.531024+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 44472,
+      "utc": "2026-12-04T21:18:43.669546+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-04T21:18:02.048334+00:00",
+        "utilization_pct": 17,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-04T21:18:04.236930+00:00",
+        "utilization_pct": 22,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-04T21:18:34.731953+00:00",
+        "utilization_pct": 14,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-04T21:18:36.917831+00:00",
+        "utilization_pct": 19,
+        "status": "PASS"
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "training_synthetic_16x32_0_python",
+      "checkpoint": {
+        "job": {
+          "kind": "training",
+          "workload": "synthetic",
+          "density": "16x32",
+          "mode": "python",
+          "block": 0,
+          "seed": 19201,
+          "steps": 12,
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "192",
+          "jobs": [
+            {
+              "kind": "training",
+              "workload": "synthetic",
+              "density": "16x32",
+              "mode": "python",
+              "block": 0,
+              "seed": 19201,
+              "steps": 12,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "training",
+              "workload": "synthetic",
+              "density": "16x32",
+              "mode": "python",
+              "block": 1,
+              "seed": 19202,
+              "steps": 12,
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+            "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/rasterizer_metal.py": "2a4c55ad1198f643434cafb4d1e0e1ab6a30ae6295469dbe509d72664eeca9db",
+            "../../../../mlx_gs/training/trainer.py": "1775d5185b20649e06567e03005172fee95737cab4ae93086061347a6933f276",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 22,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-04T21:18:02.048334+00:00",
+              "utilization_pct": 17,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-04T21:18:04.236930+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-04T21:18:02.048334+00:00",
+              "utilization_pct": 17,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-04T21:18:04.236930+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 74,
+        "returncode": 0,
+        "completed_utc": "2026-12-04T21:18:30.640595+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/phase192_training_1_artifacts",
+        "report_sha": "a4586187ff3f3bbc41b0d78e27ecb73a355e38f2033475cea0efb8d32031f01f",
+        "log_sha": "9aab07752ebfc72ca8a5894ab7f381efc3dbd5b4bfe81cc19937bb1809d33105"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "training",
+          "workload": "synthetic",
+          "density": "16x32",
+          "mode": "python",
+          "block": 0,
+          "seed": 19201,
+          "steps": 12,
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-04T21:18:30.488073+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "identity": {
+          "initial": "d441b46a493099c3a1cf580c92c9920a2cb793fba52bc4406ddb32dee4c3ac28",
+          "targets": "68b06647f8a81bf7b9ce3bb3f571d9057f306483179722e564d8c437bdc83ef7",
+          "cameras": "a6d20f099b282df5f8a028fea1dae211c81e8e6e4c0c127823d7829f67dde65a"
+        },
+        "init_ms": 4498.740250011906,
+        "target_ms": 14620.685749978293,
+        "steps": [
+          {
+            "loss": 0.008030451834201813,
+            "psnr": 36.32853698730469,
+            "milliseconds": 1834.809000021778,
+            "norms": {
+              "means": 0.0206415094435215,
+              "scales": 0.011707487516105175,
+              "quaternions": 0.007181250490248203,
+              "opacities": 0.005454917438328266,
+              "sh_coeffs": 0.0042230719700455666
+            },
+            "memory": {
+              "active": 86640,
+              "peak": 134912352,
+              "cache": 189881641,
+              "rss": 76808192
+            }
+          },
+          {
+            "loss": 0.004307290073484182,
+            "psnr": 39.69548797607422,
+            "milliseconds": 33.26887500588782,
+            "norms": {
+              "means": 0.012651238590478897,
+              "scales": 0.00898549985140562,
+              "quaternions": 0.005083676893264055,
+              "opacities": 0.0039932215586304665,
+              "sh_coeffs": 0.003420829540118575
+            },
+            "memory": {
+              "active": 149736,
+              "peak": 209271952,
+              "cache": 231959061,
+              "rss": 79364096
+            }
+          },
+          {
+            "loss": 0.001409475109539926,
+            "psnr": 46.84135055541992,
+            "milliseconds": 31.485167011851445,
+            "norms": {
+              "means": 0.01557820662856102,
+              "scales": 0.002388453809544444,
+              "quaternions": 0.0015571353724226356,
+              "opacities": 0.0014496970688924193,
+              "sh_coeffs": 0.00167555408552289
+            },
+            "memory": {
+              "active": 165976,
+              "peak": 213539848,
+              "cache": 236161957,
+              "rss": 79855616
+            }
+          },
+          {
+            "loss": 0.0024287826381623745,
+            "psnr": 45.790706634521484,
+            "milliseconds": 32.605582993710414,
+            "norms": {
+              "means": 0.025768855586647987,
+              "scales": 0.01015784777700901,
+              "quaternions": 0.006117820739746094,
+              "opacities": 0.0024792146869003773,
+              "sh_coeffs": 0.0021065869368612766
+            },
+            "memory": {
+              "active": 173840,
+              "peak": 226133092,
+              "cache": 248736621,
+              "rss": 80052224
+            }
+          },
+          {
+            "loss": 0.004038022365421057,
+            "psnr": 41.882633209228516,
+            "milliseconds": 33.00304201547988,
+            "norms": {
+              "means": 0.027681345120072365,
+              "scales": 0.012686558067798615,
+              "quaternions": 0.007397122215479612,
+              "opacities": 0.0031635062769055367,
+              "sh_coeffs": 0.003293621586635709
+            },
+            "memory": {
+              "active": 173712,
+              "peak": 226133092,
+              "cache": 248736749,
+              "rss": 80445440
+            }
+          },
+          {
+            "loss": 0.004165263846516609,
+            "psnr": 41.379852294921875,
+            "milliseconds": 32.59966699988581,
+            "norms": {
+              "means": 0.026379207149147987,
+              "scales": 0.012465906329452991,
+              "quaternions": 0.006972061935812235,
+              "opacities": 0.0030958557035773993,
+              "sh_coeffs": 0.0034073872957378626
+            },
+            "memory": {
+              "active": 173648,
+              "peak": 226133092,
+              "cache": 248736813,
+              "rss": 80609280
+            }
+          },
+          {
+            "loss": 0.0032180624548345804,
+            "psnr": 42.897037506103516,
+            "milliseconds": 33.778667013393715,
+            "norms": {
+              "means": 0.021292518824338913,
+              "scales": 0.011085700243711472,
+              "quaternions": 0.006518248002976179,
+              "opacities": 0.002830944489687681,
+              "sh_coeffs": 0.003139444626867771
+            },
+            "memory": {
+              "active": 173196,
+              "peak": 226133092,
+              "cache": 248737265,
+              "rss": 80658432
+            }
+          },
+          {
+            "loss": 0.0016774744726717472,
+            "psnr": 46.924991607666016,
+            "milliseconds": 33.25220901751891,
+            "norms": {
+              "means": 0.013834181241691113,
+              "scales": 0.008512119762599468,
+              "quaternions": 0.004803671967238188,
+              "opacities": 0.0022398733999580145,
+              "sh_coeffs": 0.002505228156223893
+            },
+            "memory": {
+              "active": 173840,
+              "peak": 226133092,
+              "cache": 248736621,
+              "rss": 80658432
+            }
+          },
+          {
+            "loss": 0.0006030883523635566,
+            "psnr": 53.73801803588867,
+            "milliseconds": 38.81566599011421,
+            "norms": {
+              "means": 0.01846693642437458,
+              "scales": 0.003183686174452305,
+              "quaternions": 0.001104462891817093,
+              "opacities": 0.0012724419357255101,
+              "sh_coeffs": 0.0012769477907568216
+            },
+            "memory": {
+              "active": 173196,
+              "peak": 226147696,
+              "cache": 248738417,
+              "rss": 80740352
+            }
+          },
+          {
+            "loss": 0.00128187146037817,
+            "psnr": 49.3949089050293,
+            "milliseconds": 33.8734170072712,
+            "norms": {
+              "means": 0.016588550060987473,
+              "scales": 0.00711865397170186,
+              "quaternions": 0.004273438360542059,
+              "opacities": 0.0023338745813816786,
+              "sh_coeffs": 0.0022587524726986885
+            },
+            "memory": {
+              "active": 173840,
+              "peak": 226147696,
+              "cache": 248737773,
+              "rss": 80756736
+            }
+          },
+          {
+            "loss": 0.002133255824446678,
+            "psnr": 46.091346740722656,
+            "milliseconds": 34.53979198820889,
+            "norms": {
+              "means": 0.01731378398835659,
+              "scales": 0.008514461107552052,
+              "quaternions": 0.004901587031781673,
+              "opacities": 0.002739157760515809,
+              "sh_coeffs": 0.0026762974448502064
+            },
+            "memory": {
+              "active": 172580,
+              "peak": 226147696,
+              "cache": 248739993,
+              "rss": 80773120
+            }
+          },
+          {
+            "loss": 0.002282138215377927,
+            "psnr": 45.668304443359375,
+            "milliseconds": 32.64358398155309,
+            "norms": {
+              "means": 0.01899840496480465,
+              "scales": 0.008553890511393547,
+              "quaternions": 0.004730506334453821,
+              "opacities": 0.0027121366001665592,
+              "sh_coeffs": 0.002664846833795309
+            },
+            "memory": {
+              "active": 173648,
+              "peak": 226147696,
+              "cache": 248738353,
+              "rss": 80789504
+            }
+          }
+        ],
+        "stage_probes": [
+          {
+            "forward_ms": 11.567125009605661,
+            "loss_and_image_gradient_ms": 2.173040993511677,
+            "regenerated_forward_and_vjp_ms": 27.135292009916157,
+            "optimizer_ms": 5.958333000307903
+          },
+          {
+            "forward_ms": 14.089583011809736,
+            "loss_and_image_gradient_ms": 2.262958005303517,
+            "regenerated_forward_and_vjp_ms": 30.184458999428898,
+            "optimizer_ms": 2.0686659845523536
+          },
+          {
+            "forward_ms": 11.06812502257526,
+            "loss_and_image_gradient_ms": 3.304624988231808,
+            "regenerated_forward_and_vjp_ms": 26.262500003213063,
+            "optimizer_ms": 1.9785419863183051
+          }
+        ],
+        "psnr_before": [
+          36.32853698730469,
+          36.349998474121094,
+          36.35700607299805,
+          36.35619354248047
+        ],
+        "psnr_after": [
+          47.258338928222656,
+          47.28413391113281,
+          47.28602600097656,
+          47.271728515625
+        ],
+        "output_checksums": {
+          "parameters": "632bbae24bd203fdee706e4a476261d8d3f3f3277bd0d77cad13ce9ce048bca5"
+        },
+        "free_at_end": 73
+      }
+    },
+    {
+      "name": "training_synthetic_16x32_1_python",
+      "checkpoint": {
+        "job": {
+          "kind": "training",
+          "workload": "synthetic",
+          "density": "16x32",
+          "mode": "python",
+          "block": 1,
+          "seed": 19202,
+          "steps": 12,
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "192",
+          "jobs": [
+            {
+              "kind": "training",
+              "workload": "synthetic",
+              "density": "16x32",
+              "mode": "python",
+              "block": 0,
+              "seed": 19201,
+              "steps": 12,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "training",
+              "workload": "synthetic",
+              "density": "16x32",
+              "mode": "python",
+              "block": 1,
+              "seed": 19202,
+              "steps": 12,
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+            "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/rasterizer_metal.py": "2a4c55ad1198f643434cafb4d1e0e1ab6a30ae6295469dbe509d72664eeca9db",
+            "../../../../mlx_gs/training/trainer.py": "1775d5185b20649e06567e03005172fee95737cab4ae93086061347a6933f276",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 19,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-04T21:18:34.731953+00:00",
+              "utilization_pct": 14,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-04T21:18:36.917831+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-04T21:18:34.731953+00:00",
+              "utilization_pct": 14,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-04T21:18:36.917831+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 74,
+        "returncode": 0,
+        "completed_utc": "2026-12-04T21:18:42.865302+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/phase192_training_1_artifacts",
+        "report_sha": "94c8063f059d0b0b01f495f65b5e7f5f03d8fa34da7e734e8dd24533dc6bbcc7",
+        "log_sha": "ef01272517cb7f99544ff4cc8a2d5e470d72f162de487c3b15b1ca22e46249df"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "training",
+          "workload": "synthetic",
+          "density": "16x32",
+          "mode": "python",
+          "block": 1,
+          "seed": 19202,
+          "steps": 12,
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-04T21:18:42.686231+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "identity": {
+          "initial": "97cd4386febcff6176b85ab70a3098ee1d7443fc192699f34ee36eeb67fc216c",
+          "targets": "2f632d20a50cf11f940c1c55719bdd6549aa513b24547dd6b7128f2259a92bc0",
+          "cameras": "a6d20f099b282df5f8a028fea1dae211c81e8e6e4c0c127823d7829f67dde65a"
+        },
+        "init_ms": 58.221249986672774,
+        "target_ms": 3297.47000001953,
+        "steps": [
+          {
+            "loss": 0.007680320180952549,
+            "psnr": 36.93068313598633,
+            "milliseconds": 37.532417016336694,
+            "norms": {
+              "means": 0.01966826803982258,
+              "scales": 0.009501398541033268,
+              "quaternions": 0.005312941502779722,
+              "opacities": 0.004999758675694466,
+              "sh_coeffs": 0.004060988314449787
+            },
+            "memory": {
+              "active": 127948,
+              "peak": 187456016,
+              "cache": 189890497,
+              "rss": 77414400
+            }
+          },
+          {
+            "loss": 0.004192058928310871,
+            "psnr": 40.2669677734375,
+            "milliseconds": 29.955125006381422,
+            "norms": {
+              "means": 0.012745187617838383,
+              "scales": 0.007506174501031637,
+              "quaternions": 0.004454776644706726,
+              "opacities": 0.003761354833841324,
+              "sh_coeffs": 0.0033366542775183916
+            },
+            "memory": {
+              "active": 140228,
+              "peak": 195904700,
+              "cache": 231922197,
+              "rss": 78970880
+            }
+          },
+          {
+            "loss": 0.0013069834094494581,
+            "psnr": 47.24384307861328,
+            "milliseconds": 30.426874989643693,
+            "norms": {
+              "means": 0.011780446395277977,
+              "scales": 0.001496397308073938,
+              "quaternions": 0.0012548539089038968,
+              "opacities": 0.0013830004027113318,
+              "sh_coeffs": 0.0017562652938067913
+            },
+            "memory": {
+              "active": 190684,
+              "peak": 195908796,
+              "cache": 231871741,
+              "rss": 79822848
+            }
+          },
+          {
+            "loss": 0.002174211898818612,
+            "psnr": 46.25880432128906,
+            "milliseconds": 27.313999977195635,
+            "norms": {
+              "means": 0.018966514617204666,
+              "scales": 0.0077621228992938995,
+              "quaternions": 0.0038190148770809174,
+              "opacities": 0.0024754151236265898,
+              "sh_coeffs": 0.0017909251619130373
+            },
+            "memory": {
+              "active": 190748,
+              "peak": 195908796,
+              "cache": 231872317,
+              "rss": 80150528
+            }
+          },
+          {
+            "loss": 0.0036836345680058002,
+            "psnr": 42.30632400512695,
+            "milliseconds": 27.44508397881873,
+            "norms": {
+              "means": 0.02229917421936989,
+              "scales": 0.010187944397330284,
+              "quaternions": 0.005469464231282473,
+              "opacities": 0.0030987700447440147,
+              "sh_coeffs": 0.0029714854899793863
+            },
+            "memory": {
+              "active": 190816,
+              "peak": 196617324,
+              "cache": 231872189,
+              "rss": 80314368
+            }
+          },
+          {
+            "loss": 0.003883671946823597,
+            "psnr": 41.7916259765625,
+            "milliseconds": 28.143790987087414,
+            "norms": {
+              "means": 0.021437782794237137,
+              "scales": 0.010378800332546234,
+              "quaternions": 0.005819883197546005,
+              "opacities": 0.003039159346371889,
+              "sh_coeffs": 0.0032212717924267054
+            },
+            "memory": {
+              "active": 190816,
+              "peak": 209305548,
+              "cache": 231872185,
+              "rss": 80347136
+            }
+          },
+          {
+            "loss": 0.002995299408212304,
+            "psnr": 43.351654052734375,
+            "milliseconds": 31.006499979412183,
+            "norms": {
+              "means": 0.018037982285022736,
+              "scales": 0.009245086461305618,
+              "quaternions": 0.004734108690172434,
+              "opacities": 0.002776201581582427,
+              "sh_coeffs": 0.0030207352247089148
+            },
+            "memory": {
+              "active": 202972,
+              "peak": 226144380,
+              "cache": 248649533,
+              "rss": 80674816
+            }
+          },
+          {
+            "loss": 0.0016029797261580825,
+            "psnr": 47.18266296386719,
+            "milliseconds": 32.104791986057535,
+            "norms": {
+              "means": 0.012075556442141533,
+              "scales": 0.0072125522419810295,
+              "quaternions": 0.003833681344985962,
+              "opacities": 0.0020732253324240446,
+              "sh_coeffs": 0.002372313290834427
+            },
+            "memory": {
+              "active": 157528,
+              "peak": 226144380,
+              "cache": 248695041,
+              "rss": 80838656
+            }
+          },
+          {
+            "loss": 0.0007853952702134848,
+            "psnr": 51.8377685546875,
+            "milliseconds": 29.99049998470582,
+            "norms": {
+              "means": 0.016791844740509987,
+              "scales": 0.003228770801797509,
+              "quaternions": 0.0015959293814375997,
+              "opacities": 0.0011182273738086224,
+              "sh_coeffs": 0.0012969578383490443
+            },
+            "memory": {
+              "active": 190748,
+              "peak": 226144380,
+              "cache": 248661757,
+              "rss": 80838656
+            }
+          },
+          {
+            "loss": 0.0012562256306409836,
+            "psnr": 49.01172637939453,
+            "milliseconds": 30.490207980619743,
+            "norms": {
+              "means": 0.016804438084363937,
+              "scales": 0.004644771572202444,
+              "quaternions": 0.0029522643890231848,
+              "opacities": 0.00221626297570765,
+              "sh_coeffs": 0.0018428044859319925
+            },
+            "memory": {
+              "active": 141532,
+              "peak": 226144380,
+              "cache": 248710973,
+              "rss": 80838656
+            }
+          },
+          {
+            "loss": 0.0019457226153463125,
+            "psnr": 46.30547332763672,
+            "milliseconds": 30.423916992731392,
+            "norms": {
+              "means": 0.01458166167140007,
+              "scales": 0.006430273875594139,
+              "quaternions": 0.0035487590357661247,
+              "opacities": 0.0025816631969064474,
+              "sh_coeffs": 0.0023616980761289597
+            },
+            "memory": {
+              "active": 141532,
+              "peak": 226144380,
+              "cache": 248711361,
+              "rss": 80838656
+            }
+          },
+          {
+            "loss": 0.002141528530046344,
+            "psnr": 45.84318542480469,
+            "milliseconds": 31.776083022123203,
+            "norms": {
+              "means": 0.014408977702260017,
+              "scales": 0.006726224906742573,
+              "quaternions": 0.0037682573311030865,
+              "opacities": 0.0025806589983403683,
+              "sh_coeffs": 0.0024566783104091883
+            },
+            "memory": {
+              "active": 190684,
+              "peak": 226144380,
+              "cache": 248678205,
+              "rss": 80904192
+            }
+          }
+        ],
+        "stage_probes": [
+          {
+            "forward_ms": 9.547416993882507,
+            "loss_and_image_gradient_ms": 2.4159580061677843,
+            "regenerated_forward_and_vjp_ms": 26.845916989259422,
+            "optimizer_ms": 1.8101659952662885
+          },
+          {
+            "forward_ms": 9.405458986293525,
+            "loss_and_image_gradient_ms": 2.2639160160906613,
+            "regenerated_forward_and_vjp_ms": 26.02074999595061,
+            "optimizer_ms": 2.290459000505507
+          },
+          {
+            "forward_ms": 8.705167012521997,
+            "loss_and_image_gradient_ms": 4.394832998514175,
+            "regenerated_forward_and_vjp_ms": 25.298291991930455,
+            "optimizer_ms": 1.8387919990345836
+          }
+        ],
+        "psnr_before": [
+          36.93068313598633,
+          36.98194885253906,
+          37.023677825927734,
+          37.0516357421875
+        ],
+        "psnr_after": [
+          47.084712982177734,
+          47.15629196166992,
+          47.186527252197266,
+          47.16713333129883
+        ],
+        "output_checksums": {
+          "parameters": "894f511ca1dfdbd6b2b012577b774333e2d3a95f710aabd6fc6b8c2f02b17eb3"
+        },
+        "free_at_end": 73
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/phase192_training_1_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-04T21:17:32.325949+00:00"
+  },
+  "manifest": {
+    "phase": "192",
+    "jobs": [
+      {
+        "kind": "training",
+        "workload": "synthetic",
+        "density": "16x32",
+        "mode": "python",
+        "block": 0,
+        "seed": 19201,
+        "steps": 12,
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "training",
+        "workload": "synthetic",
+        "density": "16x32",
+        "mode": "python",
+        "block": 1,
+        "seed": 19202,
+        "steps": 12,
+        "gpu_ceiling": 35
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+      "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+      "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+      "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+      "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+      "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+      "../../../../mlx_gs/renderer/rasterizer_metal.py": "2a4c55ad1198f643434cafb4d1e0e1ab6a30ae6295469dbe509d72664eeca9db",
+      "../../../../mlx_gs/training/trainer.py": "1775d5185b20649e06567e03005172fee95737cab4ae93086061347a6933f276",
+      "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+      "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "training_synthetic_16x32_1_python",
+    "returncode": 0
+  },
+  "matrix": [
+    {
+      "seed": 19201,
+      "first_ms": 1834.809000021778,
+      "warm_ms": 33.25220901751891,
+      "iterations_per_second": 30.073190008914914,
+      "heldout_psnr": [
+        36.35619354248047,
+        47.271728515625
+      ],
+      "peak": 226147696
+    },
+    {
+      "seed": 19202,
+      "first_ms": 37.532417016336694,
+      "warm_ms": 30.423916992731392,
+      "iterations_per_second": 32.86887747685188,
+      "heldout_psnr": [
+        37.0516357421875,
+        47.16713333129883
+      ],
+      "peak": 226144380
+    }
+  ],
+  "reused": 0,
+  "executed_verified": 2,
+  "cooldown_events": 0,
+  "peak_admitted_pct": 22
+}

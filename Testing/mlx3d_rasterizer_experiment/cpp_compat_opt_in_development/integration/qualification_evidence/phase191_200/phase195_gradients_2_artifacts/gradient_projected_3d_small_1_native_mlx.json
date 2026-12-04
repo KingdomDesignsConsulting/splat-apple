@@ -1,0 +1,504 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "gradient",
+    "workload": "projected_3d",
+    "density": "small",
+    "mode": "native_mlx",
+    "block": 1,
+    "seed": 19502,
+    "gpu_ceiling": 35
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-04T21:23:54.862106+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "result": {
+    "projected": [
+      {
+        "case": "one_pixel",
+        "errors": {
+          "means2d": {
+            "max_abs": 8.852601318665165e-09,
+            "max_scaled": 0.00021739675006361621,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 8.795302255601434e-10,
+            "max_scaled": 8.608346365129163e-05,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 2.0839658443350118e-08,
+            "max_scaled": 0.00026196930966953277,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 1.804563901086631e-08,
+            "max_scaled": 0.00018260275000508096,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 3.1453887827659344e-09,
+            "max_scaled": 4.237776897837311e-05,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 1.4341493270730865e-10,
+            "max_scaled": 1.8893458104107492e-06,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            18.437999999150634,
+            2.5771250075194985
+          ],
+          [
+            1.042749994667247,
+            1.088417018763721
+          ],
+          [
+            0.6981249898672104,
+            0.8602500020060688
+          ],
+          [
+            0.7089579885359854,
+            0.9536250145174563
+          ]
+        ],
+        "rgb_max_abs": 7.243451838334636e-09
+      },
+      {
+        "case": "overlap",
+        "errors": {
+          "means2d": {
+            "max_abs": 9.44738376418286e-09,
+            "max_scaled": 0.0007136595333377833,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 4.826469892152407e-09,
+            "max_scaled": 0.00047212764302766446,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 2.0403382986616814e-08,
+            "max_scaled": 0.0010777347839107268,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 3.116563095095781e-08,
+            "max_scaled": 0.007549160751429592,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 2.346150831944449e-08,
+            "max_scaled": 0.0002262730029808247,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 8.971636322741006e-09,
+            "max_scaled": 2.2930838243839347e-05,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            1.965749979717657,
+            1.885416015284136
+          ],
+          [
+            0.8865830022841692,
+            0.5798340134788305
+          ],
+          [
+            0.4191249900031835,
+            0.5472079792525619
+          ],
+          [
+            0.6570830009877682,
+            0.738792004995048
+          ]
+        ],
+        "rgb_max_abs": 1.0298541244790904e-07
+      },
+      {
+        "case": "empty",
+        "errors": {
+          "means2d": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 0.0,
+            "max_scaled": 0.0,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 3.726352004740363e-09,
+            "max_scaled": 5.70599682301202e-05,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 4.327700281470115e-10,
+            "max_scaled": 2.2909946303366426e-06,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            4.23245900310576,
+            1.9137089839205146
+          ],
+          [
+            0.7522079977206886,
+            0.7998330111149698
+          ],
+          [
+            0.8036670042201877,
+            0.6376669916789979
+          ],
+          [
+            0.4932090232614428,
+            0.5630830128211528
+          ]
+        ],
+        "rgb_max_abs": 0.0
+      },
+      {
+        "case": "transparent",
+        "errors": {
+          "means2d": {
+            "max_abs": 1.581984855614227e-08,
+            "max_scaled": 0.00019976878010002642,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 3.00836877631383e-09,
+            "max_scaled": 0.0001232821590585101,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 1.1718557679568295e-08,
+            "max_scaled": 0.0022886606795970085,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 8.085780922595376e-08,
+            "max_scaled": 0.004479747379057437,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 9.203144885061576e-08,
+            "max_scaled": 0.001455775154204035,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 7.861109638240826e-09,
+            "max_scaled": 3.0585988166751726e-05,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            1.727249997202307,
+            1.8254169845022261
+          ],
+          [
+            0.6639170169364661,
+            0.5923749995417893
+          ],
+          [
+            0.41874998714774847,
+            0.5320839991327375
+          ],
+          [
+            0.6437500123865902,
+            0.7309579814318568
+          ]
+        ],
+        "rgb_max_abs": 2.6799083896467124e-08
+      },
+      {
+        "case": "early_cutoff",
+        "errors": {
+          "means2d": {
+            "max_abs": 1.986580677737493e-09,
+            "max_scaled": 0.00010186117974299057,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 8.522289532061911e-10,
+            "max_scaled": 7.898889763326222e-05,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 4.703284865736901e-09,
+            "max_scaled": 0.0001423679163619625,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 6.115328243794238e-09,
+            "max_scaled": 0.00020630473160188572,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 1.725819486641687e-11,
+            "max_scaled": 4.294661470686599e-06,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 2.7443503788915358e-09,
+            "max_scaled": 3.4482361849696995e-05,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            2.0614579843822867,
+            2.9517920047510415
+          ],
+          [
+            1.2507920037023723,
+            1.8089579825755209
+          ],
+          [
+            0.7742500165477395,
+            0.8634169935248792
+          ],
+          [
+            0.6697089993394911,
+            0.8482080011162907
+          ]
+        ],
+        "rgb_max_abs": 4.868163216986687e-08
+      },
+      {
+        "case": "long_overlap",
+        "errors": {
+          "directional": {
+            "max_abs": 1.054401711775288e-08,
+            "max_scaled": 8.692685003130136e-05,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            1.4957079838495702,
+            1.4579169801436365
+          ],
+          [
+            0.9692500170785934,
+            1.5284160035662353
+          ],
+          [
+            1.111124991439283,
+            1.4832080050837249
+          ],
+          [
+            1.1167080083396286,
+            1.537542004371062
+          ]
+        ],
+        "rgb_max_abs": 2.1575251540895124e-07
+      },
+      {
+        "case": "tiny_footprint",
+        "errors": {
+          "means2d": {
+            "max_abs": 2.078789898551925e-08,
+            "max_scaled": 0.00012024382294521579,
+            "passed": true
+          },
+          "conic": {
+            "max_abs": 2.7564617255393387e-12,
+            "max_scaled": 5.51188817239089e-07,
+            "passed": true
+          },
+          "opacity": {
+            "max_abs": 1.5492084504131753e-08,
+            "max_scaled": 8.517155187003273e-05,
+            "passed": true
+          },
+          "rgb": {
+            "max_abs": 1.4121376123998886e-08,
+            "max_scaled": 0.00011980920283443061,
+            "passed": true
+          },
+          "background": {
+            "max_abs": 1.3291683348404248e-07,
+            "max_scaled": 0.0010809691631133412,
+            "passed": true
+          },
+          "directional": {
+            "max_abs": 1.4052536037589825e-08,
+            "max_scaled": 0.0002371918338702602,
+            "passed": true
+          }
+        },
+        "timings_ms": [
+          [
+            0.8711249975021929,
+            0.9752500045578927
+          ],
+          [
+            0.8069589966908097,
+            1.2273330066818744
+          ],
+          [
+            0.5594579852186143,
+            0.7018749893177301
+          ],
+          [
+            0.928417022805661,
+            1.0622080008033663
+          ]
+        ],
+        "rgb_max_abs": 9.820593727116744e-09
+      }
+    ],
+    "scene": [
+      {
+        "angle": 0.0,
+        "groups": {
+          "means": {
+            "max_abs": 1.199233720938775e-07,
+            "max_scaled": 0.0004533271546030908,
+            "passed": true
+          },
+          "scales": {
+            "max_abs": 9.704166414881144e-09,
+            "max_scaled": 0.0002489988835007063,
+            "passed": true
+          },
+          "quaternions": {
+            "max_abs": 6.827862110772576e-09,
+            "max_scaled": 0.0003953908683926258,
+            "passed": true
+          },
+          "opacities": {
+            "max_abs": 6.321064061065584e-09,
+            "max_scaled": 0.0003349534339666825,
+            "passed": true
+          },
+          "sh_coeffs": {
+            "max_abs": 1.6465429630851958e-08,
+            "max_scaled": 0.0011045039554741438,
+            "passed": true
+          }
+        },
+        "shape": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "culled": true
+      },
+      {
+        "angle": 0.19,
+        "groups": {
+          "means": {
+            "max_abs": 3.684545801622974e-08,
+            "max_scaled": 0.0006735101592945162,
+            "passed": true
+          },
+          "scales": {
+            "max_abs": 2.3239525859253263e-09,
+            "max_scaled": 0.00013953612775979263,
+            "passed": true
+          },
+          "quaternions": {
+            "max_abs": 5.56913470201037e-09,
+            "max_scaled": 0.00017650206983381504,
+            "passed": true
+          },
+          "opacities": {
+            "max_abs": 8.383864713579214e-09,
+            "max_scaled": 0.0010887516150913908,
+            "passed": true
+          },
+          "sh_coeffs": {
+            "max_abs": 1.763486311839868e-08,
+            "max_scaled": 0.0015864213216914753,
+            "passed": true
+          }
+        },
+        "shape": [
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            3
+          ],
+          [
+            4,
+            4
+          ],
+          [
+            4,
+            1
+          ],
+          [
+            4,
+            1,
+            3
+          ]
+        ],
+        "culled": true
+      }
+    ]
+  },
+  "memory": {
+    "active": 0,
+    "peak": 29120,
+    "cache": 36633,
+    "rss": 74366976
+  },
+  "free_at_end": 73,
+  "output_checksums": {
+    "errors": "b5e1540441e42b665051cf413cb05db9a86cc26f82a813fc6bad4eff00d9fc78"
+  }
+}

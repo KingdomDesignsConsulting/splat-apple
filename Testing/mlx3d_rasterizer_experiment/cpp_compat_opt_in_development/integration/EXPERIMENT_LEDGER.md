@@ -542,3 +542,7 @@ All 168 RGB comparisons matched bitwise, including tied depths and anisotropic b
 ## Phase 190 — Final architecture and release decision
 
 The retained adapter and Phase 155 each passed 65 fresh original API contracts. Phase 155 remains the recommended experimental forward renderer, with the Phase 180 tooling independently opt-in. [Final qualification](PHASE190_FINAL_ARCHITECTURAL_QUALIFICATION.md) · [Phases 183–190 engineering report](SPLAT_APPLE_PHASE183_190_ENGINEERING_REPORT.md).
+
+## Phases 191–200 — Differentiable training
+
+The existing training paths were audited and measured. The source-only Metal compositor passed independent first-order checks for projected and 3D parameters, opacity, RGB and background, with SH restricted to degree zero. Four matched fixed-population runs measured 1.12–1.17× warmed speedup and recovered checkpoint state across a next step. Phase 155 remains the recommended forward opt-in. [Ten-phase engineering report](SPLAT_APPLE_PHASE191_200_DIFFERENTIABLE_TRAINING_ENGINEERING_REPORT.md).

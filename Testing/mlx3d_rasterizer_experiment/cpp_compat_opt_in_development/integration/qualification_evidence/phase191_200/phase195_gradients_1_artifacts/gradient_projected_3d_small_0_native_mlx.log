@@ -1,0 +1,20 @@
+COMMAND: /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification__817v0hb/venv/bin/python '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase195_gradients.py' --worker '{"kind": "gradient", "workload": "projected_3d", "density": "small", "mode": "native_mlx", "block": 0, "seed": 19501, "gpu_ceiling": 35}' --out '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/phase195_gradients_1_artifacts/gradient_projected_3d_small_0_native_mlx.json' --reference '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/phase195_gradients_1_artifacts/phase124_reference.py'
+Traceback (most recent call last):
+  File "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase195_gradients.py", line 173, in <module>
+    sys.exit(worker(args) if args.worker else run_campaign(args,"195",Path(__file__).name,jobs,summarize,sources))
+             ~~~~~~^^^^^^
+  File "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase195_gradients.py", line 156, in worker
+    results={"projected":projected(mx,np,job["seed"]),"scene":scene_gradients(mx,np,job["seed"])}
+                         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^
+  File "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase191-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase195_gradients.py", line 70, in projected
+    mx.eval(image)
+    ~~~~~~~^^^^^^^
+RuntimeError: [metal::Device] Unable to build metal library from source
+mlx/backend/metal/kernels/utils.h:571:19: error: no matching function for call to 'alpha_for'
+        float a = alpha_for(id,pixel,means,conics,opacity);
+                  ^~~~~~~~~
+mlx/backend/metal/kernels/utils.h:540:14: note: candidate function not viable: cannot pass pointer to address space 'constant' as a pointer to address space 'device' in 3rd argument
+inline float alpha_for(int id, float2 pixel, device const float* means,
+             ^
+
+

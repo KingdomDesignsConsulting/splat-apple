@@ -1,0 +1,139 @@
+{
+  "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c",
+  "invariants": {
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    },
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710"
+  },
+  "jobs": [
+    {
+      "block": 0,
+      "density": "small_medium",
+      "gpu_ceiling": 35,
+      "kind": "optimizer",
+      "mode": "compare",
+      "seed": 19801,
+      "workload": "adam"
+    },
+    {
+      "block": 0,
+      "density": "16x32",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "reference",
+      "seed": 19201,
+      "steps": 24,
+      "workload": "synthetic"
+    },
+    {
+      "block": 0,
+      "density": "16x32",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "native",
+      "seed": 19201,
+      "steps": 24,
+      "workload": "synthetic"
+    },
+    {
+      "block": 1,
+      "density": "16x32",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "native",
+      "seed": 19202,
+      "steps": 24,
+      "workload": "synthetic"
+    },
+    {
+      "block": 1,
+      "density": "16x32",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "reference",
+      "seed": 19202,
+      "steps": 24,
+      "workload": "synthetic"
+    },
+    {
+      "asset_sha": "1b7fea41e935b1d2602b35beafbc42bfc9de9fd5d9b327b090584957a98454c4",
+      "block": 0,
+      "density": "64x48x36",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "reference",
+      "seed": 20001,
+      "steps": 16,
+      "workload": "fern"
+    },
+    {
+      "asset_sha": "1b7fea41e935b1d2602b35beafbc42bfc9de9fd5d9b327b090584957a98454c4",
+      "block": 0,
+      "density": "64x48x36",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "native",
+      "seed": 20001,
+      "steps": 16,
+      "workload": "fern"
+    },
+    {
+      "asset_sha": "56114fcfdaef618a072fb6f0a959c99b10eb9a7793f78ee9986546d876f9e82f",
+      "block": 1,
+      "density": "64x48x36",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "native",
+      "seed": 20002,
+      "steps": 16,
+      "workload": "bonsai"
+    },
+    {
+      "asset_sha": "56114fcfdaef618a072fb6f0a959c99b10eb9a7793f78ee9986546d876f9e82f",
+      "block": 1,
+      "density": "64x48x36",
+      "gpu_ceiling": 35,
+      "kind": "train",
+      "mode": "reference",
+      "seed": 20002,
+      "steps": 16,
+      "workload": "bonsai"
+    }
+  ],
+  "machine": "MacMiniM4.local",
+  "phase": "200",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+  "scripts": {
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/training/mlx_training_reference.py": "e0606039958890c6e19521c3b97c1e38d33cde0280167b849886315361a9da48",
+    "../../../../mlx_gs/training/trainer.py": "1775d5185b20649e06567e03005172fee95737cab4ae93086061347a6933f276",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792"
+  }
+}

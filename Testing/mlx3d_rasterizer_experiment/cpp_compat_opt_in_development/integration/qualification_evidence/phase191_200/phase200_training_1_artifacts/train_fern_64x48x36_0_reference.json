@@ -1,0 +1,390 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "train",
+    "workload": "fern",
+    "density": "64x48x36",
+    "mode": "reference",
+    "block": 0,
+    "seed": 20001,
+    "steps": 16,
+    "gpu_ceiling": 35,
+    "asset_sha": "1b7fea41e935b1d2602b35beafbc42bfc9de9fd5d9b327b090584957a98454c4"
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-04T21:30:22.503681+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "result": {
+    "asset": {
+      "sha": "1b7fea41e935b1d2602b35beafbc42bfc9de9fd5d9b327b090584957a98454c4",
+      "file_checksums": {
+        "points3D.bin": "e27cbffde2922f437243bb25bb2fd4c9de8067c0805c1888540f3b0c37baad19",
+        "images.bin": "55440bb428f6be4f57200bd46677648989914d7e2315fe5d30454d0aa9fb86b6",
+        "cameras.bin": "ca0f39ee49fd61d9c66bd56c39f4ec89bf57b251e286f28cb43620c84f1355bc",
+        "IMG_4031.JPG": "c3cddb322be22f2108f8ed53fb9733a1c02f8012f95bd99888db2903b850b0bb",
+        "IMG_4032.JPG": "1bced54c56519f81e4fae826df02205e6fea1eab553f1c5372a440561f0f5cde",
+        "IMG_4041.JPG": "1261b9a8f2fec856d782f98a2dfd2fc900e48f9ed1b6393156011ac8f5b899b7"
+      },
+      "registered": [
+        6,
+        7,
+        16
+      ]
+    },
+    "identity": "b9a205448f61bdd6c5080c0ff59ed4fef0c81ca7d6ea0726bfc3c48f5675dca0",
+    "views": 3,
+    "population": 64,
+    "setup_ms": 4831.112125015352,
+    "initial_quality_ms": 646.3130839983933,
+    "steps": [
+      {
+        "ms": 460.2173749881331,
+        "view": 0,
+        "loss": 0.5949411392211914,
+        "gradient_norms": {
+          "means": 0.0007734284154139459,
+          "scales": 4.5435892388923094e-05,
+          "quaternions": 0.0,
+          "opacities": 0.0006900611333549023,
+          "sh_coeffs": 0.0004915487952530384
+        },
+        "memory": {
+          "active": 150028,
+          "peak": 18654706,
+          "cache": 27213281,
+          "rss": 260456448
+        }
+      },
+      {
+        "ms": 22.752582997782156,
+        "view": 1,
+        "loss": 0.5994508862495422,
+        "gradient_norms": {
+          "means": 0.0008921476546674967,
+          "scales": 4.926141264149919e-05,
+          "quaternions": 1.7048621714366163e-07,
+          "opacities": 0.000661396246869117,
+          "sh_coeffs": 0.0005088833859190345
+        },
+        "memory": {
+          "active": 149600,
+          "peak": 28265374,
+          "cache": 30771341,
+          "rss": 260980736
+        }
+      },
+      {
+        "ms": 20.946458011167124,
+        "view": 0,
+        "loss": 0.5932930707931519,
+        "gradient_norms": {
+          "means": 0.0010397605365142226,
+          "scales": 5.857089126948267e-05,
+          "quaternions": 3.8279131331364624e-07,
+          "opacities": 0.0006740569369867444,
+          "sh_coeffs": 0.000577684841118753
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28265374,
+          "cache": 30778537,
+          "rss": 261750784
+        }
+      },
+      {
+        "ms": 20.730167016154155,
+        "view": 1,
+        "loss": 0.5975532531738281,
+        "gradient_norms": {
+          "means": 0.0011627997737377882,
+          "scales": 6.685770495096222e-05,
+          "quaternions": 7.074164614095935e-07,
+          "opacities": 0.000615580240264535,
+          "sh_coeffs": 0.0006101934122852981
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28265374,
+          "cache": 30778537,
+          "rss": 261963776
+        }
+      },
+      {
+        "ms": 20.120166998822242,
+        "view": 0,
+        "loss": 0.5911453366279602,
+        "gradient_norms": {
+          "means": 0.0014380010543391109,
+          "scales": 7.808174268575385e-05,
+          "quaternions": 1.0423794947200804e-06,
+          "opacities": 0.0005796200130134821,
+          "sh_coeffs": 0.0006858778069727123
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28265374,
+          "cache": 30778537,
+          "rss": 262406144
+        }
+      },
+      {
+        "ms": 20.183874992653728,
+        "view": 1,
+        "loss": 0.5955178737640381,
+        "gradient_norms": {
+          "means": 0.0017214716644957662,
+          "scales": 8.825502300169319e-05,
+          "quaternions": 1.4662444982604939e-06,
+          "opacities": 0.00048771704314276576,
+          "sh_coeffs": 0.0007097595953382552
+        },
+        "memory": {
+          "active": 149172,
+          "peak": 28295110,
+          "cache": 30779905,
+          "rss": 262438912
+        }
+      },
+      {
+        "ms": 19.607750000432134,
+        "view": 0,
+        "loss": 0.5890976190567017,
+        "gradient_norms": {
+          "means": 0.0017229379154741764,
+          "scales": 0.0001023042350425385,
+          "quaternions": 1.952852926478954e-06,
+          "opacities": 0.00043460147571749985,
+          "sh_coeffs": 0.000775103981141001
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262553600
+        }
+      },
+      {
+        "ms": 20.53337500547059,
+        "view": 1,
+        "loss": 0.5937710404396057,
+        "gradient_norms": {
+          "means": 0.0019504418596625328,
+          "scales": 0.00011296298907836899,
+          "quaternions": 2.3884388156147907e-06,
+          "opacities": 0.0003412441583350301,
+          "sh_coeffs": 0.0007834022981114686
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262569984
+        }
+      },
+      {
+        "ms": 23.01400000578724,
+        "view": 0,
+        "loss": 0.5874561667442322,
+        "gradient_norms": {
+          "means": 0.002068987814709544,
+          "scales": 0.00012770901957992464,
+          "quaternions": 2.9921341138106072e-06,
+          "opacities": 0.0002911832998506725,
+          "sh_coeffs": 0.0008441419922746718
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262569984
+        }
+      },
+      {
+        "ms": 19.50529098394327,
+        "view": 1,
+        "loss": 0.592437744140625,
+        "gradient_norms": {
+          "means": 0.002196901012212038,
+          "scales": 0.00014102968270890415,
+          "quaternions": 3.45501689480443e-06,
+          "opacities": 0.0002170594088966027,
+          "sh_coeffs": 0.0008301726775243878
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262569984
+        }
+      },
+      {
+        "ms": 21.08900001621805,
+        "view": 0,
+        "loss": 0.5862269401550293,
+        "gradient_norms": {
+          "means": 0.0022139849606901407,
+          "scales": 0.0001551395544083789,
+          "quaternions": 4.0854106373444665e-06,
+          "opacities": 0.0001886069221654907,
+          "sh_coeffs": 0.0008811344159767032
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262619136
+        }
+      },
+      {
+        "ms": 19.86787500209175,
+        "view": 1,
+        "loss": 0.5914492011070251,
+        "gradient_norms": {
+          "means": 0.002310717711225152,
+          "scales": 0.00017076428048312664,
+          "quaternions": 4.536384949460626e-06,
+          "opacities": 0.00013960529759060591,
+          "sh_coeffs": 0.0008597004925832152
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262619136
+        }
+      },
+      {
+        "ms": 17.805792012950405,
+        "view": 0,
+        "loss": 0.5852952003479004,
+        "gradient_norms": {
+          "means": 0.002594339195638895,
+          "scales": 0.00018304225523024797,
+          "quaternions": 5.23800372320693e-06,
+          "opacities": 0.00012341022375039756,
+          "sh_coeffs": 0.0009013742674142122
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262684672
+        }
+      },
+      {
+        "ms": 19.092417001957074,
+        "view": 1,
+        "loss": 0.5906655788421631,
+        "gradient_norms": {
+          "means": 0.002440552692860365,
+          "scales": 0.00020262590260244906,
+          "quaternions": 5.541701284528244e-06,
+          "opacities": 9.270394366467372e-05,
+          "sh_coeffs": 0.0008792696171440184
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28295110,
+          "cache": 30779561,
+          "rss": 262684672
+        }
+      },
+      {
+        "ms": 19.046791014261544,
+        "view": 0,
+        "loss": 0.5845227241516113,
+        "gradient_norms": {
+          "means": 0.002668128116056323,
+          "scales": 0.000217402761336416,
+          "quaternions": 6.49374214845011e-06,
+          "opacities": 8.715718286111951e-05,
+          "sh_coeffs": 0.0009196621831506491
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28985678,
+          "cache": 30779561,
+          "rss": 262684672
+        }
+      },
+      {
+        "ms": 19.025999994482845,
+        "view": 1,
+        "loss": 0.5899947881698608,
+        "gradient_norms": {
+          "means": 0.002621129620820284,
+          "scales": 0.00023864992544986308,
+          "quaternions": 6.543071776832221e-06,
+          "opacities": 6.563215720234439e-05,
+          "sh_coeffs": 0.0008925171568989754
+        },
+        "memory": {
+          "active": 149516,
+          "peak": 28985678,
+          "cache": 30779561,
+          "rss": 262684672
+        }
+      }
+    ],
+    "initial": [
+      {
+        "psnr": 5.255994780411232,
+        "ssim": 0.004773800726979971,
+        "loss": 0.5949411392211914
+      },
+      {
+        "psnr": 5.155698065995887,
+        "ssim": 0.0044744727201759815,
+        "loss": 0.6001185178756714
+      },
+      {
+        "psnr": 5.277879897519215,
+        "ssim": 0.006421880796551704,
+        "loss": 0.5920789241790771
+      }
+    ],
+    "final": [
+      {
+        "psnr": 5.370670402422679,
+        "ssim": 0.011911523528397083,
+        "loss": 0.5838339328765869
+      },
+      {
+        "psnr": 5.261894027882509,
+        "ssim": 0.010238243266940117,
+        "loss": 0.5896779298782349
+      },
+      {
+        "psnr": 5.399349269582694,
+        "ssim": 0.016723720356822014,
+        "loss": 0.5802465081214905
+      }
+    ],
+    "thermal": [
+      "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+      "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+    ],
+    "checkpoint": null
+  },
+  "memory": {
+    "active": 0,
+    "peak": 28985678,
+    "cache": 31256757,
+    "rss": 265715712
+  },
+  "output_checksums": {
+    "parameters": "19c9b1bf7e4fce53cba4ccdd7691e1c72cd3b9dbe0b98ef4eb03daab64f39a0f"
+  }
+}
