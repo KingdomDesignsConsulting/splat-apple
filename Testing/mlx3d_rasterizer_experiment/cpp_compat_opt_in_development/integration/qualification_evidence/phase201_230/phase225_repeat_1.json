@@ -1,0 +1,3644 @@
+{
+  "phase": "225",
+  "status": "PASS",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 58815,
+      "utc": "2026-12-05T06:26:26.614664+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 58815,
+      "utc": "2026-12-05T06:28:18.037324+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:27:13.697412+00:00",
+        "utilization_pct": 11,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:27:15.919990+00:00",
+        "utilization_pct": 11,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:27:36.853512+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:27:39.104875+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:27:51.339859+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:27:53.532395+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:28:06.366637+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:28:08.604631+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "integrated_4096x256x256_s.035_0_candidate",
+      "checkpoint": {
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "candidate",
+          "block": 0,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "manifest": {
+          "phase": "225",
+          "jobs": [
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "run_phase225_training_repeat.py": "7dd8151bcaec3a2e78a7bebdb1047c83477306f19f026297a0f7dc4ccdc2c0cb"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 11,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:13.697412+00:00",
+              "utilization_pct": 11,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:15.919990+00:00",
+              "utilization_pct": 11,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:13.697412+00:00",
+              "utilization_pct": 11,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:15.919990+00:00",
+              "utilization_pct": 11,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 58,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:27:32.697319+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase225_repeat_1_artifacts",
+        "report_sha": "fc084a2b3aeee4747e330f492a79f62762a566e8216a0a42affb7b88d2a825d1",
+        "log_sha": "5e1d7ceec76ff25d8f16f5f6904b4bbea740b29ce88f1a28c3210966a7b72c11"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "candidate",
+          "block": 0,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:27:32.323604+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.1368364542722702,
+              "psnr": 19.10068002377005,
+              "ssim": 0.6405861179033915
+            },
+            "held": {
+              "loss": 0.14352315664291382,
+              "psnr": 18.820800604823887,
+              "ssim": 0.6196748614311218
+            }
+          },
+          "curve": [],
+          "recovery": [],
+          "steps": [
+            {
+              "step": 1,
+              "ms": 89.87220798735507,
+              "view": 0,
+              "memory": {
+                "active": 4309320,
+                "peak": 55588722,
+                "cache": 55422059,
+                "rss": 85934080
+              },
+              "loss": 0.3331841826438904
+            },
+            {
+              "step": 2,
+              "ms": 64.29791601840407,
+              "view": 1,
+              "memory": {
+                "active": 7637627,
+                "peak": 60372814,
+                "cache": 53326652,
+                "rss": 87031808
+              },
+              "loss": 0.327602744102478
+            },
+            {
+              "step": 3,
+              "ms": 68.11900000320747,
+              "view": 2,
+              "memory": {
+                "active": 6425023,
+                "peak": 60372814,
+                "cache": 54539252,
+                "rss": 87392256
+              },
+              "loss": 0.32011812925338745
+            },
+            {
+              "step": 4,
+              "ms": 66.080749995308,
+              "view": 0,
+              "memory": {
+                "active": 6408603,
+                "peak": 60372814,
+                "cache": 54555672,
+                "rss": 87703552
+              },
+              "loss": 0.3104916214942932
+            },
+            {
+              "step": 5,
+              "ms": 70.25666700792499,
+              "view": 1,
+              "memory": {
+                "active": 7359079,
+                "peak": 60372814,
+                "cache": 53736284,
+                "rss": 88014848
+              },
+              "loss": 0.30087387561798096
+            },
+            {
+              "step": 6,
+              "ms": 62.23337500705384,
+              "view": 2,
+              "memory": {
+                "active": 9046695,
+                "peak": 60372814,
+                "cache": 52048668,
+                "rss": 88309760
+              },
+              "loss": 0.29232436418533325
+            },
+            {
+              "step": 7,
+              "ms": 76.24258397845551,
+              "view": 0,
+              "memory": {
+                "active": 8260219,
+                "peak": 60372814,
+                "cache": 53130056,
+                "rss": 88408064
+              },
+              "loss": 0.28264445066452026
+            },
+            {
+              "step": 8,
+              "ms": 81.75125002162531,
+              "view": 1,
+              "memory": {
+                "active": 4309312,
+                "peak": 60630970,
+                "cache": 58309763,
+                "rss": 88834048
+              },
+              "loss": 0.2749437391757965
+            },
+            {
+              "step": 9,
+              "ms": 76.05245799641125,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58276995,
+                "rss": 89063424
+              },
+              "loss": 0.2699047923088074
+            },
+            {
+              "step": 10,
+              "ms": 70.03199998871423,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293379,
+                "rss": 89374720
+              },
+              "loss": 0.2635202407836914
+            },
+            {
+              "step": 11,
+              "ms": 62.955916015198454,
+              "view": 1,
+              "memory": {
+                "active": 8292995,
+                "peak": 60696526,
+                "cache": 54326080,
+                "rss": 89423872
+              },
+              "loss": 0.2578585743904114
+            },
+            {
+              "step": 12,
+              "ms": 62.41820802097209,
+              "view": 2,
+              "memory": {
+                "active": 8456839,
+                "peak": 60696526,
+                "cache": 54162236,
+                "rss": 89686016
+              },
+              "loss": 0.2536908984184265
+            },
+            {
+              "step": 13,
+              "ms": 73.52233299752697,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58276995,
+                "rss": 89915392
+              },
+              "loss": 0.24828559160232544
+            },
+            {
+              "step": 14,
+              "ms": 65.69441600004211,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293379,
+                "rss": 90177536
+              },
+              "loss": 0.24260985851287842
+            },
+            {
+              "step": 15,
+              "ms": 94.67870800290257,
+              "view": 2,
+              "memory": {
+                "active": 6392271,
+                "peak": 60696526,
+                "cache": 56226804,
+                "rss": 90275840
+              },
+              "loss": 0.23869280517101288
+            },
+            {
+              "step": 16,
+              "ms": 70.24583400925621,
+              "view": 0,
+              "memory": {
+                "active": 8358531,
+                "peak": 60696526,
+                "cache": 54260544,
+                "rss": 90275840
+              },
+              "loss": 0.23385567963123322
+            },
+            {
+              "step": 17,
+              "ms": 69.87854198087007,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58276995,
+                "rss": 90292224
+              },
+              "loss": 0.22872507572174072
+            },
+            {
+              "step": 18,
+              "ms": 74.86679198336788,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293379,
+                "rss": 90292224
+              },
+              "loss": 0.22550156712532043
+            },
+            {
+              "step": 19,
+              "ms": 88.12962501542643,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58276995,
+                "rss": 90292224
+              },
+              "loss": 0.22136586904525757
+            },
+            {
+              "step": 20,
+              "ms": 80.10987500892952,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293379,
+                "rss": 90341376
+              },
+              "loss": 0.21683374047279358
+            },
+            {
+              "step": 21,
+              "ms": 84.68654201715253,
+              "view": 2,
+              "memory": {
+                "active": 5498769,
+                "peak": 60696526,
+                "cache": 57120306,
+                "rss": 90341376
+              },
+              "loss": 0.21388497948646545
+            },
+            {
+              "step": 22,
+              "ms": 67.20029099960811,
+              "view": 0,
+              "memory": {
+                "active": 9980595,
+                "peak": 60696526,
+                "cache": 52638480,
+                "rss": 90374144
+              },
+              "loss": 0.21010753512382507
+            },
+            {
+              "step": 23,
+              "ms": 107.89587500039488,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58276995,
+                "rss": 90701824
+              },
+              "loss": 0.2057703584432602
+            },
+            {
+              "step": 24,
+              "ms": 71.87637500464916,
+              "view": 2,
+              "memory": {
+                "active": 6375935,
+                "peak": 60696526,
+                "cache": 56243140,
+                "rss": 90701824
+              },
+              "loss": 0.20297008752822876
+            },
+            {
+              "step": 25,
+              "ms": 75.11366700055078,
+              "view": 0,
+              "memory": {
+                "active": 7621239,
+                "peak": 60696526,
+                "cache": 55014348,
+                "rss": 90718208
+              },
+              "loss": 0.19923734664916992
+            },
+            {
+              "step": 26,
+              "ms": 98.47875000559725,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293507,
+                "rss": 90734592
+              },
+              "loss": 0.19490084052085876
+            },
+            {
+              "step": 27,
+              "ms": 78.83020798908547,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58277123,
+                "rss": 90750976
+              },
+              "loss": 0.19194787740707397
+            },
+            {
+              "step": 28,
+              "ms": 71.58612497732975,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293507,
+                "rss": 90750976
+              },
+              "loss": 0.18894487619400024
+            },
+            {
+              "step": 29,
+              "ms": 75.1084590156097,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58277251,
+                "rss": 90750976
+              },
+              "loss": 0.18440954387187958
+            },
+            {
+              "step": 30,
+              "ms": 84.10087498486973,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90750976
+              },
+              "loss": 0.18140117824077606
+            },
+            {
+              "step": 31,
+              "ms": 66.67658299556933,
+              "view": 0,
+              "memory": {
+                "active": 8473215,
+                "peak": 60696526,
+                "cache": 54146116,
+                "rss": 90783744
+              },
+              "loss": 0.17818865180015564
+            },
+            {
+              "step": 32,
+              "ms": 71.35862499126233,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90783744
+              },
+              "loss": 0.1733972728252411
+            },
+            {
+              "step": 33,
+              "ms": 99.104291992262,
+              "view": 2,
+              "memory": {
+                "active": 5130111,
+                "peak": 60696526,
+                "cache": 57489220,
+                "rss": 90783744
+              },
+              "loss": 0.17045094072818756
+            },
+            {
+              "step": 34,
+              "ms": 58.02233301801607,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90783744
+              },
+              "loss": 0.16725346446037292
+            },
+            {
+              "step": 35,
+              "ms": 61.772125016432256,
+              "view": 1,
+              "memory": {
+                "active": 5573003,
+                "peak": 60696526,
+                "cache": 57046328,
+                "rss": 90816512
+              },
+              "loss": 0.16138476133346558
+            },
+            {
+              "step": 36,
+              "ms": 110.82150001311675,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90882048
+              },
+              "loss": 0.1586584597826004
+            },
+            {
+              "step": 37,
+              "ms": 121.261708001839,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58277251,
+                "rss": 90882048
+              },
+              "loss": 0.1555669903755188
+            },
+            {
+              "step": 38,
+              "ms": 97.08087501348928,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90882048
+              },
+              "loss": 0.1483679711818695
+            },
+            {
+              "step": 39,
+              "ms": 77.92775001144037,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58277251,
+                "rss": 90882048
+              },
+              "loss": 0.14615756273269653
+            },
+            {
+              "step": 40,
+              "ms": 79.3849999899976,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58293635,
+                "rss": 90914816
+              },
+              "loss": 0.1432877629995346
+            }
+          ],
+          "elapsed_ms": 3131.757416005712,
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "asset": null,
+          "memory_free_end": 61,
+          "state_sha": "981786c7242401954551f3afd6579791937dc56de095c727b8c81e956e4fe5e9",
+          "stages": [
+            {
+              "projection_ms": 7.493541983421892,
+              "tile_sort_ms": 16.69695900636725,
+              "forward_ms": 41.07904201373458,
+              "loss_and_image_vjp_ms": 197.43083298089914,
+              "forward_with_vjp_ms": 7.51212501199916,
+              "projection_with_vjp_ms": 39.48033301276155,
+              "interactions": 18962,
+              "full_render_ms": 66.47745799273252,
+              "full_objective_vjp_ms": 70.02695801202208,
+              "adam_ms": 5.115625011967495,
+              "memory": {
+                "active": 3211680,
+                "peak": 60696526,
+                "cache": 59505955,
+                "rss": 92291072
+              }
+            },
+            {
+              "projection_ms": 14.945333998184651,
+              "tile_sort_ms": 15.992542001185939,
+              "forward_ms": 2.0110830082558095,
+              "loss_and_image_vjp_ms": 37.4307080055587,
+              "forward_with_vjp_ms": 7.207832997664809,
+              "projection_with_vjp_ms": 16.962458001216874,
+              "interactions": 18962,
+              "full_render_ms": 16.204999992623925,
+              "full_objective_vjp_ms": 65.8375830098521,
+              "adam_ms": 8.081709005637094,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59735427,
+                "rss": 92291072
+              }
+            },
+            {
+              "projection_ms": 6.848874996649101,
+              "tile_sort_ms": 8.085084002232179,
+              "forward_ms": 3.336041991133243,
+              "loss_and_image_vjp_ms": 39.70345898414962,
+              "forward_with_vjp_ms": 7.4878330051433295,
+              "projection_with_vjp_ms": 18.426500027999282,
+              "interactions": 18962,
+              "full_render_ms": 17.96620900859125,
+              "full_objective_vjp_ms": 103.9603750105016,
+              "adam_ms": 5.114958999911323,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59735427,
+                "rss": 92291072
+              }
+            },
+            {
+              "projection_ms": 16.505125007824972,
+              "tile_sort_ms": 8.081583015155047,
+              "forward_ms": 3.0382080003619194,
+              "loss_and_image_vjp_ms": 38.392415997805074,
+              "forward_with_vjp_ms": 11.182791989995167,
+              "projection_with_vjp_ms": 32.38216700265184,
+              "interactions": 18962,
+              "full_render_ms": 23.531084007117897,
+              "full_objective_vjp_ms": 64.90245801978745,
+              "adam_ms": 12.24791700951755,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59735427,
+                "rss": 92291072
+              }
+            },
+            {
+              "projection_ms": 14.315167005406693,
+              "tile_sort_ms": 9.545291017275304,
+              "forward_ms": 3.1746249878779054,
+              "loss_and_image_vjp_ms": 40.49187499913387,
+              "forward_with_vjp_ms": 14.304625015938655,
+              "projection_with_vjp_ms": 40.20274998038076,
+              "interactions": 18962,
+              "full_render_ms": 33.09129099943675,
+              "full_objective_vjp_ms": 67.16612499440089,
+              "adam_ms": 7.937624992337078,
+              "memory": {
+                "active": 3686900,
+                "peak": 60696526,
+                "cache": 59030735,
+                "rss": 92291072
+              }
+            },
+            {
+              "projection_ms": 17.313166987150908,
+              "tile_sort_ms": 6.63829201948829,
+              "forward_ms": 3.6374999908730388,
+              "loss_and_image_vjp_ms": 42.80491700046696,
+              "forward_with_vjp_ms": 7.463582995114848,
+              "projection_with_vjp_ms": 19.616083009168506,
+              "interactions": 18962,
+              "full_render_ms": 19.024792010895908,
+              "full_objective_vjp_ms": 74.4821660046,
+              "adam_ms": 5.968374985968694,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59735427,
+                "rss": 92291072
+              }
+            }
+          ]
+        },
+        "output_checksums": {
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "state_sha": "981786c7242401954551f3afd6579791937dc56de095c727b8c81e956e4fe5e9"
+        }
+      }
+    },
+    {
+      "name": "integrated_4096x256x256_s.035_0_native",
+      "checkpoint": {
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "native",
+          "block": 0,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "manifest": {
+          "phase": "225",
+          "jobs": [
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "run_phase225_training_repeat.py": "7dd8151bcaec3a2e78a7bebdb1047c83477306f19f026297a0f7dc4ccdc2c0cb"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 10,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:36.853512+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:39.104875+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:36.853512+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:39.104875+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 61,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:27:47.215714+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase225_repeat_1_artifacts",
+        "report_sha": "17e67d08bfd62eb10041b4b9ad2461232539e4eede25fc6f3f4104a4f70cc560",
+        "log_sha": "84c2dc2bf854282534108b80dfa03bef21ffdc7922f4b5de39a8cf8ecc02a837"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "native",
+          "block": 0,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:27:46.645275+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.13683703045050302,
+              "psnr": 19.10067553502839,
+              "ssim": 0.6405850450197855
+            },
+            "held": {
+              "loss": 0.14352434873580933,
+              "psnr": 18.820779024325866,
+              "ssim": 0.6196732521057129
+            }
+          },
+          "curve": [],
+          "recovery": [],
+          "steps": [
+            {
+              "step": 1,
+              "ms": 82.74337500915863,
+              "view": 0,
+              "memory": {
+                "active": 7731851,
+                "peak": 34315362,
+                "cache": 29455112,
+                "rss": 85213184
+              },
+              "loss": 0.33318403363227844
+            },
+            {
+              "step": 2,
+              "ms": 71.35808299062774,
+              "view": 1,
+              "memory": {
+                "active": 8587915,
+                "peak": 37755974,
+                "cache": 30307108,
+                "rss": 85934080
+              },
+              "loss": 0.3276025652885437
+            },
+            {
+              "step": 3,
+              "ms": 73.37354199262336,
+              "view": 2,
+              "memory": {
+                "active": 8440451,
+                "peak": 37870646,
+                "cache": 30651176,
+                "rss": 86671360
+              },
+              "loss": 0.3201179802417755
+            },
+            {
+              "step": 4,
+              "ms": 68.21429199771956,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 38077712,
+                "cache": 35011691,
+                "rss": 86867968
+              },
+              "loss": 0.31049150228500366
+            },
+            {
+              "step": 5,
+              "ms": 92.98208300606348,
+              "view": 1,
+              "memory": {
+                "active": 4374864,
+                "peak": 38077712,
+                "cache": 34979035,
+                "rss": 87146496
+              },
+              "loss": 0.3008737564086914
+            },
+            {
+              "step": 6,
+              "ms": 78.35720799630508,
+              "view": 2,
+              "memory": {
+                "active": 6408723,
+                "peak": 38077712,
+                "cache": 32945176,
+                "rss": 87523328
+              },
+              "loss": 0.2923243045806885
+            },
+            {
+              "step": 7,
+              "ms": 92.56854199338704,
+              "view": 0,
+              "memory": {
+                "active": 8391299,
+                "peak": 38077712,
+                "cache": 30962600,
+                "rss": 87605248
+              },
+              "loss": 0.2826443314552307
+            },
+            {
+              "step": 8,
+              "ms": 77.1695000003092,
+              "view": 1,
+              "memory": {
+                "active": 4374848,
+                "peak": 38077712,
+                "cache": 34979051,
+                "rss": 87621632
+              },
+              "loss": 0.27494364976882935
+            },
+            {
+              "step": 9,
+              "ms": 80.17704097437672,
+              "view": 2,
+              "memory": {
+                "active": 4374864,
+                "peak": 38077712,
+                "cache": 34979035,
+                "rss": 87818240
+              },
+              "loss": 0.269904762506485
+            },
+            {
+              "step": 10,
+              "ms": 84.05216599931009,
+              "view": 0,
+              "memory": {
+                "active": 6261143,
+                "peak": 38077712,
+                "cache": 33092756,
+                "rss": 88162304
+              },
+              "loss": 0.263520210981369
+            },
+            {
+              "step": 11,
+              "ms": 89.60337500320747,
+              "view": 1,
+              "memory": {
+                "active": 8489627,
+                "peak": 38634766,
+                "cache": 31323024,
+                "rss": 88178688
+              },
+              "loss": 0.2578585743904114
+            },
+            {
+              "step": 12,
+              "ms": 89.99841701006517,
+              "view": 2,
+              "memory": {
+                "active": 4358464,
+                "peak": 38634766,
+                "cache": 35634411,
+                "rss": 88260608
+              },
+              "loss": 0.2536909282207489
+            },
+            {
+              "step": 13,
+              "ms": 87.59091701358557,
+              "view": 0,
+              "memory": {
+                "active": 5309073,
+                "peak": 38634766,
+                "cache": 34683802,
+                "rss": 88686592
+              },
+              "loss": 0.2482856810092926
+            },
+            {
+              "step": 14,
+              "ms": 68.3505829947535,
+              "view": 1,
+              "memory": {
+                "active": 7539307,
+                "peak": 38634766,
+                "cache": 32469952,
+                "rss": 88752128
+              },
+              "loss": 0.24260976910591125
+            },
+            {
+              "step": 15,
+              "ms": 66.73558399779722,
+              "view": 2,
+              "memory": {
+                "active": 8178299,
+                "peak": 38634766,
+                "cache": 31814576,
+                "rss": 88768512
+              },
+              "loss": 0.23869264125823975
+            },
+            {
+              "step": 16,
+              "ms": 68.48820802406408,
+              "view": 0,
+              "memory": {
+                "active": 8276611,
+                "peak": 38634766,
+                "cache": 31716264,
+                "rss": 88997888
+              },
+              "loss": 0.23385581374168396
+            },
+            {
+              "step": 17,
+              "ms": 69.40083298832178,
+              "view": 1,
+              "memory": {
+                "active": 8211067,
+                "peak": 38634766,
+                "cache": 31781808,
+                "rss": 89014272
+              },
+              "loss": 0.22872526943683624
+            },
+            {
+              "step": 18,
+              "ms": 73.55933301732875,
+              "view": 2,
+              "memory": {
+                "active": 6507063,
+                "peak": 38634766,
+                "cache": 33485812,
+                "rss": 89325568
+              },
+              "loss": 0.22550182044506073
+            },
+            {
+              "step": 19,
+              "ms": 107.38012500223704,
+              "view": 0,
+              "memory": {
+                "active": 4342096,
+                "peak": 38634766,
+                "cache": 35650779,
+                "rss": 89391104
+              },
+              "loss": 0.22136598825454712
+            },
+            {
+              "step": 20,
+              "ms": 125.68870797986165,
+              "view": 1,
+              "memory": {
+                "active": 5309073,
+                "peak": 38634766,
+                "cache": 34749338,
+                "rss": 89407488
+              },
+              "loss": 0.21683408319950104
+            },
+            {
+              "step": 21,
+              "ms": 86.4043329784181,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38651166,
+                "cache": 35798235,
+                "rss": 89407488
+              },
+              "loss": 0.21388521790504456
+            },
+            {
+              "step": 22,
+              "ms": 86.92720800172538,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38651166,
+                "cache": 35798251,
+                "rss": 89407488
+              },
+              "loss": 0.2101074457168579
+            },
+            {
+              "step": 23,
+              "ms": 103.91654100385495,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38651166,
+                "cache": 35798235,
+                "rss": 89423872
+              },
+              "loss": 0.2057705521583557
+            },
+            {
+              "step": 24,
+              "ms": 101.00200001033954,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 38651166,
+                "cache": 35798251,
+                "rss": 89423872
+              },
+              "loss": 0.2029706835746765
+            },
+            {
+              "step": 25,
+              "ms": 97.07683301530778,
+              "view": 0,
+              "memory": {
+                "active": 4325712,
+                "peak": 38651166,
+                "cache": 35798235,
+                "rss": 89440256
+              },
+              "loss": 0.19923728704452515
+            },
+            {
+              "step": 26,
+              "ms": 91.71691699884832,
+              "view": 1,
+              "memory": {
+                "active": 5847447,
+                "peak": 38651166,
+                "cache": 34276500,
+                "rss": 89456640
+              },
+              "loss": 0.19490084052085876
+            },
+            {
+              "step": 27,
+              "ms": 93.23795800446533,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38651166,
+                "cache": 35798235,
+                "rss": 89456640
+              },
+              "loss": 0.1919478476047516
+            },
+            {
+              "step": 28,
+              "ms": 68.51008400553837,
+              "view": 0,
+              "memory": {
+                "active": 9996987,
+                "peak": 38651166,
+                "cache": 30126960,
+                "rss": 89456640
+              },
+              "loss": 0.18894511461257935
+            },
+            {
+              "step": 29,
+              "ms": 99.63954199338332,
+              "view": 1,
+              "memory": {
+                "active": 5552531,
+                "peak": 38651166,
+                "cache": 34571416,
+                "rss": 89554944
+              },
+              "loss": 0.18441015481948853
+            },
+            {
+              "step": 30,
+              "ms": 113.45775000518188,
+              "view": 2,
+              "memory": {
+                "active": 7670391,
+                "peak": 38651166,
+                "cache": 32453556,
+                "rss": 89554944
+              },
+              "loss": 0.18140089511871338
+            },
+            {
+              "step": 31,
+              "ms": 73.13966698711738,
+              "view": 0,
+              "memory": {
+                "active": 12380943,
+                "peak": 38651166,
+                "cache": 27743004,
+                "rss": 89554944
+              },
+              "loss": 0.17818938195705414
+            },
+            {
+              "step": 32,
+              "ms": 79.6577500004787,
+              "view": 1,
+              "memory": {
+                "active": 6998623,
+                "peak": 38651166,
+                "cache": 33506256,
+                "rss": 89751552
+              },
+              "loss": 0.1733977496623993
+            },
+            {
+              "step": 33,
+              "ms": 71.1121250060387,
+              "view": 2,
+              "memory": {
+                "active": 7080543,
+                "peak": 38651166,
+                "cache": 33424332,
+                "rss": 89931776
+              },
+              "loss": 0.17045125365257263
+            },
+            {
+              "step": 34,
+              "ms": 67.9639580193907,
+              "view": 0,
+              "memory": {
+                "active": 7948923,
+                "peak": 38651166,
+                "cache": 32555952,
+                "rss": 89931776
+              },
+              "loss": 0.16725465655326843
+            },
+            {
+              "step": 35,
+              "ms": 87.28358300868422,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38651166,
+                "cache": 36179163,
+                "rss": 89931776
+              },
+              "loss": 0.16138553619384766
+            },
+            {
+              "step": 36,
+              "ms": 74.53324997914024,
+              "view": 2,
+              "memory": {
+                "active": 7932539,
+                "peak": 38651166,
+                "cache": 32572336,
+                "rss": 89931776
+              },
+              "loss": 0.15865910053253174
+            },
+            {
+              "step": 37,
+              "ms": 95.25908299838193,
+              "view": 0,
+              "memory": {
+                "active": 8227451,
+                "peak": 38651166,
+                "cache": 32277424,
+                "rss": 89931776
+              },
+              "loss": 0.15556763112545013
+            },
+            {
+              "step": 38,
+              "ms": 103.41129201697186,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 38651166,
+                "cache": 36179179,
+                "rss": 89980928
+              },
+              "loss": 0.14836885035037994
+            },
+            {
+              "step": 39,
+              "ms": 93.04433400393464,
+              "view": 2,
+              "memory": {
+                "active": 5112276,
+                "peak": 38651166,
+                "cache": 35392599,
+                "rss": 89980928
+              },
+              "loss": 0.14615857601165771
+            },
+            {
+              "step": 40,
+              "ms": 87.36450001015328,
+              "view": 0,
+              "memory": {
+                "active": 5112463,
+                "peak": 38651196,
+                "cache": 35392412,
+                "rss": 89980928
+              },
+              "loss": 0.14328806102275848
+            }
+          ],
+          "elapsed_ms": 3426.0482079989742,
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "asset": null,
+          "memory_free_end": 62,
+          "state_sha": "48bb5eced75259bef95804d35dc8c596595a0fb878c1d9ab78599be2a9dd2a5e",
+          "stages": [
+            {
+              "projection_ms": 12.723457999527454,
+              "tile_sort_ms": 12.179540994111449,
+              "forward_ms": 2.5417080032639205,
+              "loss_and_image_vjp_ms": 48.80020799464546,
+              "forward_with_vjp_ms": 11.397458001738414,
+              "projection_with_vjp_ms": 30.191458004992455,
+              "interactions": 18962,
+              "full_render_ms": 21.873916004551575,
+              "full_objective_vjp_ms": 85.58054198510945,
+              "adam_ms": 7.086625002557412,
+              "memory": {
+                "active": 2982248,
+                "peak": 38651196,
+                "cache": 37522639,
+                "rss": 90947584
+              }
+            },
+            {
+              "projection_ms": 20.787957997526973,
+              "tile_sort_ms": 24.45945900399238,
+              "forward_ms": 2.0826670224778354,
+              "loss_and_image_vjp_ms": 43.61508399597369,
+              "forward_with_vjp_ms": 9.27120799315162,
+              "projection_with_vjp_ms": 21.899042010772973,
+              "interactions": 18962,
+              "full_render_ms": 20.721582986880094,
+              "full_objective_vjp_ms": 72.78408299316652,
+              "adam_ms": 4.4064999965485185,
+              "memory": {
+                "active": 2982272,
+                "peak": 38651196,
+                "cache": 37522619,
+                "rss": 90947584
+              }
+            },
+            {
+              "projection_ms": 8.14016701770015,
+              "tile_sort_ms": 10.487625026144087,
+              "forward_ms": 4.01708300341852,
+              "loss_and_image_vjp_ms": 44.81820898945443,
+              "forward_with_vjp_ms": 5.789334012661129,
+              "projection_with_vjp_ms": 16.39395800884813,
+              "interactions": 18962,
+              "full_render_ms": 17.905291984789073,
+              "full_objective_vjp_ms": 79.47641599457711,
+              "adam_ms": 8.449124987237155,
+              "memory": {
+                "active": 2982208,
+                "peak": 38651196,
+                "cache": 37522667,
+                "rss": 90947584
+              }
+            },
+            {
+              "projection_ms": 12.338333996012807,
+              "tile_sort_ms": 11.177125008543953,
+              "forward_ms": 3.053791995625943,
+              "loss_and_image_vjp_ms": 45.980541995959356,
+              "forward_with_vjp_ms": 6.064499990316108,
+              "projection_with_vjp_ms": 21.26487501664087,
+              "interactions": 18962,
+              "full_render_ms": 24.493875011103228,
+              "full_objective_vjp_ms": 89.50941701186821,
+              "adam_ms": 2.989041997352615,
+              "memory": {
+                "active": 2982224,
+                "peak": 38651196,
+                "cache": 37522651,
+                "rss": 90947584
+              }
+            },
+            {
+              "projection_ms": 16.128624993143603,
+              "tile_sort_ms": 17.748500016750768,
+              "forward_ms": 5.194958008360118,
+              "loss_and_image_vjp_ms": 43.980584014207125,
+              "forward_with_vjp_ms": 7.797416998073459,
+              "projection_with_vjp_ms": 32.4164159828797,
+              "interactions": 18962,
+              "full_render_ms": 29.791540990117937,
+              "full_objective_vjp_ms": 84.29912501014769,
+              "adam_ms": 6.574125000042841,
+              "memory": {
+                "active": 2982208,
+                "peak": 38651196,
+                "cache": 37522667,
+                "rss": 90947584
+              }
+            },
+            {
+              "projection_ms": 9.867665998172015,
+              "tile_sort_ms": 18.202458013547584,
+              "forward_ms": 1.8016250105574727,
+              "loss_and_image_vjp_ms": 50.09662499651313,
+              "forward_with_vjp_ms": 17.42279200698249,
+              "projection_with_vjp_ms": 30.15291699557565,
+              "interactions": 18962,
+              "full_render_ms": 21.482457988895476,
+              "full_objective_vjp_ms": 76.8734999874141,
+              "adam_ms": 15.86891699116677,
+              "memory": {
+                "active": 2982224,
+                "peak": 38651196,
+                "cache": 37522651,
+                "rss": 90947584
+              }
+            }
+          ]
+        },
+        "output_checksums": {
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "state_sha": "48bb5eced75259bef95804d35dc8c596595a0fb878c1d9ab78599be2a9dd2a5e"
+        }
+      }
+    },
+    {
+      "name": "integrated_4096x256x256_s.035_1_native",
+      "checkpoint": {
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "native",
+          "block": 1,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "manifest": {
+          "phase": "225",
+          "jobs": [
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "run_phase225_training_repeat.py": "7dd8151bcaec3a2e78a7bebdb1047c83477306f19f026297a0f7dc4ccdc2c0cb"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 10,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:51.339859+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:53.532395+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:27:51.339859+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:27:53.532395+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 63,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:28:02.201719+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase225_repeat_1_artifacts",
+        "report_sha": "c3080c3b7352ef4c81e96c4270d91a5434d41a51b98895d77a6be7d74f51b6a3",
+        "log_sha": "204e72ceaecc223740179b75460420d0a1a6904a7881621b8f2fe7528dd0c199"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "native",
+          "block": 1,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:28:01.785476+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.13683710992336273,
+              "psnr": 19.10066212883646,
+              "ssim": 0.6405847668647766
+            },
+            "held": {
+              "loss": 0.14352434873580933,
+              "psnr": 18.820767309243276,
+              "ssim": 0.6196730136871338
+            }
+          },
+          "curve": [],
+          "recovery": [],
+          "steps": [
+            {
+              "step": 1,
+              "ms": 70.97012500162236,
+              "view": 0,
+              "memory": {
+                "active": 6355359,
+                "peak": 36932706,
+                "cache": 30782468,
+                "rss": 86048768
+              },
+              "loss": 0.33318403363227844
+            },
+            {
+              "step": 2,
+              "ms": 85.92558300006203,
+              "view": 1,
+              "memory": {
+                "active": 7752311,
+                "peak": 38634812,
+                "cache": 31962036,
+                "rss": 86867968
+              },
+              "loss": 0.3276025652885437
+            },
+            {
+              "step": 3,
+              "ms": 80.38987498730421,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 87097344
+              },
+              "loss": 0.3201179802417755
+            },
+            {
+              "step": 4,
+              "ms": 80.1710830128286,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 87425024
+              },
+              "loss": 0.31049150228500366
+            },
+            {
+              "step": 5,
+              "ms": 80.06762500735931,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 87736320
+              },
+              "loss": 0.3008737564086914
+            },
+            {
+              "step": 6,
+              "ms": 85.13362501980737,
+              "view": 2,
+              "memory": {
+                "active": 5552531,
+                "peak": 38634812,
+                "cache": 34145432,
+                "rss": 87785472
+              },
+              "loss": 0.2923243045806885
+            },
+            {
+              "step": 7,
+              "ms": 72.83841699245386,
+              "view": 0,
+              "memory": {
+                "active": 8243843,
+                "peak": 38634812,
+                "cache": 31454120,
+                "rss": 87867392
+              },
+              "loss": 0.2826443314552307
+            },
+            {
+              "step": 8,
+              "ms": 67.90608301525936,
+              "view": 1,
+              "memory": {
+                "active": 8227459,
+                "peak": 38634812,
+                "cache": 31470504,
+                "rss": 88162304
+              },
+              "loss": 0.27494364976882935
+            },
+            {
+              "step": 9,
+              "ms": 78.85216598515399,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88358912
+              },
+              "loss": 0.2699047327041626
+            },
+            {
+              "step": 10,
+              "ms": 83.56937498319894,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 88375296
+              },
+              "loss": 0.263520210981369
+            },
+            {
+              "step": 11,
+              "ms": 86.60283300559968,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88440832
+              },
+              "loss": 0.2578585743904114
+            },
+            {
+              "step": 12,
+              "ms": 83.17537498078309,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 88604672
+              },
+              "loss": 0.2536908984184265
+            },
+            {
+              "step": 13,
+              "ms": 90.48320801230147,
+              "view": 0,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88719360
+              },
+              "loss": 0.24828559160232544
+            },
+            {
+              "step": 14,
+              "ms": 84.45887500420213,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 88768512
+              },
+              "loss": 0.2426096498966217
+            },
+            {
+              "step": 15,
+              "ms": 104.6478750067763,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88768512
+              },
+              "loss": 0.23869261145591736
+            },
+            {
+              "step": 16,
+              "ms": 89.49791701161303,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 88801280
+              },
+              "loss": 0.2338555008172989
+            },
+            {
+              "step": 17,
+              "ms": 77.79308300814591,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88965120
+              },
+              "loss": 0.22872504591941833
+            },
+            {
+              "step": 18,
+              "ms": 68.637457996374,
+              "view": 2,
+              "memory": {
+                "active": 8424075,
+                "peak": 38634812,
+                "cache": 31273888,
+                "rss": 88997888
+              },
+              "loss": 0.22550195455551147
+            },
+            {
+              "step": 19,
+              "ms": 77.57179200416431,
+              "view": 0,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 88997888
+              },
+              "loss": 0.22136574983596802
+            },
+            {
+              "step": 20,
+              "ms": 93.38500001467764,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 89030656
+              },
+              "loss": 0.21683400869369507
+            },
+            {
+              "step": 21,
+              "ms": 91.2697079766076,
+              "view": 2,
+              "memory": {
+                "active": 6359547,
+                "peak": 38634812,
+                "cache": 33338416,
+                "rss": 89276416
+              },
+              "loss": 0.2138853669166565
+            },
+            {
+              "step": 22,
+              "ms": 88.21108299889602,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 89292800
+              },
+              "loss": 0.21010734140872955
+            },
+            {
+              "step": 23,
+              "ms": 114.6219999936875,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 89292800
+              },
+              "loss": 0.2057705819606781
+            },
+            {
+              "step": 24,
+              "ms": 99.7972080076579,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 89309184
+              },
+              "loss": 0.20297054946422577
+            },
+            {
+              "step": 25,
+              "ms": 87.00908298487775,
+              "view": 0,
+              "memory": {
+                "active": 5552530,
+                "peak": 38634812,
+                "cache": 34145433,
+                "rss": 89325568
+              },
+              "loss": 0.19923719763755798
+            },
+            {
+              "step": 26,
+              "ms": 78.52612499846146,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35372267,
+                "rss": 89325568
+              },
+              "loss": 0.19490064680576324
+            },
+            {
+              "step": 27,
+              "ms": 89.9772499979008,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35372251,
+                "rss": 89341952
+              },
+              "loss": 0.19194772839546204
+            },
+            {
+              "step": 28,
+              "ms": 79.20999999623746,
+              "view": 0,
+              "memory": {
+                "active": 5309073,
+                "peak": 38634812,
+                "cache": 34388890,
+                "rss": 89341952
+              },
+              "loss": 0.18894538283348083
+            },
+            {
+              "step": 29,
+              "ms": 85.9397909953259,
+              "view": 1,
+              "memory": {
+                "active": 8194683,
+                "peak": 38634812,
+                "cache": 31519664,
+                "rss": 89341952
+              },
+              "loss": 0.18441005051136017
+            },
+            {
+              "step": 30,
+              "ms": 86.42725000390783,
+              "view": 2,
+              "memory": {
+                "active": 6359599,
+                "peak": 38634812,
+                "cache": 33747964,
+                "rss": 89358336
+              },
+              "loss": 0.18140125274658203
+            },
+            {
+              "step": 31,
+              "ms": 83.36837502429262,
+              "view": 0,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35781851,
+                "rss": 89538560
+              },
+              "loss": 0.17818936705589294
+            },
+            {
+              "step": 32,
+              "ms": 91.33379202103242,
+              "view": 1,
+              "memory": {
+                "active": 6589003,
+                "peak": 38634812,
+                "cache": 33518560,
+                "rss": 89538560
+              },
+              "loss": 0.17339785397052765
+            },
+            {
+              "step": 33,
+              "ms": 93.02804199978709,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35781851,
+                "rss": 89538560
+              },
+              "loss": 0.1704513132572174
+            },
+            {
+              "step": 34,
+              "ms": 106.70324999955483,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35781867,
+                "rss": 89604096
+              },
+              "loss": 0.16725462675094604
+            },
+            {
+              "step": 35,
+              "ms": 99.25795800518245,
+              "view": 1,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35781851,
+                "rss": 89636864
+              },
+              "loss": 0.16138574481010437
+            },
+            {
+              "step": 36,
+              "ms": 115.86091600474901,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35781867,
+                "rss": 89702400
+              },
+              "loss": 0.15865907073020935
+            },
+            {
+              "step": 37,
+              "ms": 92.32108399737626,
+              "view": 0,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35781851,
+                "rss": 89817088
+              },
+              "loss": 0.15556736290454865
+            },
+            {
+              "step": 38,
+              "ms": 78.08383301016875,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35781867,
+                "rss": 89980928
+              },
+              "loss": 0.14836861193180084
+            },
+            {
+              "step": 39,
+              "ms": 92.98299998044968,
+              "view": 2,
+              "memory": {
+                "active": 4325712,
+                "peak": 38634812,
+                "cache": 35781851,
+                "rss": 89997312
+              },
+              "loss": 0.14615818858146667
+            },
+            {
+              "step": 40,
+              "ms": 89.98783299466595,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 38634812,
+                "cache": 35781867,
+                "rss": 89997312
+              },
+              "loss": 0.1432880312204361
+            }
+          ],
+          "elapsed_ms": 3490.6766669882927,
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "asset": null,
+          "memory_free_end": 62,
+          "state_sha": "c0eb28a14a4e274c79b2fd44d1bfca0d746a224b285ff1bbf7b7a22152d5a080",
+          "stages": [
+            {
+              "projection_ms": 12.630707991775125,
+              "tile_sort_ms": 9.095582994632423,
+              "forward_ms": 2.2175420017447323,
+              "loss_and_image_vjp_ms": 41.88016598345712,
+              "forward_with_vjp_ms": 6.368500005919486,
+              "projection_with_vjp_ms": 13.99466599104926,
+              "interactions": 18962,
+              "full_render_ms": 14.578750007785857,
+              "full_objective_vjp_ms": 118.42166702263057,
+              "adam_ms": 25.377832993399352,
+              "memory": {
+                "active": 2982208,
+                "peak": 38634812,
+                "cache": 37223659,
+                "rss": 91422720
+              }
+            },
+            {
+              "projection_ms": 26.056791975861415,
+              "tile_sort_ms": 32.00308300438337,
+              "forward_ms": 14.019292022567242,
+              "loss_and_image_vjp_ms": 58.97462498978712,
+              "forward_with_vjp_ms": 27.903291978873312,
+              "projection_with_vjp_ms": 38.90479198889807,
+              "interactions": 18962,
+              "full_render_ms": 54.03379202471115,
+              "full_objective_vjp_ms": 110.0764159928076,
+              "adam_ms": 10.924333008006215,
+              "memory": {
+                "active": 2982224,
+                "peak": 38634812,
+                "cache": 37223643,
+                "rss": 91422720
+              }
+            },
+            {
+              "projection_ms": 12.096999998902902,
+              "tile_sort_ms": 16.70491701224819,
+              "forward_ms": 6.494041997939348,
+              "loss_and_image_vjp_ms": 43.859625002369285,
+              "forward_with_vjp_ms": 10.382665990618989,
+              "projection_with_vjp_ms": 35.535874980269,
+              "interactions": 18962,
+              "full_render_ms": 34.531166980741546,
+              "full_objective_vjp_ms": 98.50333302165382,
+              "adam_ms": 7.296709023648873,
+              "memory": {
+                "active": 2982208,
+                "peak": 38634812,
+                "cache": 37223659,
+                "rss": 91422720
+              }
+            },
+            {
+              "projection_ms": 6.081917003029957,
+              "tile_sort_ms": 13.933708018157631,
+              "forward_ms": 5.339707975508645,
+              "loss_and_image_vjp_ms": 40.26708300807513,
+              "forward_with_vjp_ms": 8.475833019474521,
+              "projection_with_vjp_ms": 18.827666994184256,
+              "interactions": 18962,
+              "full_render_ms": 30.866999994032085,
+              "full_objective_vjp_ms": 75.74700002442114,
+              "adam_ms": 3.333125001518056,
+              "memory": {
+                "active": 3670532,
+                "peak": 38634812,
+                "cache": 36535335,
+                "rss": 91422720
+              }
+            },
+            {
+              "projection_ms": 18.822250014636666,
+              "tile_sort_ms": 22.052165993954986,
+              "forward_ms": 2.5541660143062472,
+              "loss_and_image_vjp_ms": 47.469957993598655,
+              "forward_with_vjp_ms": 10.74041600804776,
+              "projection_with_vjp_ms": 18.973292026203126,
+              "interactions": 18962,
+              "full_render_ms": 25.808125006733462,
+              "full_objective_vjp_ms": 101.9031250034459,
+              "adam_ms": 11.655124981189147,
+              "memory": {
+                "active": 2982208,
+                "peak": 38634812,
+                "cache": 37223659,
+                "rss": 91422720
+              }
+            },
+            {
+              "projection_ms": 10.149832989554852,
+              "tile_sort_ms": 28.080166986910626,
+              "forward_ms": 14.286124991485849,
+              "loss_and_image_vjp_ms": 46.44483397714794,
+              "forward_with_vjp_ms": 23.46866700099781,
+              "projection_with_vjp_ms": 26.348415995016694,
+              "interactions": 18962,
+              "full_render_ms": 23.840125009883195,
+              "full_objective_vjp_ms": 97.07062499364838,
+              "adam_ms": 10.926707996986806,
+              "memory": {
+                "active": 2982224,
+                "peak": 38634812,
+                "cache": 37223643,
+                "rss": 91422720
+              }
+            }
+          ]
+        },
+        "output_checksums": {
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "state_sha": "c0eb28a14a4e274c79b2fd44d1bfca0d746a224b285ff1bbf7b7a22152d5a080"
+        }
+      }
+    },
+    {
+      "name": "integrated_4096x256x256_s.035_1_candidate",
+      "checkpoint": {
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "candidate",
+          "block": 1,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "manifest": {
+          "phase": "225",
+          "jobs": [
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 0,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "native",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            },
+            {
+              "kind": "integrated",
+              "workload": "4096x256x256",
+              "density": "s.035",
+              "mode": "candidate",
+              "block": 1,
+              "seed": 20106,
+              "gpu_ceiling": 35,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 40
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "run_phase225_training_repeat.py": "7dd8151bcaec3a2e78a7bebdb1047c83477306f19f026297a0f7dc4ccdc2c0cb"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 10,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:28:06.366637+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:28:08.604631+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:28:06.366637+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:28:08.604631+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 63,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:28:16.043520+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase225_repeat_1_artifacts",
+        "report_sha": "423b28230547229a3b5fe769a3c6bad761fe349dc7b3187ed376110c7b116514",
+        "log_sha": "de7d1c7ea6ec89b0cc290eff1901a4243553e872cc3c3909b3107ad36967359b"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "integrated",
+          "workload": "4096x256x256",
+          "density": "s.035",
+          "mode": "candidate",
+          "block": 1,
+          "seed": 20106,
+          "gpu_ceiling": 35,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 40
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:28:15.602946+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.1368361016114553,
+              "psnr": 19.100606045495287,
+              "ssim": 0.6405816872914633
+            },
+            "held": {
+              "loss": 0.14352282881736755,
+              "psnr": 18.820727848144948,
+              "ssim": 0.6196703910827637
+            }
+          },
+          "curve": [],
+          "recovery": [],
+          "steps": [
+            {
+              "step": 1,
+              "ms": 84.45908399880864,
+              "view": 0,
+              "memory": {
+                "active": 7531147,
+                "peak": 55293810,
+                "cache": 52359976,
+                "rss": 84197376
+              },
+              "loss": 0.3331841826438904
+            },
+            {
+              "step": 2,
+              "ms": 71.88199998927303,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60307278,
+                "cache": 57044099,
+                "rss": 84738048
+              },
+              "loss": 0.327602744102478
+            },
+            {
+              "step": 3,
+              "ms": 71.249499975238,
+              "view": 2,
+              "memory": {
+                "active": 5548177,
+                "peak": 60307278,
+                "cache": 55821618,
+                "rss": 85000192
+              },
+              "loss": 0.32011812925338745
+            },
+            {
+              "step": 4,
+              "ms": 72.02083300217055,
+              "view": 0,
+              "memory": {
+                "active": 6404571,
+                "peak": 60307278,
+                "cache": 54965224,
+                "rss": 85049344
+              },
+              "loss": 0.3104916214942932
+            },
+            {
+              "step": 5,
+              "ms": 78.12733299215324,
+              "view": 1,
+              "memory": {
+                "active": 5912983,
+                "peak": 60307278,
+                "cache": 55473196,
+                "rss": 85508096
+              },
+              "loss": 0.30087387561798096
+            },
+            {
+              "step": 6,
+              "ms": 69.86187500297092,
+              "view": 2,
+              "memory": {
+                "active": 8043131,
+                "peak": 60307278,
+                "cache": 53343048,
+                "rss": 85704704
+              },
+              "loss": 0.29232439398765564
+            },
+            {
+              "step": 7,
+              "ms": 63.89020799542777,
+              "view": 0,
+              "memory": {
+                "active": 7371367,
+                "peak": 60307278,
+                "cache": 54014812,
+                "rss": 86065152
+              },
+              "loss": 0.28264445066452026
+            },
+            {
+              "step": 8,
+              "ms": 58.775083016371354,
+              "view": 1,
+              "memory": {
+                "active": 8551047,
+                "peak": 60307278,
+                "cache": 52851516,
+                "rss": 86130688
+              },
+              "loss": 0.2749437391757965
+            },
+            {
+              "step": 9,
+              "ms": 70.17525000264868,
+              "view": 2,
+              "memory": {
+                "active": 5532049,
+                "peak": 60311366,
+                "cache": 56001586,
+                "rss": 86212608
+              },
+              "loss": 0.2699047923088074
+            },
+            {
+              "step": 10,
+              "ms": 82.95949999592267,
+              "view": 0,
+              "memory": {
+                "active": 4309312,
+                "peak": 60696526,
+                "cache": 57552003,
+                "rss": 86622208
+              },
+              "loss": 0.2635202407836914
+            },
+            {
+              "step": 11,
+              "ms": 65.6218339863699,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 57519235,
+                "rss": 86982656
+              },
+              "loss": 0.2578585743904114
+            },
+            {
+              "step": 12,
+              "ms": 68.05824997718446,
+              "view": 2,
+              "memory": {
+                "active": 7535211,
+                "peak": 60696526,
+                "cache": 54326104,
+                "rss": 87015424
+              },
+              "loss": 0.2536908984184265
+            },
+            {
+              "step": 13,
+              "ms": 70.03108400385827,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 57617795,
+                "rss": 87064576
+              },
+              "loss": 0.24828559160232544
+            },
+            {
+              "step": 14,
+              "ms": 72.9747079894878,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 57634179,
+                "rss": 87113728
+              },
+              "loss": 0.24260973930358887
+            },
+            {
+              "step": 15,
+              "ms": 78.75279200379737,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 57617795,
+                "rss": 87113728
+              },
+              "loss": 0.2386927306652069
+            },
+            {
+              "step": 16,
+              "ms": 73.30679098959081,
+              "view": 0,
+              "memory": {
+                "active": 5112234,
+                "peak": 60696526,
+                "cache": 56847641,
+                "rss": 87195648
+              },
+              "loss": 0.2338557243347168
+            },
+            {
+              "step": 17,
+              "ms": 79.04262500233017,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 57617795,
+                "rss": 87277568
+              },
+              "loss": 0.2287251353263855
+            },
+            {
+              "step": 18,
+              "ms": 83.05766599369235,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 57634179,
+                "rss": 87310336
+              },
+              "loss": 0.22550177574157715
+            },
+            {
+              "step": 19,
+              "ms": 65.68666599923745,
+              "view": 0,
+              "memory": {
+                "active": 6388231,
+                "peak": 60696526,
+                "cache": 55571644,
+                "rss": 87523328
+              },
+              "loss": 0.22136589884757996
+            },
+            {
+              "step": 20,
+              "ms": 73.43029099865817,
+              "view": 1,
+              "memory": {
+                "active": 5112234,
+                "peak": 60696526,
+                "cache": 56847641,
+                "rss": 87523328
+              },
+              "loss": 0.21683375537395477
+            },
+            {
+              "step": 21,
+              "ms": 74.42362501751631,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 57617795,
+                "rss": 87539712
+              },
+              "loss": 0.21388499438762665
+            },
+            {
+              "step": 22,
+              "ms": 92.68158301711082,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 57634179,
+                "rss": 87539712
+              },
+              "loss": 0.21010753512382507
+            },
+            {
+              "step": 23,
+              "ms": 65.09366701357067,
+              "view": 1,
+              "memory": {
+                "active": 6277519,
+                "peak": 60696526,
+                "cache": 55682356,
+                "rss": 87851008
+              },
+              "loss": 0.20577040314674377
+            },
+            {
+              "step": 24,
+              "ms": 66.82499998714775,
+              "view": 2,
+              "memory": {
+                "active": 8469123,
+                "peak": 60696526,
+                "cache": 53490752,
+                "rss": 87949312
+              },
+              "loss": 0.20297029614448547
+            },
+            {
+              "step": 25,
+              "ms": 80.70574997691438,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224003,
+                "rss": 88031232
+              },
+              "loss": 0.19923728704452515
+            },
+            {
+              "step": 26,
+              "ms": 71.2323329935316,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240387,
+                "rss": 88080384
+              },
+              "loss": 0.194900780916214
+            },
+            {
+              "step": 27,
+              "ms": 74.23524998011999,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224003,
+                "rss": 88096768
+              },
+              "loss": 0.19194799661636353
+            },
+            {
+              "step": 28,
+              "ms": 72.10200000554323,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88178688
+              },
+              "loss": 0.1889449656009674
+            },
+            {
+              "step": 29,
+              "ms": 86.2765829951968,
+              "view": 1,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224039,
+                "rss": 88178688
+              },
+              "loss": 0.18440988659858704
+            },
+            {
+              "step": 30,
+              "ms": 68.17270899773575,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88178688
+              },
+              "loss": 0.18140161037445068
+            },
+            {
+              "step": 31,
+              "ms": 63.313124992419034,
+              "view": 0,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224039,
+                "rss": 88440832
+              },
+              "loss": 0.17818892002105713
+            },
+            {
+              "step": 32,
+              "ms": 78.23933401959948,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88473600
+              },
+              "loss": 0.17339740693569183
+            },
+            {
+              "step": 33,
+              "ms": 84.22083299956284,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224039,
+                "rss": 88539136
+              },
+              "loss": 0.17045114934444427
+            },
+            {
+              "step": 34,
+              "ms": 70.54654200328514,
+              "view": 0,
+              "memory": {
+                "active": 6519343,
+                "peak": 60696526,
+                "cache": 56046776,
+                "rss": 88571904
+              },
+              "loss": 0.16725309193134308
+            },
+            {
+              "step": 35,
+              "ms": 68.34491601330228,
+              "view": 1,
+              "memory": {
+                "active": 5826959,
+                "peak": 60696526,
+                "cache": 56739160,
+                "rss": 88588288
+              },
+              "loss": 0.16138501465320587
+            },
+            {
+              "step": 36,
+              "ms": 79.57820800947957,
+              "view": 2,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88588288
+              },
+              "loss": 0.15865740180015564
+            },
+            {
+              "step": 37,
+              "ms": 68.02887501544319,
+              "view": 0,
+              "memory": {
+                "active": 8895135,
+                "peak": 60696526,
+                "cache": 53670984,
+                "rss": 88588288
+              },
+              "loss": 0.15556737780570984
+            },
+            {
+              "step": 38,
+              "ms": 95.76662501785904,
+              "view": 1,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88588288
+              },
+              "loss": 0.14836761355400085
+            },
+            {
+              "step": 39,
+              "ms": 72.01491700834595,
+              "view": 2,
+              "memory": {
+                "active": 4342080,
+                "peak": 60696526,
+                "cache": 58224039,
+                "rss": 88588288
+              },
+              "loss": 0.14615777134895325
+            },
+            {
+              "step": 40,
+              "ms": 87.88162498967722,
+              "view": 0,
+              "memory": {
+                "active": 4325696,
+                "peak": 60696526,
+                "cache": 58240423,
+                "rss": 88637440
+              },
+              "loss": 0.1432870626449585
+            }
+          ],
+          "elapsed_ms": 2976.676167018013,
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "asset": null,
+          "memory_free_end": 62,
+          "state_sha": "56fb07cee60f698ee76b75fc70aa68be71dd299d75bfad339471cb387fa6d4e4",
+          "stages": [
+            {
+              "projection_ms": 20.733792014652863,
+              "tile_sort_ms": 10.043332993518561,
+              "forward_ms": 2.158957999199629,
+              "loss_and_image_vjp_ms": 36.439709016121924,
+              "forward_with_vjp_ms": 11.466541996924207,
+              "projection_with_vjp_ms": 14.757083001313731,
+              "interactions": 18962,
+              "full_render_ms": 18.307958991499618,
+              "full_objective_vjp_ms": 79.31908400496468,
+              "adam_ms": 5.3052080038469285,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89849856
+              }
+            },
+            {
+              "projection_ms": 29.429125017486513,
+              "tile_sort_ms": 8.950333023676649,
+              "forward_ms": 3.2721250026952475,
+              "loss_and_image_vjp_ms": 37.44016698328778,
+              "forward_with_vjp_ms": 12.350083008641377,
+              "projection_with_vjp_ms": 14.619499997934327,
+              "interactions": 18962,
+              "full_render_ms": 22.58683298714459,
+              "full_objective_vjp_ms": 69.17941698338836,
+              "adam_ms": 7.3383330018259585,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89849856
+              }
+            },
+            {
+              "projection_ms": 13.851124997017905,
+              "tile_sort_ms": 9.386374993482605,
+              "forward_ms": 2.838707994669676,
+              "loss_and_image_vjp_ms": 37.93562500504777,
+              "forward_with_vjp_ms": 9.81233298080042,
+              "projection_with_vjp_ms": 47.72712499834597,
+              "interactions": 18962,
+              "full_render_ms": 22.787875001085922,
+              "full_objective_vjp_ms": 76.54900001944043,
+              "adam_ms": 3.376207983819768,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89866240
+              }
+            },
+            {
+              "projection_ms": 10.776041017379612,
+              "tile_sort_ms": 4.184791992884129,
+              "forward_ms": 6.531749997520819,
+              "loss_and_image_vjp_ms": 39.292542001931,
+              "forward_with_vjp_ms": 5.949957994744182,
+              "projection_with_vjp_ms": 29.627625015564263,
+              "interactions": 18962,
+              "full_render_ms": 34.57091600284912,
+              "full_objective_vjp_ms": 73.1481250259094,
+              "adam_ms": 20.017542003188282,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89882624
+              }
+            },
+            {
+              "projection_ms": 16.05433301301673,
+              "tile_sort_ms": 7.009749999269843,
+              "forward_ms": 3.5074580227956176,
+              "loss_and_image_vjp_ms": 37.82291599782184,
+              "forward_with_vjp_ms": 8.52616599877365,
+              "projection_with_vjp_ms": 27.90491600171663,
+              "interactions": 18962,
+              "full_render_ms": 17.04462501220405,
+              "full_objective_vjp_ms": 77.36016699345782,
+              "adam_ms": 30.508916010148823,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89882624
+              }
+            },
+            {
+              "projection_ms": 17.084124992834404,
+              "tile_sort_ms": 16.647124983137473,
+              "forward_ms": 13.923291000537574,
+              "loss_and_image_vjp_ms": 35.281124990433455,
+              "forward_with_vjp_ms": 12.549125007353723,
+              "projection_with_vjp_ms": 19.757958012633026,
+              "interactions": 18962,
+              "full_render_ms": 31.051000027218834,
+              "full_objective_vjp_ms": 75.91641700128093,
+              "adam_ms": 6.585708993952721,
+              "memory": {
+                "active": 2982208,
+                "peak": 60696526,
+                "cache": 59682215,
+                "rss": 89882624
+              }
+            }
+          ]
+        },
+        "output_checksums": {
+          "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+          "state_sha": "56fb07cee60f698ee76b75fc70aa68be71dd299d75bfad339471cb387fa6d4e4"
+        }
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase225_repeat_1_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-05T06:26:26.239936+00:00"
+  },
+  "manifest": {
+    "phase": "225",
+    "jobs": [
+      {
+        "kind": "integrated",
+        "workload": "4096x256x256",
+        "density": "s.035",
+        "mode": "candidate",
+        "block": 0,
+        "seed": 20106,
+        "gpu_ceiling": 35,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 40
+      },
+      {
+        "kind": "integrated",
+        "workload": "4096x256x256",
+        "density": "s.035",
+        "mode": "native",
+        "block": 0,
+        "seed": 20106,
+        "gpu_ceiling": 35,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 40
+      },
+      {
+        "kind": "integrated",
+        "workload": "4096x256x256",
+        "density": "s.035",
+        "mode": "native",
+        "block": 1,
+        "seed": 20106,
+        "gpu_ceiling": 35,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 40
+      },
+      {
+        "kind": "integrated",
+        "workload": "4096x256x256",
+        "density": "s.035",
+        "mode": "candidate",
+        "block": 1,
+        "seed": 20106,
+        "gpu_ceiling": 35,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 40
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+      "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+      "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+      "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+      "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+      "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+      "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+      "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+      "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+      "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+      "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+      "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+      "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+      "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+      "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+      "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+      "run_phase225_training_repeat.py": "7dd8151bcaec3a2e78a7bebdb1047c83477306f19f026297a0f7dc4ccdc2c0cb"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "integrated_4096x256x256_s.035_1_candidate",
+    "returncode": 0
+  },
+  "matrix": {
+    "0": {
+      "candidate": {
+        "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+        "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+        "first_ms": 89.87220798735507,
+        "warm_ms": 74.98762549948879,
+        "final": {
+          "train": {
+            "loss": 0.1368364542722702,
+            "psnr": 19.10068002377005,
+            "ssim": 0.6405861179033915
+          },
+          "held": {
+            "loss": 0.14352315664291382,
+            "psnr": 18.820800604823887,
+            "ssim": 0.6196748614311218
+          }
+        },
+        "elapsed_ms": 3131.757416005712,
+        "stage_ms": {
+          "projection_ms": 14.945333998184651,
+          "tile_sort_ms": 8.085084002232179,
+          "forward_ms": 3.1746249878779054,
+          "loss_and_image_vjp_ms": 39.70345898414962,
+          "forward_with_vjp_ms": 7.4878330051433295,
+          "projection_with_vjp_ms": 19.616083009168506,
+          "full_render_ms": 19.024792010895908,
+          "full_objective_vjp_ms": 67.16612499440089,
+          "adam_ms": 7.937624992337078
+        },
+        "interaction_counts": [
+          18962,
+          18962,
+          18962,
+          18962,
+          18962,
+          18962
+        ]
+      },
+      "native": {
+        "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+        "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+        "first_ms": 82.74337500915863,
+        "warm_ms": 87.1053955052048,
+        "final": {
+          "train": {
+            "loss": 0.13683703045050302,
+            "psnr": 19.10067553502839,
+            "ssim": 0.6405850450197855
+          },
+          "held": {
+            "loss": 0.14352434873580933,
+            "psnr": 18.820779024325866,
+            "ssim": 0.6196732521057129
+          }
+        },
+        "elapsed_ms": 3426.0482079989742,
+        "stage_ms": {
+          "projection_ms": 12.338333996012807,
+          "tile_sort_ms": 17.748500016750768,
+          "forward_ms": 3.053791995625943,
+          "loss_and_image_vjp_ms": 44.81820898945443,
+          "forward_with_vjp_ms": 7.797416998073459,
+          "projection_with_vjp_ms": 21.899042010772973,
+          "full_render_ms": 21.482457988895476,
+          "full_objective_vjp_ms": 79.47641599457711,
+          "adam_ms": 6.574125000042841
+        },
+        "interaction_counts": [
+          18962,
+          18962,
+          18962,
+          18962,
+          18962,
+          18962
+        ]
+      },
+      "warm_speedup": 1.1615969291599801
+    },
+    "1": {
+      "native": {
+        "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+        "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+        "first_ms": 70.97012500162236,
+        "warm_ms": 86.51504150475375,
+        "final": {
+          "train": {
+            "loss": 0.13683710992336273,
+            "psnr": 19.10066212883646,
+            "ssim": 0.6405847668647766
+          },
+          "held": {
+            "loss": 0.14352434873580933,
+            "psnr": 18.820767309243276,
+            "ssim": 0.6196730136871338
+          }
+        },
+        "elapsed_ms": 3490.6766669882927,
+        "stage_ms": {
+          "projection_ms": 12.096999998902902,
+          "tile_sort_ms": 22.052165993954986,
+          "forward_ms": 6.494041997939348,
+          "loss_and_image_vjp_ms": 46.44483397714794,
+          "forward_with_vjp_ms": 10.74041600804776,
+          "projection_with_vjp_ms": 26.348415995016694,
+          "full_render_ms": 30.866999994032085,
+          "full_objective_vjp_ms": 98.50333302165382,
+          "adam_ms": 10.924333008006215
+        },
+        "interaction_counts": [
+          18962,
+          18962,
+          18962,
+          18962,
+          18962,
+          18962
+        ]
+      },
+      "candidate": {
+        "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+        "initial_rgb_sha": "5073fe7cfd8c500947548c4989a63d7488c368e098ee0242421b1a48bc42c6c6",
+        "first_ms": 84.45908399880864,
+        "warm_ms": 72.06141650385689,
+        "final": {
+          "train": {
+            "loss": 0.1368361016114553,
+            "psnr": 19.100606045495287,
+            "ssim": 0.6405816872914633
+          },
+          "held": {
+            "loss": 0.14352282881736755,
+            "psnr": 18.820727848144948,
+            "ssim": 0.6196703910827637
+          }
+        },
+        "elapsed_ms": 2976.676167018013,
+        "stage_ms": {
+          "projection_ms": 16.05433301301673,
+          "tile_sort_ms": 8.950333023676649,
+          "forward_ms": 3.5074580227956176,
+          "loss_and_image_vjp_ms": 37.82291599782184,
+          "forward_with_vjp_ms": 9.81233298080042,
+          "projection_with_vjp_ms": 27.90491600171663,
+          "full_render_ms": 22.787875001085922,
+          "full_objective_vjp_ms": 75.91641700128093,
+          "adam_ms": 7.3383330018259585
+        },
+        "interaction_counts": [
+          18962,
+          18962,
+          18962,
+          18962,
+          18962,
+          18962
+        ]
+      },
+      "warm_speedup": 1.2005737009086308
+    }
+  },
+  "reused": 0,
+  "executed_verified": 4,
+  "cooldown_events": 0,
+  "peak_admitted_pct": 11
+}

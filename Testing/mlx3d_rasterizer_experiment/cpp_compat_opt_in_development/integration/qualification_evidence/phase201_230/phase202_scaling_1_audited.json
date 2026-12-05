@@ -1,0 +1,630 @@
+{
+  "phase": "202",
+  "status": "PASS",
+  "raw_status": "PASS",
+  "aggregation_repair": null,
+  "rows": [
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "64x48x36",
+        "density": "s0.11",
+        "mode": "native",
+        "block": 0,
+        "seed": 20101,
+        "n": 64,
+        "w": 48,
+        "h": 36,
+        "footprint": 0.11,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "f4fb099a3975a07e9f144c5e1675fbdafd2f111d36723a8450d1e4f2fef69271",
+      "warm_ms": 25.435083502088673,
+      "peak_bytes": 1305258,
+      "elapsed_ms": 288.7500830111094,
+      "initial": {
+        "train": {
+          "loss": 0.2948904832204183,
+          "psnr": 16.156513824312615,
+          "ssim": 0.09536668409903844
+        },
+        "held": {
+          "loss": 0.2929690480232239,
+          "psnr": 16.23174644916316,
+          "ssim": 0.09934333711862564
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.2417995979388555,
+          "psnr": 17.50246984758215,
+          "ssim": 0.2429952770471573
+        },
+        "held": {
+          "loss": 0.24096935987472534,
+          "psnr": 17.474865081911222,
+          "ssim": 0.24965088069438934
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 4.083082982106134,
+          "tile_sort_ms": 3.8016249891370535,
+          "forward_ms": 0.8511659980285913,
+          "loss_and_image_vjp_ms": 3.7811669753864408,
+          "forward_with_vjp_ms": 0.9963330230675638,
+          "projection_with_vjp_ms": 10.789332998683676,
+          "interactions": 213
+        },
+        {
+          "projection_ms": 4.475499998079613,
+          "tile_sort_ms": 3.6802499962504953,
+          "forward_ms": 0.9450830111745745,
+          "loss_and_image_vjp_ms": 3.4875420096796006,
+          "forward_with_vjp_ms": 1.3102079974487424,
+          "projection_with_vjp_ms": 11.868333007441834,
+          "interactions": 213
+        },
+        {
+          "projection_ms": 4.846791009185836,
+          "tile_sort_ms": 4.03075001668185,
+          "forward_ms": 0.9757920051924884,
+          "loss_and_image_vjp_ms": 3.5031670122407377,
+          "forward_with_vjp_ms": 1.1410829902160913,
+          "projection_with_vjp_ms": 10.54454199038446,
+          "interactions": 213
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "64x48x36",
+        "density": "s0.11",
+        "mode": "reference",
+        "block": 0,
+        "seed": 20101,
+        "n": 64,
+        "w": 48,
+        "h": 36,
+        "footprint": 0.11,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "f4fb099a3975a07e9f144c5e1675fbdafd2f111d36723a8450d1e4f2fef69271",
+      "warm_ms": 30.099646013695747,
+      "peak_bytes": 28307118,
+      "elapsed_ms": 317.01450000400655,
+      "initial": {
+        "train": {
+          "loss": 0.2948904832204183,
+          "psnr": 16.156513824312615,
+          "ssim": 0.09536668658256531
+        },
+        "held": {
+          "loss": 0.2929690480232239,
+          "psnr": 16.23174644916316,
+          "ssim": 0.09934334456920624
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.2417996128400167,
+          "psnr": 17.50246969690395,
+          "ssim": 0.24299529691537222
+        },
+        "held": {
+          "loss": 0.24096938967704773,
+          "psnr": 17.474865081911222,
+          "ssim": 0.24965083599090576
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 5.900666990783066,
+          "tile_sort_ms": 10.388666996732354,
+          "forward_ms": 5.265957996016368,
+          "loss_and_image_vjp_ms": 9.809083014260978,
+          "forward_with_vjp_ms": 4.45766601478681,
+          "projection_with_vjp_ms": 21.24125001137145,
+          "interactions": 213
+        },
+        {
+          "projection_ms": 3.6429589963518083,
+          "tile_sort_ms": 5.0721250008791685,
+          "forward_ms": 0.9682079835329205,
+          "loss_and_image_vjp_ms": 5.006084014894441,
+          "forward_with_vjp_ms": 2.2655829961877316,
+          "projection_with_vjp_ms": 12.354375008726493,
+          "interactions": 213
+        },
+        {
+          "projection_ms": 4.307916999096051,
+          "tile_sort_ms": 8.465041988529265,
+          "forward_ms": 1.762458006851375,
+          "loss_and_image_vjp_ms": 4.7039999917615205,
+          "forward_with_vjp_ms": 1.4392499870155007,
+          "projection_with_vjp_ms": 12.313457991695032,
+          "interactions": 213
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "64x128x128",
+        "density": "s0.11",
+        "mode": "reference",
+        "block": 1,
+        "seed": 20102,
+        "n": 64,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.11,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "86c967d6e12875a3d4c807612d36b29271b2926ba0df3e95f9a67bc33654339e",
+      "warm_ms": 75.56829198438209,
+      "peak_bytes": 352666750,
+      "elapsed_ms": 1035.5777500080876,
+      "initial": {
+        "train": {
+          "loss": 0.2949455678462982,
+          "psnr": 15.5528598985919,
+          "ssim": 0.1557877709468206
+        },
+        "held": {
+          "loss": 0.2956058084964752,
+          "psnr": 15.531629327157008,
+          "ssim": 0.15548603236675262
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.2430597941080729,
+          "psnr": 16.61046513205386,
+          "ssim": 0.3069177071253459
+        },
+        "held": {
+          "loss": 0.24578101933002472,
+          "psnr": 16.56248508847304,
+          "ssim": 0.2990463674068451
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 4.458124982193112,
+          "tile_sort_ms": 3.791374998399988,
+          "forward_ms": 3.099875000771135,
+          "loss_and_image_vjp_ms": 11.253208009293303,
+          "forward_with_vjp_ms": 3.3557080023456365,
+          "projection_with_vjp_ms": 10.92716699349694,
+          "interactions": 599
+        },
+        {
+          "projection_ms": 5.085458979010582,
+          "tile_sort_ms": 3.4064579813275486,
+          "forward_ms": 0.7951250008773059,
+          "loss_and_image_vjp_ms": 10.316291998606175,
+          "forward_with_vjp_ms": 1.4997919788584113,
+          "projection_with_vjp_ms": 10.940375010250136,
+          "interactions": 599
+        },
+        {
+          "projection_ms": 3.914583008736372,
+          "tile_sort_ms": 3.9000840042717755,
+          "forward_ms": 1.1008330038748682,
+          "loss_and_image_vjp_ms": 10.974500008160248,
+          "forward_with_vjp_ms": 1.5552089898847044,
+          "projection_with_vjp_ms": 10.447250009747222,
+          "interactions": 599
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "64x128x128",
+        "density": "s0.11",
+        "mode": "native",
+        "block": 1,
+        "seed": 20102,
+        "n": 64,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.11,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "86c967d6e12875a3d4c807612d36b29271b2926ba0df3e95f9a67bc33654339e",
+      "warm_ms": 31.753791496157646,
+      "peak_bytes": 7378750,
+      "elapsed_ms": 335.71562499855645,
+      "initial": {
+        "train": {
+          "loss": 0.2949455678462982,
+          "psnr": 15.5528598985919,
+          "ssim": 0.1557877759138743
+        },
+        "held": {
+          "loss": 0.2956058084964752,
+          "psnr": 15.531629327157008,
+          "ssim": 0.15548601746559143
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.243059774239858,
+          "psnr": 16.610465255643874,
+          "ssim": 0.3069177468617757
+        },
+        "held": {
+          "loss": 0.24578101933002472,
+          "psnr": 16.56248508847304,
+          "ssim": 0.2990463972091675
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 4.923915985273197,
+          "tile_sort_ms": 4.275874991435558,
+          "forward_ms": 0.8585830219089985,
+          "loss_and_image_vjp_ms": 11.580333986785263,
+          "forward_with_vjp_ms": 1.5542919863946736,
+          "projection_with_vjp_ms": 13.544459012337029,
+          "interactions": 599
+        },
+        {
+          "projection_ms": 4.812375002074987,
+          "tile_sort_ms": 3.9624589844606817,
+          "forward_ms": 0.8458330121356994,
+          "loss_and_image_vjp_ms": 11.738250002963468,
+          "forward_with_vjp_ms": 1.626290992135182,
+          "projection_with_vjp_ms": 12.949958996614441,
+          "interactions": 599
+        },
+        {
+          "projection_ms": 5.233333009527996,
+          "tile_sort_ms": 4.584667010931298,
+          "forward_ms": 0.9307499858550727,
+          "loss_and_image_vjp_ms": 11.771416990086436,
+          "forward_with_vjp_ms": 1.3604999985545874,
+          "projection_with_vjp_ms": 11.327292013447732,
+          "interactions": 599
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "1024x128x128",
+        "density": "s0.07",
+        "mode": "native",
+        "block": 2,
+        "seed": 20103,
+        "n": 1024,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.07,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "216daeb621f191d9953b9daa813d98d48f8acaeb220310e8499f180b6e900bb5",
+      "warm_ms": 27.135979500599205,
+      "peak_bytes": 9398126,
+      "elapsed_ms": 262.0531670108903,
+      "initial": {
+        "train": {
+          "loss": 0.329809029897054,
+          "psnr": 13.70025898036693,
+          "ssim": 0.1316509743531545
+        },
+        "held": {
+          "loss": 0.3296704888343811,
+          "psnr": 13.691716671333218,
+          "ssim": 0.1334991455078125
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.24907802045345306,
+          "psnr": 16.429385597013525,
+          "ssim": 0.2939770817756653
+        },
+        "held": {
+          "loss": 0.24947279691696167,
+          "psnr": 16.41892074852078,
+          "ssim": 0.2921663522720337
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 4.652125004213303,
+          "tile_sort_ms": 7.426041993312538,
+          "forward_ms": 1.0217090020887554,
+          "loss_and_image_vjp_ms": 10.450667003169656,
+          "forward_with_vjp_ms": 2.0000000076834112,
+          "projection_with_vjp_ms": 10.469874978298321,
+          "interactions": 4414
+        },
+        {
+          "projection_ms": 4.297999985283241,
+          "tile_sort_ms": 4.94679098483175,
+          "forward_ms": 1.0347090137656778,
+          "loss_and_image_vjp_ms": 10.929666983429343,
+          "forward_with_vjp_ms": 1.8106670177076012,
+          "projection_with_vjp_ms": 8.242167008575052,
+          "interactions": 4414
+        },
+        {
+          "projection_ms": 7.812041993020102,
+          "tile_sort_ms": 4.439665994141251,
+          "forward_ms": 0.9387080208398402,
+          "loss_and_image_vjp_ms": 11.523125023813918,
+          "forward_with_vjp_ms": 1.7615830001886934,
+          "projection_with_vjp_ms": 8.91216698801145,
+          "interactions": 4414
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.025",
+        "mode": "native",
+        "block": 3,
+        "seed": 20104,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.025,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "bc9cf5f0d9562508db6dc04a8e620a665fde5057229fd8875c00646c531750dc",
+      "warm_ms": 31.17733351245988,
+      "peak_bytes": 15333712,
+      "elapsed_ms": 314.52262500533834,
+      "initial": {
+        "train": {
+          "loss": 0.34127893050511676,
+          "psnr": 13.884209797137409,
+          "ssim": 0.060340036948521934
+        },
+        "held": {
+          "loss": 0.341196745634079,
+          "psnr": 13.880465383757468,
+          "ssim": 0.06133314222097397
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.2764161725838979,
+          "psnr": 16.158670063261653,
+          "ssim": 0.1748574177424113
+        },
+        "held": {
+          "loss": 0.2796930968761444,
+          "psnr": 16.142889821420553,
+          "ssim": 0.16025285422801971
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 6.772041990188882,
+          "tile_sort_ms": 7.320000004256144,
+          "forward_ms": 1.9003329798579216,
+          "loss_and_image_vjp_ms": 11.111707979580387,
+          "forward_with_vjp_ms": 2.4079580034594983,
+          "projection_with_vjp_ms": 11.709665996022522,
+          "interactions": 8903
+        },
+        {
+          "projection_ms": 8.32262498443015,
+          "tile_sort_ms": 4.230833990732208,
+          "forward_ms": 1.3717089896090329,
+          "loss_and_image_vjp_ms": 11.181000008946285,
+          "forward_with_vjp_ms": 2.450541011057794,
+          "projection_with_vjp_ms": 14.702249987749383,
+          "interactions": 8903
+        },
+        {
+          "projection_ms": 5.217792000621557,
+          "tile_sort_ms": 4.840957990381867,
+          "forward_ms": 1.4160829887259752,
+          "loss_and_image_vjp_ms": 10.860208014491946,
+          "forward_with_vjp_ms": 2.2950000129640102,
+          "projection_with_vjp_ms": 15.808875003131106,
+          "interactions": 8903
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.14",
+        "mode": "native",
+        "block": 4,
+        "seed": 20105,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.14,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "b5d76d900ae0db7d6e150e07e245b22d4b382c66cb3f184af33f9287be9f4601",
+      "warm_ms": 33.8242705038283,
+      "peak_bytes": 17583238,
+      "elapsed_ms": 339.17912500328384,
+      "initial": {
+        "train": {
+          "loss": 0.3207991421222687,
+          "psnr": 12.22091603365642,
+          "ssim": 0.2997348407904307
+        },
+        "held": {
+          "loss": 0.3239296078681946,
+          "psnr": 12.156877734672713,
+          "ssim": 0.29664939641952515
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.19762036204338074,
+          "psnr": 16.593856752380276,
+          "ssim": 0.5515098373095194
+        },
+        "held": {
+          "loss": 0.2053273320198059,
+          "psnr": 16.359314060613602,
+          "ssim": 0.5332117080688477
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 7.803707994753495,
+          "tile_sort_ms": 3.915959008736536,
+          "forward_ms": 2.3608749906998128,
+          "loss_and_image_vjp_ms": 10.125041997525841,
+          "forward_with_vjp_ms": 5.455499980598688,
+          "projection_with_vjp_ms": 13.722082978347316,
+          "interactions": 40041
+        },
+        {
+          "projection_ms": 6.413458002498373,
+          "tile_sort_ms": 3.4478330053389072,
+          "forward_ms": 2.204166987212375,
+          "loss_and_image_vjp_ms": 10.626041010254994,
+          "forward_with_vjp_ms": 6.583084003068507,
+          "projection_with_vjp_ms": 10.997667006449774,
+          "interactions": 40041
+        },
+        {
+          "projection_ms": 5.350292020011693,
+          "tile_sort_ms": 4.010208998806775,
+          "forward_ms": 2.2085410018917173,
+          "loss_and_image_vjp_ms": 12.602249975316226,
+          "forward_with_vjp_ms": 5.513250012882054,
+          "projection_with_vjp_ms": 10.648124996805564,
+          "interactions": 40041
+        }
+      ],
+      "recovery": null
+    },
+    {
+      "job": {
+        "kind": "scale",
+        "workload": "4096x256x256",
+        "density": "s0.035",
+        "mode": "native",
+        "block": 5,
+        "seed": 20106,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+      "warm_ms": 63.20552100078203,
+      "peak_bytes": 37239888,
+      "elapsed_ms": 670.199208019767,
+      "initial": {
+        "train": {
+          "loss": 0.333179235458374,
+          "psnr": 13.457731986827966,
+          "ssim": 0.13745145499706268
+        },
+        "held": {
+          "loss": 0.33308398723602295,
+          "psnr": 13.460556568239323,
+          "ssim": 0.13753165304660797
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.25835440556208294,
+          "psnr": 16.053554864508534,
+          "ssim": 0.27838977177937824
+        },
+        "held": {
+          "loss": 0.26007795333862305,
+          "psnr": 16.0388739349041,
+          "ssim": 0.271647572517395
+        }
+      },
+      "measurements": [
+        {
+          "projection_ms": 5.595041991909966,
+          "tile_sort_ms": 3.530042013153434,
+          "forward_ms": 1.3542090018745512,
+          "loss_and_image_vjp_ms": 42.36637498252094,
+          "forward_with_vjp_ms": 4.023832996608689,
+          "projection_with_vjp_ms": 11.10283299931325,
+          "interactions": 17751
+        },
+        {
+          "projection_ms": 4.781208990607411,
+          "tile_sort_ms": 3.4393329988233745,
+          "forward_ms": 1.3256249949336052,
+          "loss_and_image_vjp_ms": 43.60058400197886,
+          "forward_with_vjp_ms": 4.392125003505498,
+          "projection_with_vjp_ms": 12.444917025277391,
+          "interactions": 17751
+        },
+        {
+          "projection_ms": 5.80720801372081,
+          "tile_sort_ms": 3.4287089947611094,
+          "forward_ms": 1.344624994089827,
+          "loss_and_image_vjp_ms": 42.21229100949131,
+          "forward_with_vjp_ms": 4.7796669823583215,
+          "projection_with_vjp_ms": 13.247958006104454,
+          "interactions": 17751
+        }
+      ],
+      "recovery": null
+    }
+  ],
+  "workers": 8,
+  "reused": 0,
+  "max_gpu": 27,
+  "min_free": 70,
+  "dependency_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "raw_sha": "162aaa0f019aa7e3e69829d8d7e691a53a7c36ed7019dd811d2e3de175a4fad5"
+}

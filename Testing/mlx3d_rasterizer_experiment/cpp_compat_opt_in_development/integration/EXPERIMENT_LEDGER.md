@@ -546,3 +546,7 @@ The retained adapter and Phase 155 each passed 65 fresh original API contracts. 
 ## Phases 191–200 — Differentiable training
 
 The existing training paths were audited and measured. The source-only Metal compositor passed independent first-order checks for projected and 3D parameters, opacity, RGB and background, with SH restricted to degree zero. Four matched fixed-population runs measured 1.12–1.17× warmed speedup and recovered checkpoint state across a next step. Phase 155 remains the recommended forward opt-in. [Ten-phase engineering report](SPLAT_APPLE_PHASE191_200_DIFFERENTIABLE_TRAINING_ENGINEERING_REPORT.md).
+
+### Phases 201–230 adaptive training
+
+Candidate `2aed0f9d5977ec06f3000fa606b9ffd6970b0906`. Bounded tile expansion and separable DSSIM selected for opt-in fixed SH0. See the [campaign report](SPLAT_APPLE_PHASE201_230_ADAPTIVE_TRAINING_ENGINEERING_REPORT.md) and [decision ledger](ADAPTIVE_TRAINING_DECISION_LEDGER.json).

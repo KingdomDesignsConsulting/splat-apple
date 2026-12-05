@@ -1,0 +1,118 @@
+{
+  "status": "PASS",
+  "job": {
+    "kind": "tile_parity",
+    "workload": "tile_contract",
+    "density": "exact",
+    "mode": "bounded",
+    "block": 0,
+    "seed": 20701,
+    "gpu_ceiling": 35
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-05T06:07:33.062695+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "result": {
+    "parity": [
+      {
+        "case": "single",
+        "interactions": 2,
+        "max_abs": {
+          "means": 0.0,
+          "scales": 9.313225746154785e-10,
+          "quaternions": 6.984919309616089e-10,
+          "opacities": 0.0,
+          "sh_coeffs": 0.0
+        },
+        "rgb_sha": "070384a332059a156cf109f603704f20621f94240f15c4dd5e2b5645448bf9b9"
+      },
+      {
+        "case": "ties",
+        "interactions": 156,
+        "max_abs": {
+          "means": 2.2351741790771484e-08,
+          "scales": 4.6566128730773926e-09,
+          "quaternions": 6.51925802230835e-09,
+          "opacities": 1.862645149230957e-09,
+          "sh_coeffs": 2.0954757928848267e-09
+        },
+        "rgb_sha": "13e790fa604e0c7faf201ff40cb5bf0e51b0dac5114a3a1346ce97d2f23698d3"
+      },
+      {
+        "case": "invisible",
+        "interactions": 0,
+        "max_abs": {
+          "means": 0.0,
+          "scales": 0.0,
+          "quaternions": 0.0,
+          "opacities": 0.0,
+          "sh_coeffs": 0.0
+        },
+        "rgb_sha": "773998697672380e376e072bc6dcda91626cb2c888d1dbe75dface02a0793d23"
+      },
+      {
+        "case": "visible",
+        "interactions": 9522,
+        "max_abs": {
+          "means": 5.066394805908203e-07,
+          "scales": 5.960464477539063e-08,
+          "quaternions": 4.470348358154297e-08,
+          "opacities": 2.2351741790771484e-08,
+          "sh_coeffs": 6.705522537231445e-08
+        },
+        "rgb_sha": "b561a876e6759312750a5adc0a6029803a834c4a64f1a171fc61b1ed685af3a7"
+      },
+      {
+        "case": "dense",
+        "interactions": 38226,
+        "max_abs": {
+          "means": 3.5762786865234375e-07,
+          "scales": 1.043081283569336e-07,
+          "quaternions": 3.725290298461914e-08,
+          "opacities": 3.3527612686157227e-08,
+          "sh_coeffs": 8.568167686462402e-08
+        },
+        "rgb_sha": "0581b83b99930c548e94690f5f6f6bbaa4e8fe7eec43df404ae0434e14196989"
+      },
+      {
+        "case": "empty",
+        "interactions": 0,
+        "max_abs": {
+          "means": 0.0,
+          "scales": 0.0,
+          "quaternions": 0.0,
+          "opacities": 0.0,
+          "sh_coeffs": 0.0
+        },
+        "rgb_sha": "41d1e4bd56622e6e0b2c2c114b215ea08dd582cbd589d6b597762e5d97c0ac29"
+      },
+      {
+        "case": "actual_list_cap",
+        "interactions": 16777216,
+        "max_abs": {},
+        "rgb_sha": "not-allocated"
+      }
+    ]
+  },
+  "output_checksums": {
+    "single": "070384a332059a156cf109f603704f20621f94240f15c4dd5e2b5645448bf9b9",
+    "ties": "13e790fa604e0c7faf201ff40cb5bf0e51b0dac5114a3a1346ce97d2f23698d3",
+    "invisible": "773998697672380e376e072bc6dcda91626cb2c888d1dbe75dface02a0793d23",
+    "visible": "b561a876e6759312750a5adc0a6029803a834c4a64f1a171fc61b1ed685af3a7",
+    "dense": "0581b83b99930c548e94690f5f6f6bbaa4e8fe7eec43df404ae0434e14196989",
+    "empty": "41d1e4bd56622e6e0b2c2c114b215ea08dd582cbd589d6b597762e5d97c0ac29",
+    "actual_list_cap": "not-allocated"
+  }
+}

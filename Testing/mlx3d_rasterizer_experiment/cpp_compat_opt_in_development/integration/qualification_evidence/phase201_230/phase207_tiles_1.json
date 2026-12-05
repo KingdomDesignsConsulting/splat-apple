@@ -1,0 +1,5098 @@
+{
+  "phase": "207",
+  "status": "FAIL",
+  "lock_events": [
+    {
+      "event": "acquired",
+      "pid": 57241,
+      "utc": "2026-12-05T06:06:23.303534+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    },
+    {
+      "event": "owner_closed",
+      "pid": 57241,
+      "utc": "2026-12-05T06:09:09.923117+00:00",
+      "path": "/Users/knagel/Library/Caches/SplatApple/gpu-experiment.lock"
+    }
+  ],
+  "gpu_gate_attempts": [
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:07:10.105745+00:00",
+        "utilization_pct": 18,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:07:12.357214+00:00",
+        "utilization_pct": 19,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:07:37.578800+00:00",
+        "utilization_pct": 20,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:07:39.811905+00:00",
+        "utilization_pct": 21,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:07:47.129195+00:00",
+        "utilization_pct": 13,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:07:49.354511+00:00",
+        "utilization_pct": 17,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:07:56.281865+00:00",
+        "utilization_pct": 19,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:07:58.591495+00:00",
+        "utilization_pct": 22,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:05.994351+00:00",
+        "utilization_pct": 21,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:08.209312+00:00",
+        "utilization_pct": 12,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:15.527493+00:00",
+        "utilization_pct": 21,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:17.804761+00:00",
+        "utilization_pct": 13,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:25.727813+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:27.941474+00:00",
+        "utilization_pct": 15,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:35.630576+00:00",
+        "utilization_pct": 22,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:37.859979+00:00",
+        "utilization_pct": 19,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:45.646075+00:00",
+        "utilization_pct": 21,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:47.851452+00:00",
+        "utilization_pct": 19,
+        "status": "PASS"
+      }
+    ],
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-05T06:08:57.166044+00:00",
+        "utilization_pct": 15,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-05T06:08:59.369072+00:00",
+        "utilization_pct": 18,
+        "status": "PASS"
+      }
+    ]
+  ],
+  "workers": [
+    {
+      "name": "tile_parity_tile_contract_exact_0_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "tile_parity",
+          "workload": "tile_contract",
+          "density": "exact",
+          "mode": "bounded",
+          "block": 0,
+          "seed": 20701,
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 19,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:10.105745+00:00",
+              "utilization_pct": 18,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:12.357214+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:10.105745+00:00",
+              "utilization_pct": 18,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:12.357214+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:07:33.418142+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "db34a80813bf2966ccf86fb82327630b3c54b42bcfacafa10fc84ede4d1f6d56",
+        "log_sha": "df222a18e3a7e8268a83e75c36647e97646d9a984d9753a578ebd7287c1af871"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "tile_parity",
+          "workload": "tile_contract",
+          "density": "exact",
+          "mode": "bounded",
+          "block": 0,
+          "seed": 20701,
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:07:33.062695+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "parity": [
+            {
+              "case": "single",
+              "interactions": 2,
+              "max_abs": {
+                "means": 0.0,
+                "scales": 9.313225746154785e-10,
+                "quaternions": 6.984919309616089e-10,
+                "opacities": 0.0,
+                "sh_coeffs": 0.0
+              },
+              "rgb_sha": "070384a332059a156cf109f603704f20621f94240f15c4dd5e2b5645448bf9b9"
+            },
+            {
+              "case": "ties",
+              "interactions": 156,
+              "max_abs": {
+                "means": 2.2351741790771484e-08,
+                "scales": 4.6566128730773926e-09,
+                "quaternions": 6.51925802230835e-09,
+                "opacities": 1.862645149230957e-09,
+                "sh_coeffs": 2.0954757928848267e-09
+              },
+              "rgb_sha": "13e790fa604e0c7faf201ff40cb5bf0e51b0dac5114a3a1346ce97d2f23698d3"
+            },
+            {
+              "case": "invisible",
+              "interactions": 0,
+              "max_abs": {
+                "means": 0.0,
+                "scales": 0.0,
+                "quaternions": 0.0,
+                "opacities": 0.0,
+                "sh_coeffs": 0.0
+              },
+              "rgb_sha": "773998697672380e376e072bc6dcda91626cb2c888d1dbe75dface02a0793d23"
+            },
+            {
+              "case": "visible",
+              "interactions": 9522,
+              "max_abs": {
+                "means": 5.066394805908203e-07,
+                "scales": 5.960464477539063e-08,
+                "quaternions": 4.470348358154297e-08,
+                "opacities": 2.2351741790771484e-08,
+                "sh_coeffs": 6.705522537231445e-08
+              },
+              "rgb_sha": "b561a876e6759312750a5adc0a6029803a834c4a64f1a171fc61b1ed685af3a7"
+            },
+            {
+              "case": "dense",
+              "interactions": 38226,
+              "max_abs": {
+                "means": 3.5762786865234375e-07,
+                "scales": 1.043081283569336e-07,
+                "quaternions": 3.725290298461914e-08,
+                "opacities": 3.3527612686157227e-08,
+                "sh_coeffs": 8.568167686462402e-08
+              },
+              "rgb_sha": "0581b83b99930c548e94690f5f6f6bbaa4e8fe7eec43df404ae0434e14196989"
+            },
+            {
+              "case": "empty",
+              "interactions": 0,
+              "max_abs": {
+                "means": 0.0,
+                "scales": 0.0,
+                "quaternions": 0.0,
+                "opacities": 0.0,
+                "sh_coeffs": 0.0
+              },
+              "rgb_sha": "41d1e4bd56622e6e0b2c2c114b215ea08dd582cbd589d6b597762e5d97c0ac29"
+            },
+            {
+              "case": "actual_list_cap",
+              "interactions": 16777216,
+              "max_abs": {},
+              "rgb_sha": "not-allocated"
+            }
+          ]
+        },
+        "output_checksums": {
+          "single": "070384a332059a156cf109f603704f20621f94240f15c4dd5e2b5645448bf9b9",
+          "ties": "13e790fa604e0c7faf201ff40cb5bf0e51b0dac5114a3a1346ce97d2f23698d3",
+          "invisible": "773998697672380e376e072bc6dcda91626cb2c888d1dbe75dface02a0793d23",
+          "visible": "b561a876e6759312750a5adc0a6029803a834c4a64f1a171fc61b1ed685af3a7",
+          "dense": "0581b83b99930c548e94690f5f6f6bbaa4e8fe7eec43df404ae0434e14196989",
+          "empty": "41d1e4bd56622e6e0b2c2c114b215ea08dd582cbd589d6b597762e5d97c0ac29",
+          "actual_list_cap": "not-allocated"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x128x128_s0.025_3_native",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.025",
+          "mode": "native",
+          "block": 3,
+          "seed": 20104,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 21,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:37.578800+00:00",
+              "utilization_pct": 20,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:39.811905+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:37.578800+00:00",
+              "utilization_pct": 20,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:39.811905+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:07:43.002397+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "6d6ce186204e4368f6e0f7549dc268bed0b9f37cf4e599b2653961938db63d12",
+        "log_sha": "c55566b866f523f935a60e2431cb8c1e2ea3344853bfc0cd4118b04933243a92"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.025",
+          "mode": "native",
+          "block": 3,
+          "seed": 20104,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:07:42.714209+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "bc9cf5f0d9562508db6dc04a8e620a665fde5057229fd8875c00646c531750dc",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 52.19637500704266,
+              "loss": 0.3412151336669922,
+              "view": 0,
+              "memory": {
+                "active": 2180144,
+                "peak": 9419978,
+                "cache": 11096135,
+                "rss": 75366400
+              }
+            },
+            {
+              "ms": 37.55866701249033,
+              "loss": 0.3367044925689697,
+              "view": 1,
+              "memory": {
+                "active": 3910263,
+                "peak": 14506320,
+                "cache": 11512308,
+                "rss": 76644352
+              }
+            },
+            {
+              "ms": 36.536083003738895,
+              "loss": 0.3306433856487274,
+              "view": 2,
+              "memory": {
+                "active": 2984355,
+                "peak": 15333702,
+                "cache": 12503748,
+                "rss": 76972032
+              }
+            },
+            {
+              "ms": 36.0735830035992,
+              "loss": 0.32235196232795715,
+              "view": 0,
+              "memory": {
+                "active": 4467335,
+                "peak": 15333702,
+                "cache": 11004384,
+                "rss": 77414400
+              }
+            },
+            {
+              "ms": 38.09195800567977,
+              "loss": 0.31418392062187195,
+              "view": 1,
+              "memory": {
+                "active": 3205707,
+                "peak": 15350096,
+                "cache": 12610076,
+                "rss": 77709312
+              }
+            },
+            {
+              "ms": 40.42612499324605,
+              "loss": 0.3074679374694824,
+              "view": 2,
+              "memory": {
+                "active": 3041827,
+                "peak": 15350096,
+                "cache": 12757572,
+                "rss": 78102528
+              }
+            },
+            {
+              "ms": 34.814124985132366,
+              "loss": 0.2993311882019043,
+              "view": 0,
+              "memory": {
+                "active": 3189315,
+                "peak": 15350096,
+                "cache": 12626472,
+                "rss": 78168064
+              }
+            },
+            {
+              "ms": 41.36175001622178,
+              "loss": 0.29169419407844543,
+              "view": 1,
+              "memory": {
+                "active": 4795019,
+                "peak": 15350096,
+                "cache": 11004416,
+                "rss": 78413824
+              }
+            },
+            {
+              "ms": 39.811499998904765,
+              "loss": 0.2873951494693756,
+              "view": 2,
+              "memory": {
+                "active": 3041767,
+                "peak": 15350096,
+                "cache": 12757668,
+                "rss": 78577664
+              }
+            },
+            {
+              "ms": 36.933791008777916,
+              "loss": 0.2823377847671509,
+              "view": 0,
+              "memory": {
+                "active": 4188791,
+                "peak": 15350096,
+                "cache": 11610644,
+                "rss": 78790656
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.34127893050511676,
+              "psnr": 13.884209797137409,
+              "ssim": 0.060340036948521934
+            },
+            "held": {
+              "loss": 0.341196745634079,
+              "psnr": 13.880465383757468,
+              "ssim": 0.06133314222097397
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.27641616264979046,
+              "psnr": 16.158670063261653,
+              "ssim": 0.1748574177424113
+            },
+            "held": {
+              "loss": 0.2796930968761444,
+              "psnr": 16.142889821420553,
+              "ssim": 0.16025280952453613
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 394.4049999990966,
+          "setup_ms": 106.68908400111832,
+          "initial_quality_ms": 165.63775000395253,
+          "probe": [
+            {
+              "projection_ms": 12.369500007480383,
+              "tile_sort_ms": 5.952332983724773,
+              "forward_ms": 1.638499990804121,
+              "loss_and_image_vjp_ms": 11.762374982936308,
+              "forward_with_vjp_ms": 2.4811250041238964,
+              "projection_with_vjp_ms": 13.388333027251065,
+              "interactions": 8903
+            },
+            {
+              "projection_ms": 7.519082981161773,
+              "tile_sort_ms": 9.293791983509436,
+              "forward_ms": 1.5392079949378967,
+              "loss_and_image_vjp_ms": 11.493583006085828,
+              "forward_with_vjp_ms": 3.009082982316613,
+              "projection_with_vjp_ms": 15.742416988359764,
+              "interactions": 8903
+            },
+            {
+              "projection_ms": 6.861125002615154,
+              "tile_sort_ms": 4.78495899005793,
+              "forward_ms": 1.887582999188453,
+              "loss_and_image_vjp_ms": 13.65224999608472,
+              "forward_with_vjp_ms": 2.484875003574416,
+              "projection_with_vjp_ms": 12.870874983491376,
+              "interactions": 8903
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 66,
+          "parameter_sha": "5e61ed199fce36d418a6156e1d15d0a9b82da84f27a40674e5fba708c7747d6f",
+          "adam_sha": "e7b4e97ca8918612903a872d7703ab51aa0be46bf75b377872922ef87c2184e8"
+        },
+        "output_checksums": {
+          "parameter_sha": "5e61ed199fce36d418a6156e1d15d0a9b82da84f27a40674e5fba708c7747d6f",
+          "adam_sha": "e7b4e97ca8918612903a872d7703ab51aa0be46bf75b377872922ef87c2184e8"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x128x128_s0.025_3_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.025",
+          "mode": "bounded",
+          "block": 3,
+          "seed": 20104,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 17,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:47.129195+00:00",
+              "utilization_pct": 13,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:49.354511+00:00",
+              "utilization_pct": 17,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:47.129195+00:00",
+              "utilization_pct": 13,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:49.354511+00:00",
+              "utilization_pct": 17,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:07:52.138501+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "370e3c0973debb1f18601e7d8c2358e2b2b3ab8f84ab7b44d5d96f4178c97f7e",
+        "log_sha": "2606a44c5ea5c5d67d55d57b96b8e29b337edbf1bdcb6bff9ab5ec9a9283d7cd"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.025",
+          "mode": "bounded",
+          "block": 3,
+          "seed": 20104,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:07:51.870224+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "bc9cf5f0d9562508db6dc04a8e620a665fde5057229fd8875c00646c531750dc",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 41.554541006917134,
+              "loss": 0.3412151336669922,
+              "view": 0,
+              "memory": {
+                "active": 2179428,
+                "peak": 9919346,
+                "cache": 10982135,
+                "rss": 75431936
+              }
+            },
+            {
+              "ms": 33.50587500608526,
+              "loss": 0.3367044925689697,
+              "view": 1,
+              "memory": {
+                "active": 3508831,
+                "peak": 13655236,
+                "cache": 11987456,
+                "rss": 76906496
+              }
+            },
+            {
+              "ms": 32.837667007697746,
+              "loss": 0.3306433856487274,
+              "view": 2,
+              "memory": {
+                "active": 3164735,
+                "peak": 14682694,
+                "cache": 12479012,
+                "rss": 77479936
+              }
+            },
+            {
+              "ms": 42.45791700668633,
+              "loss": 0.32235196232795715,
+              "view": 0,
+              "memory": {
+                "active": 6326971,
+                "peak": 15375196,
+                "cache": 9316772,
+                "rss": 77660160
+              }
+            },
+            {
+              "ms": 37.72708302130923,
+              "loss": 0.31418392062187195,
+              "view": 1,
+              "memory": {
+                "active": 3033575,
+                "peak": 15375196,
+                "cache": 12610168,
+                "rss": 77955072
+              }
+            },
+            {
+              "ms": 38.94179200869985,
+              "loss": 0.3074679374694824,
+              "view": 2,
+              "memory": {
+                "active": 3033607,
+                "peak": 15375196,
+                "cache": 12610140,
+                "rss": 78217216
+              }
+            },
+            {
+              "ms": 37.25620900513604,
+              "loss": 0.29933100938796997,
+              "view": 0,
+              "memory": {
+                "active": 3148335,
+                "peak": 15375196,
+                "cache": 12495408,
+                "rss": 78282752
+              }
+            },
+            {
+              "ms": 35.560958000132814,
+              "loss": 0.29169395565986633,
+              "view": 1,
+              "memory": {
+                "active": 3033515,
+                "peak": 15375196,
+                "cache": 12708532,
+                "rss": 78692352
+              }
+            },
+            {
+              "ms": 35.4028329893481,
+              "loss": 0.28739503026008606,
+              "view": 2,
+              "memory": {
+                "active": 3033535,
+                "peak": 15375196,
+                "cache": 12708516,
+                "rss": 78872576
+              }
+            },
+            {
+              "ms": 36.58608300611377,
+              "loss": 0.28233739733695984,
+              "view": 0,
+              "memory": {
+                "active": 3033619,
+                "peak": 15375196,
+                "cache": 12708428,
+                "rss": 79282176
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.34127893050511676,
+              "psnr": 13.884209797137409,
+              "ssim": 0.060340036948521934
+            },
+            "held": {
+              "loss": 0.341196745634079,
+              "psnr": 13.880465383757468,
+              "ssim": 0.06133314222097397
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.2764158348242442,
+              "psnr": 16.15867807958197,
+              "ssim": 0.17485719919204712
+            },
+            "held": {
+              "loss": 0.2796931564807892,
+              "psnr": 16.142891152682374,
+              "ssim": 0.1602523922920227
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 372.42283299565315,
+          "setup_ms": 105.04275001585484,
+          "initial_quality_ms": 133.44816697645,
+          "probe": [
+            {
+              "projection_ms": 6.75379199674353,
+              "tile_sort_ms": 5.134749982971698,
+              "forward_ms": 1.5728329890407622,
+              "loss_and_image_vjp_ms": 11.141958995722234,
+              "forward_with_vjp_ms": 2.4791249888949096,
+              "projection_with_vjp_ms": 16.38395802001469,
+              "interactions": 8903
+            },
+            {
+              "projection_ms": 7.270749978488311,
+              "tile_sort_ms": 5.964083975413814,
+              "forward_ms": 1.7527920135762542,
+              "loss_and_image_vjp_ms": 13.798208994558081,
+              "forward_with_vjp_ms": 4.431624984135851,
+              "projection_with_vjp_ms": 13.435665983706713,
+              "interactions": 8903
+            },
+            {
+              "projection_ms": 8.964000007836148,
+              "tile_sort_ms": 3.9752500015310943,
+              "forward_ms": 2.4336659989785403,
+              "loss_and_image_vjp_ms": 11.822083994047716,
+              "forward_with_vjp_ms": 3.8046250119805336,
+              "projection_with_vjp_ms": 13.913792005041614,
+              "interactions": 8903
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 67,
+          "parameter_sha": "504279c26ddc3b9534374db9fd0313358a6a2899b1a3e99ec096eea37303e9f1",
+          "adam_sha": "dd2dde62e14cb2789b13573c9868ff34cedb02080b76de91fbc1102a723c1883"
+        },
+        "output_checksums": {
+          "parameter_sha": "504279c26ddc3b9534374db9fd0313358a6a2899b1a3e99ec096eea37303e9f1",
+          "adam_sha": "dd2dde62e14cb2789b13573c9868ff34cedb02080b76de91fbc1102a723c1883"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x128x128_s0.14_4_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.14",
+          "mode": "bounded",
+          "block": 4,
+          "seed": 20105,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.14,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 22,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:56.281865+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:58.591495+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:07:56.281865+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:07:58.591495+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:01.856679+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "bd721033422034f8e7c0de24aa5c5f01f259d8aafc0193cffcc19df16ac88b91",
+        "log_sha": "e8a5a0af9a38d1c5e1b7d321a34ccc966234721e25945d077e55c5e0e6e138f6"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.14",
+          "mode": "bounded",
+          "block": 4,
+          "seed": 20105,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.14,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:01.620658+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "b5d76d900ae0db7d6e150e07e245b22d4b382c66cb3f184af33f9287be9f4601",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 42.94416698394343,
+              "loss": 0.3209275007247925,
+              "view": 0,
+              "memory": {
+                "active": 2148367,
+                "peak": 10140930,
+                "cache": 14552640,
+                "rss": 76234752
+              }
+            },
+            {
+              "ms": 41.711124998982996,
+              "loss": 0.31152182817459106,
+              "view": 1,
+              "memory": {
+                "active": 2951767,
+                "peak": 14695844,
+                "cache": 15182852,
+                "rss": 77479936
+              }
+            },
+            {
+              "ms": 38.349749986082315,
+              "loss": 0.30033814907073975,
+              "view": 2,
+              "memory": {
+                "active": 3246707,
+                "peak": 15686470,
+                "cache": 14887912,
+                "rss": 78151680
+              }
+            },
+            {
+              "ms": 38.93658297602087,
+              "loss": 0.2861274778842926,
+              "view": 0,
+              "memory": {
+                "active": 3033687,
+                "peak": 15686492,
+                "cache": 15100932,
+                "rss": 78413824
+              }
+            },
+            {
+              "ms": 35.22016599890776,
+              "loss": 0.27016568183898926,
+              "view": 1,
+              "memory": {
+                "active": 3050055,
+                "peak": 15686492,
+                "cache": 15084568,
+                "rss": 78987264
+              }
+            },
+            {
+              "ms": 36.98274999624118,
+              "loss": 0.257955938577652,
+              "view": 2,
+              "memory": {
+                "active": 3033687,
+                "peak": 15686492,
+                "cache": 15100932,
+                "rss": 79249408
+              }
+            },
+            {
+              "ms": 41.09158398932777,
+              "loss": 0.24474257230758667,
+              "view": 0,
+              "memory": {
+                "active": 3049999,
+                "peak": 15686492,
+                "cache": 16231500,
+                "rss": 79413248
+              }
+            },
+            {
+              "ms": 37.001208984293044,
+              "loss": 0.2297031432390213,
+              "view": 1,
+              "memory": {
+                "active": 4229791,
+                "peak": 15686492,
+                "cache": 15051708,
+                "rss": 79429632
+              }
+            },
+            {
+              "ms": 38.7904169911053,
+              "loss": 0.22089864313602448,
+              "view": 2,
+              "memory": {
+                "active": 3754639,
+                "peak": 15686492,
+                "cache": 15526860,
+                "rss": 79446016
+              }
+            },
+            {
+              "ms": 37.46370799490251,
+              "loss": 0.2101188451051712,
+              "view": 0,
+              "memory": {
+                "active": 3148379,
+                "peak": 15686492,
+                "cache": 16133120,
+                "rss": 79527936
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.3207991421222687,
+              "psnr": 12.22091603365642,
+              "ssim": 0.2997348407904307
+            },
+            "held": {
+              "loss": 0.3239296078681946,
+              "psnr": 12.156877734672713,
+              "ssim": 0.29664939641952515
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.1976202925046285,
+              "psnr": 16.593858477209206,
+              "ssim": 0.5515100359916687
+            },
+            "held": {
+              "loss": 0.2053273320198059,
+              "psnr": 16.359314060613602,
+              "ssim": 0.5332117080688477
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 389.1207080159802,
+          "setup_ms": 104.70191697822884,
+          "initial_quality_ms": 151.70708400546573,
+          "probe": [
+            {
+              "projection_ms": 8.524583012331277,
+              "tile_sort_ms": 6.641542015131563,
+              "forward_ms": 2.720375021453947,
+              "loss_and_image_vjp_ms": 15.239083004416898,
+              "forward_with_vjp_ms": 6.122666003648192,
+              "projection_with_vjp_ms": 19.501208007568493,
+              "interactions": 40041
+            },
+            {
+              "projection_ms": 9.731875004945323,
+              "tile_sort_ms": 7.639165996806696,
+              "forward_ms": 6.1416249955073,
+              "loss_and_image_vjp_ms": 12.228542007505894,
+              "forward_with_vjp_ms": 11.248124996200204,
+              "projection_with_vjp_ms": 16.02254100725986,
+              "interactions": 40041
+            },
+            {
+              "projection_ms": 11.187666998011991,
+              "tile_sort_ms": 5.023500008974224,
+              "forward_ms": 2.88979199831374,
+              "loss_and_image_vjp_ms": 13.555375015130267,
+              "forward_with_vjp_ms": 7.622250006534159,
+              "projection_with_vjp_ms": 16.85358298709616,
+              "interactions": 40041
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 67,
+          "parameter_sha": "ea186e30a447fd4eba7b7145b9b292758cd20aa27800e6643493bf8073d20f31",
+          "adam_sha": "9aa50626e68e48657d7a80faa11d906ad2ff05648e350a53bbaf3a0d8d811fa7"
+        },
+        "output_checksums": {
+          "parameter_sha": "ea186e30a447fd4eba7b7145b9b292758cd20aa27800e6643493bf8073d20f31",
+          "adam_sha": "9aa50626e68e48657d7a80faa11d906ad2ff05648e350a53bbaf3a0d8d811fa7"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x128x128_s0.14_4_native",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.14",
+          "mode": "native",
+          "block": 4,
+          "seed": 20105,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.14,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 12,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:05.994351+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:08.209312+00:00",
+              "utilization_pct": 12,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:05.994351+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:08.209312+00:00",
+              "utilization_pct": 12,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:11.387084+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "0e9cf037b107b53bd1e26d2fedc3c3fcfebe7d41f57c690eeb7594f55423cdda",
+        "log_sha": "54d5dade1b31ddceb39447f4e836a5869e27cc3b1da6228a33616e0ef35c481c"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x128x128",
+          "density": "s0.14",
+          "mode": "native",
+          "block": 4,
+          "seed": 20105,
+          "n": 4096,
+          "w": 128,
+          "h": 128,
+          "footprint": 0.14,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:11.135233+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "b5d76d900ae0db7d6e150e07e245b22d4b382c66cb3f184af33f9287be9f4601",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 50.619333022041246,
+              "loss": 0.3209275007247925,
+              "view": 0,
+              "memory": {
+                "active": 2147340,
+                "peak": 12893426,
+                "cache": 16663147,
+                "rss": 75939840
+              }
+            },
+            {
+              "ms": 45.35654198843986,
+              "loss": 0.31152182817459106,
+              "view": 1,
+              "memory": {
+                "active": 6310647,
+                "peak": 14981680,
+                "cache": 13478776,
+                "rss": 77119488
+              }
+            },
+            {
+              "ms": 45.75649998150766,
+              "loss": 0.30033814907073975,
+              "view": 2,
+              "memory": {
+                "active": 3492499,
+                "peak": 15620678,
+                "cache": 16493532,
+                "rss": 77479936
+              }
+            },
+            {
+              "ms": 53.662958001950756,
+              "loss": 0.2861274778842926,
+              "view": 0,
+              "memory": {
+                "active": 4360879,
+                "peak": 18513044,
+                "cache": 15625152,
+                "rss": 77905920
+              }
+            },
+            {
+              "ms": 45.34495799452998,
+              "loss": 0.27016565203666687,
+              "view": 1,
+              "memory": {
+                "active": 4442799,
+                "peak": 18513044,
+                "cache": 15559616,
+                "rss": 78053376
+              }
+            },
+            {
+              "ms": 49.863292020745575,
+              "loss": 0.25795596837997437,
+              "view": 2,
+              "memory": {
+                "active": 3492491,
+                "peak": 18513044,
+                "cache": 16559076,
+                "rss": 78479360
+              }
+            },
+            {
+              "ms": 44.51912498916499,
+              "loss": 0.24474257230758667,
+              "view": 0,
+              "memory": {
+                "active": 3426947,
+                "peak": 18513044,
+                "cache": 18689004,
+                "rss": 78594048
+              }
+            },
+            {
+              "ms": 40.36083398386836,
+              "loss": 0.2297031432390213,
+              "view": 1,
+              "memory": {
+                "active": 4278955,
+                "peak": 18513044,
+                "cache": 17836996,
+                "rss": 78708736
+              }
+            },
+            {
+              "ms": 43.6475419846829,
+              "loss": 0.22089864313602448,
+              "view": 2,
+              "memory": {
+                "active": 2146648,
+                "peak": 18513044,
+                "cache": 19969303,
+                "rss": 79052800
+              }
+            },
+            {
+              "ms": 37.13400001288392,
+              "loss": 0.2101188451051712,
+              "view": 0,
+              "memory": {
+                "active": 3885723,
+                "peak": 18513044,
+                "cache": 18246612,
+                "rss": 79446016
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.3207991421222687,
+              "psnr": 12.22091603365642,
+              "ssim": 0.2997348407904307
+            },
+            "held": {
+              "loss": 0.3239296078681946,
+              "psnr": 12.156877734672713,
+              "ssim": 0.29664939641952515
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.19762031733989716,
+              "psnr": 16.59385809208383,
+              "ssim": 0.5515099763870239
+            },
+            "held": {
+              "loss": 0.2053273320198059,
+              "psnr": 16.359314060613602,
+              "ssim": 0.5332117080688477
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 456.8624999956228,
+          "setup_ms": 106.57420800998807,
+          "initial_quality_ms": 167.0550419948995,
+          "probe": [
+            {
+              "projection_ms": 6.055875011952594,
+              "tile_sort_ms": 6.427957996493205,
+              "forward_ms": 2.6527080044616014,
+              "loss_and_image_vjp_ms": 12.650666001718491,
+              "forward_with_vjp_ms": 5.900166986975819,
+              "projection_with_vjp_ms": 13.409875013167039,
+              "interactions": 40041
+            },
+            {
+              "projection_ms": 10.502749995794147,
+              "tile_sort_ms": 6.475500005763024,
+              "forward_ms": 2.902083011576906,
+              "loss_and_image_vjp_ms": 11.548708018381149,
+              "forward_with_vjp_ms": 6.597166997380555,
+              "projection_with_vjp_ms": 13.168166973628104,
+              "interactions": 40041
+            },
+            {
+              "projection_ms": 6.945291010197252,
+              "tile_sort_ms": 4.798582987859845,
+              "forward_ms": 2.482999989297241,
+              "loss_and_image_vjp_ms": 14.570833009202033,
+              "forward_with_vjp_ms": 5.9516670007724315,
+              "projection_with_vjp_ms": 14.020874979905784,
+              "interactions": 40041
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 67,
+          "parameter_sha": "adbc0362e92a80ccdb1da0c3f65df4af86b58c1909819739cef654f723a85c62",
+          "adam_sha": "53cbfe94efb1534fb81df3fc959e4f500dbc911d1a35d8483abc393e1d1b8f1c"
+        },
+        "output_checksums": {
+          "parameter_sha": "adbc0362e92a80ccdb1da0c3f65df4af86b58c1909819739cef654f723a85c62",
+          "adam_sha": "53cbfe94efb1534fb81df3fc959e4f500dbc911d1a35d8483abc393e1d1b8f1c"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x256x256_s0.035_5_native",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x256x256",
+          "density": "s0.035",
+          "mode": "native",
+          "block": 5,
+          "seed": 20106,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 13,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:15.527493+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:17.804761+00:00",
+              "utilization_pct": 13,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:15.527493+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:17.804761+00:00",
+              "utilization_pct": 13,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:21.607910+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "b0a2da4ae78fe8ba01ce8a0e33a9e93157a96477054880501d1704acbfc1798f",
+        "log_sha": "4c070fa1cfbbfda71ed9d39c4532ded4f6467b6b50ca255eefca47d5c7e527a8"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x256x256",
+          "density": "s0.035",
+          "mode": "native",
+          "block": 5,
+          "seed": 20106,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:21.339543+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 76.23679100652225,
+              "loss": 0.33318403363227844,
+              "view": 0,
+              "memory": {
+                "active": 6339131,
+                "peak": 36703338,
+                "cache": 30880592,
+                "rss": 80347136
+              }
+            },
+            {
+              "ms": 66.86491699656472,
+              "loss": 0.3276025652885437,
+              "view": 1,
+              "memory": {
+                "active": 7449203,
+                "peak": 37239888,
+                "cache": 30077732,
+                "rss": 81248256
+              }
+            },
+            {
+              "ms": 69.61091700941324,
+              "loss": 0.3201179802417755,
+              "view": 2,
+              "memory": {
+                "active": 8776359,
+                "peak": 37239888,
+                "cache": 28668656,
+                "rss": 81870848
+              }
+            },
+            {
+              "ms": 72.96849999693222,
+              "loss": 0.31049150228500366,
+              "view": 0,
+              "memory": {
+                "active": 5144916,
+                "peak": 37239892,
+                "cache": 32300099,
+                "rss": 82395136
+              }
+            },
+            {
+              "ms": 73.51495898910798,
+              "loss": 0.300873726606369,
+              "view": 1,
+              "memory": {
+                "active": 6400491,
+                "peak": 37239892,
+                "cache": 31044528,
+                "rss": 82673664
+              }
+            },
+            {
+              "ms": 72.00062501942739,
+              "loss": 0.2923243045806885,
+              "view": 2,
+              "memory": {
+                "active": 6400539,
+                "peak": 37239892,
+                "cache": 31044476,
+                "rss": 82984960
+              }
+            },
+            {
+              "ms": 71.49995901272632,
+              "loss": 0.2826443314552307,
+              "view": 0,
+              "memory": {
+                "active": 6580823,
+                "peak": 37239892,
+                "cache": 31224640,
+                "rss": 83034112
+              }
+            },
+            {
+              "ms": 64.54054100322537,
+              "loss": 0.27494364976882935,
+              "view": 1,
+              "memory": {
+                "active": 6597207,
+                "peak": 37239892,
+                "cache": 31208256,
+                "rss": 83312640
+              }
+            },
+            {
+              "ms": 65.87241700617597,
+              "loss": 0.269904762506485,
+              "view": 2,
+              "memory": {
+                "active": 6400427,
+                "peak": 37239892,
+                "cache": 31405168,
+                "rss": 83476480
+              }
+            },
+            {
+              "ms": 66.4099589921534,
+              "loss": 0.26352009177207947,
+              "view": 0,
+              "memory": {
+                "active": 6400503,
+                "peak": 37239892,
+                "cache": 31405088,
+                "rss": 83542016
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.2583544850349426,
+              "psnr": 16.053553994933683,
+              "ssim": 0.2783896227677663
+            },
+            "held": {
+              "loss": 0.26007795333862305,
+              "psnr": 16.038873285026163,
+              "ssim": 0.271647572517395
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 700.1588749990333,
+          "setup_ms": 110.07870800676756,
+          "initial_quality_ms": 323.9709170011338,
+          "probe": [
+            {
+              "projection_ms": 7.1066249802242965,
+              "tile_sort_ms": 4.872375022387132,
+              "forward_ms": 1.5463330200873315,
+              "loss_and_image_vjp_ms": 44.90445801638998,
+              "forward_with_vjp_ms": 4.69562501530163,
+              "projection_with_vjp_ms": 12.239583011250943,
+              "interactions": 17751
+            },
+            {
+              "projection_ms": 7.363833981798962,
+              "tile_sort_ms": 5.7815829932224005,
+              "forward_ms": 1.7006249981932342,
+              "loss_and_image_vjp_ms": 40.78862501773983,
+              "forward_with_vjp_ms": 4.515374981565401,
+              "projection_with_vjp_ms": 13.277207995997742,
+              "interactions": 17751
+            },
+            {
+              "projection_ms": 7.398291025310755,
+              "tile_sort_ms": 5.058125010691583,
+              "forward_ms": 1.7147500184364617,
+              "loss_and_image_vjp_ms": 41.36666699196212,
+              "forward_with_vjp_ms": 4.801834002137184,
+              "projection_with_vjp_ms": 15.588250011205673,
+              "interactions": 17751
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 66,
+          "parameter_sha": "c1df5326bf5a3d85294de168e432740225a23b90d859ca210f431d8ef8e1b686",
+          "adam_sha": "ae95628a4d66c28263108da362e37b3506f828fdfdc0819598b1244c6a33df3b"
+        },
+        "output_checksums": {
+          "parameter_sha": "c1df5326bf5a3d85294de168e432740225a23b90d859ca210f431d8ef8e1b686",
+          "adam_sha": "ae95628a4d66c28263108da362e37b3506f828fdfdc0819598b1244c6a33df3b"
+        }
+      }
+    },
+    {
+      "name": "scale_4096x256x256_s0.035_5_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "4096x256x256",
+          "density": "s0.035",
+          "mode": "bounded",
+          "block": 5,
+          "seed": 20106,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 15,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:25.727813+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:27.941474+00:00",
+              "utilization_pct": 15,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:25.727813+00:00",
+              "utilization_pct": 10,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:27.941474+00:00",
+              "utilization_pct": 15,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:31.504061+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "5f80a8f5c8ae2491bfcbe4b46a0a118cffac9c7f31aaa3e389755904ce8de6d5",
+        "log_sha": "3aed573aaa5101b9a4cc3fe460723d93eced968f42d077bf4fe5f69b7bcb48ea"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "4096x256x256",
+          "density": "s0.035",
+          "mode": "bounded",
+          "block": 5,
+          "seed": 20106,
+          "n": 4096,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:31.232883+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "a3bb9b9def0850b898586fa6faa1ce9b5d24593b0669c65415144436e5e34423",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 71.71495797229,
+              "loss": 0.33318403363227844,
+              "view": 0,
+              "memory": {
+                "active": 5095764,
+                "peak": 36095090,
+                "cache": 32001059,
+                "rss": 81510400
+              }
+            },
+            {
+              "ms": 62.93074999121018,
+              "loss": 0.3276025652885437,
+              "view": 1,
+              "memory": {
+                "active": 6507063,
+                "peak": 36910172,
+                "cache": 30831440,
+                "rss": 82264064
+              }
+            },
+            {
+              "ms": 70.38245798321441,
+              "loss": 0.3201179802417755,
+              "view": 2,
+              "memory": {
+                "active": 5112220,
+                "peak": 36910172,
+                "cache": 32275439,
+                "rss": 82739200
+              }
+            },
+            {
+              "ms": 67.11108301533386,
+              "loss": 0.31049150228500366,
+              "view": 0,
+              "memory": {
+                "active": 6375891,
+                "peak": 36910172,
+                "cache": 31011768,
+                "rss": 82984960
+              }
+            },
+            {
+              "ms": 67.73987499764189,
+              "loss": 0.30087369680404663,
+              "view": 1,
+              "memory": {
+                "active": 6375951,
+                "peak": 36910172,
+                "cache": 31011700,
+                "rss": 83050496
+              }
+            },
+            {
+              "ms": 67.13958398904651,
+              "loss": 0.2923242449760437,
+              "view": 2,
+              "memory": {
+                "active": 5113359,
+                "peak": 36910172,
+                "cache": 32274292,
+                "rss": 83312640
+              }
+            },
+            {
+              "ms": 65.66945801023394,
+              "loss": 0.2826443910598755,
+              "view": 0,
+              "memory": {
+                "active": 6539839,
+                "peak": 36910172,
+                "cache": 31159108,
+                "rss": 83394560
+              }
+            },
+            {
+              "ms": 70.19087500520982,
+              "loss": 0.27494361996650696,
+              "view": 1,
+              "memory": {
+                "active": 6736463,
+                "peak": 36910172,
+                "cache": 30946104,
+                "rss": 83623936
+              }
+            },
+            {
+              "ms": 63.385666988324374,
+              "loss": 0.2699047327041626,
+              "view": 2,
+              "memory": {
+                "active": 6375911,
+                "peak": 36910172,
+                "cache": 31306652,
+                "rss": 83787776
+              }
+            },
+            {
+              "ms": 62.48849999974482,
+              "loss": 0.26352009177207947,
+              "view": 0,
+              "memory": {
+                "active": 6523451,
+                "peak": 36910172,
+                "cache": 31159116,
+                "rss": 83804160
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.333179235458374,
+              "psnr": 13.457731986827966,
+              "ssim": 0.13745145499706268
+            },
+            "held": {
+              "loss": 0.33308398723602295,
+              "psnr": 13.460556568239323,
+              "ssim": 0.13753165304660797
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.25835450490315753,
+              "psnr": 16.053554864508534,
+              "ssim": 0.2783893346786499
+            },
+            "held": {
+              "loss": 0.2600780725479126,
+              "psnr": 16.038873285026163,
+              "ssim": 0.2716471552848816
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 670.7605000119656,
+          "setup_ms": 108.81695899297483,
+          "initial_quality_ms": 296.52141701080836,
+          "probe": [
+            {
+              "projection_ms": 6.857500004116446,
+              "tile_sort_ms": 3.670416015665978,
+              "forward_ms": 1.4986669993959367,
+              "loss_and_image_vjp_ms": 41.3710419961717,
+              "forward_with_vjp_ms": 4.86083299620077,
+              "projection_with_vjp_ms": 12.977042002603412,
+              "interactions": 17751
+            },
+            {
+              "projection_ms": 6.7566670186351985,
+              "tile_sort_ms": 4.700332996435463,
+              "forward_ms": 1.9884170033037663,
+              "loss_and_image_vjp_ms": 43.480749998707324,
+              "forward_with_vjp_ms": 4.5117920089978725,
+              "projection_with_vjp_ms": 13.135541987139732,
+              "interactions": 17751
+            },
+            {
+              "projection_ms": 8.184707985492423,
+              "tile_sort_ms": 6.286165997153148,
+              "forward_ms": 1.6313749947585166,
+              "loss_and_image_vjp_ms": 41.460709006059915,
+              "forward_with_vjp_ms": 4.634583019651473,
+              "projection_with_vjp_ms": 13.930417015217245,
+              "interactions": 17751
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 67,
+          "parameter_sha": "9d2a8b0a6c1dfff4cfb68e378518dc4b0c0b794dd1034857fcea23fb3f251ef8",
+          "adam_sha": "49567bc2be0b4638ccd50ac6ba094718f3514b90a2ec155765f3399839cddc3e"
+        },
+        "output_checksums": {
+          "parameter_sha": "9d2a8b0a6c1dfff4cfb68e378518dc4b0c0b794dd1034857fcea23fb3f251ef8",
+          "adam_sha": "49567bc2be0b4638ccd50ac6ba094718f3514b90a2ec155765f3399839cddc3e"
+        }
+      }
+    },
+    {
+      "name": "scale_10000x256x256_s0.035_6_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "10000x256x256",
+          "density": "s0.035",
+          "mode": "bounded",
+          "block": 6,
+          "seed": 20107,
+          "n": 10000,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 19,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:35.630576+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:37.859979+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:35.630576+00:00",
+              "utilization_pct": 22,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:37.859979+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:41.509632+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "c488e6157702deafaa79ecb5a34f45eac8d15be82b856fbed9e1d0c064e477a3",
+        "log_sha": "8d5e999d546928cf0d509480e6f4f07f3097286d2d3fff875eddb7bbc7f6e34d"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "10000x256x256",
+          "density": "s0.035",
+          "mode": "bounded",
+          "block": 6,
+          "seed": 20107,
+          "n": 10000,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.035,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:41.244472+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "a6ef51455d6144c565f5c366e86de37253e4745bd771f991ede640fcda26e1d8",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 90.09287500521168,
+              "loss": 0.34384632110595703,
+              "view": 0,
+              "memory": {
+                "active": 6996308,
+                "peak": 50076014,
+                "cache": 44254447,
+                "rss": 81297408
+              }
+            },
+            {
+              "ms": 85.41950001381338,
+              "loss": 0.33831140398979187,
+              "view": 1,
+              "memory": {
+                "active": 9576675,
+                "peak": 50669372,
+                "cache": 42231148,
+                "rss": 81936384
+              }
+            },
+            {
+              "ms": 81.4767080009915,
+              "loss": 0.3308905363082886,
+              "view": 2,
+              "memory": {
+                "active": 7641581,
+                "peak": 50669372,
+                "cache": 44199010,
+                "rss": 82296832
+              }
+            },
+            {
+              "ms": 82.0728329999838,
+              "loss": 0.32217127084732056,
+              "view": 0,
+              "memory": {
+                "active": 9310835,
+                "peak": 50669372,
+                "cache": 42546140,
+                "rss": 82935808
+              }
+            },
+            {
+              "ms": 76.73412500298582,
+              "loss": 0.31264370679855347,
+              "view": 1,
+              "memory": {
+                "active": 9576619,
+                "peak": 50669372,
+                "cache": 42231204,
+                "rss": 83001344
+              }
+            },
+            {
+              "ms": 78.50833298289217,
+              "loss": 0.30360960960388184,
+              "view": 2,
+              "memory": {
+                "active": 9576611,
+                "peak": 50669372,
+                "cache": 42231212,
+                "rss": 83050496
+              }
+            },
+            {
+              "ms": 83.3379999967292,
+              "loss": 0.29495713114738464,
+              "view": 0,
+              "memory": {
+                "active": 9576711,
+                "peak": 50669372,
+                "cache": 42231116,
+                "rss": 83476480
+              }
+            },
+            {
+              "ms": 85.70925000822172,
+              "loss": 0.28634071350097656,
+              "view": 1,
+              "memory": {
+                "active": 8848467,
+                "peak": 50669372,
+                "cache": 44089852,
+                "rss": 83722240
+              }
+            },
+            {
+              "ms": 85.58533299947158,
+              "loss": 0.27922114729881287,
+              "view": 2,
+              "memory": {
+                "active": 6996308,
+                "peak": 50669372,
+                "cache": 45892859,
+                "rss": 83968000
+              }
+            },
+            {
+              "ms": 90.37358401110396,
+              "loss": 0.2725561857223511,
+              "view": 0,
+              "memory": {
+                "active": 14524803,
+                "peak": 50669372,
+                "cache": 38364364,
+                "rss": 84066304
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.34377172589302063,
+              "psnr": 12.818550482122427,
+              "ssim": 0.14611685772736868
+            },
+            "held": {
+              "loss": 0.3436356484889984,
+              "psnr": 12.82083439357895,
+              "ssim": 0.14629730582237244
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.266236553589503,
+              "psnr": 15.627871643040232,
+              "ssim": 0.2844045162200928
+            },
+            "held": {
+              "loss": 0.2667081356048584,
+              "psnr": 15.623174341711469,
+              "ssim": 0.28266584873199463
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 839.906165987486,
+          "setup_ms": 97.47541599790566,
+          "initial_quality_ms": 297.49216701020487,
+          "probe": [
+            {
+              "projection_ms": 11.292540992144495,
+              "tile_sort_ms": 4.1625000012572855,
+              "forward_ms": 2.6354999863542616,
+              "loss_and_image_vjp_ms": 43.85020799236372,
+              "forward_with_vjp_ms": 10.428959009004757,
+              "projection_with_vjp_ms": 23.40649999678135,
+              "interactions": 45719
+            },
+            {
+              "projection_ms": 10.203000012552366,
+              "tile_sort_ms": 6.409333000192419,
+              "forward_ms": 3.094374987995252,
+              "loss_and_image_vjp_ms": 40.84758402314037,
+              "forward_with_vjp_ms": 10.95591700868681,
+              "projection_with_vjp_ms": 23.642292013391852,
+              "interactions": 45719
+            },
+            {
+              "projection_ms": 11.401833995478228,
+              "tile_sort_ms": 5.82629200653173,
+              "forward_ms": 2.762416988844052,
+              "loss_and_image_vjp_ms": 41.26529200584628,
+              "forward_with_vjp_ms": 10.154749994399026,
+              "projection_with_vjp_ms": 24.34383300715126,
+              "interactions": 45719
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 66,
+          "parameter_sha": "c6022ecbde34fda4e9e577bf3dc77bd5f1c3fa8f91215a0dd04598a578c2c236",
+          "adam_sha": "043bef8f4183720652bd7abb3b56971d1bc8bea3bf2729ace5045464e734a114"
+        },
+        "output_checksums": {
+          "parameter_sha": "c6022ecbde34fda4e9e577bf3dc77bd5f1c3fa8f91215a0dd04598a578c2c236",
+          "adam_sha": "043bef8f4183720652bd7abb3b56971d1bc8bea3bf2729ace5045464e734a114"
+        }
+      }
+    },
+    {
+      "name": "scale_25000x256x256_s0.025_7_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "25000x256x256",
+          "density": "s0.025",
+          "mode": "bounded",
+          "block": 7,
+          "seed": 20108,
+          "n": 25000,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 19,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:45.646075+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:47.851452+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:45.646075+00:00",
+              "utilization_pct": 21,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:47.851452+00:00",
+              "utilization_pct": 19,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 67,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:08:53.033756+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "65569a05628d97cc09b2cfe58e04ab6e98a9154282b24076c64dc7feeeb017a8",
+        "log_sha": "4988dcc3072059c387141dd708be45d5c7087f1ea464a2a0f9e52f4248be27a1"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "25000x256x256",
+          "density": "s0.025",
+          "mode": "bounded",
+          "block": 7,
+          "seed": 20108,
+          "n": 25000,
+          "w": 256,
+          "h": 256,
+          "footprint": 0.025,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:08:52.610237+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "e07b1530405fc926de0198dac4f1ed7324f45b516acfe5c897cee5dcf70d6641",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 156.71970898984,
+              "loss": 0.35066133737564087,
+              "view": 0,
+              "memory": {
+                "active": 12946323,
+                "peak": 58248386,
+                "cache": 74701573,
+                "rss": 84410368
+              }
+            },
+            {
+              "ms": 126.8095420091413,
+              "loss": 0.3453516364097595,
+              "view": 1,
+              "memory": {
+                "active": 11321676,
+                "peak": 80626808,
+                "cache": 80995671,
+                "rss": 85344256
+              }
+            },
+            {
+              "ms": 132.47670800774358,
+              "loss": 0.3382691442966461,
+              "view": 2,
+              "memory": {
+                "active": 16141227,
+                "peak": 80626808,
+                "cache": 76176120,
+                "rss": 85868544
+              }
+            },
+            {
+              "ms": 126.96087500080466,
+              "loss": 0.32947057485580444,
+              "view": 0,
+              "memory": {
+                "active": 11323151,
+                "peak": 80626808,
+                "cache": 80994196,
+                "rss": 86425600
+              }
+            },
+            {
+              "ms": 123.2309159822762,
+              "loss": 0.32034003734588623,
+              "view": 1,
+              "memory": {
+                "active": 13290391,
+                "peak": 80626808,
+                "cache": 79026956,
+                "rss": 86523904
+              }
+            },
+            {
+              "ms": 122.00470801326446,
+              "loss": 0.3118397295475006,
+              "view": 2,
+              "memory": {
+                "active": 13290391,
+                "peak": 80626808,
+                "cache": 79026956,
+                "rss": 86523904
+              }
+            },
+            {
+              "ms": 119.84470800962299,
+              "loss": 0.3031449317932129,
+              "view": 0,
+              "memory": {
+                "active": 12929939,
+                "peak": 80626808,
+                "cache": 79387408,
+                "rss": 86556672
+              }
+            },
+            {
+              "ms": 117.88325000088662,
+              "loss": 0.2948417365550995,
+              "view": 1,
+              "memory": {
+                "active": 12224273,
+                "peak": 80626808,
+                "cache": 80093074,
+                "rss": 86704128
+              }
+            },
+            {
+              "ms": 114.85929100308567,
+              "loss": 0.2880239486694336,
+              "view": 2,
+              "memory": {
+                "active": 11321684,
+                "peak": 80626808,
+                "cache": 80995663,
+                "rss": 86818816
+              }
+            },
+            {
+              "ms": 127.95208400348201,
+              "loss": 0.2814968526363373,
+              "view": 0,
+              "memory": {
+                "active": 11323023,
+                "peak": 80626808,
+                "cache": 80994324,
+                "rss": 86933504
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.35068050026893616,
+              "psnr": 12.768013017752127,
+              "ssim": 0.12007968624432881
+            },
+            "held": {
+              "loss": 0.35071393847465515,
+              "psnr": 12.764759674263937,
+              "ssim": 0.12034841626882553
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.27513981858889264,
+              "psnr": 15.517873627099144,
+              "ssim": 0.2555881639321645
+            },
+            "held": {
+              "loss": 0.27570676803588867,
+              "psnr": 15.514195765541084,
+              "ssim": 0.25323963165283203
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 1269.4004589866381,
+          "setup_ms": 111.45858399686404,
+          "initial_quality_ms": 609.6306670224294,
+          "probe": [
+            {
+              "projection_ms": 23.18595800898038,
+              "tile_sort_ms": 19.724250014405698,
+              "forward_ms": 14.156916993670166,
+              "loss_and_image_vjp_ms": 45.092874992405996,
+              "forward_with_vjp_ms": 22.4007919896394,
+              "projection_with_vjp_ms": 59.85566700110212,
+              "interactions": 85340
+            },
+            {
+              "projection_ms": 36.446957994485274,
+              "tile_sort_ms": 17.642540973611176,
+              "forward_ms": 4.860334011027589,
+              "loss_and_image_vjp_ms": 47.58679200313054,
+              "forward_with_vjp_ms": 26.03074998478405,
+              "projection_with_vjp_ms": 62.51983399852179,
+              "interactions": 85340
+            },
+            {
+              "projection_ms": 44.68037499464117,
+              "tile_sort_ms": 17.58858299581334,
+              "forward_ms": 3.9682500064373016,
+              "loss_and_image_vjp_ms": 44.75320901838131,
+              "forward_with_vjp_ms": 21.26108400989324,
+              "projection_with_vjp_ms": 58.480333973420784,
+              "interactions": 85340
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 66,
+          "parameter_sha": "e5b9b62a69c07dba3e6f9a1939279422115bb2b30720fae9b875622876c1def1",
+          "adam_sha": "2bc39859da0f8bb3a5203f795aef6f797e5c99cd7a1562cb9596a40f3949604b"
+        },
+        "output_checksums": {
+          "parameter_sha": "e5b9b62a69c07dba3e6f9a1939279422115bb2b30720fae9b875622876c1def1",
+          "adam_sha": "2bc39859da0f8bb3a5203f795aef6f797e5c99cd7a1562cb9596a40f3949604b"
+        }
+      }
+    },
+    {
+      "name": "scale_50000x512x512_s0.018_8_bounded",
+      "checkpoint": {
+        "job": {
+          "kind": "scale",
+          "workload": "50000x512x512",
+          "density": "s0.018",
+          "mode": "bounded",
+          "block": 8,
+          "seed": 20109,
+          "n": 50000,
+          "w": 512,
+          "h": 512,
+          "footprint": 0.018,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "manifest": {
+          "phase": "207",
+          "jobs": [
+            {
+              "kind": "tile_parity",
+              "workload": "tile_contract",
+              "density": "exact",
+              "mode": "bounded",
+              "block": 0,
+              "seed": 20701,
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "native",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 3,
+              "seed": 20104,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "bounded",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x128x128",
+              "density": "s0.14",
+              "mode": "native",
+              "block": 4,
+              "seed": 20105,
+              "n": 4096,
+              "w": 128,
+              "h": 128,
+              "footprint": 0.14,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "native",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "4096x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 5,
+              "seed": 20106,
+              "n": 4096,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "10000x256x256",
+              "density": "s0.035",
+              "mode": "bounded",
+              "block": 6,
+              "seed": 20107,
+              "n": 10000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.035,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "25000x256x256",
+              "density": "s0.025",
+              "mode": "bounded",
+              "block": 7,
+              "seed": 20108,
+              "n": 25000,
+              "w": 256,
+              "h": 256,
+              "footprint": 0.025,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            },
+            {
+              "kind": "scale",
+              "workload": "50000x512x512",
+              "density": "s0.018",
+              "mode": "bounded",
+              "block": 8,
+              "seed": 20109,
+              "n": 50000,
+              "w": 512,
+              "h": 512,
+              "footprint": 0.018,
+              "steps": 10,
+              "cameras": 4,
+              "sh_degree": 0,
+              "population": "fixed",
+              "gpu_ceiling": 35
+            }
+          ],
+          "invariants": {
+            "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+            "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+            "defaults": {
+              "native_fast": "mlx",
+              "one_shot_adapter": "auto",
+              "persistent_adapter": "auto"
+            }
+          },
+          "scripts": {
+            "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+            "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+            "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+            "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+            "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+            "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+            "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+            "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+            "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+            "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+            "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+            "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+            "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+            "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+            "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+            "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+            "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+            "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+            "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+            "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+            "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+            "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+            "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+            "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+          },
+          "machine": "MacMiniM4.local",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+        },
+        "gate": {
+          "utilization_pct": 18,
+          "confirmations": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:57.166044+00:00",
+              "utilization_pct": 15,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:59.369072+00:00",
+              "utilization_pct": 18,
+              "status": "PASS"
+            }
+          ],
+          "attempts": [
+            {
+              "attempt": 1,
+              "utc": "2026-12-05T06:08:57.166044+00:00",
+              "utilization_pct": 15,
+              "status": "PASS"
+            },
+            {
+              "attempt": 2,
+              "utc": "2026-12-05T06:08:59.369072+00:00",
+              "utilization_pct": 18,
+              "status": "PASS"
+            }
+          ],
+          "ceiling": 35
+        },
+        "free_memory_pct": 66,
+        "returncode": 0,
+        "completed_utc": "2026-12-05T06:09:08.064787+00:00",
+        "original": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+        "report_sha": "2f85361f34d687dcb779220ce36714305c0a44de5c62f68eccfa95c6e6ed1e84",
+        "log_sha": "4f437c35a20a5e57c3d2823deb1631149322a50387dffb38a2c2fb7d3e94461a"
+      },
+      "result": {
+        "status": "PASS",
+        "job": {
+          "kind": "scale",
+          "workload": "50000x512x512",
+          "density": "s0.018",
+          "mode": "bounded",
+          "block": 8,
+          "seed": 20109,
+          "n": 50000,
+          "w": 512,
+          "h": 512,
+          "footprint": 0.018,
+          "steps": 10,
+          "cameras": 4,
+          "sh_degree": 0,
+          "population": "fixed",
+          "gpu_ceiling": 35
+        },
+        "invariants": {
+          "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+          "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+          "defaults": {
+            "native_fast": "mlx",
+            "one_shot_adapter": "auto",
+            "persistent_adapter": "auto"
+          }
+        },
+        "runtime": {
+          "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+          "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+          "utc": "2026-12-05T06:09:07.791137+00:00"
+        },
+        "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+        "result": {
+          "identity": "3456c147f5de83d890f5eea0b933a429ac022fb66f5289d5c2978fba6655c013",
+          "asset": null,
+          "steps": [
+            {
+              "ms": 323.9473749999888,
+              "loss": 0.34541305899620056,
+              "view": 0,
+              "memory": {
+                "active": 30099855,
+                "peak": 211773554,
+                "cache": 202703176,
+                "rss": 110280704
+              }
+            },
+            {
+              "ms": 333.6456250108313,
+              "loss": 0.3399309515953064,
+              "view": 1,
+              "memory": {
+                "active": 40717359,
+                "peak": 216098908,
+                "cache": 195559092,
+                "rss": 110936064
+              }
+            },
+            {
+              "ms": 346.71129198977724,
+              "loss": 0.3327109217643738,
+              "view": 2,
+              "memory": {
+                "active": 30097796,
+                "peak": 216098908,
+                "cache": 206178647,
+                "rss": 111296512
+              }
+            },
+            {
+              "ms": 349.4725830096286,
+              "loss": 0.32362014055252075,
+              "view": 0,
+              "memory": {
+                "active": 40717231,
+                "peak": 222900340,
+                "cache": 195559220,
+                "rss": 111591424
+              }
+            },
+            {
+              "ms": 404.73141698748805,
+              "loss": 0.31412407755851746,
+              "view": 1,
+              "memory": {
+                "active": 30097740,
+                "peak": 222900340,
+                "cache": 206604711,
+                "rss": 111902720
+              }
+            },
+            {
+              "ms": 363.9267079997808,
+              "loss": 0.3055821657180786,
+              "view": 2,
+              "memory": {
+                "active": 30097740,
+                "peak": 222900340,
+                "cache": 206604711,
+                "rss": 111984640
+              }
+            },
+            {
+              "ms": 331.42258299631067,
+              "loss": 0.29677820205688477,
+              "view": 0,
+              "memory": {
+                "active": 47221847,
+                "peak": 222900340,
+                "cache": 189480604,
+                "rss": 112328704
+              }
+            },
+            {
+              "ms": 346.27295899554156,
+              "loss": 0.28859949111938477,
+              "view": 1,
+              "memory": {
+                "active": 30097740,
+                "peak": 222900340,
+                "cache": 206604711,
+                "rss": 112345088
+              }
+            },
+            {
+              "ms": 322.9994169960264,
+              "loss": 0.2821272313594818,
+              "view": 2,
+              "memory": {
+                "active": 30097740,
+                "peak": 222900340,
+                "cache": 206604711,
+                "rss": 112361472
+              }
+            },
+            {
+              "ms": 343.9678339927923,
+              "loss": 0.27611303329467773,
+              "view": 0,
+              "memory": {
+                "active": 30097911,
+                "peak": 222900340,
+                "cache": 206604544,
+                "rss": 112525312
+              }
+            }
+          ],
+          "initial": {
+            "train": {
+              "loss": 0.3453219532966614,
+              "psnr": 12.717685715220645,
+              "ssim": 0.1542840600013733
+            },
+            "held": {
+              "loss": 0.3452352285385132,
+              "psnr": 12.71277889148752,
+              "ssim": 0.15516626834869385
+            }
+          },
+          "final": {
+            "train": {
+              "loss": 0.27012444535891217,
+              "psnr": 15.479438195869646,
+              "ssim": 0.28389689326286316
+            },
+            "held": {
+              "loss": 0.2707371115684509,
+              "psnr": 15.471705697500365,
+              "ssim": 0.28169411420822144
+            }
+          },
+          "curve": [],
+          "elapsed_ms": 3468.0211250088178,
+          "setup_ms": 142.60470800218172,
+          "initial_quality_ms": 995.5644159927033,
+          "probe": [
+            {
+              "projection_ms": 36.26308299135417,
+              "tile_sort_ms": 17.465125012677163,
+              "forward_ms": 14.517375006107613,
+              "loss_and_image_vjp_ms": 164.9140830268152,
+              "forward_with_vjp_ms": 52.817916992353275,
+              "projection_with_vjp_ms": 91.21062498888932,
+              "interactions": 238282
+            },
+            {
+              "projection_ms": 36.29487499711104,
+              "tile_sort_ms": 5.966582975815982,
+              "forward_ms": 7.370417006313801,
+              "loss_and_image_vjp_ms": 155.78137498232536,
+              "forward_with_vjp_ms": 52.75708300177939,
+              "projection_with_vjp_ms": 91.06312500080094,
+              "interactions": 238282
+            },
+            {
+              "projection_ms": 28.654374997131526,
+              "tile_sort_ms": 7.521416991949081,
+              "forward_ms": 6.811833998654038,
+              "loss_and_image_vjp_ms": 164.1813330061268,
+              "forward_with_vjp_ms": 55.08404201827943,
+              "projection_with_vjp_ms": 94.37524998793378,
+              "interactions": 238282
+            }
+          ],
+          "recovery": null,
+          "memory_free_end": 66,
+          "parameter_sha": "580cf33b8703a02748bdfe9234a9fe2d705690e80a471006d5ff846fed9aafe2",
+          "adam_sha": "aafede70d45fcbcd9ea0f9de943d45cfff207d9156295782d7a2c5f651590168"
+        },
+        "output_checksums": {
+          "parameter_sha": "580cf33b8703a02748bdfe9234a9fe2d705690e80a471006d5ff846fed9aafe2",
+          "adam_sha": "aafede70d45fcbcd9ea0f9de943d45cfff207d9156295782d7a2c5f651590168"
+        }
+      }
+    }
+  ],
+  "artifacts": "/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase201-training/phase207_tiles_1_artifacts",
+  "environment": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-05T06:06:22.969701+00:00"
+  },
+  "manifest": {
+    "phase": "207",
+    "jobs": [
+      {
+        "kind": "tile_parity",
+        "workload": "tile_contract",
+        "density": "exact",
+        "mode": "bounded",
+        "block": 0,
+        "seed": 20701,
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.025",
+        "mode": "native",
+        "block": 3,
+        "seed": 20104,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.025,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.025",
+        "mode": "bounded",
+        "block": 3,
+        "seed": 20104,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.025,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.14",
+        "mode": "bounded",
+        "block": 4,
+        "seed": 20105,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.14,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x128x128",
+        "density": "s0.14",
+        "mode": "native",
+        "block": 4,
+        "seed": 20105,
+        "n": 4096,
+        "w": 128,
+        "h": 128,
+        "footprint": 0.14,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x256x256",
+        "density": "s0.035",
+        "mode": "native",
+        "block": 5,
+        "seed": 20106,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "4096x256x256",
+        "density": "s0.035",
+        "mode": "bounded",
+        "block": 5,
+        "seed": 20106,
+        "n": 4096,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "10000x256x256",
+        "density": "s0.035",
+        "mode": "bounded",
+        "block": 6,
+        "seed": 20107,
+        "n": 10000,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.035,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "25000x256x256",
+        "density": "s0.025",
+        "mode": "bounded",
+        "block": 7,
+        "seed": 20108,
+        "n": 25000,
+        "w": 256,
+        "h": 256,
+        "footprint": 0.025,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      },
+      {
+        "kind": "scale",
+        "workload": "50000x512x512",
+        "density": "s0.018",
+        "mode": "bounded",
+        "block": 8,
+        "seed": 20109,
+        "n": 50000,
+        "w": 512,
+        "h": 512,
+        "footprint": 0.018,
+        "steps": 10,
+        "cameras": 4,
+        "sh_degree": 0,
+        "population": "fixed",
+        "gpu_ceiling": 35
+      }
+    ],
+    "invariants": {
+      "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+      "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+      "defaults": {
+        "native_fast": "mlx",
+        "one_shot_adapter": "auto",
+        "persistent_adapter": "auto"
+      }
+    },
+    "scripts": {
+      "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+      "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+      "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+      "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+      "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+      "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+      "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+      "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+      "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+      "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+      "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+      "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+      "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+      "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+      "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+      "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+      "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+      "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+      "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+      "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+      "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+      "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+      "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+      "run_phase207_tile_expansion.py": "640d27406a553472a32df89f053e20b4df7b19d11ed48bcfe83d715709218c56"
+    },
+    "machine": "MacMiniM4.local",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "caller_dependencies": "e56396b833bcb425978e88f1dcb1263b66d252fff9f4ff0893cabdb345eb277c"
+  },
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "last_worker_exit": {
+    "name": "scale_50000x512x512_s0.018_8_bounded",
+    "returncode": 0
+  },
+  "error": "ValueError: Invalid frame checksum",
+  "reused": 0,
+  "executed_verified": 10,
+  "cooldown_events": 0,
+  "peak_admitted_pct": 22
+}

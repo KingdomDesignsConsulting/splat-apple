@@ -1,0 +1,223 @@
+{
+  "baseline": "a1ad058ba912056b1f15414ac1243494d71dd356",
+  "candidate": "2aed0f9d5977ec06f3000fa606b9ffd6970b0906",
+  "weights": {
+    "end_to_end": 0.25,
+    "reconstruction_quality": 0.2,
+    "memory_scaling": 0.2,
+    "evidence": 0.15,
+    "prerequisite": 0.1,
+    "feasibility": 0.1
+  },
+  "priorities": {
+    "separable": [
+      5,
+      1,
+      3,
+      5,
+      3,
+      5
+    ],
+    "bounded_tiles": [
+      3,
+      1,
+      5,
+      5,
+      5,
+      4
+    ],
+    "initializer": [
+      2,
+      4,
+      2,
+      4,
+      5,
+      5
+    ],
+    "bounded_growth": [
+      1,
+      4,
+      3,
+      2,
+      2,
+      3
+    ],
+    "native_vjp": [
+      2,
+      0,
+      2,
+      2,
+      1,
+      2
+    ],
+    "higher_sh": [
+      1,
+      4,
+      1,
+      1,
+      1,
+      2
+    ]
+  },
+  "risks": [
+    "filter edge precision",
+    "tile depth ties",
+    "real-scene sampling variance",
+    "checkpoint population cap",
+    "atomic accumulation order",
+    "background GPU load",
+    "temporary loss memory"
+  ],
+  "phases": [
+    {
+      "phase": 201,
+      "status": "Complete",
+      "decision": "Frozen-source audit and scaling harness"
+    },
+    {
+      "phase": 202,
+      "status": "Complete",
+      "decision": "Eight admitted frozen-baseline scale cells"
+    },
+    {
+      "phase": 203,
+      "status": "Complete",
+      "decision": "Measured loss and image VJP dominate the 256\u00d7256 attribution probe"
+    },
+    {
+      "phase": 204,
+      "status": "Complete",
+      "decision": "Matched real photos and measured held-out initialization sensitivity"
+    },
+    {
+      "phase": 205,
+      "status": "Complete",
+      "decision": "Select bounded tiles and separable objective, retaining the native VJP"
+    },
+    {
+      "phase": 206,
+      "status": "Accepted",
+      "decision": "Substitute numerically equivalent separable DSSIM for a native VJP rewrite"
+    },
+    {
+      "phase": 207,
+      "status": "Accepted",
+      "decision": "Actual-list sizing and exact order. Raw checksum aggregation repaired in CPU audit"
+    },
+    {
+      "phase": 208,
+      "status": "Deferred",
+      "decision": "No evidence that atomic accumulation dominates the measured larger fixture"
+    },
+    {
+      "phase": 209,
+      "status": "Deferred",
+      "decision": "Measured state is bounded. Altering backward retention would need a separate memory investigation"
+    },
+    {
+      "phase": 210,
+      "status": "Deferred",
+      "decision": "SH1 needs a matching appearance reference and the selected contract is SH0"
+    },
+    {
+      "phase": 211,
+      "status": "Deferred",
+      "decision": "Higher-degree and view-dependent derivatives depend on SH1 qualification"
+    },
+    {
+      "phase": 212,
+      "status": "Complete",
+      "decision": "Nearest-neighbor initial scales tested with Phase 204. Per-scene held-out PSNR trade-off excludes this from integration"
+    },
+    {
+      "phase": 213,
+      "status": "Complete",
+      "decision": "Use a bounded gradient-ranked shortlist in the one-event clone experiment"
+    },
+    {
+      "phase": 214,
+      "status": "Complete",
+      "decision": "One 256-child clone event qualified in the independent growth experiment"
+    },
+    {
+      "phase": 215,
+      "status": "Deferred",
+      "decision": "Splitting needs geometry and opacity policy validation beyond the one-event clone rule"
+    },
+    {
+      "phase": 216,
+      "status": "Complete",
+      "decision": "CPU survivor compaction and identity contracts only. No live prune schedule"
+    },
+    {
+      "phase": 217,
+      "status": "Complete",
+      "decision": "Exact survivor Adam moments and zero child moments in bounded evidence"
+    },
+    {
+      "phase": 218,
+      "status": "Complete",
+      "decision": "One growth event on two scenes, with fixed population retained in the final API"
+    },
+    {
+      "phase": 219,
+      "status": "Deferred",
+      "decision": "The program retains the existing Adam schedule and probes its time separately"
+    },
+    {
+      "phase": 220,
+      "status": "Deferred",
+      "decision": "CPU decision and MLX gather suffice for one isolated event. Device-resident edits need additional proof"
+    },
+    {
+      "phase": 221,
+      "status": "Accepted",
+      "decision": "Combined with 207 actual overlap preflight and isolated larger scale cells"
+    },
+    {
+      "phase": 222,
+      "status": "Deferred",
+      "decision": "Reduced precision would change an accepted float32 contract"
+    },
+    {
+      "phase": 223,
+      "status": "Deferred",
+      "decision": "Qualified sequential camera schedule meets the bounded scope"
+    },
+    {
+      "phase": 224,
+      "status": "Deferred",
+      "decision": "Tile sizing removed one read. Broader compilation and graph reuse need dynamic-shape evidence"
+    },
+    {
+      "phase": 225,
+      "status": "Complete",
+      "decision": "Order-balanced repeats and stage costs for exact selected source, plus larger envelope covered by 226"
+    },
+    {
+      "phase": 226,
+      "status": "Complete",
+      "decision": "Freeze three-file candidate and qualify exact integrated source"
+    },
+    {
+      "phase": 227,
+      "status": "Complete",
+      "decision": "Matched 600-step real-scene runs, sampled thresholds and common elapsed budgets"
+    },
+    {
+      "phase": 228,
+      "status": "Complete",
+      "decision": "Two 900-step runs and four checkpoint/rollback checks"
+    },
+    {
+      "phase": 229,
+      "status": "Complete",
+      "decision": "Private installed wheel, dependency checks and reproducible source audit"
+    },
+    {
+      "phase": 230,
+      "status": "Complete",
+      "decision": "Fixed SH0 research disposition with a draft discussion update"
+    }
+  ]
+}
