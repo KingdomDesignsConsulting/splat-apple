@@ -18,6 +18,8 @@ Physical qualification commands:
 python "$B/run_phase231_foundation.py" --stage 232 --attest-m4 --out phase232_local.json
 python "$B/run_phase231_foundation.py" --stage 233 --attest-m4 --out phase233_local.json
 python "$B/run_phase231_foundation.py" --stage 234 --attest-m4 --out phase234_local.json
+python "$B/run_phase236_target_loss.py" --attest-m4 --out phase236_local.json
+python "$B/run_phase237_scene_target_cache.py" --attest-m4 --out phase237_local.json
 python "$B/run_phase256_practical.py" --stage 256 --attest-m4 --out phase256_local.json
 python "$B/run_phase256_practical.py" --stage 257 --attest-m4 --out phase257_local.json
 python "$B/run_phase256_practical.py" --stage 258 --attest-m4 --out phase258_local.json

@@ -111,10 +111,48 @@ def phase234(b,data,raw):
         audit_link(raw,"234")])
 
 
+def phase236(b,data,raw):
+    contract=rows(data,"236")[0]["contract"]
+    pairs={}
+    for r in rows(data,"236")[1:]:
+        j=r["job"]
+        pairs.setdefault(j["block"],{})[j["mode"]]=r
+    vals=[]
+    gains=[]
+    for block,pair in sorted(pairs.items()):
+        a,c=pair["frozen"],pair["cache"]
+        ratio=a["warm_ms"]/c["warm_ms"]
+        gains.append(ratio)
+        vals.append([block,f(a["warm_ms"]),f(c["warm_ms"]),f(ratio,3),
+                     f(a["peak_bytes"]/2**20),f(c["peak_bytes"]/2**20),f(c["retained_target_bytes"]/2**20)])
+    disposition=("Both order-balanced blocks improved. Retain for a measured real-scene follow-up; the dynamic candidate "
+                 "keeps the already qualified Phase 230 objective." if all(g>1 for g in gains) else
+                 "Performance did not improve in both order-balanced blocks. Retain the Phase 230 objective in the integrated candidate.")
+    write(b,"PHASE236_CACHED_TARGET_DSSIM_MOMENTS","Phase 236 cached target DSSIM moments",[
+        "The experiment calculates the two immutable target moments once per target object, while filtering the current "
+        "image, its second moment and the image–target cross moment on every step. The separate cache is capped at 48 MiB "
+        "including retained target arrays. It assumes immutable target objects for their cached lifetime.",
+        f"Six shapes from 1×3 to 512×512 matched the frozen value and image-gradient contract. "
+        f"Maximum absolute differences were {max(r['loss_abs'] for r in contract):.3e} for objective value "
+        f"and {max(r['grad_abs'] for r in contract):.3e} for the gradient.",
+        table(("Block","Frozen warm ms","Cache warm ms","Speed ratio","Frozen peak MiB","Cache peak MiB","Retained target MiB"),vals),
+        disposition,audit_link(raw,"236")])
+    return gains
+
+
 def final_reports(b,data,raw,blocker):
     if "232" in data: phase232(b,data,raw)
     verdict=phase233(b,data,raw) if "233" in data else None
     if "234" in data: phase234(b,data,raw)
+    if "236" in data: phase236(b,data,raw)
+    if "237" in data:
+        write(b,"PHASE237_REAL_SCENE_TARGET_CACHE","Phase 237 real-scene target-cache timing",[
+            "The cache and frozen Phase 230 input tensors matched exactly in each pair. Both backends use the same "
+            "renderer, original checkpoint semantics, Adam and evaluator. The cache retains at most 48 MiB of target "
+            "inputs and moments. Time includes cache construction and the same quality evaluations.",
+            quality_table(rows(data,"237")),
+            "The cache remains a separate loss experiment. The dynamic session and its installed wheel use the "
+            "Phase 230 objective established in their own qualification.",audit_link(raw,"237")])
     if all(x in data for x in ("232","233","234")):
         practical=rows(data,"234")
         best={name:max((r for r in practical if r["job"]["workload"]==name),
@@ -196,16 +234,45 @@ def final_reports(b,data,raw,blocker):
     qualified=not missing
     decision="qualified for bounded opt-in M4 research" if qualified else "physical qualification incomplete"
     if qualified:
+        quality=rows(data,"257")
+        deltas={}
+        for name in ("fern","bonsai"):
+            pair={r["job"]["mode"]:r for r in quality if r["job"]["workload"]==name}
+            deltas[name]=pair["dynamic"]["final"]["held"]["psnr"]-pair["fixed"]["final"]["held"]["psnr"]
+        quality_scope="At equal steps the dynamic held-out PSNR changes were "+", ".join(
+            f"{name.capitalize()} {delta:+.3f} dB" for name,delta in deltas.items())+"."
+        checks=[c for r in rows(data,"258") for c in r["recovery"]]
+        maximum_resume=max(c["next_state_max_abs"] for c in checks)
+        capacity=rows(data,"256")[1]["result"]
+        cache_scope=""
+        if "237" in data:
+            improvements=[]
+            for name in ("fern","bonsai"):
+                modes={r["job"]["mode"]:r for r in rows(data,"237") if r["job"]["workload"]==name}
+                old,new=modes["frozen"],modes["cache"]
+                improvements.append(f'{name.capitalize()} {100*(1-new["elapsed_ms"]/old["elapsed_ms"]):.1f}%')
+            cache_scope="The separate target cache reduced elapsed time by "+", ".join(improvements)+" on matched 600-step fixed-population runs."
         write(b,"PHASE260_FINAL_PRACTICAL_TRAINING_QUALIFICATION","Phase 260 practical training disposition",[
             "Qualify the new trainer only for opt-in research at the measured SH0 sizes. Qualified state includes stable "
-            "IDs and lineage, deliberately bounded population edits and version-two checkpoint recovery. Adaptive growth "
-            "quality is scene-dependent. Decision to adopt any policy beyond this scope requires additional data.",
+            "IDs and lineage, deliberately bounded population edits and version-two checkpoint recovery. "+quality_scope+
+            " Policy adoption outside this scope requires independent held-out evidence.",
             "The tested full-state contract covers float32 first-order gradients through the Phase 230 native compositor. "
             "Projected discrete selection and depth ordering are fixed within a derivative evaluation. Higher-order SH, "
             "full-resolution reconstruction, broader hardware and application-level production deployment remain open.",
+            table(("Decision","Scope"),[
+                ("Gradient groups","Frozen position, scale, rotation, opacity and SH0 gradients. Earlier projected conic and color references still apply."),
+                ("Population","Repeated clone, split and prune exercised. Survivor moments exact, child moments zero."),
+                ("Recoverable execution",f'{capacity["population"]:,} Gaussians at 256×256 for {capacity["trained_steps"]} training steps. Separate storage-only round trip at 50,000 rows.'),
+                ("Sustained recovery",f'Two 840-step runs, {len(checks)} exact stored-state restores and bitwise next RGB. Maximum numerical next-state delta {maximum_resume:.3e}.'),
+                ("Target-cache performance",cache_scope or "Synthetic and value/gradient qualification only."),
+                ("GPU isolation","Single machine lease, two confirmation readings per worker and at least 20% free memory."),
+                ("Deployment","Private wheel with pinned CPU and installed Metal checks. Production promotion deferred."),
+            ]),
             "The production renderer and approved 276,454-triangle model retain their existing disposition. Trial "
             "checkpoints and raw scene outputs are local. The matched 37-view production comparison remains blocked.",
-            "[Checkpoint and Gaussian reference](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md)"])
+            "[Checkpoint and Gaussian reference](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · "
+            "[Prior projected gradients](PHASE196_PROJECTED_PARAMETER_GRADIENTS.md) · "
+            "[Prior 3D finite differences](PHASE197_3D_GAUSSIAN_PARAMETER_GRADIENTS.md)"])
     dashboard=table(("Phase","Admitted workers","Highest admitted percent","Lowest free memory percent"),
         [(stage,data[stage]["workers"],data[stage]["maximum_admission"],data[stage]["minimum_free"]) for stage in sorted(data)])
     sections=[
@@ -227,6 +294,18 @@ def final_reports(b,data,raw,blocker):
                         "[matched quality](PHASE257_REAL_SCENE_QUALITY_AND_TIME_TO_QUALITY.md), "
                         "[sustained recovery](PHASE258_DYNAMIC_TRAINING_STABILITY_AND_RECOVERY.md), and "
                         "[final release disposition](PHASE260_FINAL_PRACTICAL_TRAINING_QUALIFICATION.md).")
+        sections.append(quality_scope+" See the matched common-time and threshold comparison before selecting a population policy.")
+        if cache_scope:
+            sections.append(cache_scope+" Its real-scene peak allocation increased by roughly 8 MiB. "
+                            "The dynamic trial and private wheel keep the frozen Phase 230 objective. "
+                            "[Loss and gradient contract](PHASE236_CACHED_TARGET_DSSIM_MOMENTS.md) · "
+                            "[Real-scene cache comparison](PHASE237_REAL_SCENE_TARGET_CACHE.md)")
+        sections.append("The installed wheel uses the practical trainer and v2 checkpoint sources first committed at "
+                        "`4012b42e9bd541912d6ee9121d61cfae355e563e`. Qualification used Apple M4 arm64, macOS 26.7.3, "
+                        "Python 3.13.15, MLX and MLX-Metal 0.32.4, NumPy 2.4.2, Pillow 13.0.0, tqdm 4.70.1, "
+                        "and verified MLX3D 0.3.0 in the disposable worker environment. "
+                        "[Integrated source](PHASE256_INTEGRATED_PRACTICAL_TRAINING_CANDIDATE.md) · "
+                        "[Package identity](PHASE259_TRAINING_PACKAGE_AND_DEPLOYMENT.md)")
     sections.append("[Evaluation identities](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · "
                     "[Checkpoint prototype](PHASE238_SCALABLE_POPULATION_CHECKPOINT.md) · "
                     "[Reproduction](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md) · "

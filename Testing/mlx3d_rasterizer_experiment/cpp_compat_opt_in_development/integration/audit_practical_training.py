@@ -16,6 +16,10 @@ def audit(path):
     stage=d["phase"]
     if stage in ("232","233","234"):
         matrix=foundation
+    elif stage=="236":
+        import run_phase236_target_loss as matrix
+    elif stage=="237":
+        import run_phase237_scene_target_cache as matrix
     elif stage in ("256","257","258"):
         import run_phase256_practical as matrix
     elif stage=="259":

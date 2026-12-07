@@ -1,0 +1,81 @@
+{
+  "status": "PASS",
+  "job": {
+    "stage": "256",
+    "mode": "contract",
+    "kind": "synthetic",
+    "workload": "population",
+    "density": "bounded",
+    "block": 0,
+    "n": 128,
+    "w": 48,
+    "h": 36,
+    "seed": 25601,
+    "gpu_ceiling": 35,
+    "footprint": 0.06
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-07T09:18:08.276927+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "result": {
+    "events": [
+      {
+        "step": 1,
+        "before": 128,
+        "after": 129,
+        "cloned": 1,
+        "split": 1,
+        "pruned": 1,
+        "next_id": 131,
+        "ms": 1.4445000015257392
+      },
+      {
+        "step": 2,
+        "before": 129,
+        "after": 130,
+        "cloned": 1,
+        "split": 1,
+        "pruned": 1,
+        "next_id": 134,
+        "ms": 1.8105000017385464
+      },
+      {
+        "step": 3,
+        "before": 130,
+        "after": 131,
+        "cloned": 1,
+        "split": 1,
+        "pruned": 1,
+        "next_id": 137,
+        "ms": 2.1614170000248123
+      }
+    ],
+    "rgb_sha": "1246ce7bce2a0435c23922cb170f1a64125216d6d8dda96e0f07e668819ef001",
+    "state_sha": "522071727c989e01750685df86387d107c8ea28f6c4a2b124db16373806d0e5b",
+    "roundtrip_exact": true,
+    "post_restore_split_exact": true,
+    "injected_rollback_exact": true,
+    "memory": {
+      "active": 218996,
+      "peak": 2029752,
+      "cache": 2169031,
+      "rss": 77529088
+    }
+  },
+  "output_checksums": {
+    "state_sha": "522071727c989e01750685df86387d107c8ea28f6c4a2b124db16373806d0e5b",
+    "rgb_sha": "1246ce7bce2a0435c23922cb170f1a64125216d6d8dda96e0f07e668819ef001"
+  }
+}

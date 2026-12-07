@@ -1,0 +1,758 @@
+{
+  "stage": "258",
+  "status": "PASS",
+  "rows": [
+    {
+      "job": {
+        "stage": "258",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 840,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e"
+      },
+      "initial": {
+        "train": {
+          "loss": 0.581484568119049,
+          "psnr": 5.2574852177648665,
+          "ssim": 0.0275863961627086
+        },
+        "held": {
+          "loss": 0.5814098715782166,
+          "psnr": 5.25446933855637,
+          "ssim": 0.027350053936243058
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.06371717403332393,
+          "psnr": 24.44471947994505,
+          "ssim": 0.83137020667394
+        },
+        "held": {
+          "loss": 0.06657605171203614,
+          "psnr": 24.244653658836626,
+          "ssim": 0.8226752161979676
+        }
+      },
+      "elapsed_ms": 12184.758666997368,
+      "warm_ms": 10.786311999254394,
+      "peak": 64019654,
+      "final_population": 4445,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4352
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4608
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4115,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 109,
+          "next_id": 4864
+        },
+        {
+          "step": 480,
+          "before": 4115,
+          "after": 4187,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 56,
+          "next_id": 5120
+        },
+        {
+          "step": 600,
+          "before": 4187,
+          "after": 4267,
+          "cloned": 1,
+          "split": 127,
+          "pruned": 48,
+          "next_id": 5375
+        },
+        {
+          "step": 720,
+          "before": 4267,
+          "after": 4355,
+          "cloned": 1,
+          "split": 127,
+          "pruned": 40,
+          "next_id": 5630
+        },
+        {
+          "step": 840,
+          "before": 4355,
+          "after": 4445,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 38,
+          "next_id": 5886
+        }
+      ],
+      "recovery": [
+        {
+          "step": 241,
+          "save_ms": 2.9940829990664497,
+          "load_ms": 1.0065839996968862,
+          "checkpoint_bytes": 788591,
+          "checkpoint_sha": "894ce4c24212a23663c965ed6dcbb4374e24e85b2fb056fca75862d12f400420",
+          "stored_tensors_exact": true,
+          "next_rgb_exact": true,
+          "next_state_max_abs": 4.76837158203125e-07
+        },
+        {
+          "step": 481,
+          "save_ms": 2.2732910001650453,
+          "load_ms": 0.9477919993514661,
+          "checkpoint_bytes": 806063,
+          "checkpoint_sha": "6775015d2919f203144b967debf1a2aaac34f8d1717810d5d01dc19f7329f403",
+          "stored_tensors_exact": true,
+          "next_rgb_exact": true,
+          "next_state_max_abs": 4.76837158203125e-07
+        }
+      ],
+      "curve": [
+        {
+          "step": 60,
+          "ms": 589.9173750003683,
+          "quality": {
+            "train": {
+              "loss": 0.32949182788530984,
+              "psnr": 9.52481196548669,
+              "ssim": 0.2807622750600179
+            },
+            "held": {
+              "loss": 0.3298900783061981,
+              "psnr": 9.498323446605253,
+              "ssim": 0.2779384970664978
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 120,
+          "ms": 1428.487375000259,
+          "quality": {
+            "train": {
+              "loss": 0.15949430267016093,
+              "psnr": 16.57303410016945,
+              "ssim": 0.5793967564900716
+            },
+            "held": {
+              "loss": 0.16017038524150848,
+              "psnr": 16.501125878853514,
+              "ssim": 0.5764032959938049
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 180,
+          "ms": 2276.4309589983895,
+          "quality": {
+            "train": {
+              "loss": 0.10553484708070755,
+              "psnr": 20.845428001892923,
+              "ssim": 0.7027273575464884
+            },
+            "held": {
+              "loss": 0.10855958759784698,
+              "psnr": 20.651936729828794,
+              "ssim": 0.6934269070625305
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 240,
+          "ms": 3130.700124998839,
+          "quality": {
+            "train": {
+              "loss": 0.10870725959539414,
+              "psnr": 20.1419569843854,
+              "ssim": 0.7111728072166443
+            },
+            "held": {
+              "loss": 0.11100810766220093,
+              "psnr": 19.912253202810454,
+              "ssim": 0.7033567667007447
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 300,
+          "ms": 4013.212041998486,
+          "quality": {
+            "train": {
+              "loss": 0.08520750453074773,
+              "psnr": 22.2951911535941,
+              "ssim": 0.7663487672805787
+            },
+            "held": {
+              "loss": 0.0886486291885376,
+              "psnr": 22.039844531518472,
+              "ssim": 0.7556514739990234
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 360,
+          "ms": 4876.195458997245,
+          "quality": {
+            "train": {
+              "loss": 0.08981628119945526,
+              "psnr": 21.752513984057575,
+              "ssim": 0.7603335499763488
+            },
+            "held": {
+              "loss": 0.0920558214187622,
+              "psnr": 21.606299830124627,
+              "ssim": 0.7521833896636962
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 420,
+          "ms": 5741.852499999368,
+          "quality": {
+            "train": {
+              "loss": 0.07433216720819473,
+              "psnr": 23.302859990266697,
+              "ssim": 0.7995946566263835
+            },
+            "held": {
+              "loss": 0.07740730494260788,
+              "psnr": 23.12795701407113,
+              "ssim": 0.7898098111152649
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 480,
+          "ms": 6612.750541997229,
+          "quality": {
+            "train": {
+              "loss": 0.07690544426441193,
+              "psnr": 23.048566353160336,
+              "ssim": 0.7949054479598999
+            },
+            "held": {
+              "loss": 0.07932396531105042,
+              "psnr": 22.954652203515852,
+              "ssim": 0.7863037705421447
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 540,
+          "ms": 7503.3080840003095,
+          "quality": {
+            "train": {
+              "loss": 0.0687449887394905,
+              "psnr": 23.867031418567723,
+              "ssim": 0.8164746681849162
+            },
+            "held": {
+              "loss": 0.07179376631975173,
+              "psnr": 23.681173285487272,
+              "ssim": 0.8069420099258423
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 600,
+          "ms": 8378.36145899928,
+          "quality": {
+            "train": {
+              "loss": 0.07082129468520483,
+              "psnr": 23.787039524147925,
+              "ssim": 0.810192060470581
+            },
+            "held": {
+              "loss": 0.07366436421871185,
+              "psnr": 23.623431325376277,
+              "ssim": 0.8009941339492798
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 660,
+          "ms": 9286.54637499858,
+          "quality": {
+            "train": {
+              "loss": 0.06471905211607615,
+              "psnr": 24.32793635425371,
+              "ssim": 0.8285260955492656
+            },
+            "held": {
+              "loss": 0.06783330962061881,
+              "psnr": 24.11142708767078,
+              "ssim": 0.8190150737762452
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 720,
+          "ms": 10176.647833999596,
+          "quality": {
+            "train": {
+              "loss": 0.06700915296872458,
+              "psnr": 24.052653625918122,
+              "ssim": 0.8236865560213725
+            },
+            "held": {
+              "loss": 0.0699868805706501,
+              "psnr": 23.86447288008582,
+              "ssim": 0.8145291686058045
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 780,
+          "ms": 11068.725499997527,
+          "quality": {
+            "train": {
+              "loss": 0.06200511157512665,
+              "psnr": 24.59406615286692,
+              "ssim": 0.8369944572448731
+            },
+            "held": {
+              "loss": 0.0651836134493351,
+              "psnr": 24.375249211782243,
+              "ssim": 0.8273523926734925
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 840,
+          "ms": 11973.99299999961,
+          "quality": {
+            "train": {
+              "loss": 0.06371717403332393,
+              "psnr": 24.44471947994505,
+              "ssim": 0.83137020667394
+            },
+            "held": {
+              "loss": 0.06657605171203614,
+              "psnr": 24.244653658836626,
+              "ssim": 0.8226752161979676
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ]
+    },
+    {
+      "job": {
+        "stage": "258",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 840,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815"
+      },
+      "initial": {
+        "train": {
+          "loss": 0.32473573287328084,
+          "psnr": 11.126442413822595,
+          "ssim": 0.2316070278485616
+        },
+        "held": {
+          "loss": 0.35588897466659547,
+          "psnr": 10.036811291191501,
+          "ssim": 0.21793022751808167
+        }
+      },
+      "final": {
+        "train": {
+          "loss": 0.15676194727420806,
+          "psnr": 18.256660612438136,
+          "ssim": 0.5345035413901011
+        },
+        "held": {
+          "loss": 0.25433829724788665,
+          "psnr": 13.55319860548813,
+          "ssim": 0.3727227717638016
+        }
+      },
+      "elapsed_ms": 15005.690999998478,
+      "warm_ms": 13.81758349998563,
+      "peak": 70931393,
+      "final_population": 4389,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4145,
+          "cloned": 33,
+          "split": 95,
+          "pruned": 79,
+          "next_id": 4319
+        },
+        {
+          "step": 240,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 18,
+          "split": 110,
+          "pruned": 128,
+          "next_id": 4557
+        },
+        {
+          "step": 360,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 30,
+          "split": 98,
+          "pruned": 128,
+          "next_id": 4783
+        },
+        {
+          "step": 480,
+          "before": 4145,
+          "after": 4173,
+          "cloned": 28,
+          "split": 100,
+          "pruned": 100,
+          "next_id": 5011
+        },
+        {
+          "step": 600,
+          "before": 4173,
+          "after": 4233,
+          "cloned": 38,
+          "split": 90,
+          "pruned": 68,
+          "next_id": 5229
+        },
+        {
+          "step": 720,
+          "before": 4233,
+          "after": 4308,
+          "cloned": 31,
+          "split": 97,
+          "pruned": 53,
+          "next_id": 5454
+        },
+        {
+          "step": 840,
+          "before": 4308,
+          "after": 4389,
+          "cloned": 49,
+          "split": 79,
+          "pruned": 47,
+          "next_id": 5661
+        }
+      ],
+      "recovery": [
+        {
+          "step": 241,
+          "save_ms": 2.7013330000045244,
+          "load_ms": 1.0019159999501426,
+          "checkpoint_bytes": 797997,
+          "checkpoint_sha": "9f728fa74a7653f2c04ab35a5595469bcf0722452a308ef1c8cf5d89bc163e61",
+          "stored_tensors_exact": true,
+          "next_rgb_exact": true,
+          "next_state_max_abs": 0.000118255615234375
+        },
+        {
+          "step": 481,
+          "save_ms": 3.0256669997470453,
+          "load_ms": 0.9872500013443641,
+          "checkpoint_bytes": 803374,
+          "checkpoint_sha": "642c808dbc8c5726fdf209dba7772cb8f94deed462dea71f01319ade7baf4068",
+          "stored_tensors_exact": true,
+          "next_rgb_exact": true,
+          "next_state_max_abs": 1.239776611328125e-05
+        }
+      ],
+      "curve": [
+        {
+          "step": 60,
+          "ms": 864.811457999167,
+          "quality": {
+            "train": {
+              "loss": 0.2506180802981059,
+              "psnr": 13.85406528973622,
+              "ssim": 0.3633841315905253
+            },
+            "held": {
+              "loss": 0.3077925443649292,
+              "psnr": 11.55254058499894,
+              "ssim": 0.29960058629512787
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 120,
+          "ms": 1931.6713330008497,
+          "quality": {
+            "train": {
+              "loss": 0.2332330455382665,
+              "psnr": 14.513160249800134,
+              "ssim": 0.3899594167868296
+            },
+            "held": {
+              "loss": 0.29244799017906187,
+              "psnr": 12.10043008580205,
+              "ssim": 0.315984320640564
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 180,
+          "ms": 3004.179291001492,
+          "quality": {
+            "train": {
+              "loss": 0.2002183049917221,
+              "psnr": 15.992738656253566,
+              "ssim": 0.4461024343967438
+            },
+            "held": {
+              "loss": 0.2717731326818466,
+              "psnr": 12.863752340701913,
+              "ssim": 0.34867237508296967
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 240,
+          "ms": 4068.7785410009383,
+          "quality": {
+            "train": {
+              "loss": 0.21072035431861877,
+              "psnr": 15.499567678700156,
+              "ssim": 0.4295405427614848
+            },
+            "held": {
+              "loss": 0.28081815242767333,
+              "psnr": 12.504820134166277,
+              "ssim": 0.3370469093322754
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 300,
+          "ms": 5161.677707998024,
+          "quality": {
+            "train": {
+              "loss": 0.17895059287548065,
+              "psnr": 17.12554761447301,
+              "ssim": 0.4834288398424784
+            },
+            "held": {
+              "loss": 0.27604323625564575,
+              "psnr": 12.720535984621026,
+              "ssim": 0.3588321179151535
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 360,
+          "ms": 6227.800541000761,
+          "quality": {
+            "train": {
+              "loss": 0.1879410684108734,
+              "psnr": 16.701959532234323,
+              "ssim": 0.47028847336769103
+            },
+            "held": {
+              "loss": 0.28073990046978,
+              "psnr": 12.464802050534363,
+              "ssim": 0.3525359958410263
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 420,
+          "ms": 7292.606750001141,
+          "quality": {
+            "train": {
+              "loss": 0.16514489849408467,
+              "psnr": 17.930361064089098,
+              "ssim": 0.505755744377772
+            },
+            "held": {
+              "loss": 0.28926847875118256,
+              "psnr": 12.369369201871184,
+              "ssim": 0.35796543657779695
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 480,
+          "ms": 8357.030791001307,
+          "quality": {
+            "train": {
+              "loss": 0.18363783955574037,
+              "psnr": 16.978303244886124,
+              "ssim": 0.47871926029523215
+            },
+            "held": {
+              "loss": 0.2799642086029053,
+              "psnr": 12.495602765050304,
+              "ssim": 0.35348301827907563
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 540,
+          "ms": 9443.6170830013,
+          "quality": {
+            "train": {
+              "loss": 0.15674811800320942,
+              "psnr": 18.395704790044064,
+              "ssim": 0.5235392729441325
+            },
+            "held": {
+              "loss": 0.2823308676481247,
+              "psnr": 12.53026848894265,
+              "ssim": 0.36298676431179044
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 600,
+          "ms": 10511.832874999527,
+          "quality": {
+            "train": {
+              "loss": 0.1703790823618571,
+              "psnr": 17.625481889237754,
+              "ssim": 0.505268536011378
+            },
+            "held": {
+              "loss": 0.26907616555690766,
+              "psnr": 12.908258886143177,
+              "ssim": 0.3662750393152237
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 660,
+          "ms": 11578.433624999889,
+          "quality": {
+            "train": {
+              "loss": 0.15047947814067206,
+              "psnr": 18.737182696740337,
+              "ssim": 0.5372423748175303
+            },
+            "held": {
+              "loss": 0.2749310404062271,
+              "psnr": 12.80025873564862,
+              "ssim": 0.36792795062065126
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 720,
+          "ms": 12645.662957998866,
+          "quality": {
+            "train": {
+              "loss": 0.16485849618911744,
+              "psnr": 17.94428799681725,
+              "ssim": 0.5139327307542165
+            },
+            "held": {
+              "loss": 0.2666358947753906,
+              "psnr": 13.05129457909068,
+              "ssim": 0.36523658633232114
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 780,
+          "ms": 13714.971833000163,
+          "quality": {
+            "train": {
+              "loss": 0.14658484409252803,
+              "psnr": 19.052224010935667,
+              "ssim": 0.5463970383008321
+            },
+            "held": {
+              "loss": 0.2654491364955902,
+              "psnr": 13.137488128920875,
+              "ssim": 0.36872232258319854
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        },
+        {
+          "step": 840,
+          "ms": 14784.834875001252,
+          "quality": {
+            "train": {
+              "loss": 0.15676194727420806,
+              "psnr": 18.256660612438136,
+              "ssim": 0.5345035413901011
+            },
+            "held": {
+              "loss": 0.25433829724788665,
+              "psnr": 13.55319860548813,
+              "ssim": 0.3727227717638016
+            }
+          },
+          "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+        }
+      ]
+    }
+  ],
+  "workers": 2,
+  "raw_sha": "e4ddea0055acda5c06929c91971cd9efedbfbfd4e5b8687e854451d2b1f0f0f1",
+  "maximum_admission": 22,
+  "minimum_free": 74
+}

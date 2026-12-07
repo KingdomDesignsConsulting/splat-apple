@@ -1,0 +1,262 @@
+{
+  "status": "PASS",
+  "job": {
+    "stage": "232",
+    "kind": "synthetic",
+    "workload": "4096x128x128",
+    "density": "s0.3",
+    "mode": "profile",
+    "block": 2,
+    "seed": 20108,
+    "n": 4096,
+    "w": 128,
+    "h": 128,
+    "footprint": 0.3,
+    "gpu_ceiling": 35
+  },
+  "invariants": {
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710",
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    }
+  },
+  "runtime": {
+    "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+    "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+    "utc": "2026-12-07T09:13:13.104544+00:00"
+  },
+  "dependency_inventory_sha": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "result": {
+    "views": [
+      {
+        "index": 0,
+        "samples": [
+          {
+            "ms": {
+              "projection_with_visibility": 4.980707999493461,
+              "count": 0.9666250007285271,
+              "prefix": 1.772207997419173,
+              "total_scalar_materialize": 0.6987499982642476,
+              "already_materialized_host_read": 0.0020000006770715117,
+              "fill_graph_submission": 0.04245899981469847,
+              "fill_materialization_with_allocation": 0.4164159981883131,
+              "depth_key": 0.7893330002843868,
+              "sort": 0.9082500000658911,
+              "offsets": 0.6925829984538723,
+              "gather": 0.22120799985714257,
+              "forward_compositing": 1.7645410007389728,
+              "forward_and_backward_metadata_use": 6.869583001389401
+            },
+            "visible": 4096,
+            "interactions": 121782,
+            "capacity": 121782,
+            "occupancy": [
+              313.0,
+              1681.0,
+              3640.7000000000003,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487388,
+            "memory": {
+              "active": 4461356,
+              "peak": 11408444,
+              "cache": 8438692,
+              "rss": 190545920
+            },
+            "rgb_sha": "e66c3b2f625dfecdabc8ef122e30046e832f12850a6bdcc3353916e32e4225d1"
+          },
+          {
+            "ms": {
+              "projection_with_visibility": 1.81745800000499,
+              "count": 0.7030839988146909,
+              "prefix": 0.23716699797660112,
+              "total_scalar_materialize": 0.44816599984187633,
+              "already_materialized_host_read": 0.0007500020728912205,
+              "fill_graph_submission": 0.010083000233862549,
+              "fill_materialization_with_allocation": 0.27637499806587584,
+              "depth_key": 0.6501659991045017,
+              "sort": 0.5085840020910837,
+              "offsets": 0.25608299984014593,
+              "gather": 0.23175000023911707,
+              "forward_compositing": 0.7874590010032989,
+              "forward_and_backward_metadata_use": 3.3131250020232983
+            },
+            "visible": 4096,
+            "interactions": 121782,
+            "capacity": 121782,
+            "occupancy": [
+              313.0,
+              1681.0,
+              3640.7000000000003,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487388,
+            "memory": {
+              "active": 4461572,
+              "peak": 11408444,
+              "cache": 8438476,
+              "rss": 192413696
+            },
+            "rgb_sha": "e66c3b2f625dfecdabc8ef122e30046e832f12850a6bdcc3353916e32e4225d1"
+          },
+          {
+            "ms": {
+              "projection_with_visibility": 1.2584169999172445,
+              "count": 0.6436250005208421,
+              "prefix": 0.18716699923970737,
+              "total_scalar_materialize": 0.17637500059208833,
+              "already_materialized_host_read": 0.0005830006557516754,
+              "fill_graph_submission": 0.003541001206031069,
+              "fill_materialization_with_allocation": 0.1956670021172613,
+              "depth_key": 0.27549999867915176,
+              "sort": 0.4661250022763852,
+              "offsets": 0.234041999647161,
+              "gather": 0.22204199922271073,
+              "forward_compositing": 1.0187499974563252,
+              "forward_and_backward_metadata_use": 3.426916999160312
+            },
+            "visible": 4096,
+            "interactions": 121782,
+            "capacity": 121782,
+            "occupancy": [
+              313.0,
+              1681.0,
+              3640.7000000000003,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487388,
+            "memory": {
+              "active": 4461572,
+              "peak": 11408444,
+              "cache": 8438476,
+              "rss": 193118208
+            },
+            "rgb_sha": "e66c3b2f625dfecdabc8ef122e30046e832f12850a6bdcc3353916e32e4225d1"
+          }
+        ]
+      },
+      {
+        "index": 2,
+        "samples": [
+          {
+            "ms": {
+              "projection_with_visibility": 1.2456670010578819,
+              "count": 0.6503750009869691,
+              "prefix": 0.2141250006388873,
+              "total_scalar_materialize": 0.1559999982418958,
+              "already_materialized_host_read": 0.0004159992386121303,
+              "fill_graph_submission": 0.0028750000637955964,
+              "fill_materialization_with_allocation": 0.18679200002225116,
+              "depth_key": 0.265875001787208,
+              "sort": 0.5122920010762755,
+              "offsets": 0.2883750021283049,
+              "gather": 0.21904100140091032,
+              "forward_compositing": 0.7171249999373686,
+              "forward_and_backward_metadata_use": 3.266957999585429
+            },
+            "visible": 4096,
+            "interactions": 121779,
+            "capacity": 121779,
+            "occupancy": [
+              294.0,
+              1692.5,
+              3640.4,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487376,
+            "memory": {
+              "active": 4461572,
+              "peak": 11408444,
+              "cache": 8438476,
+              "rss": 193806336
+            },
+            "rgb_sha": "bf1a54ea2ce6b273517dfb4d117d54164f030fa1bfe3e9b9f06d310cf936c31e"
+          },
+          {
+            "ms": {
+              "projection_with_visibility": 1.1846250017697457,
+              "count": 0.7607499974255916,
+              "prefix": 0.18666600226424634,
+              "total_scalar_materialize": 0.16808399959700182,
+              "already_materialized_host_read": 0.0005420006345957518,
+              "fill_graph_submission": 0.004666999302571639,
+              "fill_materialization_with_allocation": 0.18070900114253163,
+              "depth_key": 0.26179099950240925,
+              "sort": 0.4315000005590264,
+              "offsets": 0.240332999965176,
+              "gather": 0.21212499996181577,
+              "forward_compositing": 0.7873749964346644,
+              "forward_and_backward_metadata_use": 3.2402090000687167
+            },
+            "visible": 4096,
+            "interactions": 121779,
+            "capacity": 121779,
+            "occupancy": [
+              294.0,
+              1692.5,
+              3640.4,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487376,
+            "memory": {
+              "active": 4461572,
+              "peak": 11408444,
+              "cache": 8438476,
+              "rss": 194314240
+            },
+            "rgb_sha": "bf1a54ea2ce6b273517dfb4d117d54164f030fa1bfe3e9b9f06d310cf936c31e"
+          },
+          {
+            "ms": {
+              "projection_with_visibility": 1.1667079998005647,
+              "count": 0.3866669976559933,
+              "prefix": 0.17229100194526836,
+              "total_scalar_materialize": 0.1637919995118864,
+              "already_materialized_host_read": 0.0005420006345957518,
+              "fill_graph_submission": 0.0035000011848751456,
+              "fill_materialization_with_allocation": 0.19016599981114268,
+              "depth_key": 0.2738330003921874,
+              "sort": 0.4525420008576475,
+              "offsets": 0.23008399875834584,
+              "gather": 0.20491699979174882,
+              "forward_compositing": 1.225457999680657,
+              "forward_and_backward_metadata_use": 3.27475000085542
+            },
+            "visible": 4096,
+            "interactions": 121779,
+            "capacity": 121779,
+            "occupancy": [
+              294.0,
+              1692.5,
+              3640.4,
+              4096.0,
+              4096.0
+            ],
+            "metadata_bytes": 487376,
+            "memory": {
+              "active": 4461572,
+              "peak": 11408444,
+              "cache": 8438476,
+              "rss": 194887680
+            },
+            "rgb_sha": "bf1a54ea2ce6b273517dfb4d117d54164f030fa1bfe3e9b9f06d310cf936c31e"
+          }
+        ]
+      }
+    ],
+    "asset": null,
+    "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+  },
+  "output_checksums": {
+    "0": "e66c3b2f625dfecdabc8ef122e30046e832f12850a6bdcc3353916e32e4225d1",
+    "2": "bf1a54ea2ce6b273517dfb4d117d54164f030fa1bfe3e9b9f06d310cf936c31e"
+  }
+}

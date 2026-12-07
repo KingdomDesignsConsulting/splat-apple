@@ -553,4 +553,4 @@ Candidate `2aed0f9d5977ec06f3000fa606b9ffd6970b0906`. Bounded tile expansion and
 
 ### Phases 231–260 practical training
 
-Phase 231 provenance verified. Phase 238 CPU checkpoint and population transaction contracts passed. Physical qualification and final architecture disposition are pending. [Evaluation and recovery](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · [Current commands](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md)
+Qualified bounded opt-in SH0 population training and v2 checkpoint recovery on M4. The controlled cache speedup remains independent. See the [completed campaign report](SPLAT_APPLE_PHASE231_260_ADAPTIVE_PRACTICAL_TRAINING_REPORT.md). [Evaluation and recovery](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · [Current commands](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md)

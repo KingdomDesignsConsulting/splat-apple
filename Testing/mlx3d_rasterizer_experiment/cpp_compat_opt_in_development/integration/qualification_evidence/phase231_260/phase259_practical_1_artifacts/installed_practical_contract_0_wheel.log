@@ -1,0 +1,27 @@
+COMMAND: /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_qf6gjqu1/venv/bin/python '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase231-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase259_practical_install.py' --worker '{"kind": "installed", "workload": "practical", "density": "contract", "mode": "wheel", "block": 0, "seed": 25901, "gpu_ceiling": 35}' --out '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase231-training/phase259_practical_1_artifacts/installed_practical_contract_0_wheel.json' --reference '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase231-training/phase259_practical_1_artifacts/phase124_reference.py'
++ /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_qf6gjqu1/venv/bin/python -m pip --isolated install --no-index --no-deps /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat-phase259-vqv08uev/splat_apple_practical_training-0.2.0.dev259-py3-none-macosx_14_0_arm64.whl
++ /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_qf6gjqu1/venv/bin/python -m pip check
++ ioreg -r -c AGXAccelerator -d 1
+GPU_GATE {'attempt': 1, 'utc': '2026-12-07T09:20:31.613474+00:00', 'utilization_pct': 42, 'status': 'BUSY'} ceiling=35%
++ ioreg -r -c AGXAccelerator -d 1
+GPU_GATE {'attempt': 2, 'utc': '2026-12-07T09:20:41.664465+00:00', 'utilization_pct': 15, 'status': 'PASS'} ceiling=35%
++ ioreg -r -c AGXAccelerator -d 1
+GPU_GATE {'attempt': 3, 'utc': '2026-12-07T09:20:43.811539+00:00', 'utilization_pct': 22, 'status': 'PASS'} ceiling=35%
++ memory_pressure -Q
++ /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_qf6gjqu1/venv/bin/python -I -c '
+from pathlib import Path
+import sys,json
+sys.path.insert(0,sys.argv[1])
+from phase140_gpu_lease import require_inherited_lease
+require_inherited_lease()
+import mlx.core as mx
+import numpy as np
+from mlx_gs.training import practical_session
+assert Path(practical_session.__file__).is_relative_to(Path(sys.prefix))
+from run_phase256_practical import jobs,transactional
+mx.set_cache_limit(6*2**30)
+data=transactional(mx,np,jobs("256")[0])
+assert not any(name.startswith(("torch_gs","mlx3d","mlx_gs.renderer.mlx3d_cpp_compat")) for name in sys.modules)
+print(json.dumps(data))
+' '/Users/Shared/Main Hard Drive/My Projects/Projects In Progress/Applications/Gaussian Splatting/splat-apple-phase231-training/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration'
++ /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat_qualification_qf6gjqu1/venv/bin/python -I -S -c 'import sys;sys.path.insert(0,sys.argv[1]);import mlx_gs.training.practical_session' /var/folders/wk/5zvwx99s26vc2mn_xz7f8h080000gn/T/splat-phase259-vqv08uev/package
