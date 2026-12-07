@@ -7,7 +7,7 @@ from unittest.mock import patch
 
 from qualification_common import HERE,digest,invariants,write_report
 from run_phase140_143 import label
-from run_phase181_matched_capacity import verify
+from run_phase181_matched_capacity import verify,verify_interval
 import run_phase231_foundation as foundation
 
 
@@ -60,6 +60,13 @@ def audit(path):
                     or result["invariants"]!=manifest["invariants"]
                     or result["dependency_inventory_sha"]!=d["runtime_dependency_sha256"]):
                 raise ValueError(f"Worker provenance differs: {name}")
+            if stage=="259":
+                nested=result["result"]["installed_worker_gate"]
+                samples=nested["confirmations"]
+                if (len(samples)!=2 or not 20<=nested["free_memory_pct"]<=100
+                        or any(s["status"]!="PASS" or not 0<=s["utilization_pct"]<=35 for s in samples)):
+                    raise ValueError("Invalid installed-worker admission")
+                verify_interval(samples)
             checked.append(dict(checkpoint=marker,result=result))
         rebuilt=matrix.summarize(checked,stage)
     if rebuilt!=d["matrix"]:

@@ -8,6 +8,8 @@ The 12-view development replays use the original Phase 230 camera selection and 
 
 ## Separate Triangle Splatting Bonsai study
 
+The independent point-track audit verified 937,260 observations over 132,065 points. All observations reference a registered training image and a valid keypoint index. A total of 3,379 tracks use distinct keypoints from a repeated training image, with zero duplicate image/keypoint pairs and zero held-out observations. [Track audit](qualification_evidence/phase231_260/phase231_sparse_tracks.json)
+
 The CPU audit directly parsed the training sparse map, matched all 255 registered image names to the train split, and rehashed its model files. The 37 reserved photos belong to the separate localization record. The audit checked every one of the 3,000 completed sampler iterations and all 11 complete sampler rounds. The evaluator stores the 12 fixed diagnostic training views and all 37 reserved views under distinct keys. PnP uses final photo pixels against the fixed training landmarks to establish camera poses. The result measures interpolation within the supplied undistorted acquisition.
 
 The original and independent reload output reports agree exactly, as do the six image file hashes. The Phase 231 audit verified those retained files without launching a new GPU evaluation.

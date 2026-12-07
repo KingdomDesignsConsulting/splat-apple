@@ -1,18 +1,23 @@
 """Build and smoke-test the private, opt-in practical training wheel."""
 import json
+import os
 from pathlib import Path
+import shlex
+import subprocess
 import sys
 from tempfile import TemporaryDirectory
 from zipfile import ZipFile
 from unittest.mock import patch
 
 from phase138_checkpoint import hash_inventory
-from phase140_gpu_lease import require_inherited_lease
+from phase140_gpu_lease import AdmissionBusy, require_inherited_lease
 from phase147_evidence import indexed
-from qualification_common import HERE,ROOT,command,digest,invariants,inventory,metadata,write_report
+from qualification_common import HERE,ROOT,command,digest,invariants,inventory,memory_pressure_gate,metadata,write_report
 from run_phase164_dense import parser
+from run_phase181_matched_capacity import stable_gate
 from run_phase231_foundation import campaign
 import run_phase229_training_install as prior
+import run_phase140_143 as harness
 
 
 FILES=prior.FILES+("training/practical_session.py","training/practical_checkpoint.py")
@@ -32,11 +37,13 @@ def jobs(_):
 SMOKE="""
 from pathlib import Path
 import sys,json
+sys.path.insert(0,sys.argv[1])
+from phase140_gpu_lease import require_inherited_lease
+require_inherited_lease()
 import mlx.core as mx
 import numpy as np
 from mlx_gs.training import practical_session
 assert Path(practical_session.__file__).is_relative_to(Path(sys.prefix))
-sys.path.insert(0,sys.argv[1])
 from run_phase256_practical import jobs,transactional
 mx.set_cache_limit(6*2**30)
 data=transactional(mx,np,jobs("256")[0])
@@ -46,7 +53,7 @@ print(json.dumps(data))
 
 
 def worker(args):
-    require_inherited_lease()
+    fd=require_inherited_lease()
     job=json.loads(args.worker)
     if job not in jobs("259"):
         raise ValueError("Unexpected installed qualification")
@@ -57,7 +64,22 @@ def worker(args):
         wheel_sha=digest(wheel)
         prior.checked([sys.executable,"-m","pip","--isolated","install","--no-index","--no-deps",wheel],root)
         prior.checked([sys.executable,"-m","pip","check"],root)
-        result=json.loads(prior.checked([sys.executable,"-I","-c",SMOKE,HERE],root))
+        admission={"gpu_gate_attempts":[]}
+        try:
+            gate=stable_gate(admission,settle_seconds=0)
+            free=memory_pressure_gate()
+        except RuntimeError as exc:
+            print(f"Deferred installed GPU smoke: {exc}",flush=True)
+            return 75
+        argv=[sys.executable,"-I","-c",SMOKE,str(HERE)]
+        print("+ "+shlex.join(argv),flush=True)
+        env={**os.environ,"SPLAT_LEASE_PID":str(os.getpid())}
+        child=subprocess.run(argv,cwd=root,env=env,pass_fds=(fd,),capture_output=True,text=True,timeout=180)
+        if child.returncode:
+            raise ValueError(f"Installed worker failed: {child.stderr}")
+        result=json.loads(child.stdout)
+        result["installed_worker_gate"]=dict(confirmations=gate["confirmations"],attempts=admission["gpu_gate_attempts"],
+                                             free_memory_pct=free)
         with ZipFile(wheel) as archive:
             archive.extractall(root/"package")
         missing="import sys;sys.path.insert(0,sys.argv[1]);import mlx_gs.training.practical_session"
@@ -79,6 +101,17 @@ def summarize(rows,phase):
     return [row["result"] for row in indexed(rows,jobs(phase)).values()]
 
 
+def installed_campaign(args,sources):
+    launch=harness.run_child
+    def deferred_is_incomplete(*args,**kwargs):
+        result=launch(*args,**kwargs)
+        if result==75:
+            raise AdmissionBusy("Fresh installed-worker GPU or memory admission deferred")
+        return result
+    with patch.object(harness,"run_child",deferred_is_incomplete):
+        return campaign(args,"259",Path(__file__).name,jobs,summarize,sources)
+
+
 if __name__=="__main__":
     p=parser()
     p.add_argument("--build-local",action="store_true")
@@ -88,4 +121,4 @@ if __name__=="__main__":
     else:
         sources=("run_phase229_training_install.py","run_phase231_foundation.py","run_phase256_practical.py",
                  *("../../../../mlx_gs/"+name for name in FILES))
-        sys.exit(worker(args) if args.worker else campaign(args,"259",Path(__file__).name,jobs,summarize,sources))
+        sys.exit(worker(args) if args.worker else installed_campaign(args,sources))
