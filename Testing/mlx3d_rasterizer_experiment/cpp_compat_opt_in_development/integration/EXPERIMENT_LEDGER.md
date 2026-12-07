@@ -550,3 +550,7 @@ The existing training paths were audited and measured. The source-only Metal com
 ### Phases 201–230 adaptive training
 
 Candidate `2aed0f9d5977ec06f3000fa606b9ffd6970b0906`. Bounded tile expansion and separable DSSIM selected for opt-in fixed SH0. See the [campaign report](SPLAT_APPLE_PHASE201_230_ADAPTIVE_TRAINING_ENGINEERING_REPORT.md) and [decision ledger](ADAPTIVE_TRAINING_DECISION_LEDGER.json).
+
+### Phases 231–260 practical training
+
+Phase 231 provenance verified. Phase 238 CPU checkpoint and population transaction contracts passed. Physical qualification and final architecture disposition are pending. [Evaluation and recovery](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · [Current commands](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md)

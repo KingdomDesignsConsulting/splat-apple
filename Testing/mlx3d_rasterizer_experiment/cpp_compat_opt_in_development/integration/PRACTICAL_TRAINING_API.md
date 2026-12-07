@@ -1,0 +1,11 @@
+# Experimental practical training
+
+`mlx_gs.training.practical_session.PracticalSession` extends the opt-in Phase 230 SH0 trainer with a bounded population policy and version-two checkpoints. The frozen forward and fixed-population entry points remain separate.
+
+Initialize the session with the same five float32 model fields as the [Phase 230 API](ADAPTIVE_TRAINING_API.md), a fixture identity, explicit training view order, a seed, and a `PopulationPolicy`. Set the fixture identity from the frozen images, camera parameters, source and experiment protocol. Supply finite float32 RGB targets, black-background rendering and fixed intrinsics and poses as in that API. `next_view()` returns the next index in the selected training order. `step(target,camera)` applies Phase 230 Adam and returns loss, pre-update image, and gradients. Only SH0, first-order float32 derivatives and sequential fixed cameras are implemented.
+
+The policy ranks points by mean accumulated squared 3D-position gradient over steps with nonzero gradient. This is a visibility proxy. A scheduled edit can prune low-opacity rows, clone smaller high-ranked rows, and replace larger rows with two seeded rotated-offset children. Clones halve the parent optical-density parameter. Split children use smaller axis scales and halved optical densities. The policies are research heuristics, with no RGB equality promise across an intentional edit. Surviving row order and Adam moments remain exact. Children receive new monotonic IDs, parent IDs and zero moments. Validation happens before the population, optimizer state or random state is committed.
+
+Version-two saves store IDs, lineage, moments, statistics, policy, sampler order, RNG state and iteration. State restoration validates the fixture identity and exact tensor bytes. Version one stays available through its existing API. The checkpoint row bound is independent of the measured GPU training envelope. Tile admission still enforces the frozen two-million interaction cap. A validated storage bound does not qualify that population for execution.
+
+[Checkpoint format](PHASE238_SCALABLE_POPULATION_CHECKPOINT.md) · [Qualification commands](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md)
