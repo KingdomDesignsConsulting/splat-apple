@@ -1,12 +1,61 @@
-# Splat Apple: 3D Gaussian Splatting on Apple Silicon
+# Splat-Apple
 
-This repository provides high-performance implementations of 3D Gaussian Splatting (3DGS) optimized for Apple Silicon (M1/M2/M3/M4). It supports both **MLX** and **PyTorch (MPS)** backends, delivering production-grade speeds that rival discrete GPU setups.
+Splat-Apple implements 3D Gaussian Splatting on macOS with MLX and PyTorch. The default branch provides COLMAP scene loading, training entry points, Python and native rasterizers, and viewers. The qualification campaigns use separate experimental branches and targeted M4 workloads.
 
-See the [repository layout](docs/README.md) for documentation, launchers, and tests.
+- [Project status](docs/PROJECT_STATUS.md) describes the qualified forward renderers and opt-in training candidates.
+- [Repository layout](docs/README.md) explains the source, scripts, tests, and local storage.
+- [Qualification index](docs/QUALIFICATION_INDEX.md) links to campaign reports, audits, and reproduction instructions.
+- [Branch registry](docs/BRANCH_REGISTRY.md) records published branch roles and retained evidence.
 
-## Performance Highlights (Apple M4)
+## Setup on Apple Silicon
 
-Benchmarked on the standard **Fern** scene (10,091 Gaussians):
+Use Python 3.13 and the pinned [dependencies](requirements.txt). The Conda environment name below is a local label. Use the candidate's reproduction guide for its exact dependency and hardware setup.
+
+```sh
+conda create -n gs-mps python=3.13 -y
+conda activate gs-mps
+python -m pip install -r requirements.txt
+```
+
+From the repository root, build the native extensions for the backend you plan to use. These builds require the macOS compiler and SDK.
+
+```sh
+# MLX
+python setup_mlx.py build_ext --inplace
+
+# PyTorch
+python setup.py build_ext --inplace
+```
+
+## Train from a COLMAP scene
+
+Provide the dataset and select the image subdirectory used by that scene. The native rasterizer uses `--rasterizer cpp`. The default is `python`. PyTorch defaults to the MPS device.
+
+```sh
+python train_mlx.py --data_dir /path/to/colmap-scene --img_folder images_8 --rasterizer cpp
+python train_torch.py --data_dir /path/to/colmap-scene --img_folder images_8 --device mps --rasterizer cpp
+```
+
+For a 360-degree scene that needs normalization, pass `--normalize`. Run the scene launchers from the repository root and adjust the dataset path inside each launcher to match your local files.
+
+```sh
+sh scripts/train_fern.sh
+sh scripts/train_pinecone.sh
+sh scripts/train_room.sh
+sh scripts/train_trex.sh
+```
+
+## Benchmark on your hardware
+
+```sh
+PYTHONPATH=. python tests/benchmark_mlx_vs_torch.py --num_runs 10
+```
+
+The historical benchmark script uses local datasets. See the script for its data-path assumptions. GPU-dependent checks require Apple Silicon with an available Metal or MPS device.
+
+## Historical Fern measurements
+
+These figures were originally reported for the tested Apple M4, using the Fern scene with 10,091 Gaussians. They are historical steady-state readings for the listed implementations. The relative figures use the historical PyTorch Python measurement as a baseline. See [project status](docs/PROJECT_STATUS.md) for current qualification boundaries.
 
 | Backend | Implementation | Speed (Steady-State) | Speedup |
 | :--- | :--- | :--- | :--- |
@@ -15,98 +64,18 @@ Benchmarked on the standard **Fern** scene (10,091 Gaussians):
 | **MLX** | Pure Python (Reference) | ~1.15 it/s | 1.3x |
 | **PyTorch** | Pure Python (Reference) | ~0.84 it/s | 1.0x |
 
-**Fern Scene**  
+**Fern Scene**
+
 ![Training Progress Fern](docs/media/fern_training.gif)
 
-**Pinecone Scene**  
+**Pinecone Scene**
+
 ![Training Progress Pinecone](docs/media/pinecone_training.gif)
 
-**Room Scene**  
+**Room Scene**
+
 ![Training Progress Room](docs/media/room_training.gif)
 
-**T-Rex Scene**  
+**T-Rex Scene**
+
 ![Training Progress T-Rex](docs/media/trex_training.gif)
-
----
-
-## Notes on C++ Rasterizer
-On C++ mode, the rasterizer is implemented differently between MLX and PyTorch. MLX uses the full Metal Performance Shaders (MPS) framework, while PyTorch uses the GCD framework. This makes MLX able to achieve much higher performance than PyTorch, as it can fully utilize the GPU's parallel processing capabilities.
-
----
-
-## Installation & Setup
-
-### 1. Environment Setup (Conda)
-It is recommended to use **Conda** to manage the environment for this project. 
-
-Create and activate the `gs-mps` environment:
-```bash
-# Create the environment with Python 3.13
-conda create -n gs-mps python=3.13 -y
-
-# Activate the environment
-conda activate gs-mps
-
-# Install dependencies
-pip install -r requirements.txt
-```
-
-### 2. Build MLX Native Extensions (Highly Recommended)
-Required for the high-performance `cpp` mode in MLX.
-```bash
-python setup_mlx.py build_ext --inplace
-```
-
-### 3. Build PyTorch C++ Extensions
-Required for the optimized `cpp` mode in PyTorch.
-```bash
-python setup.py build_ext --inplace
-```
-
----
-
-## Running Training
-
-The training scripts are now generic and support any COLMAP-formatted dataset. Use the `--data_dir` flag to specify your dataset path.
-
-### MLX Implementation (Fastest)
-The MLX version is designed from the ground up for Apple's Unified Memory Architecture and features a full Metal-resident rasterizer.
-
-```bash
-# General usage
-python train_mlx.py --data_dir /path/to/dataset --img_folder images_8 --rasterizer cpp
-
-# Example: Fern dataset (LLFF)
-python train_mlx.py --data_dir data/nerf_llff_data/fern --img_folder images_8 --rasterizer cpp
-
-# Example: Pinecone dataset (Mip-NeRF 360) with normalization
-python train_mlx.py --data_dir data/nerf_real_360/pinecone --img_folder images_8 --rasterizer cpp --normalize
-```
-
-### PyTorch Implementation
-```bash
-# General usage
-python train_torch.py --data_dir /path/to/dataset --img_folder images_8 --rasterizer cpp
-
-# Example: Fern dataset
-python train_torch.py --data_dir data/nerf_llff_data/fern --img_folder images_8 --rasterizer cpp
-```
-
-### Helper Shell Scripts
-Run these scene launchers from the repository root.
-```bash
-# Train on Fern, Pinecone, Room, or T-Rex
-sh scripts/train_fern.sh
-sh scripts/train_pinecone.sh
-sh scripts/train_room.sh
-sh scripts/train_trex.sh
-```
-Note: You may need to edit the `data_dir` path inside these scripts to match your local setup.
----
-
-## Benchmarking
-To compare the performance of all implementations on your specific hardware:
-```bash
-export PYTHONPATH=$PYTHONPATH:.
-python tests/benchmark_mlx_vs_torch.py --num_runs 10
-```
