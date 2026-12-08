@@ -14,3 +14,5 @@ GitHub is the definitive project repository. Track source, tests, experiment run
 Keep datasets, private checkpoints, model binaries, private wheels, build products, and large temporary experiment outputs in appropriate local storage. Record provenance and artifact checksums in public reports when disclosure is permitted. Preserve existing qualification snapshots, including byte-identical copies at distinct audited paths.
 
 See the [project status](PROJECT_STATUS.md), [qualification index](QUALIFICATION_INDEX.md), [branch registry](BRANCH_REGISTRY.md), and [published milestone tags](MILESTONE_TAG_PROPOSAL.md).
+
+See the [local workspace policy](LOCAL_WORKSPACE.md) for checkout, artifact, and recovery practices.
