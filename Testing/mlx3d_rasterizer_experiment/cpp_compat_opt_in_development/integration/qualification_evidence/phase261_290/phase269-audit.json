@@ -1,0 +1,4488 @@
+{
+  "phase": "269",
+  "raw_report_sha": "25e11d3aa48cae87036d663574f83f5af968d3693d10b9bacc114ce9c6341fe2",
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "scripts": {
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase269_scale_recovery.py": "dcfd77c75c197e92a7c334bbff3b7f354f105fd7c41c190889fee3aff94437af"
+  },
+  "invariants": {
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    },
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710"
+  },
+  "workers": [
+    {
+      "job": {
+        "stage": "269",
+        "kind": "synthetic",
+        "workload": "25000x256",
+        "density": "bounded",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "n": 25000,
+        "w": 256,
+        "h": 256,
+        "seed": 26901,
+        "footprint": 0.025,
+        "gpu_ceiling": 35,
+        "steps": 160
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:51:24.130398+00:00",
+          "utilization_pct": 18,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:51:26.277342+00:00",
+          "utilization_pct": 17,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "e5c0b03a9cb9758d5370bb757853db3be7fe0ab5e0ec8849e834fe640782efd7",
+      "log_sha": "cbd38dd82d0cb09bc2fe7137a8df3718ea73a4ba9df5546ee71ba4b2555db08a",
+      "checksums": {
+        "state_sha": "bafd73f3c5d8b06a5fbaee5973074fa9a6f4894a2acb3c8e8a5ca3aed6a90dde"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "269",
+        "kind": "synthetic",
+        "workload": "25000x256",
+        "density": "bounded",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "n": 25000,
+        "w": 256,
+        "h": 256,
+        "seed": 26902,
+        "footprint": 0.025,
+        "gpu_ceiling": 35,
+        "steps": 160
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:51:37.907173+00:00",
+          "utilization_pct": 7,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:51:40.058010+00:00",
+          "utilization_pct": 17,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "e248ef69c1b9529f3f42be5216cd9d68f8a01e8489b30bf3a463079290087e53",
+      "log_sha": "0131a8603bb7e6b77a6e232d68b5a49d45f09f26a2612d590ab4ef932bd4458a",
+      "checksums": {
+        "state_sha": "a55d78df00a4bb9a649306a7dc6c20e9f41d4a46a59a9c25b795ab5009770a70"
+      },
+      "reused": false
+    }
+  ],
+  "matrix": [
+    {
+      "job": {
+        "stage": "269",
+        "kind": "synthetic",
+        "workload": "25000x256",
+        "density": "bounded",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "n": 25000,
+        "w": 256,
+        "h": 256,
+        "seed": 26901,
+        "footprint": 0.025,
+        "gpu_ceiling": 35,
+        "steps": 160
+      },
+      "result": {
+        "initial_sha": "e530777435c551b6940aceee6f0dbfdf1288d4742f20913f1bb36e6f3e23bd47",
+        "state_sha": "bafd73f3c5d8b06a5fbaee5973074fa9a6f4894a2acb3c8e8a5ca3aed6a90dde",
+        "elapsed_ms": 4862.5936250027735,
+        "steps": [
+          {
+            "step": 1,
+            "ms": 49.661749973893166,
+            "loss": 0.017497096210718155,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 100849530,
+              "cache": 108824923,
+              "rss": 85360640
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 2,
+            "ms": 39.52391698840074,
+            "loss": 0.012368512339890003,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108533582,
+              "cache": 115771995,
+              "rss": 85491712
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 3,
+            "ms": 33.170958020491526,
+            "loss": 0.008649768307805061,
+            "population": 25000,
+            "memory": {
+              "active": 12239176,
+              "peak": 108533582,
+              "cache": 115509851,
+              "rss": 85786624
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 4,
+            "ms": 30.333458998939022,
+            "loss": 0.007293888367712498,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 86081536
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 5,
+            "ms": 29.415791999781504,
+            "loss": 0.006392804905772209,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 86458368
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 6,
+            "ms": 27.863416995387524,
+            "loss": 0.005557497031986713,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 86573056
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 7,
+            "ms": 29.418791993521154,
+            "loss": 0.005304589401930571,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 86687744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 8,
+            "ms": 27.737041004002094,
+            "loss": 0.005317403469234705,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 86900736
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 9,
+            "ms": 28.68604098330252,
+            "loss": 0.0053000920452177525,
+            "population": 25000,
+            "memory": {
+              "active": 12239176,
+              "peak": 108582734,
+              "cache": 121211483,
+              "rss": 86917120
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 10,
+            "ms": 28.36412499891594,
+            "loss": 0.0046721273101866245,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 87064576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 11,
+            "ms": 28.579916979651898,
+            "loss": 0.003811557311564684,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 87146496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 12,
+            "ms": 28.257292025955394,
+            "loss": 0.003635491244494915,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 88014848
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 13,
+            "ms": 27.623833011602983,
+            "loss": 0.0036808070726692677,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 88637440
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 14,
+            "ms": 28.927583975018933,
+            "loss": 0.0033052570652216673,
+            "population": 25000,
+            "memory": {
+              "active": 12239176,
+              "peak": 108582734,
+              "cache": 121211483,
+              "rss": 88686592
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 15,
+            "ms": 27.43445901433006,
+            "loss": 0.0030968203209340572,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 88702976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 16,
+            "ms": 28.11425001709722,
+            "loss": 0.0027003895957022905,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 88719360
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 17,
+            "ms": 29.373458004556596,
+            "loss": 0.0024975589476525784,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 89112576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 18,
+            "ms": 27.39104098873213,
+            "loss": 0.002688926411792636,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 89227264
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 19,
+            "ms": 29.91541600204073,
+            "loss": 0.002510124584659934,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 89702400
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 20,
+            "ms": 28.89308298472315,
+            "loss": 0.00212434446439147,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 89899008
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 21,
+            "ms": 27.972540992777795,
+            "loss": 0.0020767911337316036,
+            "population": 25000,
+            "memory": {
+              "active": 12206408,
+              "peak": 108582734,
+              "cache": 121358939,
+              "rss": 89948160
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 22,
+            "ms": 28.405166987795383,
+            "loss": 0.0021631678100675344,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 89980928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 23,
+            "ms": 28.794290992664173,
+            "loss": 0.0018009471241384745,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 90062848
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 24,
+            "ms": 29.65508302440867,
+            "loss": 0.0018359011737629771,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 90308608
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 25,
+            "ms": 28.756959014572203,
+            "loss": 0.0017613768577575684,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 90357760
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 26,
+            "ms": 28.876583994133398,
+            "loss": 0.001533794216811657,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 90357760
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 27,
+            "ms": 26.378416019724682,
+            "loss": 0.0015711605083197355,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 90357760
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 28,
+            "ms": 28.389832994434983,
+            "loss": 0.0015428245533257723,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 90406912
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 29,
+            "ms": 29.05599999940023,
+            "loss": 0.001329212449491024,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 90816512
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 30,
+            "ms": 27.319750020978972,
+            "loss": 0.0013946413528174162,
+            "population": 25000,
+            "memory": {
+              "active": 12091720,
+              "peak": 108582734,
+              "cache": 121358939,
+              "rss": 90816512
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 31,
+            "ms": 27.57691702572629,
+            "loss": 0.0013682912103831768,
+            "population": 25000,
+            "memory": {
+              "active": 12239176,
+              "peak": 108582734,
+              "cache": 121211483,
+              "rss": 90816512
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 32,
+            "ms": 27.366833004634827,
+            "loss": 0.0011706002987921238,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 90832896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 33,
+            "ms": 27.490584005136043,
+            "loss": 0.0012459458084776998,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 108582734,
+              "cache": 121473627,
+              "rss": 90849280
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 34,
+            "ms": 26.63329101051204,
+            "loss": 0.001224118983373046,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 90865664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 35,
+            "ms": 26.958709000609815,
+            "loss": 0.001025612698867917,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 108582734,
+              "cache": 120900183,
+              "rss": 90865664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 36,
+            "ms": 25.090167007874697,
+            "loss": 0.0011154527310281992,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 108582734,
+              "cache": 121211479,
+              "rss": 90865664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 37,
+            "ms": 28.476208011852577,
+            "loss": 0.0010940388310700655,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 91078656
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 38,
+            "ms": 26.226999994833022,
+            "loss": 0.0009122573537752032,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 91095040
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 39,
+            "ms": 27.431540976976976,
+            "loss": 0.0010019291657954454,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 91095040
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 40,
+            "ms": 40.10929199284874,
+            "loss": 0.0009880801662802696,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95027200
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 41,
+            "ms": 26.795792015036568,
+            "loss": 0.0008728752727620304,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 120900183,
+              "rss": 95027200
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 42,
+            "ms": 26.841042010346428,
+            "loss": 0.001048714155331254,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 95027200
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 43,
+            "ms": 28.617166011827067,
+            "loss": 0.0009899372234940529,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 95027200
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 44,
+            "ms": 29.064541013212875,
+            "loss": 0.0008738372707739472,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 120900183,
+              "rss": 95059968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 45,
+            "ms": 28.61762497923337,
+            "loss": 0.0009183104266412556,
+            "population": 25025,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 95076352
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 46,
+            "ms": 28.53162499377504,
+            "loss": 0.0009161016205325723,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95076352
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 47,
+            "ms": 27.628334006294608,
+            "loss": 0.0007989094592630863,
+            "population": 25025,
+            "memory": {
+              "active": 12206408,
+              "peak": 110468486,
+              "cache": 121358939,
+              "rss": 95076352
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 48,
+            "ms": 27.08112500840798,
+            "loss": 0.0008824380929581821,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 121211479,
+              "rss": 95092736
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 49,
+            "ms": 27.777332987170666,
+            "loss": 0.0008461474790237844,
+            "population": 25025,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468486,
+              "cache": 120900183,
+              "rss": 95092736
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 50,
+            "ms": 28.964208002435043,
+            "loss": 0.0007416665321215987,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95256576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 51,
+            "ms": 29.115374985849485,
+            "loss": 0.0008017646032385528,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95256576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 52,
+            "ms": 28.1904999865219,
+            "loss": 0.0007886802195571363,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95256576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 53,
+            "ms": 29.105749999871477,
+            "loss": 0.0006874011596664786,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95256576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 54,
+            "ms": 28.389207989675924,
+            "loss": 0.0007504585082642734,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95256576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 55,
+            "ms": 29.278833011630923,
+            "loss": 0.0007800787570886314,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95289344
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 56,
+            "ms": 28.01537499180995,
+            "loss": 0.0006651428993791342,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95289344
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 57,
+            "ms": 26.51458399486728,
+            "loss": 0.0007171513279899955,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95354880
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 58,
+            "ms": 28.58058299170807,
+            "loss": 0.0007300508441403508,
+            "population": 25025,
+            "memory": {
+              "active": 12206408,
+              "peak": 110468486,
+              "cache": 121244251,
+              "rss": 95436800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 59,
+            "ms": 28.755958017427474,
+            "loss": 0.0006371006602421403,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95436800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 60,
+            "ms": 29.848875012248755,
+            "loss": 0.0006755830254405737,
+            "population": 25025,
+            "memory": {
+              "active": 12239176,
+              "peak": 110468486,
+              "cache": 121244251,
+              "rss": 95436800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 61,
+            "ms": 29.69841699814424,
+            "loss": 0.0006959690945222974,
+            "population": 25025,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468486,
+              "cache": 121211483,
+              "rss": 95502336
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 62,
+            "ms": 29.771042027277872,
+            "loss": 0.0006089632515795529,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95567872
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 63,
+            "ms": 28.627749998122454,
+            "loss": 0.0006519196322187781,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95649792
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 64,
+            "ms": 29.07800002139993,
+            "loss": 0.0006615857710130513,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468486,
+              "cache": 121473627,
+              "rss": 95698944
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 65,
+            "ms": 83.41704201302491,
+            "loss": 0.0005748270195908844,
+            "population": 25025,
+            "memory": {
+              "active": 11977032,
+              "peak": 115529614,
+              "cache": 128420483,
+              "rss": 128598016
+            },
+            "includes_recovery": true
+          },
+          {
+            "step": 66,
+            "ms": 25.8857500157319,
+            "loss": 0.0006154903676360846,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 67,
+            "ms": 25.534374988637865,
+            "loss": 0.0006257303175516427,
+            "population": 25025,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529614,
+              "cache": 127847047,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 68,
+            "ms": 25.23362502688542,
+            "loss": 0.0005352313746698201,
+            "population": 25025,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529614,
+              "cache": 127847047,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 69,
+            "ms": 26.771833014208823,
+            "loss": 0.0005929248291067779,
+            "population": 25025,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529614,
+              "cache": 127847047,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 70,
+            "ms": 26.073041022755206,
+            "loss": 0.0005976532120257616,
+            "population": 25025,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529614,
+              "cache": 127847047,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 71,
+            "ms": 25.370166986249387,
+            "loss": 0.0005207923240959644,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 72,
+            "ms": 28.255292010726407,
+            "loss": 0.000562733446713537,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128696320
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 73,
+            "ms": 27.25924999685958,
+            "loss": 0.0005665443022735417,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128712704
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 74,
+            "ms": 28.07495798333548,
+            "loss": 0.0005022843834012747,
+            "population": 25025,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 128158347,
+              "rss": 128712704
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 75,
+            "ms": 27.24320802371949,
+            "loss": 0.0005388472927734256,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128729088
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 76,
+            "ms": 28.417124995030463,
+            "loss": 0.0005706432275474072,
+            "population": 25025,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 128158347,
+              "rss": 128729088
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 77,
+            "ms": 27.797290997114033,
+            "loss": 0.0004903191002085805,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128729088
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 78,
+            "ms": 29.777583986287937,
+            "loss": 0.0005414516199380159,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128729088
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 79,
+            "ms": 29.77254200959578,
+            "loss": 0.0005440566455945373,
+            "population": 25025,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 128729088
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 80,
+            "ms": 35.21016699960455,
+            "loss": 0.00047682327567599714,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 128420491,
+              "rss": 131891200
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 81,
+            "ms": 28.51333300350234,
+            "loss": 0.0005348756676539779,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 82,
+            "ms": 27.987083012703806,
+            "loss": 0.0006051753298379481,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 83,
+            "ms": 27.443500002846122,
+            "loss": 0.0005389830330386758,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 84,
+            "ms": 27.655791986035183,
+            "loss": 0.0005983672454021871,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 85,
+            "ms": 27.32575000845827,
+            "loss": 0.0005933252978138626,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 86,
+            "ms": 28.49166700616479,
+            "loss": 0.0005444377311505377,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132005888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 87,
+            "ms": 27.906333009013906,
+            "loss": 0.0005781698855571449,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132022272
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 88,
+            "ms": 28.762749978341162,
+            "loss": 0.0005846795975230634,
+            "population": 25056,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 132022272
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 89,
+            "ms": 27.741958008846268,
+            "loss": 0.0005290961125865579,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132038656
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 90,
+            "ms": 28.10137500637211,
+            "loss": 0.0005591184017248452,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132120576
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 91,
+            "ms": 28.773625002941117,
+            "loss": 0.0005682203336618841,
+            "population": 25056,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 132136960
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 92,
+            "ms": 28.82729101111181,
+            "loss": 0.0004883971996605396,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132136960
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 93,
+            "ms": 28.464250004617497,
+            "loss": 0.0005376296467147768,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132186112
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 94,
+            "ms": 28.718999994453043,
+            "loss": 0.0005201860330998898,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132186112
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 95,
+            "ms": 29.305042000487447,
+            "loss": 0.00047190324403345585,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132186112
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 96,
+            "ms": 30.066333012655377,
+            "loss": 0.0005163714522495866,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132186112
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 97,
+            "ms": 29.904750001151115,
+            "loss": 0.0005022311815991998,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 98,
+            "ms": 28.45162499579601,
+            "loss": 0.00047036499017849565,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 99,
+            "ms": 28.3596669905819,
+            "loss": 0.00048045843141153455,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 100,
+            "ms": 27.275332977296785,
+            "loss": 0.0004893594305031002,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 101,
+            "ms": 28.7536249961704,
+            "loss": 0.00045319885248318315,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580875,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 102,
+            "ms": 28.385584009811282,
+            "loss": 0.0004901096108369529,
+            "population": 25056,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529614,
+              "cache": 134269575,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 103,
+            "ms": 27.46904199011624,
+            "loss": 0.0004858465981669724,
+            "population": 25056,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 104,
+            "ms": 28.128374979132786,
+            "loss": 0.0004675419186241925,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 105,
+            "ms": 28.320749988779426,
+            "loss": 0.0004770718514919281,
+            "population": 25056,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529614,
+              "cache": 134580871,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 106,
+            "ms": 29.995832999702543,
+            "loss": 0.0004822180781047791,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 107,
+            "ms": 28.401292016496882,
+            "loss": 0.0004459761257749051,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 108,
+            "ms": 30.38500002003275,
+            "loss": 0.00048298534238711,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 109,
+            "ms": 28.489292017184198,
+            "loss": 0.0004892468568868935,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 110,
+            "ms": 28.530208015581593,
+            "loss": 0.0004513271269388497,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132202496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 111,
+            "ms": 28.849041991634294,
+            "loss": 0.000474685977678746,
+            "population": 25056,
+            "memory": {
+              "active": 13994893,
+              "peak": 115529614,
+              "cache": 132825150,
+              "rss": 132235264
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 112,
+            "ms": 29.286124976351857,
+            "loss": 0.00047670165076851845,
+            "population": 25056,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 113,
+            "ms": 28.225499991094694,
+            "loss": 0.0004414740833453834,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 114,
+            "ms": 27.920791995711625,
+            "loss": 0.00044688352500088513,
+            "population": 25056,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134580875,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 115,
+            "ms": 28.61095900880173,
+            "loss": 0.0004569505690596998,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 116,
+            "ms": 30.189459008397534,
+            "loss": 0.00042827826109714806,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 117,
+            "ms": 29.818874987540767,
+            "loss": 0.0004420931509230286,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 118,
+            "ms": 28.05249998345971,
+            "loss": 0.00046559228212572634,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 119,
+            "ms": 28.580500016687438,
+            "loss": 0.00041899236384779215,
+            "population": 25056,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 132268032
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 120,
+            "ms": 33.87199999997392,
+            "loss": 0.0004410037654452026,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 133218304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 121,
+            "ms": 28.34824999445118,
+            "loss": 0.0004574428603518754,
+            "population": 25087,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 133218304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 122,
+            "ms": 28.514125006040558,
+            "loss": 0.0005043754354119301,
+            "population": 25087,
+            "memory": {
+              "active": 13994893,
+              "peak": 115529614,
+              "cache": 132825150,
+              "rss": 133300224
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 123,
+            "ms": 28.45837498898618,
+            "loss": 0.0004730166110675782,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 133300224
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 124,
+            "ms": 28.92254199832678,
+            "loss": 0.0005212956457398832,
+            "population": 25087,
+            "memory": {
+              "active": 12206400,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 133398528
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 125,
+            "ms": 29.314457991858944,
+            "loss": 0.000453899527201429,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 133398528
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 126,
+            "ms": 28.144125011749566,
+            "loss": 0.00048525756574235857,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 133398528
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 127,
+            "ms": 29.33129100711085,
+            "loss": 0.0004828723322134465,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529614,
+              "cache": 134843019,
+              "rss": 133398528
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 128,
+            "ms": 27.77308301301673,
+            "loss": 0.00042896191007457674,
+            "population": 25087,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529614,
+              "cache": 134613643,
+              "rss": 133398528
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 129,
+            "ms": 82.39737499388866,
+            "loss": 0.00045616619172506034,
+            "population": 25087,
+            "memory": {
+              "active": 11977028,
+              "peak": 115644310,
+              "cache": 134843015,
+              "rss": 152403968
+            },
+            "includes_recovery": true
+          },
+          {
+            "step": 130,
+            "ms": 25.9317499876488,
+            "loss": 0.00046037035644985735,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580875,
+              "rss": 152403968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 131,
+            "ms": 25.911667005857453,
+            "loss": 0.0004203459247946739,
+            "population": 25087,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 134269575,
+              "rss": 152436736
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 132,
+            "ms": 25.992375012720004,
+            "loss": 0.0004315028782002628,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152485888
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 133,
+            "ms": 26.774208003189415,
+            "loss": 0.0004392722621560097,
+            "population": 25087,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 134269575,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 134,
+            "ms": 27.16804199735634,
+            "loss": 0.00040400546276941895,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580875,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 135,
+            "ms": 27.889457996934652,
+            "loss": 0.0004338193393778056,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 136,
+            "ms": 28.375249996315688,
+            "loss": 0.0004293231468182057,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 137,
+            "ms": 26.89758301130496,
+            "loss": 0.0003956264117732644,
+            "population": 25087,
+            "memory": {
+              "active": 12239168,
+              "peak": 115644310,
+              "cache": 134580875,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 138,
+            "ms": 28.548208996653557,
+            "loss": 0.00041928834980353713,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 139,
+            "ms": 27.788624982349575,
+            "loss": 0.00042240196489728987,
+            "population": 25087,
+            "memory": {
+              "active": 12091712,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 140,
+            "ms": 27.806750003946945,
+            "loss": 0.00040011652163229883,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 141,
+            "ms": 28.503375011496246,
+            "loss": 0.00040423308382742107,
+            "population": 25087,
+            "memory": {
+              "active": 12206400,
+              "peak": 115644310,
+              "cache": 134728331,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 142,
+            "ms": 27.29270898271352,
+            "loss": 0.00042887480231001973,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 143,
+            "ms": 29.117624973878264,
+            "loss": 0.00039362977258861065,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 144,
+            "ms": 28.449415985960513,
+            "loss": 0.00040677396464161575,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152551424
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 145,
+            "ms": 29.53504101606086,
+            "loss": 0.0004213170614093542,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152567808
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 146,
+            "ms": 30.249041999923065,
+            "loss": 0.0003922434407286346,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152584192
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 147,
+            "ms": 29.988458001753315,
+            "loss": 0.00040891030221246183,
+            "population": 25087,
+            "memory": {
+              "active": 12206400,
+              "peak": 115644310,
+              "cache": 134613643,
+              "rss": 152584192
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 148,
+            "ms": 30.323749990202487,
+            "loss": 0.00041417914326302707,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152633344
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 149,
+            "ms": 29.518666997319087,
+            "loss": 0.00038232418592087924,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152649728
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 150,
+            "ms": 29.919082997366786,
+            "loss": 0.0003950563259422779,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152682496
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 151,
+            "ms": 29.285166005138308,
+            "loss": 0.0004107043205294758,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152698880
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 152,
+            "ms": 28.758250002283603,
+            "loss": 0.000374453142285347,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152698880
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 153,
+            "ms": 29.95050000026822,
+            "loss": 0.0003887589555233717,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152698880
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 154,
+            "ms": 29.872666986193508,
+            "loss": 0.00040206281119026244,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152764416
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 155,
+            "ms": 29.866917000617832,
+            "loss": 0.00037270202301442623,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580875,
+              "rss": 152780800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 156,
+            "ms": 31.030249985633418,
+            "loss": 0.0003874205285683274,
+            "population": 25087,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 134269575,
+              "rss": 152780800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 157,
+            "ms": 30.181166977854446,
+            "loss": 0.00039050914347171783,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152780800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 158,
+            "ms": 30.27483299956657,
+            "loss": 0.0003781926934607327,
+            "population": 25087,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 152780800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 159,
+            "ms": 30.658709001727402,
+            "loss": 0.0003837485855910927,
+            "population": 25087,
+            "memory": {
+              "active": 12239172,
+              "peak": 115644310,
+              "cache": 134580871,
+              "rss": 152780800
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 160,
+            "ms": 35.61220900155604,
+            "loss": 0.00038847074029035866,
+            "population": 25119,
+            "memory": {
+              "active": 11977024,
+              "peak": 115644310,
+              "cache": 134843019,
+              "rss": 154451968
+            },
+            "includes_recovery": false
+          }
+        ],
+        "ordinary_warm_ms": 28.482750014518388,
+        "events": [
+          {
+            "step": 40,
+            "before": 25000,
+            "after": 25025,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 7,
+            "next_id": 25032
+          },
+          {
+            "step": 80,
+            "before": 25025,
+            "after": 25056,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 1,
+            "next_id": 25064
+          },
+          {
+            "step": 120,
+            "before": 25056,
+            "after": 25087,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 1,
+            "next_id": 25096
+          },
+          {
+            "step": 160,
+            "before": 25087,
+            "after": 25119,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 0,
+            "next_id": 25128
+          }
+        ],
+        "recoveries": [
+          {
+            "step": 64,
+            "save_ms": 9.607916988898069,
+            "load_ms": 5.0760830054059625,
+            "checkpoint_bytes": 4806929,
+            "checkpoint_sha": "1fcbd00846b466faa9534cd59e76d184ee0590ab256db85f53cdbc736c911c58",
+            "stored_tensors_exact": true,
+            "next_rgb_exact": true,
+            "next_state_max_abs": 2.384185791015625e-07
+          },
+          {
+            "step": 128,
+            "save_ms": 9.89254200248979,
+            "load_ms": 5.3392089903354645,
+            "checkpoint_bytes": 4818834,
+            "checkpoint_sha": "3af7015d90b7418ba33de92c9d3ae34fa2798c131685ebf3b02b3cb0ec9c1d8e",
+            "stored_tensors_exact": true,
+            "next_rgb_exact": true,
+            "next_state_max_abs": 2.384185791015625e-07
+          }
+        ],
+        "final_population": 25119,
+        "final_interactions": 86984,
+        "final_occupancy_quantiles": [
+          0.0,
+          4.0,
+          1377.5,
+          1828.1,
+          1859.0
+        ],
+        "peak_bytes": 115644310,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+      }
+    },
+    {
+      "job": {
+        "stage": "269",
+        "kind": "synthetic",
+        "workload": "25000x256",
+        "density": "bounded",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "n": 25000,
+        "w": 256,
+        "h": 256,
+        "seed": 26902,
+        "footprint": 0.025,
+        "gpu_ceiling": 35,
+        "steps": 160
+      },
+      "result": {
+        "initial_sha": "92b8573f7b4b6c297d4307e81556c4d898c1ed5ed6eb0ae24a52fe3f95053364",
+        "state_sha": "a55d78df00a4bb9a649306a7dc6c20e9f41d4a46a59a9c25b795ab5009770a70",
+        "elapsed_ms": 4238.092082989169,
+        "steps": [
+          {
+            "step": 1,
+            "ms": 28.015167015837505,
+            "loss": 0.017503872513771057,
+            "population": 25000,
+            "memory": {
+              "active": 12206412,
+              "peak": 100898682,
+              "cache": 113169087,
+              "rss": 84328448
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 2,
+            "ms": 26.47608399274759,
+            "loss": 0.012326902709901333,
+            "population": 25000,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468318,
+              "cache": 120083131,
+              "rss": 85114880
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 3,
+            "ms": 26.402957999380305,
+            "loss": 0.008650226518511772,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119771835,
+              "rss": 85557248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 4,
+            "ms": 26.73941699322313,
+            "loss": 0.007518775295466185,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119771835,
+              "rss": 85622784
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 5,
+            "ms": 24.865665996912867,
+            "loss": 0.00663322489708662,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119771835,
+              "rss": 85835776
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 6,
+            "ms": 25.014374987222254,
+            "loss": 0.005604098550975323,
+            "population": 25000,
+            "memory": {
+              "active": 12239176,
+              "peak": 110468318,
+              "cache": 120115903,
+              "rss": 85884928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 7,
+            "ms": 24.43362501799129,
+            "loss": 0.005145085044205189,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 85901312
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 8,
+            "ms": 26.030166016425937,
+            "loss": 0.005385691300034523,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86016000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 9,
+            "ms": 25.977457989938557,
+            "loss": 0.0055068680085241795,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86032384
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 10,
+            "ms": 25.72245799819939,
+            "loss": 0.004763590171933174,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86114304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 11,
+            "ms": 25.722374994074926,
+            "loss": 0.0038478670176118612,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86114304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 12,
+            "ms": 25.44858300825581,
+            "loss": 0.0036556674167513847,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86114304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 13,
+            "ms": 25.779834017157555,
+            "loss": 0.003821948077529669,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86114304
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 14,
+            "ms": 25.542624993249774,
+            "loss": 0.0034256528597325087,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86441984
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 15,
+            "ms": 25.079124985495582,
+            "loss": 0.0030942915473133326,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86441984
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 16,
+            "ms": 24.273165996419266,
+            "loss": 0.002725481055676937,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86441984
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 17,
+            "ms": 24.03904200764373,
+            "loss": 0.0025197577197104692,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86458368
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 18,
+            "ms": 24.11758399102837,
+            "loss": 0.002735456684604287,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86458368
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 19,
+            "ms": 24.476874998072162,
+            "loss": 0.0024679778143763542,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86491136
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 20,
+            "ms": 23.664124979404733,
+            "loss": 0.002078801393508911,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86491136
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 21,
+            "ms": 24.815249984385446,
+            "loss": 0.0021655713208019733,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86491136
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 22,
+            "ms": 25.580541987437755,
+            "loss": 0.0022481847554445267,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86491136
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 23,
+            "ms": 25.793292006710544,
+            "loss": 0.0018984894268214703,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86523904
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 24,
+            "ms": 24.877000018022954,
+            "loss": 0.0018319787923246622,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86523904
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 25,
+            "ms": 25.7990840182174,
+            "loss": 0.001768468413501978,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86540288
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 26,
+            "ms": 25.049582996871322,
+            "loss": 0.0015870772767812014,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86540288
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 27,
+            "ms": 25.603874993976206,
+            "loss": 0.0016396294813603163,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86540288
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 28,
+            "ms": 24.559083016356453,
+            "loss": 0.0015362526755779982,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86540288
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 29,
+            "ms": 25.467958010267466,
+            "loss": 0.0013272680807858706,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86556672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 30,
+            "ms": 25.277458014898002,
+            "loss": 0.0013996646739542484,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86556672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 31,
+            "ms": 25.500457995804027,
+            "loss": 0.0013645414728671312,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86556672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 32,
+            "ms": 24.987875018268824,
+            "loss": 0.0011584572494029999,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86654976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 33,
+            "ms": 26.43008402083069,
+            "loss": 0.001249309629201889,
+            "population": 25000,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468318,
+              "cache": 120345535,
+              "rss": 86687744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 34,
+            "ms": 26.1680840048939,
+            "loss": 0.001195857534185052,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86687744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 35,
+            "ms": 25.999374978709966,
+            "loss": 0.0010671050986275077,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86867968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 36,
+            "ms": 26.47604199592024,
+            "loss": 0.0011550749186426401,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86867968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 37,
+            "ms": 25.55529199889861,
+            "loss": 0.0011148594785481691,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86867968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 38,
+            "ms": 25.24095799890347,
+            "loss": 0.0009234728058800101,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86867968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 39,
+            "ms": 25.698874989757314,
+            "loss": 0.0009945480851456523,
+            "population": 25000,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 86867968
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 40,
+            "ms": 32.40291599649936,
+            "loss": 0.0010146673303097486,
+            "population": 25019,
+            "memory": {
+              "active": 17077368,
+              "peak": 110468318,
+              "cache": 115245199,
+              "rss": 89391104
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 41,
+            "ms": 25.581916997907683,
+            "loss": 0.000944645784329623,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89440256
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 42,
+            "ms": 25.665291992481798,
+            "loss": 0.0011119861155748367,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89571328
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 43,
+            "ms": 25.098207988776267,
+            "loss": 0.0010469630360603333,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89587712
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 44,
+            "ms": 25.404374988283962,
+            "loss": 0.0009324792772531509,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89587712
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 45,
+            "ms": 24.82300001429394,
+            "loss": 0.0009850498754531145,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 46,
+            "ms": 26.45999999367632,
+            "loss": 0.0009822874562814832,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 47,
+            "ms": 24.334582994924858,
+            "loss": 0.0008685002103447914,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 48,
+            "ms": 25.854291976429522,
+            "loss": 0.0009124933858402073,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 49,
+            "ms": 26.227124995784834,
+            "loss": 0.0009215158061124384,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 50,
+            "ms": 25.54995901300572,
+            "loss": 0.0007941480143927038,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 51,
+            "ms": 25.835041014943272,
+            "loss": 0.0008586847689002752,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 52,
+            "ms": 25.966000015614554,
+            "loss": 0.0008427115390077233,
+            "population": 25019,
+            "memory": {
+              "active": 12206408,
+              "peak": 110468318,
+              "cache": 120116159,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 53,
+            "ms": 26.200249994872138,
+            "loss": 0.0007599957170896232,
+            "population": 25019,
+            "memory": {
+              "active": 11977032,
+              "peak": 110468318,
+              "cache": 120345535,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 54,
+            "ms": 25.49925001221709,
+            "loss": 0.0008113663643598557,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 55,
+            "ms": 25.7587080122903,
+            "loss": 0.0007886203238740563,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 56,
+            "ms": 26.27137501258403,
+            "loss": 0.0006810024497099221,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 57,
+            "ms": 26.456749998033047,
+            "loss": 0.0007475645979866385,
+            "population": 25019,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468318,
+              "cache": 120083387,
+              "rss": 89604096
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 58,
+            "ms": 25.399124977411702,
+            "loss": 0.000742278469260782,
+            "population": 25019,
+            "memory": {
+              "active": 12206408,
+              "peak": 110468318,
+              "cache": 120116159,
+              "rss": 89653248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 59,
+            "ms": 26.70816599857062,
+            "loss": 0.0006483519682660699,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89653248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 60,
+            "ms": 25.313207996077836,
+            "loss": 0.0007075040484778583,
+            "population": 25019,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468318,
+              "cache": 120083387,
+              "rss": 89653248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 61,
+            "ms": 25.581957976100966,
+            "loss": 0.0007116639171727002,
+            "population": 25019,
+            "memory": {
+              "active": 12239180,
+              "peak": 110468318,
+              "cache": 120083387,
+              "rss": 89653248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 62,
+            "ms": 25.131832982879132,
+            "loss": 0.0006335488869808614,
+            "population": 25019,
+            "memory": {
+              "active": 12239176,
+              "peak": 110468318,
+              "cache": 120116159,
+              "rss": 89653248
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 63,
+            "ms": 25.75749999959953,
+            "loss": 0.0006733275949954987,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89669632
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 64,
+            "ms": 25.726749998284504,
+            "loss": 0.0006773981731384993,
+            "population": 25019,
+            "memory": {
+              "active": 12550476,
+              "peak": 110468318,
+              "cache": 119772091,
+              "rss": 89669632
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 65,
+            "ms": 71.90774998161942,
+            "loss": 0.0005958412075415254,
+            "population": 25019,
+            "memory": {
+              "active": 11977036,
+              "peak": 115529606,
+              "cache": 127292387,
+              "rss": 120832000
+            },
+            "includes_recovery": true
+          },
+          {
+            "step": 66,
+            "ms": 25.4841250134632,
+            "loss": 0.0006309702876023948,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 126718955,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 67,
+            "ms": 26.877999975113198,
+            "loss": 0.0006602716748602688,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 126718955,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 68,
+            "ms": 24.641458003316075,
+            "loss": 0.0005817113560624421,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 126718955,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 69,
+            "ms": 24.69879199634306,
+            "loss": 0.0006313719204626977,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 126718955,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 70,
+            "ms": 24.926625017542392,
+            "loss": 0.0006372341304086149,
+            "population": 25019,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529606,
+              "cache": 127030255,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 71,
+            "ms": 26.683916978072375,
+            "loss": 0.000585204572416842,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 126718955,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 72,
+            "ms": 25.239375012461096,
+            "loss": 0.0006091744871810079,
+            "population": 25019,
+            "memory": {
+              "active": 12206400,
+              "peak": 115529606,
+              "cache": 127177711,
+              "rss": 120832000
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 73,
+            "ms": 25.792582979192957,
+            "loss": 0.0006153754075057805,
+            "population": 25019,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 127030251,
+              "rss": 120848384
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 74,
+            "ms": 25.786041020182893,
+            "loss": 0.0005520210834220052,
+            "population": 25019,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 127030251,
+              "rss": 120864768
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 75,
+            "ms": 26.318415999412537,
+            "loss": 0.0005834395997226238,
+            "population": 25019,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529606,
+              "cache": 127063023,
+              "rss": 120881152
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 76,
+            "ms": 26.361666998127475,
+            "loss": 0.0006194464513100684,
+            "population": 25019,
+            "memory": {
+              "active": 12091712,
+              "peak": 115529606,
+              "cache": 127177711,
+              "rss": 120881152
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 77,
+            "ms": 26.354999979957938,
+            "loss": 0.000553716963622719,
+            "population": 25019,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 127030251,
+              "rss": 120881152
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 78,
+            "ms": 25.23991698399186,
+            "loss": 0.0005886050639674067,
+            "population": 25019,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529606,
+              "cache": 127030255,
+              "rss": 120881152
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 79,
+            "ms": 25.116875011008233,
+            "loss": 0.0006087251240387559,
+            "population": 25019,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 127030251,
+              "rss": 120881152
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 80,
+            "ms": 27.996291988529265,
+            "loss": 0.000534225080627948,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 127292399,
+              "rss": 121372672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 81,
+            "ms": 24.2910000088159,
+            "loss": 0.0005772486329078674,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121372672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 82,
+            "ms": 24.80879201903008,
+            "loss": 0.0006684651598334312,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121372672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 83,
+            "ms": 24.637249996885657,
+            "loss": 0.0005826367414556444,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133452779,
+              "rss": 121372672
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 84,
+            "ms": 25.22845900966786,
+            "loss": 0.0006303646950982511,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 85,
+            "ms": 25.035958009539172,
+            "loss": 0.0006521565373986959,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 86,
+            "ms": 23.889665986644104,
+            "loss": 0.000576595775783062,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 87,
+            "ms": 24.541375023545697,
+            "loss": 0.0005995302926748991,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 88,
+            "ms": 24.91470897803083,
+            "loss": 0.0006059165461920202,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 89,
+            "ms": 23.835708998376504,
+            "loss": 0.0005719743203371763,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 90,
+            "ms": 26.005958003224805,
+            "loss": 0.0006000697030685842,
+            "population": 25049,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 133452783,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 91,
+            "ms": 24.766167014604434,
+            "loss": 0.0005931269261054695,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 92,
+            "ms": 24.652791005792096,
+            "loss": 0.0005397801287472248,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121470976
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 93,
+            "ms": 23.923250002553686,
+            "loss": 0.0005536021781153977,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121487360
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 94,
+            "ms": 24.747332994593307,
+            "loss": 0.0005638020811602473,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121487360
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 95,
+            "ms": 24.386834003962576,
+            "loss": 0.0005383120151236653,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121487360
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 96,
+            "ms": 24.055707996012643,
+            "loss": 0.0005847059073857963,
+            "population": 25049,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 133452779,
+              "rss": 121487360
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 97,
+            "ms": 24.657542002387345,
+            "loss": 0.0005745000671595335,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121503744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 98,
+            "ms": 25.880250002956018,
+            "loss": 0.0005256490549072623,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121503744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 99,
+            "ms": 26.611833018250763,
+            "loss": 0.0005588087951764464,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121503744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 100,
+            "ms": 25.145083985989913,
+            "loss": 0.0005420757224783301,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121503744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 101,
+            "ms": 25.497166003333405,
+            "loss": 0.0005006829160265625,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121503744
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 102,
+            "ms": 24.019708012929186,
+            "loss": 0.0005353015149012208,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121536512
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 103,
+            "ms": 25.951125018764287,
+            "loss": 0.0005119682173244655,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121536512
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 104,
+            "ms": 24.334292014827952,
+            "loss": 0.0004795017885044217,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 105,
+            "ms": 24.8147499805782,
+            "loss": 0.0005102846771478653,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 106,
+            "ms": 24.927916994784027,
+            "loss": 0.0005105497548356652,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 107,
+            "ms": 24.49637500103563,
+            "loss": 0.0004669934860430658,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 108,
+            "ms": 24.708917015232146,
+            "loss": 0.0004899978521279991,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 109,
+            "ms": 25.700250000227243,
+            "loss": 0.0004817045119125396,
+            "population": 25049,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 121552896
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 110,
+            "ms": 25.113957992289215,
+            "loss": 0.000438983814092353,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121569280
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 111,
+            "ms": 24.73187498981133,
+            "loss": 0.0004528315330389887,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121569280
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 112,
+            "ms": 26.442709000548348,
+            "loss": 0.0004528166609816253,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 113,
+            "ms": 29.40491700428538,
+            "loss": 0.0004169420280959457,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 114,
+            "ms": 23.725957988062873,
+            "loss": 0.0004371859831735492,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 115,
+            "ms": 24.55566599383019,
+            "loss": 0.00045022397534921765,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 116,
+            "ms": 25.17037501093,
+            "loss": 0.00040813023224473,
+            "population": 25049,
+            "memory": {
+              "active": 12239172,
+              "peak": 115529606,
+              "cache": 133452779,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 117,
+            "ms": 26.036374998511747,
+            "loss": 0.00043041203753091395,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 118,
+            "ms": 25.417083990760148,
+            "loss": 0.000460906041553244,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 119,
+            "ms": 26.013499998953193,
+            "loss": 0.0004210406041238457,
+            "population": 25049,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 121585664
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 120,
+            "ms": 29.275125009007752,
+            "loss": 0.0004382370680104941,
+            "population": 25081,
+            "memory": {
+              "active": 11977024,
+              "peak": 115529606,
+              "cache": 133714927,
+              "rss": 122191872
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 121,
+            "ms": 25.16937500331551,
+            "loss": 0.0004576328210532665,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122208256
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 122,
+            "ms": 25.544292002450675,
+            "loss": 0.0004731534281745553,
+            "population": 25081,
+            "memory": {
+              "active": 12239168,
+              "peak": 115529606,
+              "cache": 133452783,
+              "rss": 122208256
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 123,
+            "ms": 25.23645799374208,
+            "loss": 0.0004628107126336545,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122208256
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 124,
+            "ms": 24.802833009744063,
+            "loss": 0.0004887908580712974,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122208256
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 125,
+            "ms": 25.165290979202837,
+            "loss": 0.0004552007594611496,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122224640
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 126,
+            "ms": 26.06808301061392,
+            "loss": 0.000476052169688046,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122224640
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 127,
+            "ms": 26.01704199332744,
+            "loss": 0.00047914060996845365,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122224640
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 128,
+            "ms": 26.109625003300607,
+            "loss": 0.00044499547220766544,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115529606,
+              "cache": 133141483,
+              "rss": 122224640
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 129,
+            "ms": 70.00645800144412,
+            "loss": 0.0004577718791551888,
+            "population": 25081,
+            "memory": {
+              "active": 11977028,
+              "peak": 115644310,
+              "cache": 133714923,
+              "rss": 139100160
+            },
+            "includes_recovery": true
+          },
+          {
+            "step": 130,
+            "ms": 26.073167013237253,
+            "loss": 0.00046959315659478307,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139100160
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 131,
+            "ms": 24.769082985585555,
+            "loss": 0.0004383300256449729,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139100160
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 132,
+            "ms": 25.198042014380917,
+            "loss": 0.0004541603266261518,
+            "population": 25081,
+            "memory": {
+              "active": 12239168,
+              "peak": 115644310,
+              "cache": 133452783,
+              "rss": 139100160
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 133,
+            "ms": 26.41891600796953,
+            "loss": 0.00045220498577691615,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 134,
+            "ms": 25.66033398034051,
+            "loss": 0.00041889824206009507,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 135,
+            "ms": 26.303249993361533,
+            "loss": 0.00043145453673787415,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 136,
+            "ms": 25.952457974199206,
+            "loss": 0.00042875504004769027,
+            "population": 25081,
+            "memory": {
+              "active": 12206400,
+              "peak": 115644310,
+              "cache": 133600239,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 137,
+            "ms": 25.702542014187202,
+            "loss": 0.00040187040576711297,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 138,
+            "ms": 25.67283299867995,
+            "loss": 0.00041976195643655956,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 139,
+            "ms": 25.658375001512468,
+            "loss": 0.0004280138236936182,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139116544
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 140,
+            "ms": 25.70687502156943,
+            "loss": 0.00039887873572297394,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 141,
+            "ms": 25.103541993303224,
+            "loss": 0.00040537287713959813,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 142,
+            "ms": 26.10912499949336,
+            "loss": 0.0004272825608495623,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 143,
+            "ms": 24.48333299253136,
+            "loss": 0.0003910655213985592,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 144,
+            "ms": 25.379750004503876,
+            "loss": 0.00040679407538846135,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 145,
+            "ms": 26.023416983662173,
+            "loss": 0.0004087257257197052,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 146,
+            "ms": 25.549499987391755,
+            "loss": 0.00038537452928721905,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 147,
+            "ms": 25.75379199697636,
+            "loss": 0.00040137357427738607,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 148,
+            "ms": 26.071125001180917,
+            "loss": 0.00040695021743886173,
+            "population": 25081,
+            "memory": {
+              "active": 12206400,
+              "peak": 115644310,
+              "cache": 133485551,
+              "rss": 139132928
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 149,
+            "ms": 24.77566699963063,
+            "loss": 0.0003838628181256354,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139149312
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 150,
+            "ms": 25.409750000108033,
+            "loss": 0.00041004791273735464,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139149312
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 151,
+            "ms": 24.784874985925853,
+            "loss": 0.00041222001891583204,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139165696
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 152,
+            "ms": 25.708166998811066,
+            "loss": 0.00038976166979409754,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139165696
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 153,
+            "ms": 25.944708002498373,
+            "loss": 0.0003960015601478517,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139165696
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 154,
+            "ms": 25.70429097977467,
+            "loss": 0.00039397887303493917,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139165696
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 155,
+            "ms": 25.64112498657778,
+            "loss": 0.0003649183490779251,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139182080
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 156,
+            "ms": 24.69716701307334,
+            "loss": 0.00038697829586453736,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139182080
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 157,
+            "ms": 26.043041987577453,
+            "loss": 0.0003875868860632181,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139198464
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 158,
+            "ms": 24.66324999113567,
+            "loss": 0.00036416371585801244,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139198464
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 159,
+            "ms": 25.12200002092868,
+            "loss": 0.0003713527403306216,
+            "population": 25081,
+            "memory": {
+              "active": 12550468,
+              "peak": 115644310,
+              "cache": 133141483,
+              "rss": 139214848
+            },
+            "includes_recovery": false
+          },
+          {
+            "step": 160,
+            "ms": 28.221875021699816,
+            "loss": 0.0003933669941034168,
+            "population": 25113,
+            "memory": {
+              "active": 14159812,
+              "peak": 115644310,
+              "cache": 131532139,
+              "rss": 139476992
+            },
+            "includes_recovery": false
+          }
+        ],
+        "ordinary_warm_ms": 25.499854004010558,
+        "events": [
+          {
+            "step": 40,
+            "before": 25000,
+            "after": 25019,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 13,
+            "next_id": 25032
+          },
+          {
+            "step": 80,
+            "before": 25019,
+            "after": 25049,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 2,
+            "next_id": 25064
+          },
+          {
+            "step": 120,
+            "before": 25049,
+            "after": 25081,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 0,
+            "next_id": 25096
+          },
+          {
+            "step": 160,
+            "before": 25081,
+            "after": 25113,
+            "cloned": 32,
+            "split": 0,
+            "pruned": 0,
+            "next_id": 25128
+          }
+        ],
+        "recoveries": [
+          {
+            "step": 64,
+            "save_ms": 6.114582996815443,
+            "load_ms": 2.88883299799636,
+            "checkpoint_bytes": 4805776,
+            "checkpoint_sha": "ae0436436c47c9c21e8593d613b76795f744267b53462f968508c66fec3f6cc6",
+            "stored_tensors_exact": true,
+            "next_rgb_exact": true,
+            "next_state_max_abs": 2.384185791015625e-07
+          },
+          {
+            "step": 128,
+            "save_ms": 5.251833004876971,
+            "load_ms": 3.6439579853322357,
+            "checkpoint_bytes": 4817681,
+            "checkpoint_sha": "b590fac79104d3be8f115d8e84d12aa48243a5fe1837a0ee3ff6350ef4982f8d",
+            "stored_tensors_exact": true,
+            "next_rgb_exact": true,
+            "next_state_max_abs": 2.384185791015625e-07
+          }
+        ],
+        "final_population": 25113,
+        "final_interactions": 87302,
+        "final_occupancy_quantiles": [
+          0.0,
+          4.5,
+          1402.5,
+          1822.6,
+          1853.0
+        ],
+        "peak_bytes": 115644310,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded"
+      }
+    }
+  ],
+  "executed": 2,
+  "reused": 0,
+  "max_admitted_gpu_pct": 18,
+  "min_admitted_free_memory_pct": 74
+}

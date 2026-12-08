@@ -1,0 +1,628 @@
+{
+  "phase": "261",
+  "raw_report_sha": "ef5eec479d2c5adccb97722053e12e913b9b8b790c8475496d5a96f9ded13564",
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "scripts": {
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase261_integrated.py": "26e0ff82a2072aab53b777fbed4a91682b5e821d104677e7be7bbf4d272753ea"
+  },
+  "invariants": {
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    },
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710"
+  },
+  "workers": [
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:39:08.878262+00:00",
+          "utilization_pct": 7,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:39:11.023049+00:00",
+          "utilization_pct": 9,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "06292e7e3bb88da51c763a6d31f7d642c7342f6451dd836a62bf00597ec529fb",
+      "log_sha": "e485c88473283b5c2f3be2eb467fde4515fd6227aaed96e009d94ad76c2c1ede",
+      "checksums": {
+        "state_sha": "c6b85690b39430a21d0a4483918007be51e0610dfb4494aef2bd90d1d8870f40",
+        "initial_rgb_sha": "c23c8ebc4cc537e59dd54d218f0215436b43594b6e04fc8ed6a50cb3e9ab0e0d"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "fixed-cache",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:39:17.793220+00:00",
+          "utilization_pct": 9,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:39:19.937302+00:00",
+          "utilization_pct": 7,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "141dad33ffb27150fb0ef01fd273d0a24fb1064fd7715581dd046b68211b0987",
+      "log_sha": "f7d881bc09da7a7dea56a14b407be61ad7b150d49f759f93291ad8fa06603989",
+      "checksums": {
+        "state_sha": "1575c151ec4028854f5970a6edbe169986664affac8ebb255a74ef4ec5229a26",
+        "initial_rgb_sha": "c23c8ebc4cc537e59dd54d218f0215436b43594b6e04fc8ed6a50cb3e9ab0e0d"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:39:24.478349+00:00",
+          "utilization_pct": 8,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:39:26.624601+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 75,
+      "report_sha": "e6da056cc11de966aa66576028f5e127bf2e172ded38ff4631c3f79adc8ca4be",
+      "log_sha": "98843364da02ebf916fdbc109d0aa2ab7a32524dc7da321bd43b7a02cb0bd8ab",
+      "checksums": {
+        "state_sha": "63f0eb93dbd59e9ac2cf828513bc2c6b5faa57019cf4ed572202de5d3a8fcf75",
+        "initial_rgb_sha": "c23c8ebc4cc537e59dd54d218f0215436b43594b6e04fc8ed6a50cb3e9ab0e0d"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:39:31.163842+00:00",
+          "utilization_pct": 9,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:39:33.310811+00:00",
+          "utilization_pct": 8,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "6bbf0ce090c62fc81c38d581074f8947db0689ca5d48b5239d6e48d5a1f1e85c",
+      "log_sha": "ae3d5f70b97937f0a880b6ea6a087633fab94619a14dd96caa87d9dcebe41a2e",
+      "checksums": {
+        "state_sha": "b0380f6492bbcd6317e1af87a7c8b81186c1033a7b6b6cf7cc27b3f51e92d93a",
+        "initial_rgb_sha": "c23c8ebc4cc537e59dd54d218f0215436b43594b6e04fc8ed6a50cb3e9ab0e0d"
+      },
+      "reused": false
+    }
+  ],
+  "matrix": [
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 81.6103329998441,
+      "initial": {
+        "train": {
+          "psnr": 14.958562619333222,
+          "ssim": 0.04221272716919581
+        },
+        "held": {
+          "psnr": 11.153815512732157,
+          "ssim": 0.03078964352607727
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 15.2920646578644,
+          "ssim": 0.057205253591140114
+        },
+        "held": {
+          "psnr": 11.410072118779006,
+          "ssim": 0.040951818227767944
+        }
+      },
+      "curve": [
+        {
+          "step": 4,
+          "observed_ms": 36.58862502197735,
+          "quality": {
+            "train": {
+              "psnr": 15.136579572518187,
+              "ssim": 0.052499170104662575
+            },
+            "held": {
+              "psnr": 11.244525941978578,
+              "ssim": 0.037236277014017105
+            }
+          }
+        },
+        {
+          "step": 8,
+          "observed_ms": 73.06733302539214,
+          "quality": {
+            "train": {
+              "psnr": 15.2920646578644,
+              "ssim": 0.057205253591140114
+            },
+            "held": {
+              "psnr": 11.410072118779006,
+              "ssim": 0.040951818227767944
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [],
+      "recovery": [],
+      "first_ms": 11.390125000616536,
+      "warm_ms": 3.99335399561096,
+      "peak": 2039614
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "fixed-cache",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 69.19308297801763,
+      "initial": {
+        "train": {
+          "psnr": 14.958562619333222,
+          "ssim": 0.04221272716919581
+        },
+        "held": {
+          "psnr": 11.153815512732157,
+          "ssim": 0.03078964352607727
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 15.292064768163918,
+          "ssim": 0.057205259799957275
+        },
+        "held": {
+          "psnr": 11.410072118779006,
+          "ssim": 0.040951818227767944
+        }
+      },
+      "curve": [
+        {
+          "step": 4,
+          "observed_ms": 28.657707996899262,
+          "quality": {
+            "train": {
+              "psnr": 15.136579572518187,
+              "ssim": 0.05249917134642601
+            },
+            "held": {
+              "psnr": 11.244525941978578,
+              "ssim": 0.03723627328872681
+            }
+          }
+        },
+        {
+          "step": 8,
+          "observed_ms": 60.27058299514465,
+          "quality": {
+            "train": {
+              "psnr": 15.292064768163918,
+              "ssim": 0.057205259799957275
+            },
+            "held": {
+              "psnr": 11.410072118779006,
+              "ssim": 0.040951818227767944
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 5,
+        "misses": 3,
+        "evictions": 0,
+        "retained_bytes": 186624,
+        "peak_bytes": 186624,
+        "cap_bytes": 50331648
+      },
+      "events": [],
+      "recovery": [],
+      "first_ms": 6.68349998886697,
+      "warm_ms": 3.4853125107474625,
+      "peak": 1815354
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 75.56958301574923,
+      "initial": {
+        "train": {
+          "psnr": 14.958562619333222,
+          "ssim": 0.04221272716919581
+        },
+        "held": {
+          "psnr": 11.153815512732157,
+          "ssim": 0.03078964352607727
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 15.290512726285336,
+          "ssim": 0.05693819125493368
+        },
+        "held": {
+          "psnr": 11.40953178527987,
+          "ssim": 0.040725138038396835
+        }
+      },
+      "curve": [
+        {
+          "step": 4,
+          "observed_ms": 35.162624990334734,
+          "quality": {
+            "train": {
+              "psnr": 15.136139105624721,
+              "ssim": 0.05247132976849874
+            },
+            "held": {
+              "psnr": 11.244050629989179,
+              "ssim": 0.03720792010426521
+            }
+          }
+        },
+        {
+          "step": 8,
+          "observed_ms": 68.19345799158327,
+          "quality": {
+            "train": {
+              "psnr": 15.290512726285336,
+              "ssim": 0.05693819125493368
+            },
+            "held": {
+              "psnr": 11.40953178527987,
+              "ssim": 0.040725138038396835
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [
+        {
+          "step": 4,
+          "before": 128,
+          "after": 132,
+          "cloned": 4,
+          "split": 0,
+          "pruned": 0,
+          "next_id": 132
+        },
+        {
+          "step": 8,
+          "before": 132,
+          "after": 136,
+          "cloned": 4,
+          "split": 0,
+          "pruned": 0,
+          "next_id": 136
+        }
+      ],
+      "recovery": [],
+      "first_ms": 6.325249996734783,
+      "warm_ms": 4.604000001563691,
+      "peak": 2043434
+    },
+    {
+      "job": {
+        "stage": "261",
+        "kind": "synthetic",
+        "workload": "synthetic",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "density": "128x48x36",
+        "footprint": 0.035,
+        "gpu_ceiling": 35,
+        "n": 128,
+        "w": 48,
+        "h": 36,
+        "steps": 8,
+        "views": 4,
+        "seed": 20401,
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 4,
+        "growth": 4,
+        "max_points": 160,
+        "eval_every": 4,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 75.28754201484844,
+      "initial": {
+        "train": {
+          "psnr": 14.958562619333222,
+          "ssim": 0.04221272716919581
+        },
+        "held": {
+          "psnr": 11.153815512732157,
+          "ssim": 0.03078964352607727
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 15.29051261599942,
+          "ssim": 0.05693819746375084
+        },
+        "held": {
+          "psnr": 11.40953178527987,
+          "ssim": 0.040725141763687134
+        }
+      },
+      "curve": [
+        {
+          "step": 4,
+          "observed_ms": 34.52937499969266,
+          "quality": {
+            "train": {
+              "psnr": 15.136139105624721,
+              "ssim": 0.05247132976849874
+            },
+            "held": {
+              "psnr": 11.244050629989179,
+              "ssim": 0.037207916378974915
+            }
+          }
+        },
+        {
+          "step": 8,
+          "observed_ms": 67.67937500262633,
+          "quality": {
+            "train": {
+              "psnr": 15.29051261599942,
+              "ssim": 0.05693819746375084
+            },
+            "held": {
+              "psnr": 11.40953178527987,
+              "ssim": 0.040725141763687134
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 5,
+        "misses": 3,
+        "evictions": 0,
+        "retained_bytes": 186624,
+        "peak_bytes": 186624,
+        "cap_bytes": 50331648
+      },
+      "events": [
+        {
+          "step": 4,
+          "before": 128,
+          "after": 132,
+          "cloned": 4,
+          "split": 0,
+          "pruned": 0,
+          "next_id": 132
+        },
+        {
+          "step": 8,
+          "before": 132,
+          "after": 136,
+          "cloned": 4,
+          "split": 0,
+          "pruned": 0,
+          "next_id": 136
+        }
+      ],
+      "recovery": [],
+      "first_ms": 6.624583009397611,
+      "warm_ms": 4.06962500710506,
+      "peak": 1811954
+    }
+  ],
+  "executed": 4,
+  "reused": 0,
+  "max_admitted_gpu_pct": 16,
+  "min_admitted_free_memory_pct": 75
+}

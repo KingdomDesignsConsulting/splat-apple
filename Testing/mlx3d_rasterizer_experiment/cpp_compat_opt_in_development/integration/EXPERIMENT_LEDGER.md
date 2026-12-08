@@ -554,3 +554,11 @@ Candidate `2aed0f9d5977ec06f3000fa606b9ffd6970b0906`. Bounded tile expansion and
 ### Phases 231–260 practical training
 
 Qualified bounded opt-in SH0 population training and v2 checkpoint recovery on M4. The controlled cache speedup remains independent. See the [completed campaign report](SPLAT_APPLE_PHASE231_260_ADAPTIVE_PRACTICAL_TRAINING_REPORT.md). [Evaluation and recovery](PHASE231_EVALUATION_PROVENANCE_AND_RECOVERY.md) · [Current commands](PRACTICAL_TRAINING_QUALIFICATION_GUIDE.md)
+
+## Phases 261–265 — Dynamic/cache integration and first review
+
+Matched Fern and Bonsai trajectories exclude cache from the retained dynamic baseline because the two Bonsai blocks lose held-out quality. The independent numerical and cache-rebuild contract passes. Four guarded stage profiles favor a deeper look at edit policy and appearance before a native tile rewrite. See [Phase 265](PHASE265_ADAPTIVE_ARCHITECTURE_DECISION.md).
+
+## Phases 266–290 — Population, appearance, scale and release
+
+The Bonsai cadence alternatives were inconclusive, and both sampled cache runs diverged at their first population edit. SH1 passed reference gradients and bounded checkpoint recovery but lost PSNR and SSIM in all four longer development comparisons. Retain the Phase 260 SH0 runtime and original population policy. Recoverable 50k at 512×512 for 160 synthetic steps and two sustained 25k at 256×256 for 840 synthetic steps passed. The existing opt-in private package passed a fresh install and transaction smoke. [Campaign report](SPLAT_APPLE_PHASE261_290_ADAPTIVE_SCALABLE_TRAINING_ENGINEERING_REPORT.md) · [Final qualification](PHASE290_FINAL_ADAPTIVE_TRAINING_QUALIFICATION.md)
