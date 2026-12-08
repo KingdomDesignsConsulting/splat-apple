@@ -32,7 +32,7 @@ def run_scale(mx,np,job,directory):
     targets=[render(teacher,camera) for camera in cameras]
     mx.eval(targets)
     identity=digest_arrays(np,[*params.values(),*targets,*[camera.W2C for camera in cameras]])
-    policy=PopulationPolicy(interval=40,growth=32,min_points=1024,max_points=25256)
+    policy=PopulationPolicy(interval=40,growth=32,min_points=1024,max_points=job["n"] + job.get("growth_budget", 256))
     session=PracticalSession(params,identity,policy,[0,1,2],job["seed"])
     metrics,events,recoveries=[],[],[]
     directory.mkdir(exist_ok=False)
@@ -41,7 +41,7 @@ def run_scale(mx,np,job,directory):
     while session.steps<job["steps"]:
         index=session.next_view()
         tick=perf_counter()
-        if session.steps in (64,128):
+        if session.steps in job.get("recover_at", (64, 128)):
             path=directory/f"iteration-{session.steps}.splat"
             session,result,receipt=recover(mx,np,session,cameras[index],targets[index],path)
             recoveries.append(receipt)
