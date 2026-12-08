@@ -1,0 +1,4372 @@
+{
+  "phase": "262",
+  "raw_report_sha": "1f542611e33f97a39613e371d3e632c93c7516a766f2581b435d8cd8db2be976",
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "scripts": {
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase261_integrated.py": "26e0ff82a2072aab53b777fbed4a91682b5e821d104677e7be7bbf4d272753ea"
+  },
+  "invariants": {
+    "adapter_sha256": "2554ff81b3ae12a40a1b7cc07b6cb79769dc0c4036216cf3bf6e8e91ada6425e",
+    "defaults": {
+      "native_fast": "mlx",
+      "one_shot_adapter": "auto",
+      "persistent_adapter": "auto"
+    },
+    "fast_sha256": "56a2b0351f05eede765098267e2f9e114f40916136bcdd71a5fd4bbb91e31710"
+  },
+  "workers": [
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:39:58.429868+00:00",
+          "utilization_pct": 9,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:40:00.574671+00:00",
+          "utilization_pct": 11,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 75,
+      "report_sha": "6cb11d3106d23cef4d4da8923b78c662ecf83b172be73b7213ef173570379616",
+      "log_sha": "4acd444a5cc5fb189f8d50baad1766e46b20680635aff57f379ad77ca86e5568",
+      "checksums": {
+        "state_sha": "21de4e3a524f712db0d01f714d1e030b3d7d31c0c4b2a3eee064c58cc8f9b5a0",
+        "initial_rgb_sha": "edc30a450e5339676022f9c4b0a91c410bcc08b58ecc711e1ff7b32c0016c99c"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:40:18.154442+00:00",
+          "utilization_pct": 9,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:40:20.296132+00:00",
+          "utilization_pct": 10,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "685d296b7f841af70b36162e88a3960713e878c8facf644e836e9768a5c91950",
+      "log_sha": "f6c3b914ac555fe380272a0b704ec11a98b073d7764ace297c3ca7f8372bbf4d",
+      "checksums": {
+        "state_sha": "dd62de5326014eff1969910990acab18f7b639f184f1929293da2ba31d15f3e1",
+        "initial_rgb_sha": "edc30a450e5339676022f9c4b0a91c410bcc08b58ecc711e1ff7b32c0016c99c"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:40:32.660647+00:00",
+          "utilization_pct": 0,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:40:34.805422+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "fd42a61643de0704cc529077e9a339030846dfc743ee7a56dd1c7f374bb50c13",
+      "log_sha": "745ed2314ad407da26aa0d2a8d1e8526f65395e3dab52db285d99219bcaec2af",
+      "checksums": {
+        "state_sha": "f7c279bc84a6a398962c4baf22cf68427abf19bf422b5884eb25f12e37b9f8d9",
+        "initial_rgb_sha": "edc30a450e5339676022f9c4b0a91c410bcc08b58ecc711e1ff7b32c0016c99c"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:40:49.082692+00:00",
+          "utilization_pct": 8,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:40:51.228144+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "8d94277dfb1808bea0516f83637c759d89e54495e9c9277ef803e986407ae00b",
+      "log_sha": "017b32d0b3e746dbfd2709ecc86aa755eaad171d49a03368ff4d8b2e9a65dee4",
+      "checksums": {
+        "state_sha": "3da2f9f86ec0cdcd4514e84d755de07e5d21fb411db5cea61902e9e0cfec961f",
+        "initial_rgb_sha": "edc30a450e5339676022f9c4b0a91c410bcc08b58ecc711e1ff7b32c0016c99c"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:41:03.944386+00:00",
+          "utilization_pct": 7,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:41:06.089428+00:00",
+          "utilization_pct": 7,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "dbc730cc04f7bf1a0e919154011856e09732aaa3e6431592d3bbed3f694a6155",
+      "log_sha": "53aed7d9f3d1cb2099b1a6d74759962636bbd2357a59c11d9b80bcb764676395",
+      "checksums": {
+        "state_sha": "7f684b1b548e2b5c0da03783c98e115dac9b6e06dd3eea5dc81d075f01b552fc",
+        "initial_rgb_sha": "4ec57e9fb50aa472a1b5f3bd258c38e5d543c24282df90ff00213fa17f96b7f5"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:41:19.724664+00:00",
+          "utilization_pct": 8,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:41:21.870280+00:00",
+          "utilization_pct": 8,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 76,
+      "report_sha": "d0a6eddebf55143a155f13c384c04d99f6f22c7e11a47c34588c02d92f885f5e",
+      "log_sha": "0d5672363e01c54f69af3c02209f474ebe0febec7b3992b3fa13fb7bd049c30a",
+      "checksums": {
+        "state_sha": "5c309804a7acd021d6bebe43cd8b0627a17cd2029094f620e7e22ae2a4da3563",
+        "initial_rgb_sha": "4ec57e9fb50aa472a1b5f3bd258c38e5d543c24282df90ff00213fa17f96b7f5"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:41:35.145151+00:00",
+          "utilization_pct": 17,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:41:37.295841+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 75,
+      "report_sha": "e7f0acd70d879a00ab182aef6313d2d96164a94ee1b7938694e22f46322f636f",
+      "log_sha": "7b2249dd8c539aa431249ddd1da2127c4b36b0a93cd0dde0c56483a9508c5075",
+      "checksums": {
+        "state_sha": "cb903d524028cf73477d6e6eece8d06790c4e67e6f60b4800d21c4dc5d9c8650",
+        "initial_rgb_sha": "4ec57e9fb50aa472a1b5f3bd258c38e5d543c24282df90ff00213fa17f96b7f5"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:41:51.275233+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:41:53.426389+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 75,
+      "report_sha": "08dce5c235312f2924ae1696df3f50c9ef2f48d93d154d66d797dec6e17a5b2e",
+      "log_sha": "6f1a5a7c7e0e5dbce2462f0e123fc8f59ac95e6bd197ea430adb419647ccfcb6",
+      "checksums": {
+        "state_sha": "27b9262c8aaba6af5c2177c554cb8bde0d338615aebe75cd0f2efcf723be1c45",
+        "initial_rgb_sha": "4ec57e9fb50aa472a1b5f3bd258c38e5d543c24282df90ff00213fa17f96b7f5"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:42:07.608039+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:42:09.738308+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 67,
+      "report_sha": "8c959ff005f430ae2c89e8394519d6b9897e3131a2118ca3e7215174c865a611",
+      "log_sha": "8a146880a75c4176c6d72e8b19747f55c7322486e36ce1f8116b36e4ef9a9163",
+      "checksums": {
+        "state_sha": "2adb26f6fc7c67954dd5049d7e91349f8b4b6edac4fa8933365b709d06ca1371",
+        "initial_rgb_sha": "9bc27c55f9e7d4a20e7593e8e1afdba03dd76cce05a3d0653cb67d895ec61afe"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:42:25.866723+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:42:28.016928+00:00",
+          "utilization_pct": 14,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "fa92c7d8954f7fcfc880416c893cc11b7afd4f79ebfcb59511d37bd14558e5d9",
+      "log_sha": "176bd98e56b3138ea24ea17f7054e0ae9fcb7026fd284c84d71166ff3eccf0fc",
+      "checksums": {
+        "state_sha": "09fdc00953c4c11289a1867fbbf8f8f4dafebbde167e71ad7446c41e7c5d3a1c",
+        "initial_rgb_sha": "9bc27c55f9e7d4a20e7593e8e1afdba03dd76cce05a3d0653cb67d895ec61afe"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:42:43.222499+00:00",
+          "utilization_pct": 21,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:42:45.344340+00:00",
+          "utilization_pct": 14,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "56b9befd79fb55917913d1e32410a2d2947a69345667afc64b5fce3220f9e233",
+      "log_sha": "9d8917ab66150583c1c2d96f6d7519a9d3260bdf8af92d0b4ac0dd071f8b64c1",
+      "checksums": {
+        "state_sha": "628a90634e119276fee456776b0c64b6e309d5ad3ce1998034f41d5c2bcd7fc7",
+        "initial_rgb_sha": "9bc27c55f9e7d4a20e7593e8e1afdba03dd76cce05a3d0653cb67d895ec61afe"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:43:01.781277+00:00",
+          "utilization_pct": 18,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:43:03.916628+00:00",
+          "utilization_pct": 22,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "ef40ca6c74d9d3e4443efa6ae113437e5cdfd7adf10261b71d999f4391319132",
+      "log_sha": "8ffacd67f3d6b232fa0d7d8d93324a9364f481eb958ddb7afe0672ee01b1699a",
+      "checksums": {
+        "state_sha": "7923d4754a02036db4af0eb58293f9131e8e3f0d3242d447f859f3c2ea0006c2",
+        "initial_rgb_sha": "9bc27c55f9e7d4a20e7593e8e1afdba03dd76cce05a3d0653cb67d895ec61afe"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:43:19.017794+00:00",
+          "utilization_pct": 13,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:43:21.161963+00:00",
+          "utilization_pct": 21,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "e75df82ea82d3177b5c608f4068cccc9d5921980af3783d8f05d33c3c083306f",
+      "log_sha": "c43c9454e846ac2ee46e413da3b3724ff3c45323d5d521acc17fbd9d8dd1e84c",
+      "checksums": {
+        "state_sha": "67318a18952740b4e2ede143c11c2efa45e130b75cfb3b54c8bbd3ad9ae1d603",
+        "initial_rgb_sha": "378cce9164f6da4e72ac0743034b6c9eaf588a6dda7af4b9122d2cca74aa65e0"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:43:37.660958+00:00",
+          "utilization_pct": 14,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:43:39.802039+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "f76c5a34c77ef0932c2532a3c1969ef9aa2ea58c1dc2a36b82b6888ebf180f71",
+      "log_sha": "bd9479ee383013c70afcf39487698b9f17aaab8e808a0b3dc9015e80d4d71080",
+      "checksums": {
+        "state_sha": "07342611862a910e82c14edc847d494a49e390dd06546de8b1dcb6eb5604d480",
+        "initial_rgb_sha": "378cce9164f6da4e72ac0743034b6c9eaf588a6dda7af4b9122d2cca74aa65e0"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:43:55.114298+00:00",
+          "utilization_pct": 21,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:43:57.259546+00:00",
+          "utilization_pct": 16,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "5279593b39df05b4c834819a33a48ec0ed2aec4aad257dd25b99a2a5f4399de8",
+      "log_sha": "13fea3bbc02b91c695eb751a63bd189e63b71b4cf873b11bc8b5d559fd49264b",
+      "checksums": {
+        "state_sha": "4c715b8da5a671c90b9c658e38b96b08766ccbeefbc31ff14efec8cc1e40c480",
+        "initial_rgb_sha": "378cce9164f6da4e72ac0743034b6c9eaf588a6dda7af4b9122d2cca74aa65e0"
+      },
+      "reused": false
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "admission": [
+        {
+          "attempt": 1,
+          "utc": "2026-12-08T22:44:13.119623+00:00",
+          "utilization_pct": 18,
+          "status": "PASS"
+        },
+        {
+          "attempt": 2,
+          "utc": "2026-12-08T22:44:15.264751+00:00",
+          "utilization_pct": 19,
+          "status": "PASS"
+        }
+      ],
+      "free_memory_pct": 74,
+      "report_sha": "9eb54f46d2ea31ec1bbbe5517f7baef97ea3fb4c25d1b6ffa7b5d556f26dacf4",
+      "log_sha": "abe40977c1a62130e3c46a3bf59c94b80f04a49d9c8f1c65b42b16b7f7da4c97",
+      "checksums": {
+        "state_sha": "e848a0ac2684cc64334300dcbafa6635aca2ca68b3dae86479390dceb7292e17",
+        "initial_rgb_sha": "378cce9164f6da4e72ac0743034b6c9eaf588a6dda7af4b9122d2cca74aa65e0"
+      },
+      "reused": false
+    }
+  ],
+  "matrix": [
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 7627.719707990764,
+      "initial": {
+        "train": {
+          "psnr": 5.2574852177648665,
+          "ssim": 0.0275863961627086
+        },
+        "held": {
+          "psnr": 5.25446933855637,
+          "ssim": 0.027350053936243058
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.488691438189285,
+          "ssim": 0.8057032704353333
+        },
+        "held": {
+          "psnr": 23.237487957065625,
+          "ssim": 0.7957270979881287
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 578.2990409934428,
+          "quality": {
+            "train": {
+              "psnr": 9.52481182626384,
+              "ssim": 0.2807622810204824
+            },
+            "held": {
+              "psnr": 9.498323446605253,
+              "ssim": 0.27793853282928466
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1338.6556659825146,
+          "quality": {
+            "train": {
+              "psnr": 18.506601935274073,
+              "ssim": 0.6125311811765035
+            },
+            "held": {
+              "psnr": 18.43915625112138,
+              "ssim": 0.6066437125205993
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2111.847416003002,
+          "quality": {
+            "train": {
+              "psnr": 20.506042307086563,
+              "ssim": 0.693591054280599
+            },
+            "held": {
+              "psnr": 20.3728657303687,
+              "ssim": 0.6852389693260192
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2877.0214160031173,
+          "quality": {
+            "train": {
+              "psnr": 21.26015444264547,
+              "ssim": 0.7286089221636455
+            },
+            "held": {
+              "psnr": 21.10892416015095,
+              "ssim": 0.719398307800293
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3635.5338330031373,
+          "quality": {
+            "train": {
+              "psnr": 21.73657974876841,
+              "ssim": 0.7505671302477519
+            },
+            "held": {
+              "psnr": 21.57077049049733,
+              "ssim": 0.7413270473480225
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 4412.629999977071,
+          "quality": {
+            "train": {
+              "psnr": 22.177067301749613,
+              "ssim": 0.7686054706573486
+            },
+            "held": {
+              "psnr": 21.981502742846054,
+              "ssim": 0.7588289141654968
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5181.172249984229,
+          "quality": {
+            "train": {
+              "psnr": 22.5023746727481,
+              "ssim": 0.7808754920959473
+            },
+            "held": {
+              "psnr": 22.285496596271425,
+              "ssim": 0.771043312549591
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 5948.02220800193,
+          "quality": {
+            "train": {
+              "psnr": 22.80554461282844,
+              "ssim": 0.7902557293574015
+            },
+            "held": {
+              "psnr": 22.537120048028434,
+              "ssim": 0.7798604965209961
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 6723.3573329867795,
+          "quality": {
+            "train": {
+              "psnr": 23.11466816212772,
+              "ssim": 0.797796618938446
+            },
+            "held": {
+              "psnr": 22.817649193804193,
+              "ssim": 0.7873111963272095
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 7504.422415979207,
+          "quality": {
+            "train": {
+              "psnr": 23.488691438189285,
+              "ssim": 0.8057032704353333
+            },
+            "held": {
+              "psnr": 23.237487957065625,
+              "ssim": 0.7957270979881287
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [],
+      "recovery": [],
+      "first_ms": 10.338207997847348,
+      "warm_ms": 10.395582998171449,
+      "peak": 59074830
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 6340.184250002494,
+      "initial": {
+        "train": {
+          "psnr": 5.2574852177648665,
+          "ssim": 0.0275863961627086
+        },
+        "held": {
+          "psnr": 5.25446933855637,
+          "ssim": 0.027350053936243058
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.48897623430796,
+          "ssim": 0.805706791083018
+        },
+        "held": {
+          "psnr": 23.237763109292594,
+          "ssim": 0.7957347512245179
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 476.1601669888478,
+          "quality": {
+            "train": {
+              "psnr": 9.524811771475582,
+              "ssim": 0.2807622333367666
+            },
+            "held": {
+              "psnr": 9.498323505451767,
+              "ssim": 0.27793853282928466
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1086.2291250086855,
+          "quality": {
+            "train": {
+              "psnr": 18.506611416929342,
+              "ssim": 0.6125309228897095
+            },
+            "held": {
+              "psnr": 18.439155112902817,
+              "ssim": 0.6066429853439331
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 1719.691000005696,
+          "quality": {
+            "train": {
+              "psnr": 20.50603756516549,
+              "ssim": 0.6935903469721476
+            },
+            "held": {
+              "psnr": 20.37287607252494,
+              "ssim": 0.6852357864379883
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2355.9281250054482,
+          "quality": {
+            "train": {
+              "psnr": 21.260155241049493,
+              "ssim": 0.7286075194676717
+            },
+            "held": {
+              "psnr": 21.108888343719368,
+              "ssim": 0.7193938255310058
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 2994.833083008416,
+          "quality": {
+            "train": {
+              "psnr": 21.73658683036401,
+              "ssim": 0.7505627791086833
+            },
+            "held": {
+              "psnr": 21.570773957732843,
+              "ssim": 0.7413233518600464
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 3636.3002079888247,
+          "quality": {
+            "train": {
+              "psnr": 22.177109518479686,
+              "ssim": 0.7686090032259624
+            },
+            "held": {
+              "psnr": 21.981583377842675,
+              "ssim": 0.758828866481781
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 4278.966749989195,
+          "quality": {
+            "train": {
+              "psnr": 22.502536657261142,
+              "ssim": 0.7808786034584045
+            },
+            "held": {
+              "psnr": 22.285536399391695,
+              "ssim": 0.7710426092147827
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 4920.039332995657,
+          "quality": {
+            "train": {
+              "psnr": 22.80546311028445,
+              "ssim": 0.7902643124262492
+            },
+            "held": {
+              "psnr": 22.536789129843836,
+              "ssim": 0.7798721551895141
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 5567.414041986922,
+          "quality": {
+            "train": {
+              "psnr": 23.11435634348046,
+              "ssim": 0.797794771194458
+            },
+            "held": {
+              "psnr": 22.817111754954986,
+              "ssim": 0.7873104572296142
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 6216.122332989471,
+          "quality": {
+            "train": {
+              "psnr": 23.48897623430796,
+              "ssim": 0.805706791083018
+            },
+            "held": {
+              "psnr": 23.237763109292594,
+              "ssim": 0.7957347512245179
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [],
+      "recovery": [],
+      "first_ms": 9.744333976414055,
+      "warm_ms": 8.313041995279491,
+      "peak": 67184850
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 8237.203957978636,
+      "initial": {
+        "train": {
+          "psnr": 5.2574852177648665,
+          "ssim": 0.0275863961627086
+        },
+        "held": {
+          "psnr": 5.25446933855637,
+          "ssim": 0.027350053936243058
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.359061814247507,
+          "ssim": 0.8069085518519084
+        },
+        "held": {
+          "psnr": 23.243680787283854,
+          "ssim": 0.7984150767326355
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 591.842915979214,
+          "quality": {
+            "train": {
+              "psnr": 9.524811905756348,
+              "ssim": 0.2807622909545898
+            },
+            "held": {
+              "psnr": 9.49832356133916,
+              "ssim": 0.2779385209083557
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1357.4355409946293,
+          "quality": {
+            "train": {
+              "psnr": 16.57303142792008,
+              "ssim": 0.5793968002001445
+            },
+            "held": {
+              "psnr": 16.50112193590096,
+              "ssim": 0.5764033079147339
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2128.2606249733362,
+          "quality": {
+            "train": {
+              "psnr": 20.845407997991675,
+              "ssim": 0.7027231017748515
+            },
+            "held": {
+              "psnr": 20.65204031110236,
+              "ssim": 0.6934323072433471
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2896.3357499742415,
+          "quality": {
+            "train": {
+              "psnr": 20.14812990741027,
+              "ssim": 0.7112004558245341
+            },
+            "held": {
+              "psnr": 19.917324921413837,
+              "ssim": 0.7033944249153137
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3669.9045409914106,
+          "quality": {
+            "train": {
+              "psnr": 22.294700406874075,
+              "ssim": 0.7663525064786275
+            },
+            "held": {
+              "psnr": 22.039680925867778,
+              "ssim": 0.7556835293769837
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 4585.237124993,
+          "quality": {
+            "train": {
+              "psnr": 21.82612609167961,
+              "ssim": 0.760854450861613
+            },
+            "held": {
+              "psnr": 21.649891569422408,
+              "ssim": 0.7524606823921204
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5416.441832989221,
+          "quality": {
+            "train": {
+              "psnr": 23.309127367552495,
+              "ssim": 0.7998893936475118
+            },
+            "held": {
+              "psnr": 23.152718383687954,
+              "ssim": 0.7904188632965088
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 6200.037915987195,
+          "quality": {
+            "train": {
+              "psnr": 22.73952334613129,
+              "ssim": 0.7897058208783467
+            },
+            "held": {
+              "psnr": 22.66125332006621,
+              "ssim": 0.7814983487129211
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 7264.723250002135,
+          "quality": {
+            "train": {
+              "psnr": 23.868039826126687,
+              "ssim": 0.8164717992146809
+            },
+            "held": {
+              "psnr": 23.694552708071903,
+              "ssim": 0.8069446325302124
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 8112.872415978927,
+          "quality": {
+            "train": {
+              "psnr": 23.359061814247507,
+              "ssim": 0.8069085518519084
+            },
+            "held": {
+              "psnr": 23.243680787283854,
+              "ssim": 0.7984150767326355
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4352
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4608
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4117,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 107,
+          "next_id": 4864
+        },
+        {
+          "step": 480,
+          "before": 4117,
+          "after": 4187,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 58,
+          "next_id": 5120
+        },
+        {
+          "step": 600,
+          "before": 4187,
+          "after": 4273,
+          "cloned": 1,
+          "split": 127,
+          "pruned": 42,
+          "next_id": 5375
+        }
+      ],
+      "recovery": [],
+      "first_ms": 10.569415986537933,
+      "warm_ms": 10.622458503348753,
+      "peak": 63290668
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "seed": 20401,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 6712.485958007164,
+      "initial": {
+        "train": {
+          "psnr": 5.2574852177648665,
+          "ssim": 0.0275863961627086
+        },
+        "held": {
+          "psnr": 5.25446933855637,
+          "ssim": 0.027350053936243058
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.732142394359002,
+          "ssim": 0.8113149046897888
+        },
+        "held": {
+          "psnr": 23.56952353085088,
+          "ssim": 0.8021723389625549
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 486.6555000189692,
+          "quality": {
+            "train": {
+              "psnr": 9.524811984872349,
+              "ssim": 0.28076225717862446
+            },
+            "held": {
+              "psnr": 9.498323620185673,
+              "ssim": 0.27793853282928466
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1308.5275830235332,
+          "quality": {
+            "train": {
+              "psnr": 16.573020190029737,
+              "ssim": 0.5793965776761373
+            },
+            "held": {
+              "psnr": 16.501113107009825,
+              "ssim": 0.5764031648635864
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 1984.8090420127846,
+          "quality": {
+            "train": {
+              "psnr": 20.84544887103518,
+              "ssim": 0.7027276357014974
+            },
+            "held": {
+              "psnr": 20.652082412046873,
+              "ssim": 0.6934337496757508
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2632.6749170257244,
+          "quality": {
+            "train": {
+              "psnr": 20.14766243437227,
+              "ssim": 0.7111358165740966
+            },
+            "held": {
+              "psnr": 19.91676266362152,
+              "ssim": 0.7033121824264527
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3277.1843330119736,
+          "quality": {
+            "train": {
+              "psnr": 22.295203997537687,
+              "ssim": 0.7663422306378682
+            },
+            "held": {
+              "psnr": 22.03950733673483,
+              "ssim": 0.7556231021881104
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 3932.8675830038264,
+          "quality": {
+            "train": {
+              "psnr": 21.82099566390279,
+              "ssim": 0.7611537734667461
+            },
+            "held": {
+              "psnr": 21.652139100167172,
+              "ssim": 0.7525493144989014
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 4588.152958021965,
+          "quality": {
+            "train": {
+              "psnr": 23.309166816473525,
+              "ssim": 0.7997091730435689
+            },
+            "held": {
+              "psnr": 23.139765546979834,
+              "ssim": 0.7901417493820191
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 5249.356542015448,
+          "quality": {
+            "train": {
+              "psnr": 23.14236319025605,
+              "ssim": 0.796076504389445
+            },
+            "held": {
+              "psnr": 23.030425374876838,
+              "ssim": 0.7867945671081543
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 5918.807625013869,
+          "quality": {
+            "train": {
+              "psnr": 23.910624360508937,
+              "ssim": 0.8183135946591695
+            },
+            "held": {
+              "psnr": 23.728871052350883,
+              "ssim": 0.8088889956474304
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 6588.1415830226615,
+          "quality": {
+            "train": {
+              "psnr": 23.732142394359002,
+              "ssim": 0.8113149046897888
+            },
+            "held": {
+              "psnr": 23.56952353085088,
+              "ssim": 0.8021723389625549
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4352
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4608
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4117,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 107,
+          "next_id": 4864
+        },
+        {
+          "step": 480,
+          "before": 4117,
+          "after": 4193,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 52,
+          "next_id": 5120
+        },
+        {
+          "step": 600,
+          "before": 4193,
+          "after": 4261,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 60,
+          "next_id": 5376
+        }
+      ],
+      "recovery": [],
+      "first_ms": 10.171666013775393,
+      "warm_ms": 8.533062500646338,
+      "peak": 71519581
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 7603.337500011548,
+      "initial": {
+        "train": {
+          "psnr": 5.266927058973079,
+          "ssim": 0.02815639500816663
+        },
+        "held": {
+          "psnr": 5.264560397160804,
+          "ssim": 0.028059763088822364
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.374106862325,
+          "ssim": 0.8034428278605144
+        },
+        "held": {
+          "psnr": 23.055567340279005,
+          "ssim": 0.7937581300735473
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 580.9505830111448,
+          "quality": {
+            "train": {
+              "psnr": 9.571441132695588,
+              "ssim": 0.28344484567642214
+            },
+            "held": {
+              "psnr": 9.54292928281408,
+              "ssim": 0.28059532642364504
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1319.3105410027783,
+          "quality": {
+            "train": {
+              "psnr": 18.622441821127662,
+              "ssim": 0.6136789600054423
+            },
+            "held": {
+              "psnr": 18.52556482217102,
+              "ssim": 0.6066394209861755
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2078.0478329979815,
+          "quality": {
+            "train": {
+              "psnr": 20.59585463342821,
+              "ssim": 0.68877006371816
+            },
+            "held": {
+              "psnr": 20.428096189146924,
+              "ssim": 0.6798762917518616
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2842.030791012803,
+          "quality": {
+            "train": {
+              "psnr": 21.270015638329006,
+              "ssim": 0.723622985680898
+            },
+            "held": {
+              "psnr": 21.104150403657783,
+              "ssim": 0.7139830946922302
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3608.894458011491,
+          "quality": {
+            "train": {
+              "psnr": 21.77277669727681,
+              "ssim": 0.7463388880093892
+            },
+            "held": {
+              "psnr": 21.547117893765247,
+              "ssim": 0.7358926773071289
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 4374.108707997948,
+          "quality": {
+            "train": {
+              "psnr": 22.250437126578117,
+              "ssim": 0.7642757018407186
+            },
+            "held": {
+              "psnr": 21.98550172630419,
+              "ssim": 0.7538240551948547
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5143.459750019247,
+          "quality": {
+            "train": {
+              "psnr": 22.65512101288998,
+              "ssim": 0.7782100598017375
+            },
+            "held": {
+              "psnr": 22.38809196815269,
+              "ssim": 0.7686797022819519
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 5913.4324160113465,
+          "quality": {
+            "train": {
+              "psnr": 22.946923946639966,
+              "ssim": 0.789008351167043
+            },
+            "held": {
+              "psnr": 22.667714268491977,
+              "ssim": 0.7797193169593811
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 6696.319750015391,
+          "quality": {
+            "train": {
+              "psnr": 23.172283401034306,
+              "ssim": 0.7969960292180379
+            },
+            "held": {
+              "psnr": 22.870711187883888,
+              "ssim": 0.7875206947326661
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 7477.943333011353,
+          "quality": {
+            "train": {
+              "psnr": 23.374106862325,
+              "ssim": 0.8034428278605144
+            },
+            "held": {
+              "psnr": 23.055567340279005,
+              "ssim": 0.7937581300735473
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [],
+      "recovery": [],
+      "first_ms": 10.108208982273936,
+      "warm_ms": 10.395999997854233,
+      "peak": 59042058
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 7220.3702090191655,
+      "initial": {
+        "train": {
+          "psnr": 5.266927058973079,
+          "ssim": 0.02815639500816663
+        },
+        "held": {
+          "psnr": 5.264560397160804,
+          "ssim": 0.028059763088822364
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.43642874086641,
+          "ssim": 0.8089402715365092
+        },
+        "held": {
+          "psnr": 23.19725833485574,
+          "ssim": 0.8004722476005555
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 489.5412920159288,
+          "quality": {
+            "train": {
+              "psnr": 9.571441182473935,
+              "ssim": 0.28344480792681376
+            },
+            "held": {
+              "psnr": 9.542927911314816,
+              "ssim": 0.28059366941452024
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1127.7442499995232,
+          "quality": {
+            "train": {
+              "psnr": 16.99749892157663,
+              "ssim": 0.5832449277242024
+            },
+            "held": {
+              "psnr": 16.88934336777418,
+              "ssim": 0.5782369375228882
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 1780.8425420080312,
+          "quality": {
+            "train": {
+              "psnr": 20.76730838343187,
+              "ssim": 0.6967667818069458
+            },
+            "held": {
+              "psnr": 20.561223265813396,
+              "ssim": 0.6875348925590515
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2428.2042090198956,
+          "quality": {
+            "train": {
+              "psnr": 20.301746324292125,
+              "ssim": 0.7070614139238993
+            },
+            "held": {
+              "psnr": 20.24787899204516,
+              "ssim": 0.6998210310935974
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3141.636959015159,
+          "quality": {
+            "train": {
+              "psnr": 22.1408775583753,
+              "ssim": 0.7594906449317932
+            },
+            "held": {
+              "psnr": 21.8618404806658,
+              "ssim": 0.7495259046554565
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 4323.2655840110965,
+          "quality": {
+            "train": {
+              "psnr": 21.458823103490325,
+              "ssim": 0.7586380203564962
+            },
+            "held": {
+              "psnr": 21.230238958290826,
+              "ssim": 0.7501270413398743
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5060.670500010019,
+          "quality": {
+            "train": {
+              "psnr": 23.04973694609896,
+              "ssim": 0.7926976601282756
+            },
+            "held": {
+              "psnr": 22.78878570286961,
+              "ssim": 0.7835609555244446
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 5733.7297500052955,
+          "quality": {
+            "train": {
+              "psnr": 22.525578991181202,
+              "ssim": 0.7880434274673462
+            },
+            "held": {
+              "psnr": 22.276225194869255,
+              "ssim": 0.7797488331794739
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 6408.129999996163,
+          "quality": {
+            "train": {
+              "psnr": 23.685645537740648,
+              "ssim": 0.8132630030314127
+            },
+            "held": {
+              "psnr": 23.385667385821886,
+              "ssim": 0.8040225148200989
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 7092.9117090126965,
+          "quality": {
+            "train": {
+              "psnr": 23.43642874086641,
+              "ssim": 0.8089402715365092
+            },
+            "held": {
+              "psnr": 23.19725833485574,
+              "ssim": 0.8004722476005555
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 2,
+          "split": 126,
+          "pruned": 128,
+          "next_id": 4350
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4606
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4099,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 125,
+          "next_id": 4862
+        },
+        {
+          "step": 480,
+          "before": 4099,
+          "after": 4172,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 55,
+          "next_id": 5118
+        },
+        {
+          "step": 600,
+          "before": 4172,
+          "after": 4259,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 41,
+          "next_id": 5374
+        }
+      ],
+      "recovery": [],
+      "first_ms": 10.196249990258366,
+      "warm_ms": 8.68314599210862,
+      "peak": 71535839
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 7904.8823750054,
+      "initial": {
+        "train": {
+          "psnr": 5.266927058973079,
+          "ssim": 0.02815639500816663
+        },
+        "held": {
+          "psnr": 5.264560397160804,
+          "ssim": 0.028059763088822364
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.578665133868803,
+          "ssim": 0.8070019284884135
+        },
+        "held": {
+          "psnr": 23.348877220495286,
+          "ssim": 0.79852854013443
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 602.1707080071792,
+          "quality": {
+            "train": {
+              "psnr": 9.571441089601556,
+              "ssim": 0.2834448317686717
+            },
+            "held": {
+              "psnr": 9.54292808659568,
+              "ssim": 0.28059360980987547
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1364.997124997899,
+          "quality": {
+            "train": {
+              "psnr": 16.997499195596216,
+              "ssim": 0.5832449952761333
+            },
+            "held": {
+              "psnr": 16.889346209979895,
+              "ssim": 0.5782368659973145
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2143.0539159919135,
+          "quality": {
+            "train": {
+              "psnr": 20.76736784268935,
+              "ssim": 0.6967663288116455
+            },
+            "held": {
+              "psnr": 20.56130016424207,
+              "ssim": 0.6875346779823304
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 2958.418416004861,
+          "quality": {
+            "train": {
+              "psnr": 20.30043118913411,
+              "ssim": 0.707091772556305
+            },
+            "held": {
+              "psnr": 20.248968042229357,
+              "ssim": 0.6998646855354309
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 3750.5856250063516,
+          "quality": {
+            "train": {
+              "psnr": 22.13882257562831,
+              "ssim": 0.7595074057579041
+            },
+            "held": {
+              "psnr": 21.859942991236288,
+              "ssim": 0.7494972109794616
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 4537.647916004062,
+          "quality": {
+            "train": {
+              "psnr": 21.562401978590408,
+              "ssim": 0.7580913106600443
+            },
+            "held": {
+              "psnr": 21.323254264345497,
+              "ssim": 0.7496570825576783
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5352.858333004406,
+          "quality": {
+            "train": {
+              "psnr": 23.034756908399025,
+              "ssim": 0.7922671794891357
+            },
+            "held": {
+              "psnr": 22.76409010521243,
+              "ssim": 0.7828428030014039
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 6152.441707992693,
+          "quality": {
+            "train": {
+              "psnr": 22.589370756789034,
+              "ssim": 0.7878024379412333
+            },
+            "held": {
+              "psnr": 22.35542699415022,
+              "ssim": 0.7791295409202575
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 6952.957500005141,
+          "quality": {
+            "train": {
+              "psnr": 23.656330607514086,
+              "ssim": 0.8119906306266784
+            },
+            "held": {
+              "psnr": 23.386181592553278,
+              "ssim": 0.8029462814331054
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 7778.9172079938,
+          "quality": {
+            "train": {
+              "psnr": 23.578665133868803,
+              "ssim": 0.8070019284884135
+            },
+            "held": {
+              "psnr": 23.348877220495286,
+              "ssim": 0.79852854013443
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 2,
+          "split": 126,
+          "pruned": 128,
+          "next_id": 4350
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 128,
+          "next_id": 4606
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4099,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 125,
+          "next_id": 4862
+        },
+        {
+          "step": 480,
+          "before": 4099,
+          "after": 4168,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 59,
+          "next_id": 5118
+        },
+        {
+          "step": 600,
+          "before": 4168,
+          "after": 4257,
+          "cloned": 0,
+          "split": 128,
+          "pruned": 39,
+          "next_id": 5374
+        }
+      ],
+      "recovery": [],
+      "first_ms": 11.654875008389354,
+      "warm_ms": 10.808083490701392,
+      "peak": 62688527
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "fern",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 1,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "6a026eb9df0a1f551928629e9951b962f67d70e613e6335d3cd8fd05bef6fe3e",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 8085.472457983997,
+      "initial": {
+        "train": {
+          "psnr": 5.266927058973079,
+          "ssim": 0.02815639500816663
+        },
+        "held": {
+          "psnr": 5.264560397160804,
+          "ssim": 0.028059763088822364
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 23.374766173839983,
+          "ssim": 0.8034799297650655
+        },
+        "held": {
+          "psnr": 23.057052100367997,
+          "ssim": 0.7937934994697571
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 485.6732909975108,
+          "quality": {
+            "train": {
+              "psnr": 9.571441139851494,
+              "ssim": 0.2834448138872782
+            },
+            "held": {
+              "psnr": 9.54292808659568,
+              "ssim": 0.2805936515331268
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1105.7831250072923,
+          "quality": {
+            "train": {
+              "psnr": 18.622446926147838,
+              "ssim": 0.6136789361635844
+            },
+            "held": {
+              "psnr": 18.525569128216688,
+              "ssim": 0.6066391587257385
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2041.5917079953942,
+          "quality": {
+            "train": {
+              "psnr": 20.59586255796648,
+              "ssim": 0.6887674808502198
+            },
+            "held": {
+              "psnr": 20.428097737416415,
+              "ssim": 0.6798726916313171
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3239.40562500502,
+          "quality": {
+            "train": {
+              "psnr": 21.27000154789788,
+              "ssim": 0.7236264745394388
+            },
+            "held": {
+              "psnr": 21.104018888508524,
+              "ssim": 0.7139824628829956
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4482.597124995664,
+          "quality": {
+            "train": {
+              "psnr": 21.772567794016904,
+              "ssim": 0.746359662214915
+            },
+            "held": {
+              "psnr": 21.546599823801575,
+              "ssim": 0.7358895182609558
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5201.020915992558,
+          "quality": {
+            "train": {
+              "psnr": 22.250117191389275,
+              "ssim": 0.7643397847811381
+            },
+            "held": {
+              "psnr": 21.98482805139033,
+              "ssim": 0.7538556218147278
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 5926.029750000453,
+          "quality": {
+            "train": {
+              "psnr": 22.65536601944664,
+              "ssim": 0.7782690644264221
+            },
+            "held": {
+              "psnr": 22.389357021004965,
+              "ssim": 0.7687222123146057
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 6615.7934999791905,
+          "quality": {
+            "train": {
+              "psnr": 22.94793584838276,
+              "ssim": 0.7890772461891175
+            },
+            "held": {
+              "psnr": 22.66749687508773,
+              "ssim": 0.7797407150268555
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 7275.199249997968,
+          "quality": {
+            "train": {
+              "psnr": 23.172980413611292,
+              "ssim": 0.7970483899116516
+            },
+            "held": {
+              "psnr": 22.870782803765195,
+              "ssim": 0.7875382661819458
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 7958.8288749800995,
+          "quality": {
+            "train": {
+              "psnr": 23.374766173839983,
+              "ssim": 0.8034799297650655
+            },
+            "held": {
+              "psnr": 23.057052100367997,
+              "ssim": 0.7937934994697571
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [],
+      "recovery": [],
+      "first_ms": 10.395165998488665,
+      "warm_ms": 9.050603999639861,
+      "peak": 67692754
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 10062.68512501265,
+      "initial": {
+        "train": {
+          "psnr": 11.126442413822595,
+          "ssim": 0.2316070278485616
+        },
+        "held": {
+          "psnr": 10.036811291191501,
+          "ssim": 0.21793022751808167
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 17.411556393680222,
+          "ssim": 0.49625224272410073
+        },
+        "held": {
+          "psnr": 13.492827513463737,
+          "ssim": 0.3685725420713425
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 876.098542008549,
+          "quality": {
+            "train": {
+              "psnr": 13.854050489259208,
+              "ssim": 0.36338350574175515
+            },
+            "held": {
+              "psnr": 11.552521854477115,
+              "ssim": 0.29960103034973146
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1886.3226670073345,
+          "quality": {
+            "train": {
+              "psnr": 14.513109585052716,
+              "ssim": 0.38995978434880574
+            },
+            "held": {
+              "psnr": 12.100357761978193,
+              "ssim": 0.3159834504127502
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2891.712834010832,
+          "quality": {
+            "train": {
+              "psnr": 15.992721519082664,
+              "ssim": 0.44609396656354267
+            },
+            "held": {
+              "psnr": 12.864432963258338,
+              "ssim": 0.34875111281871796
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3895.826500025578,
+          "quality": {
+            "train": {
+              "psnr": 15.532303717657475,
+              "ssim": 0.43064668973286946
+            },
+            "held": {
+              "psnr": 12.531136208606487,
+              "ssim": 0.33919899761676786
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4906.095084006665,
+          "quality": {
+            "train": {
+              "psnr": 17.148096264128267,
+              "ssim": 0.48369784156481427
+            },
+            "held": {
+              "psnr": 12.751380000946625,
+              "ssim": 0.35883888602256775
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5920.436500018695,
+          "quality": {
+            "train": {
+              "psnr": 16.484728635877136,
+              "ssim": 0.4626171668370565
+            },
+            "held": {
+              "psnr": 12.44588671806768,
+              "ssim": 0.3486585944890976
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6931.271042005392,
+          "quality": {
+            "train": {
+              "psnr": 17.906783036908717,
+              "ssim": 0.5044579386711121
+            },
+            "held": {
+              "psnr": 12.682975010573887,
+              "ssim": 0.3592067897319794
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7928.688792017056,
+          "quality": {
+            "train": {
+              "psnr": 17.072957839319244,
+              "ssim": 0.48309678832689923
+            },
+            "held": {
+              "psnr": 13.252098035824787,
+              "ssim": 0.36491535007953646
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8925.4936670186,
+          "quality": {
+            "train": {
+              "psnr": 18.420271520095607,
+              "ssim": 0.5231081585089365
+            },
+            "held": {
+              "psnr": 12.968410291583075,
+              "ssim": 0.36751541793346404
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9923.548459017184,
+          "quality": {
+            "train": {
+              "psnr": 17.411556393680222,
+              "ssim": 0.49625224272410073
+            },
+            "held": {
+              "psnr": 13.492827513463737,
+              "ssim": 0.3685725420713425
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4145,
+          "cloned": 33,
+          "split": 95,
+          "pruned": 79,
+          "next_id": 4319
+        },
+        {
+          "step": 240,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 17,
+          "split": 111,
+          "pruned": 128,
+          "next_id": 4558
+        },
+        {
+          "step": 360,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 30,
+          "split": 98,
+          "pruned": 128,
+          "next_id": 4784
+        },
+        {
+          "step": 480,
+          "before": 4145,
+          "after": 4171,
+          "cloned": 31,
+          "split": 97,
+          "pruned": 102,
+          "next_id": 5009
+        },
+        {
+          "step": 600,
+          "before": 4171,
+          "after": 4220,
+          "cloned": 31,
+          "split": 97,
+          "pruned": 79,
+          "next_id": 5234
+        }
+      ],
+      "recovery": [],
+      "first_ms": 16.923500021221116,
+      "warm_ms": 14.147562498692423,
+      "peak": 69156840
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 9336.731082992628,
+      "initial": {
+        "train": {
+          "psnr": 11.126442413822595,
+          "ssim": 0.2316070278485616
+        },
+        "held": {
+          "psnr": 10.036811291191501,
+          "ssim": 0.21793022751808167
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 17.537888845906533,
+          "ssim": 0.5003281434377035
+        },
+        "held": {
+          "psnr": 12.633531068827665,
+          "ssim": 0.35901510417461396
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 765.6098330044188,
+          "quality": {
+            "train": {
+              "psnr": 13.854051161663076,
+              "ssim": 0.3633835772673289
+            },
+            "held": {
+              "psnr": 11.552523809068035,
+              "ssim": 0.29960046112537386
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1662.2555000067223,
+          "quality": {
+            "train": {
+              "psnr": 14.51319751946737,
+              "ssim": 0.3899563988049825
+            },
+            "held": {
+              "psnr": 12.100237668655742,
+              "ssim": 0.3159827083349228
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2647.83620799426,
+          "quality": {
+            "train": {
+              "psnr": 15.992705970914011,
+              "ssim": 0.446079554160436
+            },
+            "held": {
+              "psnr": 12.864532172688197,
+              "ssim": 0.34873283803462984
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3539.9512909934856,
+          "quality": {
+            "train": {
+              "psnr": 15.508275315880411,
+              "ssim": 0.42971074183781943
+            },
+            "held": {
+              "psnr": 12.542452042492354,
+              "ssim": 0.3389723479747772
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4416.3661249913275,
+          "quality": {
+            "train": {
+              "psnr": 17.104554195506065,
+              "ssim": 0.483102289835612
+            },
+            "held": {
+              "psnr": 12.699371414018938,
+              "ssim": 0.3579271674156189
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5284.203499992145,
+          "quality": {
+            "train": {
+              "psnr": 16.249593772170133,
+              "ssim": 0.4583996872107188
+            },
+            "held": {
+              "psnr": 12.519095208852065,
+              "ssim": 0.34601135551929474
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6175.548208004329,
+          "quality": {
+            "train": {
+              "psnr": 17.912283412888637,
+              "ssim": 0.5044487992922465
+            },
+            "held": {
+              "psnr": 12.862545311132502,
+              "ssim": 0.36053148210048674
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7325.145040987991,
+          "quality": {
+            "train": {
+              "psnr": 16.936680974025652,
+              "ssim": 0.48054531812667844
+            },
+            "held": {
+              "psnr": 13.001841800774752,
+              "ssim": 0.35598703324794767
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8261.3577079901,
+          "quality": {
+            "train": {
+              "psnr": 18.398491285507642,
+              "ssim": 0.5233664909998575
+            },
+            "held": {
+              "psnr": 12.49829880533502,
+              "ssim": 0.3579406440258026
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9190.888832992641,
+          "quality": {
+            "train": {
+              "psnr": 17.537888845906533,
+              "ssim": 0.5003281434377035
+            },
+            "held": {
+              "psnr": 12.633531068827665,
+              "ssim": 0.35901510417461396
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4145,
+          "cloned": 33,
+          "split": 95,
+          "pruned": 79,
+          "next_id": 4319
+        },
+        {
+          "step": 240,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 17,
+          "split": 111,
+          "pruned": 128,
+          "next_id": 4558
+        },
+        {
+          "step": 360,
+          "before": 4145,
+          "after": 4145,
+          "cloned": 29,
+          "split": 99,
+          "pruned": 128,
+          "next_id": 4785
+        },
+        {
+          "step": 480,
+          "before": 4145,
+          "after": 4156,
+          "cloned": 27,
+          "split": 101,
+          "pruned": 117,
+          "next_id": 5014
+        },
+        {
+          "step": 600,
+          "before": 4156,
+          "after": 4210,
+          "cloned": 29,
+          "split": 99,
+          "pruned": 74,
+          "next_id": 5241
+        }
+      ],
+      "recovery": [],
+      "first_ms": 16.323457995895296,
+      "warm_ms": 12.446666500181891,
+      "peak": 77045774
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 10609.823416976724,
+      "initial": {
+        "train": {
+          "psnr": 11.126442413822595,
+          "ssim": 0.2316070278485616
+        },
+        "held": {
+          "psnr": 10.036811291191501,
+          "ssim": 0.21793022751808167
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 17.78393698516656,
+          "ssim": 0.5016795694828033
+        },
+        "held": {
+          "psnr": 12.771656727006715,
+          "ssim": 0.36330796480178834
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 891.5247079858091,
+          "quality": {
+            "train": {
+              "psnr": 13.854101753732635,
+              "ssim": 0.3633849898974101
+            },
+            "held": {
+              "psnr": 11.552639514945017,
+              "ssim": 0.2996019035577774
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1953.6993749788962,
+          "quality": {
+            "train": {
+              "psnr": 15.090206716611345,
+              "ssim": 0.41322558323542274
+            },
+            "held": {
+              "psnr": 12.539635257847838,
+              "ssim": 0.33350611925125123
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 3103.8703749945853,
+          "quality": {
+            "train": {
+              "psnr": 15.820523241811426,
+              "ssim": 0.4403735280036926
+            },
+            "held": {
+              "psnr": 12.980661944696092,
+              "ssim": 0.3493799716234207
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 4098.43162499601,
+          "quality": {
+            "train": {
+              "psnr": 16.33430672865133,
+              "ssim": 0.45564109086990356
+            },
+            "held": {
+              "psnr": 13.096649149787623,
+              "ssim": 0.3566394239664078
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 5117.005166976014,
+          "quality": {
+            "train": {
+              "psnr": 16.754726905566088,
+              "ssim": 0.46763203541437787
+            },
+            "held": {
+              "psnr": 12.937053736487092,
+              "ssim": 0.3589397966861725
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 6165.427375002764,
+          "quality": {
+            "train": {
+              "psnr": 17.02837587628819,
+              "ssim": 0.47649585207303363
+            },
+            "held": {
+              "psnr": 12.816181555702059,
+              "ssim": 0.3592198073863983
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 7306.036082998617,
+          "quality": {
+            "train": {
+              "psnr": 17.274823318066392,
+              "ssim": 0.48393835028012594
+            },
+            "held": {
+              "psnr": 12.746352348313746,
+              "ssim": 0.3601653456687927
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 8477.338374999817,
+          "quality": {
+            "train": {
+              "psnr": 17.44612250246126,
+              "ssim": 0.4905837893486023
+            },
+            "held": {
+              "psnr": 12.734549220160462,
+              "ssim": 0.3618426114320755
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 9483.845541981282,
+          "quality": {
+            "train": {
+              "psnr": 17.560150325455645,
+              "ssim": 0.4952681362628937
+            },
+            "held": {
+              "psnr": 12.75912897872407,
+              "ssim": 0.36181084215641024
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 10469.093624997186,
+          "quality": {
+            "train": {
+              "psnr": 17.78393698516656,
+              "ssim": 0.5016795694828033
+            },
+            "held": {
+              "psnr": 12.771656727006715,
+              "ssim": 0.36330796480178834
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [],
+      "recovery": [],
+      "first_ms": 16.17129100486636,
+      "warm_ms": 14.638499997090548,
+      "peak": 67349390
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 0,
+        "seed": 20402,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 9278.15670799464,
+      "initial": {
+        "train": {
+          "psnr": 11.126442413822595,
+          "ssim": 0.2316070278485616
+        },
+        "held": {
+          "psnr": 10.036811291191501,
+          "ssim": 0.21793022751808167
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 17.76961638848148,
+          "ssim": 0.501742668946584
+        },
+        "held": {
+          "psnr": 12.794918652877389,
+          "ssim": 0.36447839736938475
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 771.9063750118949,
+          "quality": {
+            "train": {
+              "psnr": 13.85404638239138,
+              "ssim": 0.3633857051531474
+            },
+            "held": {
+              "psnr": 11.552510472890013,
+              "ssim": 0.2996020942926407
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1755.5613330041524,
+          "quality": {
+            "train": {
+              "psnr": 15.090176293232014,
+              "ssim": 0.4132314960161845
+            },
+            "held": {
+              "psnr": 12.539506864760908,
+              "ssim": 0.3335170954465866
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2647.0395830110647,
+          "quality": {
+            "train": {
+              "psnr": 15.823754758301964,
+              "ssim": 0.4403684357802073
+            },
+            "held": {
+              "psnr": 12.982354296896824,
+              "ssim": 0.3494840204715729
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3546.75016598776,
+          "quality": {
+            "train": {
+              "psnr": 16.33411385906716,
+              "ssim": 0.45560294191042583
+            },
+            "held": {
+              "psnr": 13.10343137836081,
+              "ssim": 0.35693544149398804
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4679.41112499102,
+          "quality": {
+            "train": {
+              "psnr": 16.74964861394975,
+              "ssim": 0.467828232049942
+            },
+            "held": {
+              "psnr": 12.935796684669132,
+              "ssim": 0.3590260624885559
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5576.322290988173,
+          "quality": {
+            "train": {
+              "psnr": 17.03612784153305,
+              "ssim": 0.47639360626538596
+            },
+            "held": {
+              "psnr": 12.802343230303839,
+              "ssim": 0.35905868709087374
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6437.4067909957375,
+          "quality": {
+            "train": {
+              "psnr": 17.27200225919311,
+              "ssim": 0.4840929845968882
+            },
+            "held": {
+              "psnr": 12.757018915562153,
+              "ssim": 0.36149670779705045
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7406.510708009591,
+          "quality": {
+            "train": {
+              "psnr": 17.43775071280307,
+              "ssim": 0.4903797368208567
+            },
+            "held": {
+              "psnr": 12.741120638478042,
+              "ssim": 0.3619870007038116
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8279.830125014996,
+          "quality": {
+            "train": {
+              "psnr": 17.543115445993415,
+              "ssim": 0.4952994167804718
+            },
+            "held": {
+              "psnr": 12.750989649477798,
+              "ssim": 0.36254464983940127
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9137.799832999008,
+          "quality": {
+            "train": {
+              "psnr": 17.76961638848148,
+              "ssim": 0.501742668946584
+            },
+            "held": {
+              "psnr": 12.794918652877389,
+              "ssim": 0.36447839736938475
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [],
+      "recovery": [],
+      "first_ms": 16.046375007135794,
+      "warm_ms": 12.212103989440948,
+      "peak": 75823954
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-frozen",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 0,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 10646.54658298241,
+      "initial": {
+        "train": {
+          "psnr": 11.346250525057894,
+          "ssim": 0.23489498396714528
+        },
+        "held": {
+          "psnr": 10.126152977495753,
+          "ssim": 0.22191545963287354
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 18.045781190475775,
+          "ssim": 0.5140465358893077
+        },
+        "held": {
+          "psnr": 13.569899433097067,
+          "ssim": 0.36506695449352267
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 879.6554169966839,
+          "quality": {
+            "train": {
+              "psnr": 13.963813782432826,
+              "ssim": 0.3652089993158976
+            },
+            "held": {
+              "psnr": 11.760236851153762,
+              "ssim": 0.3054411709308624
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1909.36837499612,
+          "quality": {
+            "train": {
+              "psnr": 14.55641239443236,
+              "ssim": 0.3885154922803243
+            },
+            "held": {
+              "psnr": 12.20772088486763,
+              "ssim": 0.32101463377475736
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 3041.1671249894425,
+          "quality": {
+            "train": {
+              "psnr": 16.12893438808216,
+              "ssim": 0.4435878276824951
+            },
+            "held": {
+              "psnr": 12.915974716080445,
+              "ssim": 0.34711686670780184
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 4076.598291983828,
+          "quality": {
+            "train": {
+              "psnr": 15.460611834715563,
+              "ssim": 0.42578367789586385
+            },
+            "held": {
+              "psnr": 12.414410062192635,
+              "ssim": 0.327806681394577
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 5106.4192919875495,
+          "quality": {
+            "train": {
+              "psnr": 17.153403102954023,
+              "ssim": 0.4833393077055613
+            },
+            "held": {
+              "psnr": 13.101705927288885,
+              "ssim": 0.3503472149372101
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 6115.755541977705,
+          "quality": {
+            "train": {
+              "psnr": 16.371637696284843,
+              "ssim": 0.4663702885309855
+            },
+            "held": {
+              "psnr": 12.865425830438934,
+              "ssim": 0.3474047780036926
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 7130.956832988886,
+          "quality": {
+            "train": {
+              "psnr": 17.948935977489953,
+              "ssim": 0.5080059270064036
+            },
+            "held": {
+              "psnr": 13.37016994076627,
+              "ssim": 0.36081484854221346
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 8207.55249998183,
+          "quality": {
+            "train": {
+              "psnr": 17.272854834650865,
+              "ssim": 0.49771226445833844
+            },
+            "held": {
+              "psnr": 13.28746858379012,
+              "ssim": 0.3579849272966385
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 9387.361166998744,
+          "quality": {
+            "train": {
+              "psnr": 18.479737036065863,
+              "ssim": 0.5268492678801219
+            },
+            "held": {
+              "psnr": 13.393710634335623,
+              "ssim": 0.36439062654972076
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 10485.447499988368,
+          "quality": {
+            "train": {
+              "psnr": 18.045781190475775,
+              "ssim": 0.5140465358893077
+            },
+            "held": {
+              "psnr": 13.569899433097067,
+              "ssim": 0.36506695449352267
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4139,
+          "cloned": 34,
+          "split": 94,
+          "pruned": 85,
+          "next_id": 4318
+        },
+        {
+          "step": 240,
+          "before": 4139,
+          "after": 4139,
+          "cloned": 22,
+          "split": 106,
+          "pruned": 128,
+          "next_id": 4552
+        },
+        {
+          "step": 360,
+          "before": 4139,
+          "after": 4139,
+          "cloned": 31,
+          "split": 97,
+          "pruned": 128,
+          "next_id": 4777
+        },
+        {
+          "step": 480,
+          "before": 4139,
+          "after": 4145,
+          "cloned": 34,
+          "split": 94,
+          "pruned": 122,
+          "next_id": 4999
+        },
+        {
+          "step": 600,
+          "before": 4145,
+          "after": 4176,
+          "cloned": 40,
+          "split": 88,
+          "pruned": 97,
+          "next_id": 5215
+        }
+      ],
+      "recovery": [],
+      "first_ms": 16.648624994559214,
+      "warm_ms": 14.743916995939799,
+      "peak": 68554759
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-cache",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 1,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 9468.30774997943,
+      "initial": {
+        "train": {
+          "psnr": 11.346250525057894,
+          "ssim": 0.23489498396714528
+        },
+        "held": {
+          "psnr": 10.126152977495753,
+          "ssim": 0.22191545963287354
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 18.01400871228376,
+          "ssim": 0.5060861845811208
+        },
+        "held": {
+          "psnr": 12.774871267241455,
+          "ssim": 0.36676951348781583
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 769.2891249898821,
+          "quality": {
+            "train": {
+              "psnr": 13.963797244742299,
+              "ssim": 0.36520719329516094
+            },
+            "held": {
+              "psnr": 11.7603794355608,
+              "ssim": 0.305448979139328
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1646.1805409926455,
+          "quality": {
+            "train": {
+              "psnr": 15.290839637470414,
+              "ssim": 0.41498672564824424
+            },
+            "held": {
+              "psnr": 12.62371107859362,
+              "ssim": 0.33898537456989286
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2521.7672909784596,
+          "quality": {
+            "train": {
+              "psnr": 15.98744565839732,
+              "ssim": 0.44234246412913003
+            },
+            "held": {
+              "psnr": 12.92340897040916,
+              "ssim": 0.3484981656074524
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3436.482499993872,
+          "quality": {
+            "train": {
+              "psnr": 16.37093170134213,
+              "ssim": 0.45733893911043805
+            },
+            "held": {
+              "psnr": 13.083546430576723,
+              "ssim": 0.35360742509365084
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4519.6821249846835,
+          "quality": {
+            "train": {
+              "psnr": 16.715176758559576,
+              "ssim": 0.4690178891023
+            },
+            "held": {
+              "psnr": 13.12128752087292,
+              "ssim": 0.35880075991153715
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5469.00275000371,
+          "quality": {
+            "train": {
+              "psnr": 17.045971124365746,
+              "ssim": 0.47842417160669964
+            },
+            "held": {
+              "psnr": 13.074435473319028,
+              "ssim": 0.36209366619586947
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6556.017333001364,
+          "quality": {
+            "train": {
+              "psnr": 17.33078882806687,
+              "ssim": 0.4861861268679301
+            },
+            "held": {
+              "psnr": 12.962683662726842,
+              "ssim": 0.36288836896419524
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7447.920000005979,
+          "quality": {
+            "train": {
+              "psnr": 17.611670691026102,
+              "ssim": 0.4924966077009837
+            },
+            "held": {
+              "psnr": 12.865815526569133,
+              "ssim": 0.36439895033836367
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8308.059832983417,
+          "quality": {
+            "train": {
+              "psnr": 17.840557927615425,
+              "ssim": 0.4993833601474762
+            },
+            "held": {
+              "psnr": 12.781265487027193,
+              "ssim": 0.364362844824791
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9305.640290986048,
+          "quality": {
+            "train": {
+              "psnr": 18.01400871228376,
+              "ssim": 0.5060861845811208
+            },
+            "held": {
+              "psnr": 12.774871267241455,
+              "ssim": 0.36676951348781583
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [],
+      "recovery": [],
+      "first_ms": 16.193874995224178,
+      "warm_ms": 12.391541997203603,
+      "peak": 75823954
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "fixed-frozen",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 2,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 10052.020125003764,
+      "initial": {
+        "train": {
+          "psnr": 11.346250525057894,
+          "ssim": 0.23489498396714528
+        },
+        "held": {
+          "psnr": 10.126152977495753,
+          "ssim": 0.22191545963287354
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 18.00901921076419,
+          "ssim": 0.5061020811398824
+        },
+        "held": {
+          "psnr": 12.83353320443732,
+          "ssim": 0.3663870424032211
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 888.9217079849914,
+          "quality": {
+            "train": {
+              "psnr": 13.963800711088147,
+              "ssim": 0.36520946423212686
+            },
+            "held": {
+              "psnr": 11.76036404682553,
+              "ssim": 0.30544819831848147
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1884.9705419852398,
+          "quality": {
+            "train": {
+              "psnr": 15.290816831267968,
+              "ssim": 0.4149978796641032
+            },
+            "held": {
+              "psnr": 12.623514780437942,
+              "ssim": 0.33897789716720583
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2885.090041992953,
+          "quality": {
+            "train": {
+              "psnr": 15.985500928468658,
+              "ssim": 0.44230162103970844
+            },
+            "held": {
+              "psnr": 12.92290430347164,
+              "ssim": 0.34847870767116546
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3893.2173749781214,
+          "quality": {
+            "train": {
+              "psnr": 16.368948524446605,
+              "ssim": 0.4573409636815389
+            },
+            "held": {
+              "psnr": 13.094175169194969,
+              "ssim": 0.35396465063095095
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4886.930041975575,
+          "quality": {
+            "train": {
+              "psnr": 16.716813747042,
+              "ssim": 0.4691264053185781
+            },
+            "held": {
+              "psnr": 13.134177068177655,
+              "ssim": 0.35950635373592377
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5888.546707981732,
+          "quality": {
+            "train": {
+              "psnr": 17.042162371991797,
+              "ssim": 0.47820986111958824
+            },
+            "held": {
+              "psnr": 13.076623574575745,
+              "ssim": 0.3621618777513504
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6931.127499992726,
+          "quality": {
+            "train": {
+              "psnr": 17.31657867223179,
+              "ssim": 0.486029456059138
+            },
+            "held": {
+              "psnr": 12.952234317432334,
+              "ssim": 0.3628727555274963
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7939.963457989506,
+          "quality": {
+            "train": {
+              "psnr": 17.612744692882185,
+              "ssim": 0.4931722978750865
+            },
+            "held": {
+              "psnr": 12.856320609102857,
+              "ssim": 0.36436944305896757
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8913.048207992688,
+          "quality": {
+            "train": {
+              "psnr": 17.8345895913973,
+              "ssim": 0.500433204571406
+            },
+            "held": {
+              "psnr": 12.811726128164853,
+              "ssim": 0.3652162283658981
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9912.863541976549,
+          "quality": {
+            "train": {
+              "psnr": 18.00901921076419,
+              "ssim": 0.5061020811398824
+            },
+            "held": {
+              "psnr": 12.83353320443732,
+              "ssim": 0.3663870424032211
+            }
+          }
+        }
+      ],
+      "cache": null,
+      "events": [],
+      "recovery": [],
+      "first_ms": 16.717459016945213,
+      "warm_ms": 14.137562495307066,
+      "peak": 65985422
+    },
+    {
+      "job": {
+        "stage": "262",
+        "kind": "real",
+        "workload": "bonsai",
+        "density": "4096x256x192",
+        "mode": "dynamic-cache",
+        "block": 1,
+        "seed": 20403,
+        "n": 4096,
+        "w": 256,
+        "h": 192,
+        "views": 20,
+        "steps": 600,
+        "gpu_ceiling": 35,
+        "initializer": "native",
+        "asset_sha": "dbfacb792fa6653d83c6ea8dfa4a59602e9d678bc07bf4852bd85dd9f097d815",
+        "position": 3,
+        "sh_degree": 0,
+        "interval": 120,
+        "growth": 128,
+        "max_points": 6144,
+        "eval_every": 60,
+        "checkpoint_every": 0
+      },
+      "elapsed_ms": 10123.958042007871,
+      "initial": {
+        "train": {
+          "psnr": 11.346250525057894,
+          "ssim": 0.23489498396714528
+        },
+        "held": {
+          "psnr": 10.126152977495753,
+          "ssim": 0.22191545963287354
+        }
+      },
+      "final": {
+        "train": {
+          "psnr": 17.978865626556935,
+          "ssim": 0.5160527706146241
+        },
+        "held": {
+          "psnr": 13.12310866344497,
+          "ssim": 0.3511212944984436
+        }
+      },
+      "curve": [
+        {
+          "step": 60,
+          "observed_ms": 907.32145900256,
+          "quality": {
+            "train": {
+              "psnr": 13.96380283441774,
+              "ssim": 0.3652092138926188
+            },
+            "held": {
+              "psnr": 11.760383241884078,
+              "ssim": 0.3054482668638229
+            }
+          }
+        },
+        {
+          "step": 120,
+          "observed_ms": 1990.499000006821,
+          "quality": {
+            "train": {
+              "psnr": 14.58860748314493,
+              "ssim": 0.3894321580727895
+            },
+            "held": {
+              "psnr": 12.189016469375863,
+              "ssim": 0.32112901508808134
+            }
+          }
+        },
+        {
+          "step": 180,
+          "observed_ms": 2964.165709010558,
+          "quality": {
+            "train": {
+              "psnr": 16.12936583613317,
+              "ssim": 0.4437050759792328
+            },
+            "held": {
+              "psnr": 12.910756777455992,
+              "ssim": 0.3464803725481033
+            }
+          }
+        },
+        {
+          "step": 240,
+          "observed_ms": 3890.0237919879146,
+          "quality": {
+            "train": {
+              "psnr": 15.555606693907457,
+              "ssim": 0.425943648815155
+            },
+            "held": {
+              "psnr": 12.542800436461178,
+              "ssim": 0.3346754819154739
+            }
+          }
+        },
+        {
+          "step": 300,
+          "observed_ms": 4804.557791998377,
+          "quality": {
+            "train": {
+              "psnr": 17.112637663478722,
+              "ssim": 0.48140840927759804
+            },
+            "held": {
+              "psnr": 13.150306963090372,
+              "ssim": 0.3502975136041641
+            }
+          }
+        },
+        {
+          "step": 360,
+          "observed_ms": 5691.093292000005,
+          "quality": {
+            "train": {
+              "psnr": 16.408575064961056,
+              "ssim": 0.45931276480356853
+            },
+            "held": {
+              "psnr": 13.050247739713464,
+              "ssim": 0.3423584640026093
+            }
+          }
+        },
+        {
+          "step": 420,
+          "observed_ms": 6652.620875014691,
+          "quality": {
+            "train": {
+              "psnr": 18.026605540884347,
+              "ssim": 0.5099030256271362
+            },
+            "held": {
+              "psnr": 13.195536581598478,
+              "ssim": 0.35360814929008483
+            }
+          }
+        },
+        {
+          "step": 480,
+          "observed_ms": 7722.256750013912,
+          "quality": {
+            "train": {
+              "psnr": 17.43632298339295,
+              "ssim": 0.4940955956776937
+            },
+            "held": {
+              "psnr": 13.05021504048327,
+              "ssim": 0.3466569483280182
+            }
+          }
+        },
+        {
+          "step": 540,
+          "observed_ms": 8837.924874998862,
+          "quality": {
+            "train": {
+              "psnr": 18.55401500667847,
+              "ssim": 0.5288432359695434
+            },
+            "held": {
+              "psnr": 13.15065320588884,
+              "ssim": 0.3544790267944336
+            }
+          }
+        },
+        {
+          "step": 600,
+          "observed_ms": 9959.642667003209,
+          "quality": {
+            "train": {
+              "psnr": 17.978865626556935,
+              "ssim": 0.5160527706146241
+            },
+            "held": {
+              "psnr": 13.12310866344497,
+              "ssim": 0.3511212944984436
+            }
+          }
+        }
+      ],
+      "cache": {
+        "hits": 585,
+        "misses": 15,
+        "evictions": 0,
+        "retained_bytes": 26542080,
+        "peak_bytes": 26542080,
+        "cap_bytes": 50331648
+      },
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4139,
+          "cloned": 34,
+          "split": 94,
+          "pruned": 85,
+          "next_id": 4318
+        },
+        {
+          "step": 240,
+          "before": 4139,
+          "after": 4139,
+          "cloned": 24,
+          "split": 104,
+          "pruned": 128,
+          "next_id": 4550
+        },
+        {
+          "step": 360,
+          "before": 4139,
+          "after": 4139,
+          "cloned": 29,
+          "split": 99,
+          "pruned": 128,
+          "next_id": 4777
+        },
+        {
+          "step": 480,
+          "before": 4139,
+          "after": 4140,
+          "cloned": 43,
+          "split": 85,
+          "pruned": 127,
+          "next_id": 4990
+        },
+        {
+          "step": 600,
+          "before": 4140,
+          "after": 4177,
+          "cloned": 29,
+          "split": 99,
+          "pruned": 91,
+          "next_id": 5217
+        }
+      ],
+      "recovery": [],
+      "first_ms": 16.2413330108393,
+      "warm_ms": 13.717729496420361,
+      "peak": 79142902
+    }
+  ],
+  "executed": 16,
+  "reused": 0,
+  "max_admitted_gpu_pct": 22,
+  "min_admitted_free_memory_pct": 67
+}
