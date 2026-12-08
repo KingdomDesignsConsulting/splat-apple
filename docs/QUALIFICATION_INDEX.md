@@ -1,10 +1,14 @@
 # Qualification index
 
-This index starts with the earliest published campaign I could verify, Phase 41. The source link identifies the candidate or a representative archived checkout. Individual worker manifests may pin narrower source and dependency identities. Evidence links use full Git commits.
+This index includes the recovered Phase 36–40 campaign alongside the previously published sequence beginning at Phase 41. The source link identifies the candidate or a representative archived checkout. Individual worker manifests may pin narrower source and dependency identities. Evidence links use full Git commits.
 
 ## Evidence coverage
 
-A complete published campaign archive for Phases 1–40 and complete machine-readable results for every early trial were not located. Reports can refer to local artifacts or terminal transcripts. This index only links to files verified in GitHub history. See [project status](PROJECT_STATUS.md) and the [branch registry](BRANCH_REGISTRY.md).
+A complete published campaign archive for Phases 1–35 and complete machine-readable results for every early trial were not located. Reports can refer to local artifacts or terminal transcripts. This index only links to files verified in GitHub history. See [project status](PROJECT_STATUS.md) and the [branch registry](BRANCH_REGISTRY.md).
+
+## Phases 36–40 — Recovered geometry and CPP-compatibility evidence
+
+Historical M4 campaign with the original manifest, reviewed summaries, and limitations on reproduction. [Recovery and provenance](../Testing/mlx3d_rasterizer_experiment/qualification_evidence/phase36_40/RECOVERY.md)
 
 ## Phases 41–61 — CPP compatibility, persistent rendering and stable sort
 
