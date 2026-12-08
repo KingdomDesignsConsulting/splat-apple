@@ -2,6 +2,8 @@
 
 This repository provides high-performance implementations of 3D Gaussian Splatting (3DGS) optimized for Apple Silicon (M1/M2/M3/M4). It supports both **MLX** and **PyTorch (MPS)** backends, delivering production-grade speeds that rival discrete GPU setups.
 
+See the [repository layout](docs/README.md) for documentation, launchers, and tests.
+
 ## Performance Highlights (Apple M4)
 
 Benchmarked on the standard **Fern** scene (10,091 Gaussians):
@@ -14,16 +16,16 @@ Benchmarked on the standard **Fern** scene (10,091 Gaussians):
 | **PyTorch** | Pure Python (Reference) | ~0.84 it/s | 1.0x |
 
 **Fern Scene**  
-![Training Progress Fern](resources/fern_training.gif)
+![Training Progress Fern](docs/media/fern_training.gif)
 
 **Pinecone Scene**  
-![Training Progress Pinecone](resources/pinecone_training.gif)
+![Training Progress Pinecone](docs/media/pinecone_training.gif)
 
 **Room Scene**  
-![Training Progress Room](resources/room_training.gif)
+![Training Progress Room](docs/media/room_training.gif)
 
 **T-Rex Scene**  
-![Training Progress T-Rex](resources/trex_training.gif)
+![Training Progress T-Rex](docs/media/trex_training.gif)
 
 ---
 
@@ -91,13 +93,13 @@ python train_torch.py --data_dir data/nerf_llff_data/fern --img_folder images_8 
 ```
 
 ### Helper Shell Scripts
-For convenience, several shell scripts are provided to run training on specific datasets with pre-configured parameters:
+Run these scene launchers from the repository root.
 ```bash
 # Train on Fern, Pinecone, Room, or T-Rex
-sh train_fern.sh
-sh train_pinecone.sh
-sh train_room.sh
-sh train_trex.sh
+sh scripts/train_fern.sh
+sh scripts/train_pinecone.sh
+sh scripts/train_room.sh
+sh scripts/train_trex.sh
 ```
 Note: You may need to edit the `data_dir` path inside these scripts to match your local setup.
 ---
