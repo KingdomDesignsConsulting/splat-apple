@@ -95,6 +95,9 @@ def build(root, images, manifest, wheel, map_receipt_sha256):
     shared.require(images.name == "images_2" and images.parent.name == "kitchen"
                    and images.is_dir() and not images.is_symlink() and not images.parent.is_symlink(),
                    "Wrong authorized Kitchen image variant")
+    with closing(shared.open_db(db)):
+        graph = map_builder.audit_graph(db, train, (*map_builder.QUADRATIC_GAPS, *map_builder.EXTRA_GAPS))
+    shared.require(graph == receipt["database_inventory"], "Kitchen pair inventory differs from the receipt")
     reconstruction = shared.pycolmap.Reconstruction(str(model))
     by_name = {image.name: image for image in reconstruction.images.values()}
     poses, rejected = {}, {}
