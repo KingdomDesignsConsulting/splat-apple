@@ -114,7 +114,7 @@ def probe_synthetic(mx, np):
 
         images, comparisons = {}, {}
         for mode, plan, expected in (("legacy", old, old_ids), ("corrected", new, new_ids)):
-            observed, gradients = mx.vjp(screen(plan), v, [cotangent])
+            (observed,), gradients = mx.vjp(screen(plan), v, [cotangent])
             images[mode] = np.asarray(observed)
 
             def reference(values):

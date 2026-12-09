@@ -185,7 +185,7 @@ def contract(mx, np_module, candidate):
         for _ in range(4):
             def render(*tensors):
                 return candidate(dict(zip(FIELDS, tensors)), metal_camera)
-            image, grads = mx.vjp(render, list(inputs.values()), [cotangent])
+            (image,), grads = mx.vjp(render, list(inputs.values()), [cotangent])
             mx.eval(image, *grads)
             outputs.append((np.asarray(image), tuple(np.asarray(x) for x in grads)))
         image, grads = outputs[0]
