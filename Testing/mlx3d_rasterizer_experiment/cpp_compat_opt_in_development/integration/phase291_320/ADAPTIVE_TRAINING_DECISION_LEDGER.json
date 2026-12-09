@@ -60,10 +60,14 @@
     },
     {
       "phase": 296,
-      "status": "prepared; physical execution pending",
+      "status": "Failed checkpoint continuation gate on seed 20404 constrained-shuffle",
       "hypothesis": "Training camera order affects development quality at matched endpoint exposure",
       "control_source": "ed5f52e2e1feb6d03578fb49c38a5686f3cf943e",
-      "physical_workers": 0
+      "physical_workers": 6,
+      "passed_workers": 5,
+      "evidence": [
+        "phase296_physical_audit.json"
+      ]
     }
   ],
   "tasks": {
@@ -131,7 +135,7 @@
     }
   ],
   "override": "Run the guarded baseline first. The original recovery violation is a correctness gate before a state-changing optimization. Assess scale initialization after measured baseline.",
-  "qualification": "296 pending physical comparison; 297-320 pending routing",
+  "qualification": "Phase 296 failed continuation. Filename order remains selected. Replay original failing checkpoint before schedule qualification.",
   "phase295_review": {
     "top_three": [
       "exposure-matched camera-order test",

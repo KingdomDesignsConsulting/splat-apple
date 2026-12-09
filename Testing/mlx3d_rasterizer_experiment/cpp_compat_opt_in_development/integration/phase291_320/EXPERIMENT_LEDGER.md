@@ -37,3 +37,7 @@ The next three investigations are the guarded Bonsai control, original-checkpoin
 ## Physical follow-up
 
 The earlier admission checkpoint above records the sandbox attempt. The subsequent physical run completed three fresh workers. See the [Phase 295 review and Phase 296 decision](phase295_review/REVIEW.md).
+
+## Phase 296 physical retry
+
+All six M4 workers reached step 600. Five passed continuation. On seed 20404 with constrained shuffle, the live and restored sessions passed exact checkpoint state and next RGB checks, then differed at step 601 by 0.00334787 at index [4084, 0]. The paired quality screen requires all six workers to pass. Keep filename order selected and replay the original failed checkpoint. The [physical audit](phase296_physical_audit.json) records artifact hashes and descriptive endpoints.
