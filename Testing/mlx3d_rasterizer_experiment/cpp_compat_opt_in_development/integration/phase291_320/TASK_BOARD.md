@@ -10,3 +10,7 @@ The Phase 296 failure report is recorded at 108abb0390a9796fb98786afcbeba26e044b
 | P297-INTEGRATE | Lead architect | Freeze and publish reviewed evidence and route further work. | In progress |
 
 Use the original private checkpoint at its recorded location. A restored-pair experiment can identify variability after deserialization. It can only establish facts about the original live path when independent evidence connects the two. The final-view split remains sealed pending candidate selection.
+
+## Independent CPU checkpoint
+
+The numerical reviewer checked the replay harness and corrected a historical fixture identity before physical execution. The geometry audit found the failed Phase 296 child was the only last-edit child with the retrospective near-plane, offscreen, high-condition signature. P297-QUALITY completed the three-seed descriptive development comparison from retained endpoints. P298-DERIVATIVE prepared a separate CPU-only per-pixel scale/quaternion derivative. P298-REVIEW independently checked it using a high-precision finite difference. P316-BASELINE verified the frozen source and ran nine CPU regressions; see PHASE316_FROZEN_BASELINE_REVIEW.md. These assignments use disjoint files. The lead owns integration, and one replay specialist owns the physical queue and its sole host-access request.

@@ -49,3 +49,7 @@ The [trajectory audit](phase296_trajectory_audit.json) compares the three fresh 
 ### Phase 297 recovery triage
 
 The [CPU projection audit](phase297_projection_audit.json) identifies a near-plane Gaussian in the original Phase 296 failure. Across the six retained endpoint checkpoints, three of 24,576 rows met the reviewer's retrospective condition-number, footprint and offscreen criteria on the continuation camera. Only one of the 1,275 children from the last population edit met all three criteria, the failed child. A passing worker also contained an older row with this signature. This association motivates the original-state replay and does not establish causation. [Frequency audit](phase297_geometry_frequency.json)
+
+### Phase 298 CPU derivative pilot
+
+The derivative specialist compared direct per-pixel scale and quaternion gradients with whole-render finite differences at fixed support and ordering. All 42 component checks passed on the synthetic overlap fixtures with maximum absolute error 1.27e-9. A separate reviewer checked seven components on a rotated, ill-conditioned fixture with 64-digit Decimal arithmetic, with maximum absolute difference 5.25e-19. This CPU pilot establishes a reference for the original-checkpoint captures. Native training accuracy, throughput and recovery require separate evidence.
