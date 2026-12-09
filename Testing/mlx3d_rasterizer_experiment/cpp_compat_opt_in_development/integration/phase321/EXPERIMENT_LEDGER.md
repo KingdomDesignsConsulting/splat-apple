@@ -110,3 +110,7 @@ Frozen 279 registered Kitchen views from metadata. Selected 255 training, 12 dev
 The preregistered quadratic plus linear graph used 2,784 pairs among the 255 training views. The second pass preserved every original row and added 999 local pairs, including 899 verified geometries. A single fitted PINHOLE model registered 255 of 255 training cameras, with 181,092 points and 1,167,817 observations. All tracks have more than one camera. Mean reprojection error was 0.331 px and the 95th percentile point error was 0.988 px. The CPU builder took 427.6 seconds.
 
 An independent binary parser and SQLite audit verified the entire training role set, observation backlinks, five sparse file digests, and exact pair graph. The map builder read no development or final image pixels. The training database was retained unchanged while a separate copy served the mapper. [Physical readback](../phase291_320/phase329_kitchen_map_readback.json) · [Frozen reconstruction](../phase291_320/PHASE329_KITCHEN_TRAIN_MAP_CONTRACT.md)
+
+## Phase 330 Kitchen development localization
+
+All 12 development poses passed independent fixed-map localization. The worst per-view p95 reprojection error was 2.196 px and the median per-view p95 was 1.620 px. The weakest view still retained 1,773 inliers at an inlier fraction above 68%. Map bytes, database bytes and fitted training calibration were authenticated before and after. The 12 final views remained sealed. [Independent pose readback](../phase291_320/phase330_kitchen_development_readback.json)
