@@ -1,0 +1,921 @@
+{
+  "phase": 297,
+  "scope": "Four independent step-600 restore pairs per original; each executes step 601 once. Diagnostic completion is distinct from passing the state contract.",
+  "base_commit": "108abb0390a9796fb98786afcbeba26e044beb1d",
+  "source_digests": {
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "run_phase295_control.py": "9e28e2d01a6d3c9a863b066f02c771fb5f308d209b10467c24a5f7b8dee80348",
+    "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+    "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+    "phase291_320/bonsai_protocol.json": "5a88cedd1b7d51ac339947dc22073780c556c00daf5d5aac09315d91bcb5509d",
+    "phase291_320/control_pins.json": "df5ffeda98621974a5202b54acb60443a101c5c1b8907b483e6374d3e7d7fce0",
+    "phase291_320/wheels.json": "3e1c62a4cb6c69e84db877b446644b01cb79286f4240422dd6dc1d4d175005c9",
+    "run_phase297_replay.py": "a7085606e2136d9a914662aa8afef70a137563f775e7add6aa3b1202b1eadf41"
+  },
+  "raw_report_sha256": "fbf8b741ae9c7d1f7233126d2513cad9902c63a3435b9714c8a6270dae13f439",
+  "private_manifest_sha256": "56aa45b4a99711d7571d2c5adfd094174affda757139823daa6504699c290b89",
+  "wheels_sha256": "3e1c62a4cb6c69e84db877b446644b01cb79286f4240422dd6dc1d4d175005c9",
+  "runtime_inventory_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "platform": "macOS-26.7.3-arm64-arm-64bit-Mach-O",
+  "python": "3.13.15 | packaged by Anaconda, Inc. | (main, Aug 14 2026, 17:19:34) [Clang 20.1.8 ]",
+  "executed_verified": 2,
+  "reused": 0,
+  "cases": [
+    {
+      "case": "296",
+      "field": "scales",
+      "row": 4084,
+      "id": 5088,
+      "parent": 3793,
+      "checkpoint_sha": "a4c080e7abe04b7441be708022fa2f1047675019231b4f533b3a4cb5575a0f3a",
+      "camera_index": 90,
+      "camera_name": "DSCF5668.JPG",
+      "target_sha": "3048844a476a6ba9aa63b1ff35e0f863bc7db023fa62e1a34cf1ca2e3db21d69",
+      "camera_sha": "327c236495e45c56050cd5b79bbb7e7049196dfbf51fd41beb3fc6ad9192300e",
+      "reference_dump_sha": "aced502b6f91c9a39394785d11e274e4ea088a653f84676197a93d19125ef0a0",
+      "rtol": 0.0003,
+      "atol": 8e-06,
+      "admission": {
+        "utilization_pct": 20,
+        "confirmations": [
+          {
+            "attempt": 1,
+            "utc": "2026-12-09T08:16:54.999179+00:00",
+            "utilization_pct": 14,
+            "status": "PASS"
+          },
+          {
+            "attempt": 2,
+            "utc": "2026-12-09T08:16:57.120691+00:00",
+            "utilization_pct": 20,
+            "status": "PASS"
+          }
+        ],
+        "attempts": [
+          {
+            "attempt": 1,
+            "utc": "2026-12-09T08:16:54.999179+00:00",
+            "utilization_pct": 14,
+            "status": "PASS"
+          },
+          {
+            "attempt": 2,
+            "utc": "2026-12-09T08:16:57.120691+00:00",
+            "utilization_pct": 20,
+            "status": "PASS"
+          }
+        ],
+        "ceiling": 35
+      },
+      "admission_free_pct": 67,
+      "worker_sha256": "0022977c9a7302b2dce1e8f6d0e58f788f96bf4345b4c2aea0a96d72d4eb7d35",
+      "log_sha256": "f56b9cb239a6b98a8b98d57102956e6ccb3025d992b28e3c9184d0ba0a04b1f6",
+      "supervisor_marker_sha256": "07dd9df9645b55f842154df37886083a63d9dee0faf0e18d2250e8ddf33c910a",
+      "min_sampled_free_pct": 67,
+      "max_sampled_allocator_bytes": 55249527,
+      "max_observed_allocator_peak": 54257092,
+      "pairs": [
+        {
+          "pair": 1,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "scales": [
+              -2.584853172302246,
+              -4.2027997970581055,
+              -4.752381801605225
+            ],
+            "m_scales": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_scales": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "50014e819df89bd9264859744c74471161822dff15c6f213cbb57368edbea33a",
+              "state_sha": "c1b87f5fe5500d1ce6a9704415fa22cf0fff5738e3616eadfeba2520107e5ff0",
+              "grad": [
+                3.806880499723775e-07,
+                1.4496195944957435e-05,
+                1.2606597010744736e-05
+              ],
+              "after": [
+                -2.5934901237487793,
+                -4.218273639678955,
+                -4.767806053161621
+              ],
+              "m": [
+                3.806880499723775e-08,
+                1.449619617233111e-06,
+                1.2606597010744736e-06
+              ],
+              "v": [
+                1.4492340651293994e-16,
+                2.101397127054344e-13,
+                1.5892629822832766e-13
+              ]
+            },
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "c317476b86b318818ccb315fc2f72ce610dce2610d37a47403de83c0a737f61e",
+              "state_sha": "47f53c4d54a6739ef913753454d77f20763e786a1b2255f5a256d035a425cf2b",
+              "grad": [
+                1.559075712975755e-07,
+                1.4509144421026576e-05,
+                1.2620115739991888e-05
+              ],
+              "after": [
+                -2.590074300765991,
+                -4.218274116516113,
+                -4.767806529998779
+              ],
+              "m": [
+                1.559075712975755e-08,
+                1.4509145103147603e-06,
+                1.2620115512618213e-06
+              ],
+              "v": [
+                2.4307172138458648e-17,
+                2.105152803379834e-13,
+                1.5926733402168297e-13
+              ]
+            }
+          ],
+          "state_violations": {
+            "scales": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 0.003415822982788086
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 3.617745824158192e-05,
+            "scales": 2.24780478674802e-07,
+            "quaternions": 6.026639312040061e-07,
+            "opacities": 6.51925802230835e-09,
+            "sh_coeffs": 2.6775524020195007e-09
+          }
+        },
+        {
+          "pair": 2,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "scales": [
+              -2.584853172302246,
+              -4.2027997970581055,
+              -4.752381801605225
+            ],
+            "m_scales": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_scales": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "6f016cf5e0bd4edf23a72fcb7fd950963b2ee2925bc6b289813493ae64d973b8",
+              "state_sha": "d1ed077a59b135a9f80e804874035c761f9b85efdf637e988f7a81bab78dc721",
+              "grad": [
+                2.699022161323228e-07,
+                1.4459446902037598e-05,
+                1.2573486856126692e-05
+              ],
+              "after": [
+                -2.5921339988708496,
+                -4.218272686004639,
+                -4.767805099487305
+              ],
+              "m": [
+                2.699022161323228e-08,
+                1.4459446902037598e-06,
+                1.2573486856126692e-06
+              ],
+              "v": [
+                7.284720912658908e-17,
+                2.0907560893072136e-13,
+                1.5809257386274062e-13
+              ]
+            },
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "9f14f749fe0e210b9cac2a8a3a6e06f0592d42a6553b3481b17c4d1a8f68c23e",
+              "state_sha": "695c54c69f3e5d0a33300e412bf92d1d15079d5277eb8bd16001f7a3695ac712",
+              "grad": [
+                1.9735821865651815e-07,
+                1.4478568118647672e-05,
+                1.25932410810492e-05
+              ],
+              "after": [
+                -2.5909290313720703,
+                -4.218273162841797,
+                -4.767806053161621
+              ],
+              "m": [
+                1.9735821865651815e-08,
+                1.4478567891273997e-06,
+                1.25932410810492e-06
+              ],
+              "v": [
+                3.8950270757729617e-17,
+                2.096289450619765e-13,
+                1.5858973476893384e-13
+              ]
+            }
+          ],
+          "state_violations": {
+            "scales": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 0.0012049674987792969
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 1.110718585550785e-06,
+            "scales": 7.254399747580464e-08,
+            "quaternions": 4.0605664253234863e-07,
+            "opacities": 1.5366822481155396e-08,
+            "sh_coeffs": 4.307366907596588e-09
+          }
+        },
+        {
+          "pair": 3,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "scales": [
+              -2.584853172302246,
+              -4.2027997970581055,
+              -4.752381801605225
+            ],
+            "m_scales": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_scales": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "25745b3ce47fd6dc352944eb2f25ccd1c3fb0d64adc7a66b38e7f8a635bee876",
+              "state_sha": "55de25035aad598b6909b8dda45fd3d1554a9e455103425138bad23626f47f61",
+              "grad": [
+                5.760675492183509e-08,
+                1.4469641428149771e-05,
+                1.2584025171236135e-05
+              ],
+              "after": [
+                -2.587289571762085,
+                -4.218273162841797,
+                -4.767805576324463
+              ],
+              "m": [
+                5.760675492183509e-09,
+                1.4469641200776096e-06,
+                1.2584025625983486e-06
+              ],
+              "v": [
+                3.3185383957461243e-18,
+                2.0937052547416457e-13,
+                1.583577019514948e-13
+              ]
+            },
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "511812e849f9d205ff921b65ef53da4db04895004cf97c92a69a5de566eb4f3e",
+              "state_sha": "0758ab2322edfa773097b992599aa4fcaa5b510e489f7129a5e98a7aae148036",
+              "grad": [
+                2.666036778009584e-07,
+                1.4443361578742042e-05,
+                1.25578444567509e-05
+              ],
+              "after": [
+                -2.592085838317871,
+                -4.2182722091674805,
+                -4.7678046226501465
+              ],
+              "m": [
+                2.6660368135367207e-08,
+                1.4443361351368367e-06,
+                1.2557844684124575e-06
+              ],
+              "v": [
+                7.107752568920333e-17,
+                2.0861070303915957e-13,
+                1.5769945570752453e-13
+              ]
+            }
+          ],
+          "state_violations": {
+            "scales": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 0.004796266555786133
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 1.2861681170761585e-05,
+            "scales": 2.089969228791233e-07,
+            "quaternions": 6.044647307135165e-07,
+            "opacities": 5.122274160385132e-09,
+            "sh_coeffs": 1.979060471057892e-09
+          }
+        },
+        {
+          "pair": 4,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "scales": [
+              -2.584853172302246,
+              -4.2027997970581055,
+              -4.752381801605225
+            ],
+            "m_scales": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_scales": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "ea6a2045471c885ab8455c1dd576de87e47ae654bafdc4ebb28276363cea8257",
+              "state_sha": "f710268acb1a0ebdea2bcf1a3e97c5d00cb907e44586ca32ffe2c5e95fee3338",
+              "grad": [
+                1.7093370274778863e-07,
+                1.4449032278207596e-05,
+                1.2564904864120763e-05
+              ],
+              "after": [
+                -2.5904009342193604,
+                -4.218272686004639,
+                -4.767805099487305
+              ],
+              "m": [
+                1.7093370274778863e-08,
+                1.444903205083392e-06,
+                1.2564904636747087e-06
+              ],
+              "v": [
+                2.9218332032365636e-17,
+                2.0877455309247644e-13,
+                1.578768447354703e-13
+              ]
+            },
+            {
+              "loss": 0.19878192245960236,
+              "rgb_sha": "9c9ce1e9e023620288cc464ba773048e722304586121c632b1fa18aa30d1b3dd",
+              "gradient_sha": "38ba16cbd48da8e5ecbde7a8f6a3bf64457fe500f49713ad4aade51fe7749808",
+              "state_sha": "3b5394ed574b3b64910f195d8ddb42ab2a7b6c03968b70b61faf3f2040bded01",
+              "grad": [
+                2.9551884495049308e-08,
+                1.446435726393247e-05,
+                1.2579837857629173e-05
+              ],
+              "after": [
+                -2.5862045288085938,
+                -4.218272686004639,
+                -4.767805576324463
+              ],
+              "m": [
+                2.9551885383227727e-09,
+                1.4464357036558795e-06,
+                1.2579838539750199e-06
+              ],
+              "v": [
+                8.73313922881182e-19,
+                2.0921763941531696e-13,
+                1.582523175003292e-13
+              ]
+            }
+          ],
+          "state_violations": {
+            "scales": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 0.0041964054107666016
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 1.5805126167833805e-05,
+            "scales": 1.4138181825273932e-07,
+            "quaternions": 3.609347913879901e-07,
+            "opacities": 6.51925802230835e-09,
+            "sh_coeffs": 1.979060471057892e-09
+          }
+        }
+      ]
+    },
+    {
+      "case": "287",
+      "field": "quaternions",
+      "row": 4136,
+      "id": 5150,
+      "parent": 974,
+      "checkpoint_sha": "05e071131b2166d57857b50df9425f9428af9325c07676eaedf9d8944abe014c",
+      "camera_index": 0,
+      "camera_name": "DSCF5565.JPG",
+      "target_sha": "62581f2b6005c2bcae9abd2823fd29ea3b269c557c78886c3832788b4c4659fe",
+      "camera_sha": "433509e37198580f9dccd04f059f52b5f0b439f8da5ac60bb8f891e12a1dfe68",
+      "reference_dump_sha": "b1f177a975bf91a52762a16c34ba36b4835088614d2b384bd6899fa2abe1e67c",
+      "rtol": 0.0003,
+      "atol": 8e-06,
+      "admission": {
+        "utilization_pct": 7,
+        "confirmations": [
+          {
+            "attempt": 1,
+            "utc": "2026-12-09T08:17:08.891367+00:00",
+            "utilization_pct": 9,
+            "status": "PASS"
+          },
+          {
+            "attempt": 2,
+            "utc": "2026-12-09T08:17:11.035918+00:00",
+            "utilization_pct": 7,
+            "status": "PASS"
+          }
+        ],
+        "attempts": [
+          {
+            "attempt": 1,
+            "utc": "2026-12-09T08:17:08.891367+00:00",
+            "utilization_pct": 9,
+            "status": "PASS"
+          },
+          {
+            "attempt": 2,
+            "utc": "2026-12-09T08:17:11.035918+00:00",
+            "utilization_pct": 7,
+            "status": "PASS"
+          }
+        ],
+        "ceiling": 35
+      },
+      "admission_free_pct": 68,
+      "worker_sha256": "3007e468b4322d95ded50d4a7dd60248f4a77febd498781bf26187dcf9d2ce5e",
+      "log_sha256": "fed5864b6e15673528fb2011ce8687a5cdefedee3d5b136f0adee0969309ddd4",
+      "supervisor_marker_sha256": "0ca8b0a05458784169243798afc61bdcc5e57b61b1082d4d8f71d1c7fbd5a7df",
+      "min_sampled_free_pct": 66,
+      "max_sampled_allocator_bytes": 62743635,
+      "max_observed_allocator_peak": 57517666,
+      "pairs": [
+        {
+          "pair": 1,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "quaternions": [
+              1.0328792333602905,
+              -0.03252631798386574,
+              0.04723434895277023,
+              0.2609271705150604
+            ],
+            "m_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "62b1479841106072fb328d605db36c3501478e9a88991c4ca838d1e60c294420",
+              "state_sha": "7be38dce7b2711752abe5d47bddcfb0cb8a1ca0b628f44dd3370aa57fafd2e06",
+              "grad": [
+                4.765196877087874e-07,
+                -3.9831519416111405e-07,
+                -9.785960628505563e-07,
+                -1.7588038190297084e-06
+              ],
+              "after": [
+                1.0309784412384033,
+                -0.03076353669166565,
+                0.04962432011961937,
+                0.26360753178596497
+              ],
+              "m": [
+                4.7651969481421474e-08,
+                -3.9831519416111405e-08,
+                -9.785960486397016e-08,
+                -1.7588038758731273e-07
+              ],
+              "v": [
+                2.2707103078293633e-16,
+                1.5865500172801422e-16,
+                9.576503679680284e-16,
+                3.0933910049105433e-15
+              ]
+            },
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "6fc9ffd2c129bb9d9d403ea1a137a54d19afd804092abf3fe633dfbbc0b60f08",
+              "state_sha": "c048f19830fdece976c9e23247fcf6d3ca67b178a066f8d2a040e0630f596976",
+              "grad": [
+                4.777532467414858e-07,
+                -3.881168311181682e-07,
+                -9.457230021325813e-07,
+                -1.7683663600109867e-06
+              ],
+              "after": [
+                1.030976414680481,
+                -0.030783800408244133,
+                0.049604203552007675,
+                0.26360973715782166
+              ],
+              "m": [
+                4.7775326805776785e-08,
+                -3.881168453290229e-08,
+                -9.457230021325813e-08,
+                -1.7683663600109867e-07
+              ],
+              "v": [
+                2.282481683516034e-16,
+                1.5063468497847967e-16,
+                8.94392041642946e-16,
+                3.1271198568702096e-15
+              ]
+            }
+          ],
+          "state_violations": {
+            "quaternions": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 2.026371657848358e-05
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 1.3279823178891093e-06,
+            "scales": 4.286476951165241e-08,
+            "quaternions": 1.832377165555954e-07,
+            "opacities": 5.820766091346741e-10,
+            "sh_coeffs": 2.444721758365631e-09
+          }
+        },
+        {
+          "pair": 2,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "quaternions": [
+              1.0328792333602905,
+              -0.03252631798386574,
+              0.04723434895277023,
+              0.2609271705150604
+            ],
+            "m_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "82b8d31ec4ee0b2fd6fc2723c0ace5c771f40685194559e99e98601a15839ebf",
+              "state_sha": "8b565db381897e4e99bfcfda57964d170670379dd20bcc782f5b7820e5f471b5",
+              "grad": [
+                4.783224767379579e-07,
+                -3.985243779425218e-07,
+                -9.658086810304667e-07,
+                -1.7682802990748314e-06
+              ],
+              "after": [
+                1.030975580215454,
+                -0.03076312690973282,
+                0.04961661621928215,
+                0.26360970735549927
+              ],
+              "m": [
+                4.783224838433853e-08,
+                -3.985243779425218e-08,
+                -9.658086952413214e-08,
+                -1.7682803843399597e-07
+              ],
+              "v": [
+                2.287923870202143e-16,
+                1.588216951650559e-16,
+                9.327864569552073e-16,
+                3.1268153485256717e-15
+              ]
+            },
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "803c0070819b9635b8fc330502d13d3ed59c5e66ffa0e94e6f3f8f13130979d9",
+              "state_sha": "de1d537ecc8e05e84e1412de275176ea569dff7f14392eaa6171dd5be973e86f",
+              "grad": [
+                4.781882694260275e-07,
+                -3.863202664433629e-07,
+                -9.453178790863603e-07,
+                -1.7699378531688126e-06
+              ],
+              "after": [
+                1.0309756994247437,
+                -0.030787430703639984,
+                0.04960394650697708,
+                0.2636100947856903
+              ],
+              "m": [
+                4.781882623206002e-08,
+                -3.863202735487903e-08,
+                -9.453179217189245e-08,
+                -1.769937938433941e-07
+              ],
+              "v": [
+                2.2866403505892566e-16,
+                1.4924335395327567e-16,
+                8.936259003421545e-16,
+                3.1326802046524604e-15
+              ]
+            }
+          ],
+          "state_violations": {
+            "quaternions": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 2.4303793907165527e-05
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 3.5579068935476243e-07,
+            "scales": 3.003515303134918e-08,
+            "quaternions": 1.0419171303510666e-07,
+            "opacities": 6.693881005048752e-10,
+            "sh_coeffs": 1.0040821507573128e-09
+          }
+        },
+        {
+          "pair": 3,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "quaternions": [
+              1.0328792333602905,
+              -0.03252631798386574,
+              0.04723434895277023,
+              0.2609271705150604
+            ],
+            "m_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "05c92b4475cf319f61326d30e031f6c3ca46d69cd07eb223bb717aa14ce7a8c9",
+              "state_sha": "9e8cac21551f05f4dd7740921767f1f0de8da890e24c727aa886fdaa4b0c22d2",
+              "grad": [
+                4.790824164047081e-07,
+                -3.731078379587416e-07,
+                -9.077726303985401e-07,
+                -1.778626369741687e-06
+              ],
+              "after": [
+                1.030974268913269,
+                -0.03081471286714077,
+                0.04957963526248932,
+                0.2636120915412903
+              ],
+              "m": [
+                4.790824092992807e-08,
+                -3.731078379587416e-08,
+                -9.0777263039854e-08,
+                -1.7786264550068154e-07
+              ],
+              "v": [
+                2.2951996185212613e-16,
+                1.3920946783455024e-16,
+                8.240511963898375e-16,
+                3.16351199217428e-15
+              ]
+            },
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "f3916c0a346332d18676994c30e0311c8f894191a19d522a9252854a0a906653",
+              "state_sha": "412b4807ca55396757c0c2916d4aa0a815ba527563ea6cf6e0e7b2ca47fdf111",
+              "grad": [
+                4.769122483594401e-07,
+                -3.81981180908042e-07,
+                -9.382599159835081e-07,
+                -1.7656228692430886e-06
+              ],
+              "after": [
+                1.030977725982666,
+                -0.030796276405453682,
+                0.04959948733448982,
+                0.2636091113090515
+              ],
+              "m": [
+                4.769122696757222e-08,
+                -3.819812022243241e-08,
+                -9.382599586160723e-08,
+                -1.765622954508217e-07
+              ],
+              "v": [
+                2.2744528699672473e-16,
+                1.4590963079622976e-16,
+                8.803317182349982e-16,
+                3.1174242942394632e-15
+              ]
+            }
+          ],
+          "state_violations": {
+            "quaternions": {
+              "exact": false,
+              "violations": 1,
+              "max_abs": 1.985207200050354e-05
+            }
+          },
+          "non_bitwise_gradient_fields": {
+            "means": 1.3893695722799748e-06,
+            "scales": 4.317274715504027e-08,
+            "quaternions": 2.1490268409252167e-07,
+            "opacities": 4.656612873077393e-10,
+            "sh_coeffs": 1.1496013030409813e-09
+          }
+        },
+        {
+          "pair": 4,
+          "exact_next_rgb": true,
+          "step600_state_at_row": {
+            "quaternions": [
+              1.0328792333602905,
+              -0.03252631798386574,
+              0.04723434895277023,
+              0.2609271705150604
+            ],
+            "m_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ],
+            "v_quaternions": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "observations": [
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "d692899df97c52ebf8778e769c798062cf12cda6312107a11d1bc542d8406340",
+              "state_sha": "eb025be9aad8cff7525ab7accb629ff46c87585916f7ceb96d0cf03701f6173b",
+              "grad": [
+                4.783690314980049e-07,
+                -3.911528096978145e-07,
+                -9.512614269624464e-07,
+                -1.7701795513858087e-06
+              ],
+              "after": [
+                1.0309754610061646,
+                -0.03077770583331585,
+                0.049607664346694946,
+                0.2636101543903351
+              ],
+              "m": [
+                4.7836902439257756e-08,
+                -3.911528168032419e-08,
+                -9.512614695950106e-08,
+                -1.7701795229640993e-07
+              ],
+              "v": [
+                2.2883696212906354e-16,
+                1.5300052740949973e-16,
+                9.04898320683333e-16,
+                3.133535919687424e-15
+              ]
+            },
+            {
+              "loss": 0.170694500207901,
+              "rgb_sha": "b9f0fd59decaca57eddbe810fc800aca16ab1c90bfc498b7e960ea8421bc3a8d",
+              "gradient_sha": "c5d812f68395f64448099b20c8e96259f96f2ba387096124572a53c998ff47d8",
+              "state_sha": "e151547cfd4de480522fc17c4058ca099b2c8a50b6c5219a84151379bae3da57",
+              "grad": [
+                4.768944563693367e-07,
+                -3.879783889715327e-07,
+                -9.518179240330937e-07,
+                -1.7638460576563375e-06
+              ],
+              "after": [
+                1.0309778451919556,
+                -0.03078407794237137,
+                0.0496080107986927,
+                0.2636086940765381
+              ],
+              "m": [
+                4.768944705801914e-08,
+                -3.8797839607696005e-08,
+                -9.518179666656579e-08,
+                -1.763846029234628e-07
+              ],
+              "v": [
+                2.2742831986800004e-16,
+                1.5052723090818658e-16,
+                9.059574295047562e-16,
+                3.1111530740562292e-15
+              ]
+            }
+          ],
+          "state_violations": {},
+          "non_bitwise_gradient_fields": {
+            "means": 6.032751116435975e-07,
+            "scales": 3.03334672935307e-08,
+            "quaternions": 1.5506520867347717e-07,
+            "opacities": 1.0477378964424133e-09,
+            "sh_coeffs": 1.0477378964424133e-09
+          }
+        }
+      ]
+    }
+  ]
+}

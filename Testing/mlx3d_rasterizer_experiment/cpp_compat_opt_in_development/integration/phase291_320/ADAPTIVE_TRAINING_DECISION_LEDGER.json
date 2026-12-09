@@ -70,6 +70,29 @@
         "phase296_trajectory_audit.json"
       ],
       "development_quality": "Descriptive three-seed median endpoint +1.471 dB, median equal-time +1.739 dB. Continuation failed on seed 20404."
+    },
+    {
+      "phase": 297,
+      "status": "Complete diagnostic; numerical recovery failed for both originals",
+      "fresh_workers": 2,
+      "resumed_workers": 0,
+      "failed_pairs": {
+        "296": 4,
+        "287": 3
+      },
+      "pairs_per_case": 4,
+      "evidence": [
+        "phase297_restore_replay.json",
+        "phase297_scale_replay_reference.json"
+      ]
+    },
+    {
+      "phase": 298,
+      "status": "CPU-only mathematical reference qualified on two original captures and synthetic cases",
+      "evidence": [
+        "phase298_independent_reference.json",
+        "phase298_original_shape_audit.json"
+      ]
     }
   ],
   "tasks": {
@@ -81,8 +104,8 @@
     "P295-PREP": "training: CPU complete",
     "P295-REVIEW": "reconstruction: source review complete",
     "P295-PHYSICAL": "complete: three fresh successful physical workers",
-    "P297-REPLAY": "Both original checkpoint fixtures identified; physical evidence pending",
-    "P297-REVIEW": "Prelaunch review completed. High-condition association measured; shared causal mechanism unverified.",
+    "P297-REPLAY": "Complete, two original M4 checkpoints replayed",
+    "P297-REVIEW": "Complete, independent audit of admissions, sources, raw worker and private capture identities",
     "P297-QUALITY": "Completed independent CPU audit of the six retained endpoints",
     "P298-DERIVATIVE": "CPU directional reference and independent Decimal verification complete on synthetic fixtures",
     "P316-BASELINE": "Frozen source verified; nine fresh CPU tests passed. Original-fixture recovery remains open."
@@ -142,7 +165,7 @@
     }
   ],
   "override": "Run the guarded baseline first. The original recovery violation is a correctness gate before a state-changing optimization. Assess scale initialization after measured baseline.",
-  "qualification": "296 failed continuation. 297 physical replay pending. 298 CPU reference only. Preliminary baseline review complete; final qualification remains open.",
+  "qualification": "Filename-order Phase 260 SH0 retained. Both original recovery failures reproduced. Bounded M4 derivative pilot and final baseline qualification pending.",
   "phase295_review": {
     "top_three": [
       "exposure-matched camera-order test",

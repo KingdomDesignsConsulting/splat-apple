@@ -53,3 +53,9 @@ The [CPU projection audit](phase297_projection_audit.json) identifies a near-pla
 ### Phase 298 CPU derivative pilot
 
 The derivative specialist compared direct per-pixel scale and quaternion gradients with whole-render finite differences at fixed support and ordering. All 42 component checks passed on the synthetic overlap fixtures with maximum absolute error 1.27e-9. A separate reviewer checked seven components on a rotated, ill-conditioned fixture with 64-digit Decimal arithmetic, with maximum absolute difference 5.25e-19. This CPU pilot establishes a reference for the original-checkpoint captures. Native training accuracy, throughput and recovery require separate evidence.
+
+### Phase 297 physical disposition and Phase 298 original fixtures
+
+The replay specialist ran two workers from the original private checkpoints. Phase 296 failed the scale contract in four of four restore pairs. Phase 287 failed the quaternion contract in three of four. All eight pairs rendered identical next RGB. Independent Adam reconstruction accounts for the observed scale updates from the recorded gradients. The independent reviewer verified the 42 source hashes, admissions, receipts, and captures. Recovery variability occurs between two freshly restored sessions and prevents schedule promotion. [Original checkpoint replay](PHASE297_ORIGINAL_CHECKPOINT_REPLAY.md)
+
+The derivative specialist and independent reviewer then compared the two captures to a direct per-pixel reference. The Phase 296 scale-x reference was 2.459e-7; native steps ranged from 2.96e-8 to 3.81e-7. The references agreed on all 14 scale and quaternion components within 1.47e-18. Captured Metal RGB differed slightly from the reconstructed CPU pixels, which limits attribution. Next compare a fixed-order direct contraction on Metal using the original forward conditions and signed upstream derivatives. [CPU reference and limitations](PHASE298_PIXEL_SHAPE_REFERENCE.md)
