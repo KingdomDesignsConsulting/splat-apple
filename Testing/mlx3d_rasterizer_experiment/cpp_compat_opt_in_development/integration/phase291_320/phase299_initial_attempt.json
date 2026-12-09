@@ -1,0 +1,30 @@
+{
+  "status": "FAIL",
+  "launch_source": "49705d4",
+  "scope": "First worker stopped in Python graph construction before completion of the ordinary projection adjoint. No numerical verdict.",
+  "original_report": "phase299-shape-20261209-013854.json",
+  "report_sha256": "dbe7ba57585e69e27cbc283e4c15c7eff482ec3bfd777a80410d1715ca3cbde7",
+  "manifest_sha256": "569ae8300863a9d4d287eef3fe789dd00b8676af24669c39c89f4b38aaf46151",
+  "worker_log_sha256": "24a62751eb3e4d4d423d806133116f895923bbf907fe186fafd947c5650a29d3",
+  "completed_fresh": 0,
+  "attempted_workers": 1,
+  "admission": [
+    [
+      {
+        "attempt": 1,
+        "utc": "2026-12-09T09:39:01.251776+00:00",
+        "utilization_pct": 9,
+        "status": "PASS"
+      },
+      {
+        "attempt": 2,
+        "utc": "2026-12-09T09:39:03.397372+00:00",
+        "utilization_pct": 10,
+        "status": "PASS"
+      }
+    ]
+  ],
+  "failure": "The captured NumPy float64 camera scalars caused NumPy dispatch, leaving a non-MLX input to mx.stack in project_gaussians.",
+  "repair": "Convert captured intrinsic values to native Python float, as used by the original trainer.",
+  "numerical_contract_changed": false
+}

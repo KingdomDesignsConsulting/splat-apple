@@ -20,4 +20,16 @@ The Phase 290 synthetic evidence verified bounded 50,000-start training at 512×
 
 Historical private wheel installation, source-equivalent regression coverage, and separate forward-renderer qualification remain reusable for their tested scopes. This campaign has no evidence of a trained-model export/import through an application, color/camera equivalence after import, app loading latency or app deployment. Keep those objectives deferred. See PHASE316_FROZEN_BASELINE_REVIEW.md for the exact source and qualification boundaries.
 
-Final-view scores and five-step restore-pair measurements require separate Phase 317/318 receipts. No final result can promote a competing schedule or support a generalization claim outside this acquisition.
+## Final measurements
+
+Phase 317 scored the three preselected Phase 295 checkpoints once on each of the same 22 final views. Median seed-mean PSNR was **13.8592 dB**, and median seed-mean SSIM was **0.36765**. Across seeds, the lowest-scoring view by PSNR was DSCF5789.JPG (7.65–7.92 dB), and the highest was DSCF5653.JPG (17.98–18.54 dB). These are measured bounds within this acquisition. A readback checked all 66 observations, the three source-bound worker and checkpoint receipts, and each seed's 67 append-only progress records. See [final-view readback](phase317_final_readback.json).
+
+Phase 318 loaded each original step-600 checkpoint twice and exercised identical consecutive training views. For all three restore pairs the first RGB was bitwise identical. Later RGB differed in all three pairs, as permitted after step 601 under the predeclared numerical state contract. Seeds 20402 and 20403 passed all five state comparisons through step 605. Seed 20404 first failed at step 604 on DSCF5672.JPG, with one violating quaternion component and one violating opacity component. Maximum absolute differences across the respective *entire fields* were 5.79767e-5 and 6.84261e-5. Three workers completed their measurements; the original filename-order baseline failed the all-seed five-step contract. This limits recovery claims even after rejecting the shuffled schedule. See [recovery readback](phase318_recovery_readback.json).
+
+Reproduce both metric readbacks from the active experiment checkout using the existing private reports. These commands use only metadata and recorded metrics.
+
+```sh
+d=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320
+python3 "$d/audit_phase317_318_outcomes.py" results/phase291-320/phase317-final-20261209-014107.json
+python3 "$d/audit_phase317_318_outcomes.py" results/phase291-320/phase318-continuation-20261209-014107.json
+```

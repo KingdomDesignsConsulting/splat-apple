@@ -93,6 +93,53 @@
         "phase298_independent_reference.json",
         "phase298_original_shape_audit.json"
       ]
+    },
+    {
+      "phase": 299,
+      "status": "Bounded direct Metal shape pilot passed, two original rows only",
+      "evidence": [
+        "phase299_initial_attempt.json",
+        "phase299_independent_native.json",
+        "phase299_physical_audit.json"
+      ]
+    },
+    {
+      "phases": "300-315",
+      "status": "Deferred further tuning and scale; adopted recovery-first routing"
+    },
+    {
+      "phase": 316,
+      "status": "Source and nine CPU regressions verified",
+      "evidence": [
+        "PHASE316_FROZEN_BASELINE_REVIEW.md"
+      ]
+    },
+    {
+      "phase": 317,
+      "status": "Three frozen controls evaluated on 22 final views each",
+      "evidence": [
+        "phase317_final_readback.json",
+        "phase317_physical_audit.json"
+      ]
+    },
+    {
+      "phase": 318,
+      "status": "Five-step restore comparison failed at step 604 for seed 20404; two seeds passed",
+      "evidence": [
+        "phase318_recovery_readback.json",
+        "phase318_physical_audit.json"
+      ]
+    },
+    {
+      "phase": 319,
+      "status": "Scope review complete, application qualification deferred",
+      "evidence": [
+        "PHASE319_SCOPE_REVIEW.md"
+      ]
+    },
+    {
+      "phase": 320,
+      "status": "Closed; retain Phase 260 SH0 and filename order in bounded research scope"
     }
   ],
   "tasks": {
@@ -165,7 +212,7 @@
     }
   ],
   "override": "Run the guarded baseline first. The original recovery violation is a correctness gate before a state-changing optimization. Assess scale initialization after measured baseline.",
-  "qualification": "Filename-order Phase 260 SH0 retained. Both original recovery failures reproduced. Bounded M4 derivative pilot and final baseline qualification pending.",
+  "qualification": "Phase 320 closed. Neither schedule promotion nor general five-step recovery qualified.",
   "phase295_review": {
     "top_three": [
       "exposure-matched camera-order test",
@@ -204,5 +251,10 @@
       3.35
     ],
     "rationale": "Directionally consistent recent-camera association motivates changing one schedule variable first. Original recovery limitation remains distinct."
-  }
+  },
+  "next_candidates": [
+    "Full-population opt-in direct shape VJP within existing budgets",
+    "Both original one-step failures and longer recovery including edits",
+    "Fresh paired reconstruction comparison after recovery"
+  ]
 }
