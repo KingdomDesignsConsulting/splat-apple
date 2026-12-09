@@ -13,6 +13,8 @@ from unittest.mock import patch
 
 import numpy as np
 
+import phase191_training_lease as training_lease
+import run_phase181_matched_capacity as admission
 from phase138_checkpoint import hash_inventory
 from phase140_gpu_lease import require_inherited_lease
 from phase147_evidence import indexed
@@ -32,6 +34,7 @@ SEEDS = (20402, 20403, 20404)
 ARMS = ("original-filename", "derivative-shuffle")
 EVALUATIONS = ("endpoint", "matched-time")
 REPLAY_ELAPSED_LIMIT = 1.05
+GPU_CEILING = 15
 DOC = HERE / "phase291_320"
 RESULTS = ROOT / "results/phase291-320"
 CONTRACT = "phase291_320/PHASE334_KITCHEN_FINAL_EVALUATION_CONTRACT.md"
@@ -195,7 +198,7 @@ def jobs(stage):
     _, pose_sha = accepted_localization(spec, selection_sha)
     return [
         dict(stage=stage, kind="real", workload="kitchen-final", density="256x192", block=index, mode="paired",
-             seed=seed, gpu_ceiling=15, selection_sha256=selection_sha, localization_sha256=pose_sha,
+             seed=seed, gpu_ceiling=GPU_CEILING, selection_sha256=selection_sha, localization_sha256=pose_sha,
              snapshots=[s for s in spec["snapshots"] if s["seed"] == seed])
         for index, seed in enumerate(SEEDS)
     ]
@@ -356,12 +359,25 @@ def main():
         write_report(args.out, dict(status="PASS", scope="validated frozen checkpoint bytes without pixels",
                                      selection_sha256=sha, snapshots=len(spec["snapshots"])))
         return 0
-    return campaign(args, STAGE, Path(__file__).name, jobs, summarize, (
-        *SOURCES, CONTRACT, "freeze_phase334_kitchen_scoring.py", "run_phase295_control.py", "run_phase297_replay.py", "run_phase317_318_frozen.py",
-        "run_phase331_kitchen_three_arm.py", "phase295_prepare_sh0.py", "run_phase181_matched_capacity.py",
-        "phase291_320/phase328_kitchen_metadata_split.json", "phase291_320/wheels.json",
-        "phase291_320/phase331_kitchen_three_arm_readback.json",
-    ))
+    check(args.resume_from is None and args.stop_after is None, "Final scoring requires one fresh full matrix")
+    with (patch.object(admission, "CEILING", GPU_CEILING),
+          patch.object(training_lease, "stable_gate", shared_admission)):
+        return campaign(args, STAGE, Path(__file__).name, jobs, summarize, (
+            *SOURCES, CONTRACT, "freeze_phase334_kitchen_scoring.py",
+            "run_phase295_control.py", "run_phase297_replay.py", "run_phase317_318_frozen.py",
+            "run_phase331_kitchen_three_arm.py", "phase295_prepare_sh0.py", "run_phase181_matched_capacity.py",
+            "phase291_320/phase328_kitchen_metadata_split.json", "phase291_320/wheels.json",
+            "phase291_320/phase331_kitchen_three_arm_readback.json",
+        ))
+
+
+def shared_admission(*arguments, **options):
+    try:
+        return admission.stable_gate(*arguments, **options)
+    except RuntimeError as exc:
+        if str(exc) != "GPU admission did not obtain two consecutive readings at or below 35%":
+            raise
+        raise RuntimeError(f"GPU admission did not obtain two consecutive readings at or below {GPU_CEILING}%") from exc
 
 
 if __name__ == "__main__":
