@@ -130,3 +130,9 @@ Each shuffled arm first observed 16 dB at step 240, in 4.86–4.93 s. None of th
 **Decision:** nominate the Phase 321 derivative plus Phase 324 constrained shuffle for Kitchen's sealed final-view qualification. Both the nomination and the original control are locked before any of the 12 final images are opened. Final localization must use the fixed Phase 329 map. Compare the original and combined checkpoints selected by the next frozen protocol without updating the map, calibration or model parameters. Archive the derivative-filename arm for attribution. The experimental branch is the only qualified scope so far.
 
 [Results and reproduction](../phase291_320/PHASE331_M4_RESULTS.md) · [Independent readback](../phase291_320/phase331_kitchen_three_arm_readback.json)
+
+## Phase 332 time-matched Kitchen checkpoints
+
+Six fresh fixed-fixture runs produced all 60 planned training checkpoints. The readback verified 1,140 tensors and six live-to-restore checks. Combined arm step-600 states reproduced the original Phase 331 state bytes for all three seeds. Original atomic control endpoint development drift was +0.420, +0.323 and +0.241 dB. The frozen budgets selected original/combined steps 600/540, 600/600 and 600/600. The median time-matched development gain was +4.092 dB.
+
+The median full elapsed ratio was **1.08215**, over the fixed 1.05 ceiling. Phase 332 failed the performance gate. The shared-GPU supervisor used a 15% admission ceiling, with 9% peak admitted utilization and 51% minimum sampled free system memory. The prior Phase 331 speed pass was a separate run. These measurements do not isolate the cause of the timing difference. Retained archive bytes support the blinded quality test under unchanged final acceptance criteria. [Archive results and audit](../phase291_320/PHASE332_KITCHEN_ARCHIVE_REPLAY_RESULTS.md)
