@@ -36,9 +36,9 @@
     },
     {
       "phase": 295,
-      "status": "INCOMPLETE: physical admission blocked",
+      "status": "PASS: three-seed physical Bonsai development control",
       "workers": {
-        "fresh": 0,
+        "fresh": 3,
         "resumed": 0,
         "failed": 0
       },
@@ -51,7 +51,19 @@
         20402,
         20403,
         20404
+      ],
+      "initial_status": "INCOMPLETE: physical admission blocked",
+      "evidence": [
+        "phase295_review/REVIEW.md",
+        "phase295_review/physical_audit.json"
       ]
+    },
+    {
+      "phase": 296,
+      "status": "prepared; physical execution pending",
+      "hypothesis": "Training camera order affects development quality at matched endpoint exposure",
+      "control_source": "ed5f52e2e1feb6d03578fb49c38a5686f3cf943e",
+      "physical_workers": 0
     }
   ],
   "tasks": {
@@ -62,7 +74,7 @@
     "P294-CAMERA": "numerical: complete",
     "P295-PREP": "training: CPU complete",
     "P295-REVIEW": "reconstruction: source review complete",
-    "P295-PHYSICAL": "lead: blocked before admission"
+    "P295-PHYSICAL": "complete: three fresh successful physical workers"
   },
   "priority_columns": [
     "time_to_quality",
@@ -119,5 +131,44 @@
     }
   ],
   "override": "Run the guarded baseline first. The original recovery violation is a correctness gate before a state-changing optimization. Assess scale initialization after measured baseline.",
-  "qualification": "Phases 296-320 pending"
+  "qualification": "296 pending physical comparison; 297-320 pending routing",
+  "phase295_review": {
+    "top_three": [
+      "exposure-matched camera-order test",
+      "original quaternion checkpoint replay",
+      "scale initialization"
+    ],
+    "scores": [
+      [
+        5,
+        5,
+        4,
+        4,
+        4,
+        5
+      ],
+      [
+        3,
+        2,
+        5,
+        4,
+        5,
+        4
+      ],
+      [
+        4,
+        4,
+        2,
+        3,
+        2,
+        4
+      ]
+    ],
+    "weighted": [
+      4.6,
+      3.5,
+      3.35
+    ],
+    "rationale": "Directionally consistent recent-camera association motivates changing one schedule variable first. Original recovery limitation remains distinct."
+  }
 }

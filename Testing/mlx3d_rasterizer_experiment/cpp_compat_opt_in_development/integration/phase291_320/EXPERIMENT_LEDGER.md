@@ -33,3 +33,7 @@ Use 4,096 points, 256×192, seeds 20402–20404, 600 steps, filename-ordered tra
 For a future single-change initialization screen require median paired endpoint PSNR gain at least 0.30 dB, each paired SSIM change at least -0.005, median elapsed ratio at most 1.05 and nonnegative median equal-time PSNR gain. Report all three pairs. These are screening criteria and do not establish general reconstruction quality. Correctness, exact stored tensors/next RGB and historical continuation tolerances are hard gates. After a completed baseline independently verify input, source and output digests, sampler order, per-view aggregates, resource history and both original and resumed receipts. In particular resolve any private checkpoint at its original location and verify its digest before claiming recoverability.
 
 The next three investigations are the guarded Bonsai control, original-checkpoint quaternion replay, and a single-variable local-spacing scale experiment if the control supports it. Higher SH, target cache, scale expansion and native performance changes remain deferred. The full Phase 295 review and the 296–320 qualification decisions depend on measurements. No releases, protected PR updates, default promotions or mesh changes.
+
+## Physical follow-up
+
+The earlier admission checkpoint above records the sandbox attempt. The subsequent physical run completed three fresh workers. See the [Phase 295 review and Phase 296 decision](phase295_review/REVIEW.md).

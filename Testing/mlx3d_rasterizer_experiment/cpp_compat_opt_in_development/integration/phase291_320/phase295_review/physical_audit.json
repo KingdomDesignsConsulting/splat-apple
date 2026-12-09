@@ -1,0 +1,574 @@
+{
+  "scope": "CPU receipt, checkpoint, sampler and development aggregate audit. GPU restore/RGB/next-state checks are retained worker assertions.",
+  "phase": 295,
+  "fresh": 3,
+  "resumed": 0,
+  "failures_in_this_matrix": 0,
+  "protocol_sha256": "5a88cedd1b7d51ac339947dc22073780c556c00daf5d5aac09315d91bcb5509d",
+  "actual_prepared_clouds_verified": true,
+  "report_sha256": "03dee3437ad48a7c54d6c775bec919ea73ffef6971ac96ccb362f5f60210509b",
+  "source_inventory": {
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "phase291_320/bonsai_protocol.json": "5a88cedd1b7d51ac339947dc22073780c556c00daf5d5aac09315d91bcb5509d",
+    "phase291_320/control_pins.json": "df5ffeda98621974a5202b54acb60443a101c5c1b8907b483e6374d3e7d7fce0",
+    "phase291_320/wheels.json": "3e1c62a4cb6c69e84db877b446644b01cb79286f4240422dd6dc1d4d175005c9",
+    "phase295_prepare_sh0.py": "26a05dec1f60363fe6720b7a1ef06eee52d500a73eab2f633590b3296ea29889",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "run_phase164_dense.py": "125b1845c24e74dc536fcdb307e37d9d5c8ebbe20ccd3b25620967fe3b973aec",
+    "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase261_integrated.py": "26e0ff82a2072aab53b777fbed4a91682b5e821d104677e7be7bbf4d272753ea",
+    "run_phase295_control.py": "9e28e2d01a6d3c9a863b066f02c771fb5f308d209b10467c24a5f7b8dee80348"
+  },
+  "wheel_inventory_sha256": "3e1c62a4cb6c69e84db877b446644b01cb79286f4240422dd6dc1d4d175005c9",
+  "isolated_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "workers": [
+    {
+      "seed": 20402,
+      "admission": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "utc": "2026-12-09T05:58:43.039680+00:00",
+          "utilization_pct": 11
+        },
+        {
+          "attempt": 2,
+          "status": "PASS",
+          "utc": "2026-12-09T05:58:45.190783+00:00",
+          "utilization_pct": 10
+        }
+      ],
+      "admission_free_pct": 68,
+      "setup_seconds": 6.089994666981511,
+      "elapsed_seconds": 9.463240583019797,
+      "curve": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "psnr": 11.69603719340606,
+          "ssim": 0.2628563771645228,
+          "max_interactions": 134097
+        },
+        {
+          "step": 60,
+          "seconds": 1.0010200410033576,
+          "psnr": 12.36988617164914,
+          "ssim": 0.2964373350143433,
+          "max_interactions": 129943
+        },
+        {
+          "step": 120,
+          "seconds": 1.9735447500133887,
+          "psnr": 12.702495005546732,
+          "ssim": 0.3029585123062134,
+          "max_interactions": 113296
+        },
+        {
+          "step": 180,
+          "seconds": 2.933626665995689,
+          "psnr": 12.47382837948532,
+          "ssim": 0.327677047252655,
+          "max_interactions": 108790
+        },
+        {
+          "step": 240,
+          "seconds": 3.8603604160016403,
+          "psnr": 11.843375298821922,
+          "ssim": 0.32486464182535807,
+          "max_interactions": 103292
+        },
+        {
+          "step": 300,
+          "seconds": 4.753764207998756,
+          "psnr": 13.880842573192627,
+          "ssim": 0.3586562514305115,
+          "max_interactions": 105703
+        },
+        {
+          "step": 360,
+          "seconds": 5.6643617910158355,
+          "psnr": 13.026511991297419,
+          "ssim": 0.31288708448410035,
+          "max_interactions": 100325
+        },
+        {
+          "step": 420,
+          "seconds": 6.678671208006563,
+          "psnr": 13.976574461857718,
+          "ssim": 0.35657987693945564,
+          "max_interactions": 98115
+        },
+        {
+          "step": 480,
+          "seconds": 7.664669249992585,
+          "psnr": 12.960563774217462,
+          "ssim": 0.3465708961089452,
+          "max_interactions": 94145
+        },
+        {
+          "step": 540,
+          "seconds": 8.558933791005984,
+          "psnr": 13.709928745172311,
+          "ssim": 0.36454651653766634,
+          "max_interactions": 94366
+        },
+        {
+          "step": 600,
+          "seconds": 9.463238875003299,
+          "psnr": 14.362974408917259,
+          "ssim": 0.36156415144602455,
+          "max_interactions": 88576
+        }
+      ],
+      "sampled_crossings": {
+        "psnr_14": {
+          "step": 600,
+          "observed_seconds": 9.463238875003299
+        },
+        "psnr_16": null,
+        "ssim_0.4": null
+      },
+      "population": 4096,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 76,
+          "split": 52,
+          "pruned": 128,
+          "next_id": 4276
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 67,
+          "split": 61,
+          "pruned": 128,
+          "next_id": 4465
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 49,
+          "split": 79,
+          "pruned": 128,
+          "next_id": 4672
+        },
+        {
+          "step": 480,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 63,
+          "split": 65,
+          "pruned": 128,
+          "next_id": 4865
+        },
+        {
+          "step": 600,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 45,
+          "split": 83,
+          "pruned": 128,
+          "next_id": 5076
+        }
+      ],
+      "max_continuation_delta": 2.384185791015625e-06,
+      "max_interactions_sampled": 134097,
+      "min_free_pct": 68,
+      "peak_mlx_bytes": 214346922,
+      "max_live_plus_cache_bytes": 335650443,
+      "peak_rss_bytes": 339394560,
+      "hashes": {
+        "checkpoint": "8e0c10818b92a48852307ca8cbdac3e21ac6137f92e853af725ae67a77e4b248",
+        "endpoint": "6c4e7b9362befdf69063a7095de893b011fa18775f8ea85cf3ae37f0c2f51b63",
+        "worker": "977464184dc117816b2d03251f6f236ff395be00fc7687d78b9d4063674b14cf",
+        "log": "7b3ca2966084580c4f3501bb99164835d12b563134d69e3f091d8fa922ed87b5",
+        "cloud": "d5a8a4651c0c7cf10878eb7137d0844bc1d4f798d028764bb5aef7661829e3fb",
+        "step600": "e067de23604965dc1955167c390a96cc42bafb377f4c8beb9a83d1a2c1e5a843",
+        "step601": "3b084aa8b70710aa4142ff9177aef0506908f4d2861d0e25df1c0dc12130c894"
+      }
+    },
+    {
+      "seed": 20403,
+      "admission": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "utc": "2026-12-09T05:59:11.462299+00:00",
+          "utilization_pct": 10
+        },
+        {
+          "attempt": 2,
+          "status": "PASS",
+          "utc": "2026-12-09T05:59:13.616740+00:00",
+          "utilization_pct": 22
+        }
+      ],
+      "admission_free_pct": 73,
+      "setup_seconds": 4.610570707998704,
+      "elapsed_seconds": 9.307841625006404,
+      "curve": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "psnr": 11.659588851660663,
+          "ssim": 0.2590727984905243,
+          "max_interactions": 135011
+        },
+        {
+          "step": 60,
+          "seconds": 0.9517120830132626,
+          "psnr": 12.426100726094223,
+          "ssim": 0.3048833797375361,
+          "max_interactions": 130564
+        },
+        {
+          "step": 120,
+          "seconds": 1.907492666010512,
+          "psnr": 12.74855080872313,
+          "ssim": 0.29985132118066155,
+          "max_interactions": 113456
+        },
+        {
+          "step": 180,
+          "seconds": 2.856246832991019,
+          "psnr": 13.108645903804787,
+          "ssim": 0.33696434994538627,
+          "max_interactions": 110443
+        },
+        {
+          "step": 240,
+          "seconds": 3.812839707999956,
+          "psnr": 12.38650244665368,
+          "ssim": 0.33064530392487845,
+          "max_interactions": 101398
+        },
+        {
+          "step": 300,
+          "seconds": 4.766691124998033,
+          "psnr": 14.291963458763133,
+          "ssim": 0.3682786226272583,
+          "max_interactions": 101767
+        },
+        {
+          "step": 360,
+          "seconds": 5.714338374993531,
+          "psnr": 13.578157786003906,
+          "ssim": 0.33233025471369426,
+          "max_interactions": 94426
+        },
+        {
+          "step": 420,
+          "seconds": 6.648151625005994,
+          "psnr": 14.494080176682717,
+          "ssim": 0.3738714645306269,
+          "max_interactions": 91899
+        },
+        {
+          "step": 480,
+          "seconds": 7.5537999579973985,
+          "psnr": 13.836091244646491,
+          "ssim": 0.3697651118040085,
+          "max_interactions": 87883
+        },
+        {
+          "step": 540,
+          "seconds": 8.4323632500018,
+          "psnr": 15.17280601693988,
+          "ssim": 0.3973738392194112,
+          "max_interactions": 88895
+        },
+        {
+          "step": 600,
+          "seconds": 9.307839957997203,
+          "psnr": 14.721867865308733,
+          "ssim": 0.3703012784322103,
+          "max_interactions": 82618
+        }
+      ],
+      "sampled_crossings": {
+        "psnr_14": {
+          "step": 300,
+          "observed_seconds": 4.766691124998033
+        },
+        "psnr_16": null,
+        "ssim_0.4": null
+      },
+      "population": 4096,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 81,
+          "split": 47,
+          "pruned": 128,
+          "next_id": 4271
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 61,
+          "split": 67,
+          "pruned": 128,
+          "next_id": 4466
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 56,
+          "split": 72,
+          "pruned": 128,
+          "next_id": 4666
+        },
+        {
+          "step": 480,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 75,
+          "split": 53,
+          "pruned": 128,
+          "next_id": 4847
+        },
+        {
+          "step": 600,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 49,
+          "split": 79,
+          "pruned": 128,
+          "next_id": 5054
+        }
+      ],
+      "max_continuation_delta": 3.3676624298095703e-06,
+      "max_interactions_sampled": 135011,
+      "min_free_pct": 72,
+      "peak_mlx_bytes": 214346922,
+      "max_live_plus_cache_bytes": 328043931,
+      "peak_rss_bytes": 337805312,
+      "hashes": {
+        "checkpoint": "8b7496073ece61dff25b54ef4864ca7370457d20189aeb41ed0f044a3beb5607",
+        "endpoint": "9f323d539a3e55eb31e388be3455c3316e635a89ece8b91d9a04b51ff20831ac",
+        "worker": "2472cccb6546f019a7699cd663cec7f6f459f6e42d18e9a9d6f517980b3c9f30",
+        "log": "7aad0277fc0b0069f76547a18a794c708af0149a7f3229782d7d1d128ef0a8b1",
+        "cloud": "18c0546b38c9b6fc295f6d959cafeada02adf713423635fea9d79d75656abf1c",
+        "step600": "612bf1095afd444f354152c57afd9668d9511dc84d2aa9021414b844ee98e2f0",
+        "step601": "33146904a0da103821db220bac2e498d475843a9b821b0b71b7011d04064d1d5"
+      }
+    },
+    {
+      "seed": 20404,
+      "admission": [
+        {
+          "attempt": 1,
+          "status": "PASS",
+          "utc": "2026-12-09T05:59:36.081838+00:00",
+          "utilization_pct": 0
+        },
+        {
+          "attempt": 2,
+          "status": "PASS",
+          "utc": "2026-12-09T05:59:38.237383+00:00",
+          "utilization_pct": 9
+        }
+      ],
+      "admission_free_pct": 73,
+      "setup_seconds": 4.5894829589815345,
+      "elapsed_seconds": 9.179055666987551,
+      "curve": [
+        {
+          "step": 0,
+          "seconds": 0.0,
+          "psnr": 11.395448805298221,
+          "ssim": 0.2604696621497472,
+          "max_interactions": 135712
+        },
+        {
+          "step": 60,
+          "seconds": 0.9257620839925949,
+          "psnr": 12.625672969058623,
+          "ssim": 0.31033047537008923,
+          "max_interactions": 130528
+        },
+        {
+          "step": 120,
+          "seconds": 1.8886985419958364,
+          "psnr": 12.736533818903974,
+          "ssim": 0.3032708505789439,
+          "max_interactions": 115021
+        },
+        {
+          "step": 180,
+          "seconds": 2.8526863339939155,
+          "psnr": 12.816438359215729,
+          "ssim": 0.3331218163172404,
+          "max_interactions": 108669
+        },
+        {
+          "step": 240,
+          "seconds": 3.7766330419981387,
+          "psnr": 12.913723873373979,
+          "ssim": 0.34295636117458345,
+          "max_interactions": 101677
+        },
+        {
+          "step": 300,
+          "seconds": 4.66296687501017,
+          "psnr": 13.824142542058004,
+          "ssim": 0.3576586683591207,
+          "max_interactions": 102050
+        },
+        {
+          "step": 360,
+          "seconds": 5.563100542000029,
+          "psnr": 13.287440317276326,
+          "ssim": 0.32718544205029804,
+          "max_interactions": 98067
+        },
+        {
+          "step": 420,
+          "seconds": 6.506095958990045,
+          "psnr": 14.490240601428052,
+          "ssim": 0.3636066406965256,
+          "max_interactions": 96837
+        },
+        {
+          "step": 480,
+          "seconds": 7.431897625006968,
+          "psnr": 13.475251605115297,
+          "ssim": 0.36797606348991396,
+          "max_interactions": 91477
+        },
+        {
+          "step": 540,
+          "seconds": 8.306853209011024,
+          "psnr": 15.610051541505044,
+          "ssim": 0.405648402372996,
+          "max_interactions": 91632
+        },
+        {
+          "step": 600,
+          "seconds": 9.179054125008406,
+          "psnr": 14.731213937313175,
+          "ssim": 0.37988889614741006,
+          "max_interactions": 85453
+        }
+      ],
+      "sampled_crossings": {
+        "psnr_14": {
+          "step": 420,
+          "observed_seconds": 6.506095958990045
+        },
+        "psnr_16": null,
+        "ssim_0.4": {
+          "step": 540,
+          "observed_seconds": 8.306853209011024
+        }
+      },
+      "population": 4096,
+      "events": [
+        {
+          "step": 120,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 87,
+          "split": 41,
+          "pruned": 128,
+          "next_id": 4265
+        },
+        {
+          "step": 240,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 66,
+          "split": 62,
+          "pruned": 128,
+          "next_id": 4455
+        },
+        {
+          "step": 360,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 59,
+          "split": 69,
+          "pruned": 128,
+          "next_id": 4652
+        },
+        {
+          "step": 480,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 64,
+          "split": 64,
+          "pruned": 128,
+          "next_id": 4844
+        },
+        {
+          "step": 600,
+          "before": 4096,
+          "after": 4096,
+          "cloned": 50,
+          "split": 78,
+          "pruned": 128,
+          "next_id": 5050
+        }
+      ],
+      "max_continuation_delta": 2.1457672119140625e-06,
+      "max_interactions_sampled": 135712,
+      "min_free_pct": 72,
+      "peak_mlx_bytes": 214018302,
+      "max_live_plus_cache_bytes": 327865415,
+      "peak_rss_bytes": 333430784,
+      "hashes": {
+        "checkpoint": "c3fd45c1d6f55182f97c41a887362659da9d525be45466b7081218c355605ae1",
+        "endpoint": "5002eeaf057a5ed5e3a0818547cf4e396dfa011db55b01fb8c97047a9b61fb51",
+        "worker": "7cdd07c13df21cf5ccb0f950ccbe463b58ae0afab145586475ade3149c3f2541",
+        "log": "15c30eb0d1fc2eda419e4a9f758275764c0aff7d2caf969e2e98aa0e2d71ce81",
+        "cloud": "63afab070150de34f0b9b3af58632fb8f89328350fb88b90c43a29b97f760e7c",
+        "step600": "91441f2e13d72724632ebd5aed58ca92201cc2ce2cea75f3c5238e822366ef28",
+        "step601": "87317d214aa1e8eb87d2ba689f4483a869a1d30b30f55346079c3a8457332571"
+      }
+    }
+  ],
+  "median_endpoint_psnr": 14.721867865308733,
+  "median_endpoint_ssim": 0.3703012784322103
+}
