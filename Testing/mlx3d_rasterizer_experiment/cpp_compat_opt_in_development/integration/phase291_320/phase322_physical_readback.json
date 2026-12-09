@@ -1,0 +1,497 @@
+{
+  "phase": "322",
+  "report_sha256": "9ada60471fb3d5d6c6678da55e6449055f371b0d089661e0ef1af0e74a0ee55d",
+  "manifest_sha256": "6eba91513f38079e8e430a73e67a96f4274b5a0e779dc8779ab31948214b5214",
+  "dependency_inventory_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "fresh_workers": 1,
+  "reused_workers": 0,
+  "matrix": {
+    "qualified": true
+  },
+  "workers": [
+    {
+      "job": {
+        "stage": "322",
+        "kind": "contract",
+        "workload": "tile-key-spill",
+        "density": "multicase",
+        "block": 0,
+        "mode": "tile-key-correction",
+        "seed": 32201,
+        "gpu_ceiling": 35
+      },
+      "worker_sha256": "6750ae4ca9fce5226d494d9d8360fd0af4fe9660bd070a25e5fa2dfa6f5ee5f6",
+      "marker_sha256": "b60393e50964da61b7cd99f565d192f37c3235ea18bd0f30dc27b07810583d37",
+      "log_sha256": "3e1c6615b48343731557e615d9d6b3da6cced29865884af3b6268eb786812dcf",
+      "admitted_gpu_pct": [
+        24,
+        25
+      ],
+      "admitted_free_pct": 64,
+      "result": {
+        "synthetic": {
+          "rows": [
+            {
+              "fixture": "even_tile_spill",
+              "plans_match": true,
+              "old_ids": [
+                0,
+                1
+              ],
+              "corrected_ids": [
+                1,
+                0
+              ],
+              "offsets": [
+                0,
+                1,
+                2
+              ],
+              "bitwise_rgb_equal": false,
+              "interactions": {
+                "interactions": 2,
+                "saturated_interactions": 1
+              },
+              "max_rgb_difference": 0.1580694019794464,
+              "oracle_comparisons": {
+                "legacy": {
+                  "means": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.9186845747753978e-06,
+                    "max_scaled": 0.00017481051702445416,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  }
+                },
+                "corrected": {
+                  "means": {
+                    "max_abs": 3.766695625545546e-09,
+                    "max_scaled": 9.094488346236357e-05,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 4.294776201341222e-09,
+                    "max_scaled": 0.00010662948645873012,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.79005632539031e-08,
+                    "max_scaled": 0.00027091053139985616,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 3.845297048832297e-08,
+                    "max_scaled": 0.00044387547631453706,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.8043806804257656e-06,
+                    "max_scaled": 0.00017635143076793336,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 3.85580499022431e-08,
+                    "max_scaled": 0.019060918039407793,
+                    "passed": true
+                  }
+                }
+              },
+              "passed": true
+            },
+            {
+              "fixture": "odd_tile_wrap",
+              "plans_match": true,
+              "old_ids": [
+                0,
+                1
+              ],
+              "corrected_ids": [
+                1,
+                0
+              ],
+              "offsets": [
+                0,
+                0,
+                2
+              ],
+              "bitwise_rgb_equal": false,
+              "interactions": {
+                "interactions": 2,
+                "saturated_interactions": 1
+              },
+              "max_rgb_difference": 0.08859488368034363,
+              "oracle_comparisons": {
+                "legacy": {
+                  "means": {
+                    "max_abs": 6.305664428107871e-09,
+                    "max_scaled": 0.0001452985801110572,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 1.931741389071817e-08,
+                    "max_scaled": 0.00027509715345910206,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.4518614754877035e-08,
+                    "max_scaled": 0.00013477942647900325,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 4.562477241842888e-08,
+                    "max_scaled": 0.0005651224605774146,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.7994823977574015e-06,
+                    "max_scaled": 0.00019648602551906896,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 6.297264600746422e-08,
+                    "max_scaled": 0.030796567835411015,
+                    "passed": true
+                  }
+                },
+                "corrected": {
+                  "means": {
+                    "max_abs": 7.476091294644771e-09,
+                    "max_scaled": 0.00012941473102962174,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 6.169555102908397e-09,
+                    "max_scaled": 7.379483380050915e-05,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.7777334743174222e-08,
+                    "max_scaled": 0.00013986646071997556,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 3.250873925608744e-08,
+                    "max_scaled": 0.0005511278629003069,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 9.497984976292173e-07,
+                    "max_scaled": 0.00011072039523426205,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 6.200657280339139e-08,
+                    "max_scaled": 0.0303360879390767,
+                    "passed": true
+                  }
+                }
+              },
+              "passed": true
+            },
+            {
+              "fixture": "invisible_depth_extremum",
+              "plans_match": true,
+              "old_ids": [
+                0,
+                1
+              ],
+              "corrected_ids": [
+                1,
+                0
+              ],
+              "offsets": [
+                0,
+                1,
+                2
+              ],
+              "bitwise_rgb_equal": false,
+              "interactions": {
+                "interactions": 2,
+                "saturated_interactions": 2
+              },
+              "max_rgb_difference": 0.3859385550022125,
+              "oracle_comparisons": {
+                "legacy": {
+                  "means": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 2.3325319489231333e-06,
+                    "max_scaled": 0.00025438434069069497,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 0.0,
+                    "max_scaled": 0.0,
+                    "passed": true
+                  }
+                },
+                "corrected": {
+                  "means": {
+                    "max_abs": 9.705555695932455e-09,
+                    "max_scaled": 0.00022539040943328378,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 6.018919369854547e-09,
+                    "max_scaled": 0.00010612631524255,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.4457494090791556e-08,
+                    "max_scaled": 8.939899888176265e-05,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 3.050337471499631e-08,
+                    "max_scaled": 0.0004486173902827972,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.3864109043026929e-06,
+                    "max_scaled": 0.0001518647401196174,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 6.59618786535976e-08,
+                    "max_scaled": 0.03234947153346819,
+                    "passed": true
+                  }
+                }
+              },
+              "passed": true
+            },
+            {
+              "fixture": "partial_halo_equal_depth",
+              "plans_match": true,
+              "old_ids": [
+                0,
+                0,
+                2,
+                0,
+                0,
+                1,
+                2
+              ],
+              "corrected_ids": [
+                0,
+                0,
+                2,
+                0,
+                0,
+                1,
+                2
+              ],
+              "offsets": [
+                0,
+                1,
+                3,
+                4,
+                7
+              ],
+              "bitwise_rgb_equal": true,
+              "interactions": {
+                "interactions": 7,
+                "saturated_interactions": 0
+              },
+              "max_rgb_difference": 0.0,
+              "oracle_comparisons": {
+                "legacy": {
+                  "means": {
+                    "max_abs": 5.6107518700554415e-09,
+                    "max_scaled": 0.0001105293569491241,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 1.334470135783139e-08,
+                    "max_scaled": 0.00017816976753403396,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.297816612511049e-08,
+                    "max_scaled": 0.00015138075808905163,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 3.3014042168447166e-08,
+                    "max_scaled": 0.0009211460380287653,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.0088135660168973e-06,
+                    "max_scaled": 0.00012326008938871066,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 7.215895896084401e-08,
+                    "max_scaled": 0.03442045366511197,
+                    "passed": true
+                  }
+                },
+                "corrected": {
+                  "means": {
+                    "max_abs": 8.166530118813853e-09,
+                    "max_scaled": 0.000207874865690646,
+                    "passed": true
+                  },
+                  "conics": {
+                    "max_abs": 1.334470135783139e-08,
+                    "max_scaled": 0.00017816976753403396,
+                    "passed": true
+                  },
+                  "opacity": {
+                    "max_abs": 1.297816612511049e-08,
+                    "max_scaled": 0.00015138075808905163,
+                    "passed": true
+                  },
+                  "colors": {
+                    "max_abs": 3.4876687317678123e-08,
+                    "max_scaled": 0.0009731168991160945,
+                    "passed": true
+                  },
+                  "background": {
+                    "max_abs": 1.5146718368441725e-06,
+                    "max_scaled": 0.00016634348800282896,
+                    "passed": true
+                  },
+                  "rgb": {
+                    "max_abs": 7.215895896084401e-08,
+                    "max_scaled": 0.03442045366511197,
+                    "passed": true
+                  }
+                }
+              },
+              "passed": true
+            }
+          ],
+          "cap_pass": true,
+          "empty_pass": true
+        },
+        "retained": [
+          {
+            "case": "296",
+            "checkpoint_sha256": "a4c080e7abe04b7441be708022fa2f1047675019231b4f533b3a4cb5575a0f3a",
+            "capture_sha256": "aced502b6f91c9a39394785d11e274e4ea088a653f84676197a93d19125ef0a0",
+            "old_capture_match": true,
+            "corrected_order_matches_reference": true,
+            "planner_lists_equal": true,
+            "captured_rgb_bitwise": true,
+            "interaction_counts": {
+              "interactions": 81391,
+              "saturated_interactions": 0
+            },
+            "passed": true
+          },
+          {
+            "case": "287",
+            "checkpoint_sha256": "05e071131b2166d57857b50df9425f9428af9325c07676eaedf9d8944abe014c",
+            "capture_sha256": "b1f177a975bf91a52762a16c34ba36b4835088614d2b384bd6899fa2abe1e67c",
+            "old_capture_match": true,
+            "corrected_order_matches_reference": true,
+            "planner_lists_equal": true,
+            "captured_rgb_bitwise": true,
+            "interaction_counts": {
+              "interactions": 118947,
+              "saturated_interactions": 0
+            },
+            "passed": true
+          }
+        ],
+        "contract_pass": true,
+        "resources": {
+          "min_free_pct": 63,
+          "max_live_plus_cache": 20445299,
+          "peak_mlx": 10544065,
+          "peak_rss": 111083520
+        }
+      }
+    }
+  ],
+  "source_sha256": {
+    "run_phase140_143.py": "3495f5dfd28ba5a621b4590f1cb550f7129f9a75b6bbbc5452c5e822934afc3e",
+    "phase140_gpu_lease.py": "0fb18aa9cbb34ef20227753dd6cb3e3a4a912670c00dbec39437d9e8e203af32",
+    "phase138_checkpoint.py": "daa853b2d73171e87d3593d73c52e479c5bad58d6ce649cd1afac0aa6eca03f2",
+    "qualification_common.py": "a514b0e287d704c533cd2719779d8e1421f6f9ce2dff82e573b06b2716f4977b",
+    "experimental_adaptive_sort.py": "a1cfee8044aab523799579d4c234eb4b51aa8e48d6c3fd5705187786c7583717",
+    "bench_phase49_breakdown.py": "9b5698600a2ae2885087854ca60387b64391265884321b789f212d93859ef217",
+    "run_phase124_api_contract.py": "8047e9251e68b68e1568bdc464af216862f675a27f757bf3ed4c27ff68881bc3",
+    "phase147_evidence.py": "b44345025f1c41256bb1d218e5bc050bcf34ca5574e665651cc83557a3fb17ff",
+    "run_phase154_policy_comparison.py": "2736eedd3bc46f24bdacdef22d00238774c3c1c647cea16d517e1ffb0f71c001",
+    "../../../../mlx_gs/renderer/experimental_m4.py": "313ce51b43a0eb41bc50e4931d8ba1b7ce517f1372f3fea9b526c26e9f8bd7dd",
+    "phase191_training_lease.py": "68882e8ac19e1cb7415fbc6adbd225a77a8dd5486cb3301f9ba41f3ec5b0d24f",
+    "run_phase201_foundation.py": "301ad43bca6a3172d0045a25f2bf0fbcf6d8585592cc824c0794c119d904aa99",
+    "run_phase226_integrated.py": "6f67cc6126aafcbb81b053b80e7b530a810ce07a55675c3d1a9582e006162ad8",
+    "run_phase192_training.py": "de4f93f39d9be09027bf398b4d3ca5218a57dfdecd014258349f4c48751d38b5",
+    "run_phase200_training.py": "782d4723a593f227a2c522ae3b23debf70d59b1d4dea422ecb3639383fe9e792",
+    "phase199_real_training_inputs.py": "93a3b56871b76693784bfb25612c4239cc4c7d5ed76dd61df4e6f9670cae227b",
+    "phase166_scene_inputs.py": "4dd32e53cd06c8ae9e5e89752ec000af994995c627a64262f82e8df1fe0d8c86",
+    "phase166_scene_manifest.json": "3550837c3d52f0e63fe81298c95c22a8c5433831f53659fc5474ff7863cd7920",
+    "../../../../mlx_gs/training/adaptive_session.py": "50e8d40c55575ae2ed57d79835717bfb3c7bae7d6ea13ac27013a4355a698094",
+    "../../../../mlx_gs/training/bounded_tiles.py": "591df36095b630837500d5e282ee1aca5caf1f83032e34f26a03167d808db459",
+    "../../../../mlx_gs/training/separable_loss.py": "e5b47847dbaa0ea62b49ddccec40da67d35159c50760a8c177b6a4b2a909f9b4",
+    "../../../../mlx_gs/training/training_session.py": "5608073080f88e790f3fdb4ba8fe686e95e30db9b1d3a606f75c848207c8bc38",
+    "../../../../mlx_gs/training/differentiable.py": "28a3ac14f021ab7f5d15419accf83df55a56e6741dd0774840e576408c6115a6",
+    "../../../../mlx_gs/training/losses.py": "120977e58a2edec6da540d0b3e53b912d1f679dbc490d9cc99fbfbc440ea4a4a",
+    "../../../../mlx_gs/renderer/projected_metal.py": "e1ada0a3073a8d2d325986bd8873051e9ba498e4db89dc242eece462a195b706",
+    "../../../../mlx_gs/renderer/projection.py": "493c2a02e25c5089f5648d6b1009cc40db395e38a21c43299361ea21eebf700c",
+    "../../../../mlx_gs/renderer/rasterizer.py": "596e124cac67cbafc9926bbfb2d347fb32d7b487562f0c4d98bbde2605e0d645",
+    "../../../../mlx_gs/renderer/renderer.py": "e7221d11da33b3dc46580b435cf4c9fce9186c5fb3a5b18b132efa7ea5841930",
+    "../../../../mlx_gs/core/gaussians.py": "93d1087e121916232fe302c3f36fa0821fb7f55a9be0675125937ada0edbd19d",
+    "run_phase231_foundation.py": "a91d2b7e81bde0324b75cf382492775e6b7f43fa99995f615e786a52a794fa48",
+    "run_phase256_practical.py": "b9ab5ff810cee9e0005475c4e92dffc63fb25a4e3f7df8c8f6f9ee1422cfe27f",
+    "run_phase236_target_loss.py": "6ebe3ab2b667eb15e2c56b63f263c9809e695f2847338a7731a706e82a9b9cdc",
+    "../../../../mlx_gs/training/practical_session.py": "d59816d8ab28521ccb48ce2fb0bbfc2193708e5bc5920b8e7c261114595641b9",
+    "../../../../mlx_gs/training/practical_checkpoint.py": "d9c004fafbfb6eec6adc06b41e6c732d79946e035fce209531dae5d53c3d012d",
+    "../../../../mlx_gs/training/cached_target_loss.py": "599aee40251ea6065f180564a81cc4445ca097f571400a6ce4a65e31b5c7d11f",
+    "run_phase295_control.py": "9e28e2d01a6d3c9a863b066f02c771fb5f308d209b10467c24a5f7b8dee80348",
+    "run_phase297_replay.py": "a7085606e2136d9a914662aa8afef70a137563f775e7add6aa3b1202b1eadf41",
+    "run_phase299_shape_probe.py": "52560408900cf8693cb4809f651633ec8fad74db543aea778e5ecfe862e9b4a0",
+    "run_phase181_matched_capacity.py": "0faac0a9094332cf017e0fa395936382464651d5d258476609216e8a81362dd0",
+    "phase291_320/wheels.json": "3e1c62a4cb6c69e84db877b446644b01cb79286f4240422dd6dc1d4d175005c9",
+    "phase291_320/control_pins.json": "df5ffeda98621974a5202b54acb60443a101c5c1b8907b483e6374d3e7d7fce0",
+    "phase291_320/PHASE322_TILE_KEY_CONTRACT.md": "d1ceeb19784b17804ebd6e57debe059af5d417f99f7901e7e118d40200f0094d",
+    "../../../../mlx_gs/training/bounded_tiles_keyfix.py": "29d822554ad77d976fac69d6976c205343a2f79d671ab344246fcbef2e2a9131",
+    "../../../../mlx_gs/training/gradient_reference.py": "837c63111b490caf8a49a03e0c78db80eae6a8be922200530c1fd85c1aff933a",
+    "run_phase322_tile_key_probe.py": "a9f6fc1fcd847f1f43885a197b3bcf3e259305bca78e240bd07d2d761e852a6c"
+  }
+}

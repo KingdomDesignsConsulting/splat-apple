@@ -30,3 +30,15 @@ The derived opt-in planner saturates the integer depth before packing. Five CPU 
 ## Handoff
 
 Resume Phase 321 and 322 as distinct serial M4 jobs. The Phase 321 matrix covers the independent numerical fixture, both original one-step failures and the selected baseline's five-step failure. The Phase 322 diagnostic covers affected and unaffected tiles. The recovery and forward contracts have independent acceptance gates. Use fresh output names and preserve all original artifacts. Both executable contracts and CPU reproduction commands are linked above.
+
+## Physical M4 results
+
+The first two workers stopped at RGB comparison because each harness treated the one-output list from MLX VJP as a tensor. The retry unpacked the single array without changing the kernels, fixtures or thresholds. Both original report and log digests are retained. [Initial attempts](../phase291_320/phase321_322_initial_m4_attempts.json)
+
+**Phase 321 passed.** Five signed-upstream cases passed all five gradient fields, exact forward RGB and repeated gradient byte comparisons. The candidate passed all four pairs for each preserved Phase 287, 296 and 318 fixture with zero measured parameter, state and gradient difference. The selected baseline passed one of four pairs per fixture. The candidate's median first-step time ratios were 0.9514, 0.9787 and 1.0023 respectively. These are checkpoint-local measurements. A training-generated checkpoint and coverage through a population edit are the next gate. [Physical readback](../phase291_320/phase321_physical_readback.json)
+
+**Phase 322 passed.** The isolated depth-key correction passed all four synthetic tile-list, projected RGB and signed-gradient cases, plus the empty and cap conditions. The two preserved original captures had zero saturations and exact tile-list and RGB parity. This qualifies the separate planner diagnostic on the measured fixtures. [Physical readback](../phase291_320/phase322_physical_readback.json)
+
+Both phases used the frozen M4 supervisor and zero reused workers. Phase 321 completed four fresh workers and Phase 322 completed one. The earlier two harness failures are counted separately.
+
+[Physical results, scope and reproduction](../phase291_320/PHASE321_322_M4_RESULTS.md)
