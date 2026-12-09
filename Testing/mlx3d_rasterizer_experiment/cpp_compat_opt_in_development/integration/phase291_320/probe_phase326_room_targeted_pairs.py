@@ -93,6 +93,7 @@ def validate_subset(source, subset, selected):
 def correspondences(np, primary, input_db, matched_db, pair_ids, registered):
     """Use only unique new-pair claims on frozen primary training landmarks."""
     claims = defaultdict(lambda: defaultdict(lambda: defaultdict(set)))
+    validated_anchors = set()
     with readonly(matched_db) as new:
         observed = {
             row[0]: row[1:] for row in new.execute("SELECT pair_id, rows, cols, data FROM two_view_geometries")
@@ -109,6 +110,15 @@ def correspondences(np, primary, input_db, matched_db, pair_ids, registered):
             require(target not in registered and anchor in registered, "Pair enters the wrong feature group")
             target_rows, = old.execute("SELECT rows FROM keypoints WHERE image_id = ?", (target,)).fetchone()
             anchor_frame = primary.image(anchor)
+            if anchor not in validated_anchors:
+                n, d, payload = old.execute(
+                    "SELECT rows, cols, data FROM keypoints WHERE image_id = ?", (anchor,)
+                ).fetchone()
+                require(n == anchor_frame.num_points2D() and d >= 2 and len(payload) == n * d * 4
+                        and np.array_equal(np.frombuffer(payload, dtype="<f4").reshape(n, d)[:, :2],
+                                           np.asarray([p.xy for p in anchor_frame.points2D])),
+                        "Primary map observation indices differ from original feature bytes")
+                validated_anchors.add(anchor)
             for target_idx, anchor_idx in columns if target == a else columns[:, ::-1]:
                 require(target_idx < target_rows and anchor_idx < anchor_frame.num_points2D(),
                         "New inlier has invalid feature index")
