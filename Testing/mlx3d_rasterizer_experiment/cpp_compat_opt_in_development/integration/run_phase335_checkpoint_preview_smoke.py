@@ -130,7 +130,6 @@ def worker(args):
     check(len(rows) == 1, "Unexpected preview worker")
     wheels = json.loads((args.out.parent / "wheel_cache_manifest.json").read_text())
     check(wheels == json.loads((DOC / "wheels.json").read_text()) and not wheels["missing"], "Isolated wheels differ")
-    sys.path.insert(0, str(ROOT))
     import mlx.core as mx
 
     mx.set_cache_limit(6 * 2**30)
@@ -156,6 +155,7 @@ def summarize(rows, stage):
 
 
 def main():
+    sys.path.insert(0, str(ROOT))
     cli = parser()
     cli.add_argument("--cpu-preflight", action="store_true")
     args = cli.parse_args()
