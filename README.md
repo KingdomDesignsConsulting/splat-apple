@@ -102,6 +102,23 @@ sh train_trex.sh
 Note: You may need to edit the `data_dir` path inside these scripts to match your local setup.
 ---
 
+## Previewing an SH0 checkpoint on Apple Silicon
+
+Use a preview descriptor with an existing version 2 SH0 `.splat` checkpoint and a prepared training or development camera. Use the descriptor SHA-256 from the trusted preparation receipt.
+
+```sh
+python -m mlx_gs.preview_checkpoint \
+  --descriptor preview.json \
+  --descriptor-sha256 "$PREVIEW_DESCRIPTOR_SHA256" \
+  --checkpoint model.splat --out preview-result
+```
+
+The output directory must be new. Completion produces `preview.png` and `receipt.json` with the checkpoint step, camera, frame hash, and render diagnostics. Replace `--out preview-result` with `--validate-only` to validate the descriptor and checkpoint on CPU and print a JSON receipt.
+
+The JSON descriptor uses `version: 1` and `renderer: "bounded-sh0-v1"`. Set `checkpoint_sha256` to the checkpoint's byte hash and `identity` to its expected run identity. The `provenance` object contains `protocol_sha256` and `prepared_sha256` from preparation. The `camera` object contains `id`, `role` (`train` or `dev`), `size` as `[width, height]`, `intrinsics` as `[fx, fy, cx, cy]`, and `w2c` as a row-major 4×4 world-to-camera matrix in the checkpoint's normalized coordinate system. Use integer-pixel-center intrinsics at the specified output size.
+
+Preview uses the bounded SH0 Metal forward renderer. It rejects unsupported dimensions, interaction counts, and camera depths that would overflow the renderer's packed tile keys.
+
 ## Benchmarking
 To compare the performance of all implementations on your specific hardware:
 ```bash
