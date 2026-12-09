@@ -114,3 +114,19 @@ An independent binary parser and SQLite audit verified the entire training role 
 ## Phase 330 Kitchen development localization
 
 All 12 development poses passed independent fixed-map localization. The worst per-view p95 reprojection error was 2.196 px and the median per-view p95 was 1.620 px. The weakest view still retained 1,773 inliers at an inlier fraction above 68%. Map bytes, database bytes and fitted training calibration were authenticated before and after. The 12 final views remained sealed. [Independent pose readback](../phase291_320/phase330_kitchen_development_readback.json)
+
+## Phase 331 Kitchen three-arm decision
+
+All nine guarded M4 workers completed and all 15 predeclared gates passed. All nine workers passed the live-to-restore continuation tolerances, and all six derivative workers had zero measured continuation state differences. The independent audit checked 50 pinned source files and 171 stored tensors. Peak admitted GPU utilization was 23%, minimum sampled free system memory was 55%, and peak sampled live plus cache was 3,515.44 MiB.
+
+| Treatment minus control | Median endpoint PSNR | Median equal-time PSNR | Median elapsed ratio |
+|---|---:|---:|---:|
+| Deterministic filename vs original filename | +0.150 dB | +0.268 dB | 1.009 |
+| Deterministic shuffle vs deterministic filename | +4.261 dB | +4.068 dB | 0.982 |
+| Deterministic shuffle vs original filename | +4.429 dB | +4.499 dB | 1.010 |
+
+Each shuffled arm first observed 16 dB at step 240, in 4.86–4.93 s. None of the six filename-order arms reached 16 dB by step 600. The schedule contrast on the same derivative isolates the larger development-quality effect. The combined contrast measures the user-facing prototype against the original at a common observation budget. These are 256 × 192 development scores on Kitchen.
+
+**Decision:** nominate the Phase 321 derivative plus Phase 324 constrained shuffle for Kitchen's sealed final-view qualification. Both the nomination and the original control are locked before any of the 12 final images are opened. Final localization must use the fixed Phase 329 map. Compare the original and combined checkpoints selected by the next frozen protocol without updating the map, calibration or model parameters. Archive the derivative-filename arm for attribution. The experimental branch is the only qualified scope so far.
+
+[Results and reproduction](../phase291_320/PHASE331_M4_RESULTS.md) · [Independent readback](../phase291_320/phase331_kitchen_three_arm_readback.json)

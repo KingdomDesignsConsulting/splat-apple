@@ -103,7 +103,14 @@ def worker(parent, job, directory, manifest, runtime_sha, train, dev):
           header["population"] == result["steps"][-1]["population"] and
           128 <= header["population"] <= 6144 and state_sha(arrays) == result["step600_state_sha256"],
           "Authenticated checkpoint state or policy differs")
-    memory = check_endpoint(endpoint, result, job, train, dev, header)
+    # The raw endpoint is committed before reloading the checkpoint. The
+    # frozen loop appends one post-restore sample only to a successful receipt.
+    before, samples = endpoint["resource_samples"], result["resource_samples"]
+    stages = ["start", "targets_loaded", *range(60, 601, 60), "checkpoint"]
+    expected_stages = stages + (["restored"] if continuation else [])
+    check([r["stage"] for r in before] == stages and [r["stage"] for r in samples] == expected_stages
+          and samples[:len(before)] == before, "Endpoint resource sample lineage differs")
+    memory = check_endpoint(dict(endpoint, resource_samples=samples), result, job, train, dev, header)
     row = dict(
         seed=job["seed"], mode=job["mode"], worker_sha256=digest(path), marker_sha256=digest(marker_path),
         endpoint_sha256=digest(endpoint_path), log_sha256=digest(log), admitted_gpu_pct=admitted(marker),
