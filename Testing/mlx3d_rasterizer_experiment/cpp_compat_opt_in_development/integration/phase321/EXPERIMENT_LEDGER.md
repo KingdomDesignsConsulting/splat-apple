@@ -82,3 +82,11 @@ Selected Mip-NeRF 360 Room because it supplies an independent scene with 311 reg
 The subsequent reconstruction must stage and calibrate from training images alone. Localize development and final poses against the fixed training map. Keep COLMAP's corner convention for pose fitting. When converting to the integer-center raster, resize the two intrinsic axes independently and subtract half a pixel from each resized principal point once. The supplied undistorted variant inherits upstream rectification. The frozen manifest defines the evaluation as within-acquisition interpolation on a scene separate from Bonsai.
 
 [Room cohort and required isolation](../phase291_320/phase325_room_metadata_split.json) · [Split reproduction](../phase291_320/freeze_phase325_room_split.py)
+
+## Phase 326 Room mapping attempt and retry
+
+The training-only build staged 255 frozen roles, extracted 1,272,470 feature rows, and matched 1,785 candidate pairs. The largest model registered 251 cameras with 44,676 points. The four missing training views were a contiguous tail of the sequence. A second model registered those views and shared 20 cameras with the primary model. Matching links in the initial database provided only 0–2 unique 2D-to-3D correspondences per missing view against the primary model. The 255-camera gate remained in force and no development images were opened.
+
+A separate raw checksum guard found a changed SQLite hash after mapping. Two SQLite header counters accounted for the complete difference. The reviewers recovered the exact pre-mapping digest in memory and kept the original database unmodified. Geometry still failed the coverage gate. The wider-overlap retry reuses authenticated features and prior pair rows, adds train-only pair edges, and maps from scratch using a disposable copy of the frozen matcher database.
+
+[Independent first-map readback](../phase291_320/phase326_first_map_independent_readback.json) · [Overlap-24 retry contract](../phase291_320/PHASE326_ROOM_OVERLAP24_REPAIR.md)

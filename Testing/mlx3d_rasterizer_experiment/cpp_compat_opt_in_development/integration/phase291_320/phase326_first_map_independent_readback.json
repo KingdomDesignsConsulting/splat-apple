@@ -1,0 +1,89 @@
+{
+  "phase": 326,
+  "status": "INCOMPLETE",
+  "scope": "CPU provenance and train-only geometry. Neither development nor final images opened.",
+  "original_run": "phase326-room-20261209-203629",
+  "phase325_manifest_sha256": "adce91b1fb6ee72c700b60c729d5942db96ab9ceb0348292dbe07593f28f8952",
+  "original_failure_sha256": "93e8068a4d3e1316cc3da717a549e04df4c80b5782b9890bd59ece8c9717a7ed",
+  "original_map_sha256": {
+    "cameras.bin": "35e0e9787ddd6ca086f5262f8bb4d9739b502f1fc839d68b0f1aa0a9b7a7e92e",
+    "frames.bin": "8ba571fda7149299cdeffd35fb8f24526719a7b49b99408a7b6f59b50d74dba7",
+    "images.bin": "1a5e8edaa31bcfba44ba40d46955dc0e5c880f58db0a7568d92b0f6bda15dbcc",
+    "points3D.bin": "de926d419d9542ccdec93424ac5095382a4c734591e877f8b2fe212ae8331402",
+    "rigs.bin": "73e4d5f0da0a84a5711b46ae716a149f1532832f95bb09b4b01e73cf2c5afbe9"
+  },
+  "db_sha256_before_mapping": "54ac77e7196fec24d0e2ce8a5b6a3c83e5d1262837710076f34c390248b73e55",
+  "db_sha256_after_mapping": "db322cc805d886b8951fda9ad46520d59eeb0af2a4577d74a433aaec55ab4a7c",
+  "sqlite_header_counter_proof": {
+    "offsets": [
+      24,
+      92
+    ],
+    "before": [
+      3,
+      3
+    ],
+    "after": [
+      4,
+      4
+    ],
+    "all_other_bytes_equal": true
+  },
+  "count_contract": {
+    "expected": 255,
+    "selected_registered": 251,
+    "train_only_database": 255,
+    "training_feature_rows": 1272470,
+    "training_pair_tables": {
+      "matches": {
+        "rows": 1785,
+        "nonempty": 1587
+      },
+      "two_view_geometries": {
+        "rows": 1785,
+        "nonempty": 1226
+      }
+    }
+  },
+  "models": {
+    "0": {
+      "registered": 251,
+      "points": 44676,
+      "mean_inlier_reprojection_px": 0.6601940506161975
+    },
+    "1": {
+      "registered": 24,
+      "points": 6255,
+      "mean_inlier_reprojection_px": 0.41912667737143194
+    }
+  },
+  "missing_training_views": [
+    {
+      "name": "DSCF4973.JPG",
+      "verified_neighbors_in_selected_map": 2,
+      "unique_2d_to_3d_support": 1
+    },
+    {
+      "name": "DSCF4974.JPG",
+      "verified_neighbors_in_selected_map": 2,
+      "unique_2d_to_3d_support": 0
+    },
+    {
+      "name": "DSCF4975.JPG",
+      "verified_neighbors_in_selected_map": 2,
+      "unique_2d_to_3d_support": 0
+    },
+    {
+      "name": "DSCF4976.JPG",
+      "verified_neighbors_in_selected_map": 3,
+      "unique_2d_to_3d_support": 2
+    }
+  ],
+  "secondary_shared": {
+    "views": 20,
+    "shared_keypoint_observations": 5963,
+    "cross_map_landmark_pairs": 1289,
+    "multi_view_supported_pairs": 1193
+  },
+  "outcome": "The SQLite header drift is verified independently. The full required 255-view map was not created."
+}

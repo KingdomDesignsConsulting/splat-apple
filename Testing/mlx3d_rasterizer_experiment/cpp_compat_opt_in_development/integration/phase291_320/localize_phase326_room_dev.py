@@ -52,6 +52,8 @@ def read(path):
 
 
 def open_db(path):
+    wal = path.with_name(path.name + "-wal")
+    require(not wal.exists() or wal.stat().st_size == 0, "Database has uncheckpointed WAL bytes")
     return sqlite3.connect(path.resolve().as_uri() + "?mode=ro&immutable=1", uri=True)
 
 
@@ -80,8 +82,7 @@ def verify_bindings(root, metadata, receipt_path):
             receipt["phase325_manifest_sha256"] == SPLIT_SHA and
             [r["name"] for r in receipt["training_views"]] == train and
             receipt["registered_names"] == train and receipt["source_map_reads"] == 0
-            and not receipt["source_pose_seed"] and receipt["heldout_image_reads"] == 0 and
-            not db.with_name(db.name+"-wal").exists(), "Incomplete train-only map")
+            and not receipt["source_pose_seed"] and receipt["heldout_image_reads"] == 0, "Incomplete train-only map")
     require(db.is_file() and not db.is_symlink() and digest(db) == receipt["database_sha256"],
             "Frozen train database identity differs")
     require(set(expected) >= {"cameras.bin", "images.bin", "points3D.bin"} and
@@ -280,7 +281,6 @@ def build(root, image_directory, metadata, receipt_path, wheel):
             shutil.copyfile(path,copy)
             require(digest(copy) == raw_shas[name],"Staged development bytes differ")
         extract_dev(stage,database,dev_names,camera)
-        require(not database.with_name(database.name + "-wal").exists(), "Unclosed dev feature database")
         with closing(open_db(database)) as dev_db:
             entries = database_records(dev_db)
             require(set(entries) == set(dev_names),"Dev extraction read a foreign image")
