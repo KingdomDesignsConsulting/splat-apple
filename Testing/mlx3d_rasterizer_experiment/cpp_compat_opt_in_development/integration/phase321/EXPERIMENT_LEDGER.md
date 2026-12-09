@@ -104,3 +104,9 @@ The targeted CPU probe matched 120 pairs within 16 authenticated training images
 Frozen 279 registered Kitchen views from metadata. Selected 255 training, 12 development and 12 final views across 12 filename strata. The same 255-view schedule is available for the controlled comparison. A separate binary parser and selection implementation reproduced every filename and role. The freeze consumed no images or map points. The shared metadata helper reproduces the existing Room manifest byte-for-byte.
 
 [Kitchen manifest and restrictions](../phase291_320/phase328_kitchen_metadata_split.json) · [Reproduction](../phase291_320/PHASE328_KITCHEN_METADATA_FREEZE.md)
+
+## Phase 329 Kitchen training-only reconstruction
+
+The preregistered quadratic plus linear graph used 2,784 pairs among the 255 training views. The second pass preserved every original row and added 999 local pairs, including 899 verified geometries. A single fitted PINHOLE model registered 255 of 255 training cameras, with 181,092 points and 1,167,817 observations. All tracks have more than one camera. Mean reprojection error was 0.331 px and the 95th percentile point error was 0.988 px. The CPU builder took 427.6 seconds.
+
+An independent binary parser and SQLite audit verified the entire training role set, observation backlinks, five sparse file digests, and exact pair graph. The map builder read no development or final image pixels. The training database was retained unchanged while a separate copy served the mapper. [Physical readback](../phase291_320/phase329_kitchen_map_readback.json) · [Frozen reconstruction](../phase291_320/PHASE329_KITCHEN_TRAIN_MAP_CONTRACT.md)
