@@ -10,3 +10,11 @@ The Phase 320 engineering report at 2c63608643ed9f75f60a7521a5cf8bf2b1936b2b ret
 | Integration | Lead architect | Coordinate the serial GPU queue, record dispositions and publish each experiment to GitHub |
 
 Recovery is the first gate. Retain the original camera schedule, checkpoint identities and acceptance tolerances. Report resource use and complete-step timings after numerical qualification. The Phase 317 held-out set is already scored against the selected baseline. Future reconstruction comparisons require a separately frozen evaluation cohort.
+
+## Phase 321 CPU evidence and physical disposition
+
+The full-population candidate is experimental and opt-in. It uses an unchanged RGB forward path, fixed-order per-tile sums and per-Gaussian reductions for 17 float32 partials. The two-million-interaction cap implies 129.70 MiB for those partials before factors, sorting and other workspace. The projected shape derivative falls back to the selected graph at the determinant clamp.
+
+Authenticated all 57 tensors across the three saved original checkpoints and the corresponding training-view identities. Five synthetic scenes passed an independent whole-render finite-difference check of the CPU oracle. Complete CPU float32 geometry and contraction on the retained original pixels passed 28 of 28 comparisons against the 64-digit reference. Largest error was 6.175e-10, or 1.55% of the applicable bound. The separate whitening model also passed all 28 comparisons. See [the independent audit](../phase291_320/PHASE321_INDEPENDENT_CPU_AUDIT.md) and [the factor precision receipt](../phase291_320/phase321_factor_precision.json).
+
+The guarded host launch produced no supervisor receipt. The shell sandbox denied process enumeration, and the host execution request expired. The developer toolchain also lacked an offline Metal compiler. Zero new GPU workers, admissions, numerical recovery results or resource measurements were recorded. The [frozen four-worker experiment](../phase291_320/PHASE321_INTEGRATED_RECOVERY.md) remains pending. Camera-order comparisons depend on measured recovery and are deferred.
