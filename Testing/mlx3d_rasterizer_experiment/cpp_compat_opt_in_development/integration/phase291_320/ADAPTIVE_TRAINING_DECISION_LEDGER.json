@@ -1,0 +1,123 @@
+{
+  "tooling": "80469383977d19bc74df7b78003d5953726f88b9",
+  "control": "4012b42e9bd541912d6ee9121d61cfae355e563e",
+  "phases": [
+    {
+      "phase": 291,
+      "status": "CPU preflight complete; physical admission unavailable",
+      "evidence": [
+        "control_pins.json",
+        "recovery_receipt.json",
+        "wheels.json"
+      ]
+    },
+    {
+      "phase": 292,
+      "status": "frozen for within-acquisition Bonsai",
+      "evidence": [
+        "bonsai_protocol.json"
+      ]
+    },
+    {
+      "phase": 293,
+      "status": "accepted existing training-only geometry for derived Bonsai control",
+      "evidence": [
+        "p291_private_map_audit.json"
+      ]
+    },
+    {
+      "phase": 294,
+      "status": "Bonsai CPU camera contract passed; physical rendering and Fern correction pending",
+      "evidence": [
+        "prepared_camera_audit.jsonl",
+        "pixel_center_contract.json",
+        "legacy_camera_results.jsonl"
+      ]
+    },
+    {
+      "phase": 295,
+      "status": "INCOMPLETE: physical admission blocked",
+      "workers": {
+        "fresh": 0,
+        "resumed": 0,
+        "failed": 0
+      },
+      "setup_attempts": [
+        "missing output parent",
+        "process enumeration denied",
+        "staged verification process enumeration denied"
+      ],
+      "cpu_prepared_seeds": [
+        20402,
+        20403,
+        20404
+      ]
+    }
+  ],
+  "tasks": {
+    "P291-RECON": "reconstruction: complete",
+    "P291-NUM": "numerical: complete",
+    "P291-INIT": "training: complete",
+    "P291-INDEPENDENT": "numerical: complete",
+    "P294-CAMERA": "numerical: complete",
+    "P295-PREP": "training: CPU complete",
+    "P295-REVIEW": "reconstruction: source review complete",
+    "P295-PHYSICAL": "lead: blocked before admission"
+  },
+  "priority_columns": [
+    "time_to_quality",
+    "reconstruction_benefit",
+    "evidence_strength",
+    "scale_memory",
+    "prerequisite_importance",
+    "feasibility"
+  ],
+  "weights": [
+    0.25,
+    0.25,
+    0.15,
+    0.15,
+    0.1,
+    0.1
+  ],
+  "decisions": [
+    {
+      "track": "guarded matched control",
+      "scores": [
+        5,
+        5,
+        5,
+        3,
+        5,
+        3
+      ],
+      "weighted": 4.5
+    },
+    {
+      "track": "original checkpoint replay",
+      "scores": [
+        3,
+        2,
+        5,
+        4,
+        5,
+        4
+      ],
+      "weighted": 3.5
+    },
+    {
+      "track": "spacing initialization",
+      "scores": [
+        4,
+        4,
+        2,
+        3,
+        2,
+        4
+      ],
+      "weighted": 3.35
+    }
+  ],
+  "override": "Run the guarded baseline first. The original recovery violation is a correctness gate before a state-changing optimization. Assess scale initialization after measured baseline.",
+  "qualification": "Phases 296-320 pending"
+}
