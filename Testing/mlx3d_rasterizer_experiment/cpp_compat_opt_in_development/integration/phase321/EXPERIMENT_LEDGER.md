@@ -98,3 +98,9 @@ The submap recovery stopped before pose transfer. PyCOLMAP returned no train-to-
 The targeted CPU probe matched 120 pairs within 16 authenticated training images and considered only the 31 preregistered new edges. Ten contained verified geometry with 1,249 inliers in total. The four missing cameras had 3, 0, 0 and 0 distinct primary-map landmark correspondences from those edges, below the gate of 50 each. Independent readback reproduced the counts and exact source bytes. No PnP, new mapping or image reads followed this result. [Targeted pair readback](../phase291_320/phase326_targeted_pair_readback.json)
 
 **Decision:** stop the Room track at 251 of 255 registered views. Phase 327 remains frozen and unrun. Room development and final pixels remain sealed. Move independent-scene qualification to Kitchen, which has 279 registered metadata entries and permits the same 255-view training schedule while reserving 12 development and 12 final views.
+
+## Phase 328 Kitchen cohort freeze
+
+Frozen 279 registered Kitchen views from metadata. Selected 255 training, 12 development and 12 final views across 12 filename strata. The same 255-view schedule is available for the controlled comparison. A separate binary parser and selection implementation reproduced every filename and role. The freeze consumed no images or map points. The shared metadata helper reproduces the existing Room manifest byte-for-byte.
+
+[Kitchen manifest and restrictions](../phase291_320/phase328_kitchen_metadata_split.json) · [Reproduction](../phase291_320/PHASE328_KITCHEN_METADATA_FREEZE.md)
