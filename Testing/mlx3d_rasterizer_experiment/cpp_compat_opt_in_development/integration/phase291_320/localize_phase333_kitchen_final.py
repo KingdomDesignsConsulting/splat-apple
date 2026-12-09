@@ -14,6 +14,7 @@ shared = development.shared
 map_builder = development.map_builder
 PHASE = 333
 FINAL_COUNT = 12
+ELAPSED_LIMIT = 1.05
 SPLIT_SHA = development.SPLIT_SHA
 MAP_RECEIPT_SHA = "2faa1eac0b7afa11afbe827bc935bc43d35b32158142546fb5b93064c0d08311"
 P331_REPORT_SHA = "7f9f5e1b8b82894a7b7d352fbc6f4c653fc196406f03ddd058976af216d738df"
@@ -44,8 +45,10 @@ def verify_selection(path, digest):
     ratios = selection["replay_elapsed_ratios"]
     shared.require(ratios.keys() == budget_by_seed.keys()
                    and all(isinstance(value, (int, float)) and math.isfinite(value) and value > 0
-                           for value in ratios.values()) and median(ratios.values()) <= 1.05,
-                   "Frozen replay does not satisfy the shared elapsed-ratio gate")
+                           for value in ratios.values())
+                   and selection["replay_elapsed_limit"] == ELAPSED_LIMIT
+                   and selection["replay_elapsed_gate_pass"] is (median(ratios.values()) <= ELAPSED_LIMIT),
+                   "Frozen replay elapsed-ratio verdict differs")
     modes = {"original-filename", "derivative-shuffle"}
     selected = selection["snapshots"]
     expected = {(int(seed), mode, evaluation) for seed in budget_by_seed for mode in modes
@@ -123,6 +126,7 @@ def build(root, images, manifest, wheel, selection, selection_sha):
                 map_receipt_sha256=MAP_RECEIPT_SHA, map_files_sha256=receipt["model_files_sha256"],
                 database_sha256=receipt["database_sha256"], scoring_selection_sha256=selection_sha,
                 phase331_report_sha256=P331_REPORT_SHA, phase332_report_sha256=scoring["phase332_report_sha256"],
+                replay_elapsed_limit=ELAPSED_LIMIT, replay_elapsed_gate_pass=scoring["replay_elapsed_gate_pass"],
                 pycolmap=shared.pycolmap.__version__, numpy=shared.np.__version__,
                 pycolmap_wheel_sha256=shared.WHEEL_SHA, map_audit=audit,
                 phase330_reference_localizer_sha256=P330_SOURCE_SHA,

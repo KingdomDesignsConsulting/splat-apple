@@ -54,6 +54,12 @@ def audit(receipt, run, selection, log):
             and frozen_selection["phase328_manifest_sha256"] == SPLIT_SHA
             and frozen_selection["final_reads"] == 0
             and result["scoring_selection_sha256"] == selection_sha, "Final receipt provenance differs")
+    ratios = frozen_selection["replay_elapsed_ratios"]
+    require(set(ratios) == {"20402", "20403", "20404"}
+            and all(math.isfinite(ratio) and ratio > 0 for ratio in ratios.values())
+            and frozen_selection["replay_elapsed_limit"] == result["replay_elapsed_limit"] == 1.05
+            and result["replay_elapsed_gate_pass"] is frozen_selection["replay_elapsed_gate_pass"]
+            is (median(ratios.values()) <= 1.05), "Original replay gate disposition differs")
     model = run / "sparse" / "0"
     require(result["database_sha256"] == mapping["database_sha256"] == digest(run / "training.db")
             and result["map_files_sha256"] == mapping["model_files_sha256"]
@@ -99,6 +105,8 @@ def audit(receipt, run, selection, log):
                 localization_log_sha256=digest(log), scoring_selection_sha256=selection_sha,
                 phase328_manifest_sha256=SPLIT_SHA, map_receipt_sha256=MAP_SHA, phase331_report_sha256=P331_SHA,
                 phase332_report_sha256=result["phase332_report_sha256"],
+                replay_elapsed_limit=result["replay_elapsed_limit"],
+                replay_elapsed_gate_pass=result["replay_elapsed_gate_pass"],
                 training_database_sha256=result["database_sha256"],
                 accepted_poses=len(poses), rejected_poses=len(rejected), final_pixel_reads=12, dev_pixel_reads=0,
                 independent_receipt_audit_pass=True, fixed_map_and_calibration=True, thresholds=THRESHOLDS,
