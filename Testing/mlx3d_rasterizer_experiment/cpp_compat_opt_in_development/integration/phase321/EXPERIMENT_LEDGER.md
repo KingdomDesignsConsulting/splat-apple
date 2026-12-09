@@ -20,3 +20,13 @@ Authenticated all 57 tensors across the three saved original checkpoints and the
 The guarded host launch produced no supervisor receipt. The shell sandbox denied process enumeration, and the host execution request expired. The developer toolchain also lacked an offline Metal compiler. Zero new GPU workers, admissions, numerical recovery results or resource measurements were recorded. The [frozen four-worker experiment](../phase291_320/PHASE321_INTEGRATED_RECOVERY.md) remains pending. Camera-order comparisons depend on measured recovery and are deferred.
 
 Follow-up CPU checks exercised 2 million interactions across 100,000 Gaussians, including key decode and gather bounds. A separate fixture verified order-sensitive segmented sums for 17 components. An offline installation of a temporary experimental wheel resolved the module byte-for-byte. Metal import and execution remain outside those checks. [Readiness evidence](../phase291_320/phase321_readiness_audit.json)
+
+## Phase 322 depth-key overflow
+
+The numerical reviewer found a forward-path defect while checking the tile ordering inherited by Phase 321. When a float32 normalized depth rounds to one, the computed depth field reaches 2³². Packing it can move an even tile's interaction key into the next tile and can make an odd tile's far interaction sort as depth zero. The independent CPU counterexample verified incorrect tile membership and an RGB and color gradient difference. Both saved original failure captures reproduced the frozen ID lists and had zero modeled spills. The defect has its own qualification path.
+
+The derived opt-in planner saturates the integer depth before packing. Five CPU regressions passed, including ordinary key parity, stable ties, an invisible depth extremum and the interaction cap. The [guarded M4 probe](../phase291_320/PHASE322_TILE_KEY_CONTRACT.md) is frozen for signed VJPs, RGB and exact list segmentation. Its physical execution is pending. [Independent audit](../phase291_320/PHASE322_DEPTH_PACKING_AUDIT.md)
+
+## Handoff
+
+Resume Phase 321 and 322 as distinct serial M4 jobs. The Phase 321 matrix covers the independent numerical fixture, both original one-step failures and the selected baseline's five-step failure. The Phase 322 diagnostic covers affected and unaffected tiles. The recovery and forward contracts have independent acceptance gates. Use fresh output names and preserve all original artifacts. Both executable contracts and CPU reproduction commands are linked above.
