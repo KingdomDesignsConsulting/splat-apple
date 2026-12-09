@@ -42,3 +42,19 @@ The first two workers stopped at RGB comparison because each harness treated the
 Both phases used the frozen M4 supervisor and zero reused workers. Phase 321 completed four fresh workers and Phase 322 completed one. The earlier two harness failures are counted separately.
 
 [Physical results, scope and reproduction](../phase291_320/PHASE321_322_M4_RESULTS.md)
+
+## Phase 323 sustained recovery through population editing
+
+Ran all three original filename-order Bonsai seeds from step 600 with the selected trainer and the Phase 321 candidate. Both arms used the frozen tile planner and original population policy. Each arm trained to 719, saved its own checkpoint, then compared the live and restored sessions over the scheduled step-720 edit and through step 725. The independent audits verified 47 source hashes, all three worker and admission chains, and the 12 private checkpoint files and edit lineage. All six arms passed edit-integrity checks, including survivor moments and zero child moments.
+
+| Seed | Candidate recovery | Control first tolerance violation | Candidate median step time change | Development PSNR change |
+|---|---|---:|---:|---:|
+| 20402 | Exact through 725 | 722 | +12.17% | +0.005121 dB |
+| 20403 | Exact through 725 | 721 | +4.27% | +0.002395 dB |
+| 20404 | Exact through 725 | 725 | +5.62% | +0.000017 dB |
+
+The candidate produced bitwise-identical RGB and zero state deltas on all six continuation steps for every seed. The frozen control produced bitwise-identical RGB only on its first continuation step for each seed. Sustained median timings use 114 steps per arm after warm-up, with explicit timing exclusions in the contract. Peak sampled live plus cache was 410,196,455 bytes for the candidate and 168,847,083 for the control. Minimum sampled free memory was 61% and maximum admitted GPU utilization was 30%. Three fresh workers and zero reused workers completed.
+
+Select the Phase 321 derivative as the opt-in recovery candidate for the next matched camera-order study. Its six-step recovery evidence includes one real scheduled edit at the measured Bonsai size. The short development continuation establishes no meaningful reconstruction improvement. A fresh paired training comparison should use identical planner settings, track equal-time quality alongside recovery, and reserve a separately frozen final cohort. Keep the Phase 322 planner on its own qualification track until it has world-parameter and continuation evidence.
+
+[Phase 323 contract and reproduction](../phase291_320/PHASE323_POPULATION_RESUME_CONTRACT.md) · [Physical readback](../phase291_320/phase323_physical_readback.json) · [Independent checkpoint and lineage audit](../phase291_320/phase323_independent_resume_readback.json)
