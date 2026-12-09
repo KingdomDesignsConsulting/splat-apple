@@ -161,7 +161,8 @@ def run_case(mx,np,case,capture,checkpoint,identity,row,out):
         axes,rotation=projected_axes(mean,scale,quat,pose,intr[:2])
         basis,s,vt=np.linalg.svd(axes,full_matrices=False)
         geometry=(basis.T,1/(s*s+.3),s[:,None]*vt,np.array([basis.T@dr for dr in rotation]))
-        camera=SimpleNamespace(W=w,H=h,W2C=mx.array(data["W2C"]),fx=intr[0],fy=intr[1],cx=intr[2],cy=intr[3])
+        fx,fy,cx,cy=map(float,intr)
+        camera=SimpleNamespace(W=w,H=h,W2C=mx.array(data["W2C"]),fx=fx,fy=fy,cx=cx,cy=cy)
         settings=(pixels,axes,rotation,geometry,camera)
         loss=data["cotangent"]
         signed=np.random.default_rng(299).uniform(-1e-4,1e-4,size=loss.shape).astype(np.float32)
