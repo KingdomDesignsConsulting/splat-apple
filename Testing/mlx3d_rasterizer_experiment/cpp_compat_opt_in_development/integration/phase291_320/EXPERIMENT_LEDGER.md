@@ -41,3 +41,11 @@ The earlier admission checkpoint above records the sandbox attempt. The subseque
 ## Phase 296 physical retry
 
 All six M4 workers reached step 600. Five passed continuation. On seed 20404 with constrained shuffle, the live and restored sessions passed exact checkpoint state and next RGB checks, then differed at step 601 by 0.00334787 at index [4084, 0]. The paired quality screen requires all six workers to pass. Keep filename order selected and replay the original failed checkpoint. The [physical audit](phase296_physical_audit.json) records artifact hashes and descriptive endpoints.
+
+### Independent review of retained Phase 296 endpoints
+
+The [trajectory audit](phase296_trajectory_audit.json) compares the three fresh filename-order controls with their matched shuffles. Endpoint PSNR differences were +2.620, +1.471 and +0.764 dB. Median PSNR gain at the common observed time was +1.739 dB. The median shuffled/sorted elapsed ratio was 1.032. Every shuffled run reached 14 dB by step 180. The three sorted controls first crossed at steps 540, 300 and 300. All observations are development-set results from the retained step-600 trajectories. Seed 20404 failed continuation, so the schedule remains unqualified.
+
+### Phase 297 recovery triage
+
+The [CPU projection audit](phase297_projection_audit.json) identifies a near-plane Gaussian in the original Phase 296 failure. Across the six retained endpoint checkpoints, three of 24,576 rows met the reviewer's retrospective condition-number, footprint and offscreen criteria on the continuation camera. Only one of the 1,275 children from the last population edit met all three criteria, the failed child. A passing worker also contained an older row with this signature. This association motivates the original-state replay and does not establish causation. [Frequency audit](phase297_geometry_frequency.json)
