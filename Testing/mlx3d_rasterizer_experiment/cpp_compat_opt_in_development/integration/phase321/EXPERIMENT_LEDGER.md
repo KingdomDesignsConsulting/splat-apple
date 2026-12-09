@@ -58,3 +58,19 @@ The candidate produced bitwise-identical RGB and zero state deltas on all six co
 Select the Phase 321 derivative as the opt-in recovery candidate for the next matched camera-order study. Its six-step recovery evidence includes one real scheduled edit at the measured Bonsai size. The short development continuation establishes no meaningful reconstruction improvement. A fresh paired training comparison should use identical planner settings, track equal-time quality alongside recovery, and reserve a separately frozen final cohort. Keep the Phase 322 planner on its own qualification track until it has world-parameter and continuation evidence.
 
 [Phase 323 contract and reproduction](../phase291_320/PHASE323_POPULATION_RESUME_CONTRACT.md) · [Physical readback](../phase291_320/phase323_physical_readback.json) · [Independent checkpoint and lineage audit](../phase291_320/phase323_independent_resume_readback.json)
+
+## Phase 324 camera-order decision
+
+All six new M4 workers passed checkpoint continuation with zero measured state difference. Both arms used the Phase 321 derivative, frozen tile planner and identical initial data within each seed. The constrained shuffle passed all four original Phase 296 development thresholds.
+
+| Seed | Step-600 PSNR change | Step-600 SSIM change | Equal-time PSNR change | Shuffle elapsed change |
+|---|---:|---:|---:|---:|
+| 20402 | +1.842 dB | +0.07131 | +0.899 dB | −3.61% |
+| 20403 | −0.109 dB | +0.02456 | +0.531 dB | −7.65% |
+| 20404 | +0.447 dB | +0.03726 | +0.327 dB | −2.45% |
+
+The independent audit verified 53 source hashes, six complete admission and worker chains, and all 114 stored tensors. The median endpoint gain was 0.447 dB and the median common-time gain was 0.531 dB. All three shuffled arms reached 14 dB at or before step 180 and attained 16 dB at least once. No filename-order arm reached 16 dB. GPU admission peaked at 33%, sampled free memory bottomed at 60%, and sampled live plus cache peaked at 1,338.09 MiB. All six workers were fresh.
+
+**Decision:** select constrained shuffle with the Phase 321 derivative for independent scene qualification. Seed 20403's lower endpoint warns against selecting the schedule on any single stopping step. Phase 323 bounds the derivative's recovery benefit and its additional sustained cost. Phase 324 isolates schedule cost within the derivative, so it cannot establish the combined pipeline's speed against Phase 260. The next matched study should include the Phase 260 filename-order control, the Phase 321 filename-order control and the Phase 321 constrained shuffle on the same independently frozen scene. Make common-time held-out quality and recovery the joint decision criteria. Reserve the previously scored Bonsai final set as a baseline record.
+
+[Phase 324 frozen protocol](../phase291_320/PHASE324_CANDIDATE_CAMERA_ORDER_CONTRACT.md) · [Independent hardware readback](../phase291_320/phase324_independent_schedule_readback.json)
