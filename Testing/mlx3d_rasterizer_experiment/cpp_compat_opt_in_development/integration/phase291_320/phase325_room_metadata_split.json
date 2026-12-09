@@ -1,0 +1,1935 @@
+{
+  "dataset_directory": "Scenes/360_v2/room",
+  "filename_inventory_sha256": "3f4c89f7f379df65c6bea1c6fef4f0914956751b9348e8639720d45a73332dd3",
+  "image_variant": "images_2",
+  "metadata_source_sha256": {
+    "sparse/0/cameras.bin": "affcfac9e8af524b36c6acdffa6d0bb19a1c3c05833f40d2453e28083058b0ba",
+    "sparse/0/images.bin": "92833c78b3f0ddc41e7027b573e201f2527b9945a0d693f3e866f4769d6f03c4"
+  },
+  "phase": 325,
+  "protocol": {
+    "camera_provenance": "Uses the supplied undistorted image variant; upstream rectification provenance is inherited. Evaluation camera fitting uses reserved images against fixed landmarks.",
+    "dev_pose_policy": "Localize against the frozen train-only map without allowing map updates.",
+    "final_pose_policy": "Localize against the frozen train-only map during authorized sealed evaluation.",
+    "model_selection": "Preselected Phase 321 trainer and schedule pair. Final evaluation only after the candidate and route are frozen and the independent staging/map audit passes.",
+    "pixel_files_opened": 0,
+    "pixel_hashes": "Deferred to authorized role-separated staging and evaluation",
+    "source_sparse": "Forbidden for initialization, training and pose seeding. Source camera is metadata only.",
+    "training_map": "Fresh train-only image staging, feature extraction, matching, registration, calibration and triangulation. Audit all database and track/reference images before training."
+  },
+  "role_counts": {
+    "dev": 15,
+    "final": 41,
+    "train": 255
+  },
+  "scene": "Mip-NeRF 360 Room",
+  "scope": "Independent scene with within-acquisition interpolation",
+  "source_camera_for_inventory_only": {
+    "id": 1,
+    "model": "PINHOLE",
+    "params": [
+      3172.5294374200544,
+      3173.9530257001675,
+      1557.0,
+      1037.5
+    ],
+    "size": [
+      3114,
+      2075
+    ]
+  },
+  "split_rule": {
+    "dev": "minimum dev-domain SHA-256 rank of the remaining filenames in selected dev bins",
+    "dev_strata": [
+      1,
+      4,
+      6,
+      9,
+      12,
+      15,
+      17,
+      20,
+      23,
+      25,
+      28,
+      31,
+      34,
+      36,
+      39
+    ],
+    "final": "minimum domain-separated SHA-256 rank in every bin",
+    "rank_encoding": "SHA256(salt + NUL + role + NUL + exact ASCII filename), ties by filename",
+    "salt": "splat-apple-phase325-room-split-v1",
+    "sort": "lexicographic exact ASCII filename",
+    "strata": "41 contiguous equal-count bins with edges floor(i*311/41)",
+    "train": "all remaining filenames; filename order is the control training itinerary"
+  },
+  "views": [
+    {
+      "metadata_image_id": 1,
+      "name": "DSCF4667.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 2,
+      "name": "DSCF4668.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 3,
+      "name": "DSCF4669.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 4,
+      "name": "DSCF4670.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 5,
+      "name": "DSCF4671.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 6,
+      "name": "DSCF4672.JPG",
+      "role": "train",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 7,
+      "name": "DSCF4673.JPG",
+      "role": "final",
+      "stratum": 0
+    },
+    {
+      "metadata_image_id": 8,
+      "name": "DSCF4674.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 9,
+      "name": "DSCF4675.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 10,
+      "name": "DSCF4676.JPG",
+      "role": "dev",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 11,
+      "name": "DSCF4677.JPG",
+      "role": "final",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 12,
+      "name": "DSCF4678.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 13,
+      "name": "DSCF4679.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 14,
+      "name": "DSCF4680.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 15,
+      "name": "DSCF4681.JPG",
+      "role": "train",
+      "stratum": 1
+    },
+    {
+      "metadata_image_id": 16,
+      "name": "DSCF4682.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 17,
+      "name": "DSCF4683.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 18,
+      "name": "DSCF4684.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 19,
+      "name": "DSCF4685.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 20,
+      "name": "DSCF4686.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 21,
+      "name": "DSCF4687.JPG",
+      "role": "train",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 22,
+      "name": "DSCF4688.JPG",
+      "role": "final",
+      "stratum": 2
+    },
+    {
+      "metadata_image_id": 23,
+      "name": "DSCF4689.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 24,
+      "name": "DSCF4690.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 25,
+      "name": "DSCF4691.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 26,
+      "name": "DSCF4692.JPG",
+      "role": "final",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 27,
+      "name": "DSCF4693.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 28,
+      "name": "DSCF4694.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 29,
+      "name": "DSCF4695.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 30,
+      "name": "DSCF4696.JPG",
+      "role": "train",
+      "stratum": 3
+    },
+    {
+      "metadata_image_id": 31,
+      "name": "DSCF4697.JPG",
+      "role": "train",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 32,
+      "name": "DSCF4698.JPG",
+      "role": "final",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 33,
+      "name": "DSCF4699.JPG",
+      "role": "train",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 34,
+      "name": "DSCF4700.JPG",
+      "role": "dev",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 35,
+      "name": "DSCF4701.JPG",
+      "role": "train",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 36,
+      "name": "DSCF4702.JPG",
+      "role": "train",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 37,
+      "name": "DSCF4703.JPG",
+      "role": "train",
+      "stratum": 4
+    },
+    {
+      "metadata_image_id": 38,
+      "name": "DSCF4704.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 39,
+      "name": "DSCF4705.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 40,
+      "name": "DSCF4706.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 41,
+      "name": "DSCF4707.JPG",
+      "role": "final",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 42,
+      "name": "DSCF4708.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 43,
+      "name": "DSCF4709.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 44,
+      "name": "DSCF4710.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 45,
+      "name": "DSCF4711.JPG",
+      "role": "train",
+      "stratum": 5
+    },
+    {
+      "metadata_image_id": 46,
+      "name": "DSCF4712.JPG",
+      "role": "dev",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 47,
+      "name": "DSCF4713.JPG",
+      "role": "final",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 48,
+      "name": "DSCF4714.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 49,
+      "name": "DSCF4715.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 50,
+      "name": "DSCF4716.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 51,
+      "name": "DSCF4717.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 52,
+      "name": "DSCF4718.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 53,
+      "name": "DSCF4719.JPG",
+      "role": "train",
+      "stratum": 6
+    },
+    {
+      "metadata_image_id": 54,
+      "name": "DSCF4720.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 55,
+      "name": "DSCF4721.JPG",
+      "role": "final",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 56,
+      "name": "DSCF4722.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 57,
+      "name": "DSCF4723.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 58,
+      "name": "DSCF4724.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 59,
+      "name": "DSCF4725.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 60,
+      "name": "DSCF4726.JPG",
+      "role": "train",
+      "stratum": 7
+    },
+    {
+      "metadata_image_id": 61,
+      "name": "DSCF4727.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 62,
+      "name": "DSCF4728.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 63,
+      "name": "DSCF4729.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 64,
+      "name": "DSCF4730.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 65,
+      "name": "DSCF4731.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 66,
+      "name": "DSCF4732.JPG",
+      "role": "final",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 67,
+      "name": "DSCF4733.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 68,
+      "name": "DSCF4734.JPG",
+      "role": "train",
+      "stratum": 8
+    },
+    {
+      "metadata_image_id": 69,
+      "name": "DSCF4735.JPG",
+      "role": "train",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 70,
+      "name": "DSCF4736.JPG",
+      "role": "dev",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 71,
+      "name": "DSCF4737.JPG",
+      "role": "train",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 72,
+      "name": "DSCF4738.JPG",
+      "role": "train",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 73,
+      "name": "DSCF4739.JPG",
+      "role": "train",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 74,
+      "name": "DSCF4740.JPG",
+      "role": "train",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 75,
+      "name": "DSCF4741.JPG",
+      "role": "final",
+      "stratum": 9
+    },
+    {
+      "metadata_image_id": 76,
+      "name": "DSCF4742.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 77,
+      "name": "DSCF4743.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 78,
+      "name": "DSCF4744.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 79,
+      "name": "DSCF4745.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 80,
+      "name": "DSCF4746.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 81,
+      "name": "DSCF4747.JPG",
+      "role": "final",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 82,
+      "name": "DSCF4748.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 83,
+      "name": "DSCF4749.JPG",
+      "role": "train",
+      "stratum": 10
+    },
+    {
+      "metadata_image_id": 84,
+      "name": "DSCF4750.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 85,
+      "name": "DSCF4751.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 86,
+      "name": "DSCF4752.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 87,
+      "name": "DSCF4753.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 88,
+      "name": "DSCF4754.JPG",
+      "role": "final",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 89,
+      "name": "DSCF4755.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 90,
+      "name": "DSCF4756.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 91,
+      "name": "DSCF4757.JPG",
+      "role": "train",
+      "stratum": 11
+    },
+    {
+      "metadata_image_id": 92,
+      "name": "DSCF4758.JPG",
+      "role": "dev",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 93,
+      "name": "DSCF4759.JPG",
+      "role": "train",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 94,
+      "name": "DSCF4760.JPG",
+      "role": "final",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 95,
+      "name": "DSCF4761.JPG",
+      "role": "train",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 96,
+      "name": "DSCF4762.JPG",
+      "role": "train",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 97,
+      "name": "DSCF4763.JPG",
+      "role": "train",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 98,
+      "name": "DSCF4764.JPG",
+      "role": "train",
+      "stratum": 12
+    },
+    {
+      "metadata_image_id": 99,
+      "name": "DSCF4765.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 100,
+      "name": "DSCF4766.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 101,
+      "name": "DSCF4767.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 102,
+      "name": "DSCF4768.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 103,
+      "name": "DSCF4769.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 104,
+      "name": "DSCF4770.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 105,
+      "name": "DSCF4771.JPG",
+      "role": "final",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 106,
+      "name": "DSCF4772.JPG",
+      "role": "train",
+      "stratum": 13
+    },
+    {
+      "metadata_image_id": 107,
+      "name": "DSCF4773.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 108,
+      "name": "DSCF4774.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 109,
+      "name": "DSCF4775.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 110,
+      "name": "DSCF4776.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 111,
+      "name": "DSCF4777.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 112,
+      "name": "DSCF4778.JPG",
+      "role": "final",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 113,
+      "name": "DSCF4779.JPG",
+      "role": "train",
+      "stratum": 14
+    },
+    {
+      "metadata_image_id": 114,
+      "name": "DSCF4780.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 115,
+      "name": "DSCF4781.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 116,
+      "name": "DSCF4782.JPG",
+      "role": "dev",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 117,
+      "name": "DSCF4783.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 118,
+      "name": "DSCF4784.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 119,
+      "name": "DSCF4785.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 120,
+      "name": "DSCF4786.JPG",
+      "role": "train",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 121,
+      "name": "DSCF4787.JPG",
+      "role": "final",
+      "stratum": 15
+    },
+    {
+      "metadata_image_id": 122,
+      "name": "DSCF4788.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 123,
+      "name": "DSCF4789.JPG",
+      "role": "final",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 124,
+      "name": "DSCF4790.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 125,
+      "name": "DSCF4791.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 126,
+      "name": "DSCF4792.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 127,
+      "name": "DSCF4793.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 128,
+      "name": "DSCF4794.JPG",
+      "role": "train",
+      "stratum": 16
+    },
+    {
+      "metadata_image_id": 129,
+      "name": "DSCF4795.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 130,
+      "name": "DSCF4796.JPG",
+      "role": "final",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 131,
+      "name": "DSCF4797.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 132,
+      "name": "DSCF4798.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 133,
+      "name": "DSCF4799.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 134,
+      "name": "DSCF4800.JPG",
+      "role": "dev",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 135,
+      "name": "DSCF4801.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 136,
+      "name": "DSCF4802.JPG",
+      "role": "train",
+      "stratum": 17
+    },
+    {
+      "metadata_image_id": 137,
+      "name": "DSCF4803.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 138,
+      "name": "DSCF4804.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 139,
+      "name": "DSCF4805.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 140,
+      "name": "DSCF4806.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 141,
+      "name": "DSCF4807.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 142,
+      "name": "DSCF4808.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 143,
+      "name": "DSCF4809.JPG",
+      "role": "train",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 144,
+      "name": "DSCF4810.JPG",
+      "role": "final",
+      "stratum": 18
+    },
+    {
+      "metadata_image_id": 145,
+      "name": "DSCF4811.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 146,
+      "name": "DSCF4812.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 147,
+      "name": "DSCF4813.JPG",
+      "role": "final",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 148,
+      "name": "DSCF4814.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 149,
+      "name": "DSCF4815.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 150,
+      "name": "DSCF4816.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 151,
+      "name": "DSCF4817.JPG",
+      "role": "train",
+      "stratum": 19
+    },
+    {
+      "metadata_image_id": 152,
+      "name": "DSCF4818.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 153,
+      "name": "DSCF4819.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 154,
+      "name": "DSCF4820.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 155,
+      "name": "DSCF4821.JPG",
+      "role": "final",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 156,
+      "name": "DSCF4822.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 157,
+      "name": "DSCF4823.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 158,
+      "name": "DSCF4824.JPG",
+      "role": "train",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 159,
+      "name": "DSCF4825.JPG",
+      "role": "dev",
+      "stratum": 20
+    },
+    {
+      "metadata_image_id": 160,
+      "name": "DSCF4826.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 161,
+      "name": "DSCF4827.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 162,
+      "name": "DSCF4828.JPG",
+      "role": "final",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 163,
+      "name": "DSCF4829.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 164,
+      "name": "DSCF4830.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 165,
+      "name": "DSCF4831.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 166,
+      "name": "DSCF4832.JPG",
+      "role": "train",
+      "stratum": 21
+    },
+    {
+      "metadata_image_id": 167,
+      "name": "DSCF4833.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 168,
+      "name": "DSCF4834.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 169,
+      "name": "DSCF4835.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 170,
+      "name": "DSCF4836.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 171,
+      "name": "DSCF4837.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 172,
+      "name": "DSCF4838.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 173,
+      "name": "DSCF4839.JPG",
+      "role": "train",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 174,
+      "name": "DSCF4840.JPG",
+      "role": "final",
+      "stratum": 22
+    },
+    {
+      "metadata_image_id": 175,
+      "name": "DSCF4841.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 176,
+      "name": "DSCF4842.JPG",
+      "role": "dev",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 177,
+      "name": "DSCF4843.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 178,
+      "name": "DSCF4844.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 179,
+      "name": "DSCF4845.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 180,
+      "name": "DSCF4846.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 181,
+      "name": "DSCF4847.JPG",
+      "role": "train",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 182,
+      "name": "DSCF4848.JPG",
+      "role": "final",
+      "stratum": 23
+    },
+    {
+      "metadata_image_id": 183,
+      "name": "DSCF4849.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 184,
+      "name": "DSCF4850.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 185,
+      "name": "DSCF4851.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 186,
+      "name": "DSCF4852.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 187,
+      "name": "DSCF4853.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 188,
+      "name": "DSCF4854.JPG",
+      "role": "final",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 189,
+      "name": "DSCF4855.JPG",
+      "role": "train",
+      "stratum": 24
+    },
+    {
+      "metadata_image_id": 190,
+      "name": "DSCF4856.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 191,
+      "name": "DSCF4857.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 192,
+      "name": "DSCF4858.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 193,
+      "name": "DSCF4859.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 194,
+      "name": "DSCF4860.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 195,
+      "name": "DSCF4861.JPG",
+      "role": "dev",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 196,
+      "name": "DSCF4862.JPG",
+      "role": "train",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 197,
+      "name": "DSCF4863.JPG",
+      "role": "final",
+      "stratum": 25
+    },
+    {
+      "metadata_image_id": 198,
+      "name": "DSCF4864.JPG",
+      "role": "final",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 199,
+      "name": "DSCF4865.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 200,
+      "name": "DSCF4866.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 201,
+      "name": "DSCF4867.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 202,
+      "name": "DSCF4868.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 203,
+      "name": "DSCF4869.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 204,
+      "name": "DSCF4870.JPG",
+      "role": "train",
+      "stratum": 26
+    },
+    {
+      "metadata_image_id": 205,
+      "name": "DSCF4871.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 206,
+      "name": "DSCF4872.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 207,
+      "name": "DSCF4873.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 208,
+      "name": "DSCF4874.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 209,
+      "name": "DSCF4875.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 210,
+      "name": "DSCF4876.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 211,
+      "name": "DSCF4877.JPG",
+      "role": "train",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 212,
+      "name": "DSCF4878.JPG",
+      "role": "final",
+      "stratum": 27
+    },
+    {
+      "metadata_image_id": 213,
+      "name": "DSCF4879.JPG",
+      "role": "dev",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 214,
+      "name": "DSCF4880.JPG",
+      "role": "train",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 215,
+      "name": "DSCF4881.JPG",
+      "role": "train",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 216,
+      "name": "DSCF4882.JPG",
+      "role": "train",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 217,
+      "name": "DSCF4883.JPG",
+      "role": "train",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 218,
+      "name": "DSCF4884.JPG",
+      "role": "final",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 219,
+      "name": "DSCF4885.JPG",
+      "role": "train",
+      "stratum": 28
+    },
+    {
+      "metadata_image_id": 220,
+      "name": "DSCF4886.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 221,
+      "name": "DSCF4887.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 222,
+      "name": "DSCF4888.JPG",
+      "role": "final",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 223,
+      "name": "DSCF4889.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 224,
+      "name": "DSCF4890.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 225,
+      "name": "DSCF4891.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 226,
+      "name": "DSCF4892.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 227,
+      "name": "DSCF4893.JPG",
+      "role": "train",
+      "stratum": 29
+    },
+    {
+      "metadata_image_id": 228,
+      "name": "DSCF4894.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 229,
+      "name": "DSCF4895.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 230,
+      "name": "DSCF4896.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 231,
+      "name": "DSCF4897.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 232,
+      "name": "DSCF4898.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 233,
+      "name": "DSCF4899.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 234,
+      "name": "DSCF4900.JPG",
+      "role": "final",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 235,
+      "name": "DSCF4901.JPG",
+      "role": "train",
+      "stratum": 30
+    },
+    {
+      "metadata_image_id": 236,
+      "name": "DSCF4902.JPG",
+      "role": "final",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 237,
+      "name": "DSCF4903.JPG",
+      "role": "dev",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 238,
+      "name": "DSCF4904.JPG",
+      "role": "train",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 239,
+      "name": "DSCF4905.JPG",
+      "role": "train",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 240,
+      "name": "DSCF4906.JPG",
+      "role": "train",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 241,
+      "name": "DSCF4907.JPG",
+      "role": "train",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 242,
+      "name": "DSCF4908.JPG",
+      "role": "train",
+      "stratum": 31
+    },
+    {
+      "metadata_image_id": 243,
+      "name": "DSCF4909.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 244,
+      "name": "DSCF4910.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 245,
+      "name": "DSCF4911.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 246,
+      "name": "DSCF4912.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 247,
+      "name": "DSCF4913.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 248,
+      "name": "DSCF4914.JPG",
+      "role": "final",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 249,
+      "name": "DSCF4915.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 250,
+      "name": "DSCF4916.JPG",
+      "role": "train",
+      "stratum": 32
+    },
+    {
+      "metadata_image_id": 251,
+      "name": "DSCF4917.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 252,
+      "name": "DSCF4918.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 253,
+      "name": "DSCF4919.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 254,
+      "name": "DSCF4920.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 255,
+      "name": "DSCF4921.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 256,
+      "name": "DSCF4922.JPG",
+      "role": "final",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 257,
+      "name": "DSCF4923.JPG",
+      "role": "train",
+      "stratum": 33
+    },
+    {
+      "metadata_image_id": 258,
+      "name": "DSCF4924.JPG",
+      "role": "final",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 259,
+      "name": "DSCF4925.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 260,
+      "name": "DSCF4926.JPG",
+      "role": "dev",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 261,
+      "name": "DSCF4927.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 262,
+      "name": "DSCF4928.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 263,
+      "name": "DSCF4929.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 264,
+      "name": "DSCF4930.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 265,
+      "name": "DSCF4931.JPG",
+      "role": "train",
+      "stratum": 34
+    },
+    {
+      "metadata_image_id": 266,
+      "name": "DSCF4932.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 267,
+      "name": "DSCF4933.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 268,
+      "name": "DSCF4934.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 269,
+      "name": "DSCF4935.JPG",
+      "role": "final",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 270,
+      "name": "DSCF4936.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 271,
+      "name": "DSCF4937.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 272,
+      "name": "DSCF4938.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 273,
+      "name": "DSCF4939.JPG",
+      "role": "train",
+      "stratum": 35
+    },
+    {
+      "metadata_image_id": 274,
+      "name": "DSCF4940.JPG",
+      "role": "train",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 275,
+      "name": "DSCF4941.JPG",
+      "role": "dev",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 276,
+      "name": "DSCF4942.JPG",
+      "role": "train",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 277,
+      "name": "DSCF4943.JPG",
+      "role": "train",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 278,
+      "name": "DSCF4944.JPG",
+      "role": "final",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 279,
+      "name": "DSCF4945.JPG",
+      "role": "train",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 280,
+      "name": "DSCF4946.JPG",
+      "role": "train",
+      "stratum": 36
+    },
+    {
+      "metadata_image_id": 281,
+      "name": "DSCF4947.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 282,
+      "name": "DSCF4948.JPG",
+      "role": "final",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 283,
+      "name": "DSCF4949.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 284,
+      "name": "DSCF4950.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 285,
+      "name": "DSCF4951.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 286,
+      "name": "DSCF4952.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 287,
+      "name": "DSCF4953.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 288,
+      "name": "DSCF4954.JPG",
+      "role": "train",
+      "stratum": 37
+    },
+    {
+      "metadata_image_id": 289,
+      "name": "DSCF4955.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 290,
+      "name": "DSCF4956.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 291,
+      "name": "DSCF4957.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 292,
+      "name": "DSCF4958.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 293,
+      "name": "DSCF4959.JPG",
+      "role": "final",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 294,
+      "name": "DSCF4960.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 295,
+      "name": "DSCF4961.JPG",
+      "role": "train",
+      "stratum": 38
+    },
+    {
+      "metadata_image_id": 296,
+      "name": "DSCF4962.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 297,
+      "name": "DSCF4963.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 298,
+      "name": "DSCF4964.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 299,
+      "name": "DSCF4965.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 300,
+      "name": "DSCF4966.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 301,
+      "name": "DSCF4967.JPG",
+      "role": "dev",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 302,
+      "name": "DSCF4968.JPG",
+      "role": "train",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 303,
+      "name": "DSCF4969.JPG",
+      "role": "final",
+      "stratum": 39
+    },
+    {
+      "metadata_image_id": 304,
+      "name": "DSCF4970.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 305,
+      "name": "DSCF4971.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 306,
+      "name": "DSCF4972.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 307,
+      "name": "DSCF4973.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 308,
+      "name": "DSCF4974.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 309,
+      "name": "DSCF4975.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 310,
+      "name": "DSCF4976.JPG",
+      "role": "train",
+      "stratum": 40
+    },
+    {
+      "metadata_image_id": 311,
+      "name": "DSCF4977.JPG",
+      "role": "final",
+      "stratum": 40
+    }
+  ]
+}

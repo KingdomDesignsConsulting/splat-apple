@@ -74,3 +74,11 @@ The independent audit verified 53 source hashes, six complete admission and work
 **Decision:** select constrained shuffle with the Phase 321 derivative for independent scene qualification. Seed 20403's lower endpoint warns against selecting the schedule on any single stopping step. Phase 323 bounds the derivative's recovery benefit and its additional sustained cost. Phase 324 isolates schedule cost within the derivative, so it cannot establish the combined pipeline's speed against Phase 260. The next matched study should include the Phase 260 filename-order control, the Phase 321 filename-order control and the Phase 321 constrained shuffle on the same independently frozen scene. Make common-time held-out quality and recovery the joint decision criteria. Reserve the previously scored Bonsai final set as a baseline record.
 
 [Phase 324 frozen protocol](../phase291_320/PHASE324_CANDIDATE_CAMERA_ORDER_CONTRACT.md) · [Independent hardware readback](../phase291_320/phase324_independent_schedule_readback.json)
+
+## Phase 325 independent-scene cohort freeze
+
+Selected Mip-NeRF 360 Room because it supplies an independent scene with 311 registered images and a PINHOLE image variant. Partitioned the metadata into 255 training, 15 development and 41 final views. The evaluator independently reproduced all three disjoint lists, image IDs, hash ranks and input metadata digests. This freeze opened zero pixel files and consumed no map points.
+
+The subsequent reconstruction must stage and calibrate from training images alone. Localize development and final poses against the fixed training map. Keep COLMAP's corner convention for pose fitting. When converting to the integer-center raster, resize the two intrinsic axes independently and subtract half a pixel from each resized principal point once. The supplied undistorted variant inherits upstream rectification. The frozen manifest defines the evaluation as within-acquisition interpolation on a scene separate from Bonsai.
+
+[Room cohort and required isolation](../phase291_320/phase325_room_metadata_split.json) · [Split reproduction](../phase291_320/freeze_phase325_room_split.py)
