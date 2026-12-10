@@ -329,3 +329,9 @@ The CPU replay held the Phase 355 native forward inputs and signed image cotange
 One guarded M4 worker replayed the retained projected cotangents through the standalone stable mean kernel. Both fixed-native-forward signed comparisons met tolerance (0.884× atomic and 0.940× deterministic). All stage-local comparisons passed and all 4,095 unselected rows retained identical bytes for each capture. The ordinary, conditioned and determinant-floor controls confirmed eligibility and bypass. The fully float64 world-projected products remained outside tolerance. The original Phase 349 result remains a failed comparison. This is a result on one retained witness.
 
 [Native results](../phase291_320/PHASE363_NATIVE_REDUCED_MEAN_VJP_RESULTS.md) · [Readback](../phase291_320/phase363_native_mean_vjp_readback.json)
+
+## Phase 366 capped footprint and actual raster support
+
+The authenticated Phase 355 witness lies outside the full image under the 1,000-pixel capped radius box. The current clamped planner assigns it to edge tile 191. A fixed-list CPU replay verified its contribution in all 256 pixels. Removing just that row changed 630 decoded channels with a maximum float RGB difference of 0.01838146. Six synthetic controls distinguished overlap from alpha support. Strict capped-box rejection constitutes a separate forward policy and requires paired rendering and reconstruction evidence. The current numerical qualification keeps the existing footprint policy.
+
+[Footprint support evidence](../phase291_320/PHASE366_FOOTPRINT_SUPPORT.md)
