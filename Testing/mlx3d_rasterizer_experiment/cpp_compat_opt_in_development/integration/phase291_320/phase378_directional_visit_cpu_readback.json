@@ -1,0 +1,56 @@
+{
+  "phase": 378,
+  "status": "PASS",
+  "fixture": {
+    "files": {
+      "descriptor.json": "3d31a5dcb96bcd5f2060f0f0235bf56adef382e4036d90661a986ccabe180daa",
+      "protocol.json": "69dd0da22172d8e669b2f473d0fd4b23444c92409016c4a09663e0396d008105",
+      "prepared/geometry.npz": "74d7d521ef4be244ad7850edee8847651bc9bdf2da34f03abeb26184660365d9",
+      "prepared/target-index.bin": "38aa98a696613beada933e0d621c4deb8c1ff4bc3431be76e1fc407d7d19aca3",
+      "prepared/targets-000.rgb": "8f4801c29a4bbb61a823e21f680a42b3b8d68aa1ab5bd1e6bcc79c14fcb3efec",
+      "prepared/manifest.json": "849d6bd2eb7aca1f445f31fd56ab6b052be567d1dbeebe62e07ef4cc8be90605"
+    },
+    "descriptor_sha256": "3d31a5dcb96bcd5f2060f0f0235bf56adef382e4036d90661a986ccabe180daa",
+    "prepared_sha256": "849d6bd2eb7aca1f445f31fd56ab6b052be567d1dbeebe62e07ef4cc8be90605",
+    "identity": "deterministic-sh0-directional-mean-v3:3d31a5dcb96bcd5f2060f0f0235bf56adef382e4036d90661a986ccabe180daa",
+    "target_frame_sha256": "8f4801c29a4bbb61a823e21f680a42b3b8d68aa1ab5bd1e6bcc79c14fcb3efec",
+    "target_bytes": 768,
+    "projection": {
+      "depth": 0.015625,
+      "eigen_radius_pixels": 769,
+      "covariance_diagonal_float32": [
+        65536.296875,
+        0.36250001192092896
+      ],
+      "determinant_float32": 23756.908203125,
+      "trace_normalized_determinant_float32": 5.531225269805873e-06,
+      "trace_normalized_determinant_float64": 5.531224523750737e-06,
+      "native_gate_rho_maximum": 3.0517578125e-05,
+      "selected_rows": 1415,
+      "expected_native_list_interactions": 1415,
+      "expected_directional_visits": 2002225,
+      "tiles_per_row": 1
+    }
+  },
+  "worklist_control": {
+    "admitted_members": 1414,
+    "admitted_replay_visits": 1999396,
+    "refused_members": 1415,
+    "refused_replay_visits": 2002225,
+    "error": "Directional mean replay needs 2,002,225 tile visits, above the 2,000,000 budget"
+  },
+  "literal_cpu_validation": {
+    "backend": "deterministic-sh0-directional-mean-v3",
+    "identity": "deterministic-sh0-directional-mean-v3:3d31a5dcb96bcd5f2060f0f0235bf56adef382e4036d90661a986ccabe180daa",
+    "mode": "validation",
+    "prepared_sha256": "849d6bd2eb7aca1f445f31fd56ab6b052be567d1dbeebe62e07ef4cc8be90605",
+    "protocol_sha256": "69dd0da22172d8e669b2f473d0fd4b23444c92409016c4a09663e0396d008105",
+    "seed": 378,
+    "start_step": 0,
+    "status": "PASS",
+    "target_validation": "all_views",
+    "training_descriptor_sha256": "3d31a5dcb96bcd5f2060f0f0235bf56adef382e4036d90661a986ccabe180daa",
+    "training_views": 1,
+    "version": 4
+  }
+}
