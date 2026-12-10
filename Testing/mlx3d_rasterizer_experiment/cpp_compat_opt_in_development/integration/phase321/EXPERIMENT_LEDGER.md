@@ -419,3 +419,9 @@ An authenticated one-step experimental v4 CLI used a synthetic single tile with 
 Both native paths produced identical worklists, row ordering, offsets and directional gradients on the two frozen scenes. In seven matched pairs per scene, the device worklist plan cost 1.419× the existing host plan in Kitchen and 5.497× in Room. The separately synchronized ordinary projection VJP was the largest measured isolated component, at 2.693 ms and 1.701 ms. Those component timings describe the fenced diagnostic and cannot be summed into a full-step time. Keep the existing host worklist and focus further investigation on reusing the projection graph.
 
 [Mechanism measurements](../phase291_320/PHASE377_DIRECTIONAL_MECHANISM_RESULTS.md)
+
+## Phase 379 certified compact-list backward equivalence
+
+With fixed captured inputs, the actual v4 forward and VJP ran on the original and certified ordered survivor lists in Kitchen and Room. Both loss and signed cotangents matched exact RGB and all five native gradient fields in each scene. Independent reopening verified all 24 field comparisons, selected masks and direct position arrays. This establishes exact omission behavior for the tested snapshots, alongside the separate failed Phase 373 cost gate.
+
+[Compact-list derivative result](../phase291_320/PHASE379_COMPACT_DIRECTIONAL_VJP_RESULTS.md)
