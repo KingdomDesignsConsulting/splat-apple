@@ -293,3 +293,9 @@ Two isolated M4 preview commands used analytic 6,061-Gaussian fixtures differing
 Prepared the 251 registered Room training views at 384 × 256 from the previously authenticated fixed map. The portable packer made a version-3 store with 74,022,912 target bytes in 16 shards. Independent CPU readback authenticated every frame and the normalized camera geometry. Four guarded M4 CLI processes reproduced the step-120 edit (57 clones, 71 splits, 128 prunes), the exact step-121 checkpoint and all 19 tensors. External corrected preview matched the training frame and decoded PNG. Peak process RSS was 118,063,104 bytes. The prior 255-view Room quality gate remains incomplete and development and final images stayed sealed.
 
 [Room workflow result](../phase291_320/PHASE358_PORTABLE_ROOM_RESULTS.md) · [Independent output readback](../phase291_320/phase358_independent_room_m4_readback.json)
+
+## Phase 361 exclusivity under simultaneous training publication
+
+Two actual CLI-entry processes staged valid but distinct corrected checkpoints before either reserved the shared fresh path. One reserved the directory, and the other received the expected exclusive-creation failure while it was empty. The winner then published exact control model, preview descriptor and completion receipt bytes. A late same-path invocation preserved them. The other checkpoint published successfully to a fresh path. The test exercised real filesystem publication with synthetic numeric stubs on CPU.
+
+[Contention procedure and result](../phase291_320/PHASE361_TRAINING_PUBLICATION_CONTENTION.md)
