@@ -201,3 +201,13 @@ Added the explicit version-2 preview renderer using the separately proven satura
 A standalone opt-in wheel built from the pinned Phase 337 source twice to the same SHA-256. An offline scratch installation verified the wheel record, all 21 installed modules and pinned dependencies from an unrelated empty directory. CPU validation, negative digest checks and all 29 source-identical regression tests passed.
 
 Four separate installed-wheel M4 command processes then repeated uninterrupted training, the step-119 checkpoint, resume across the step-120 edit, and preview. Reopened files matched the earlier source-checkout checkpoint bytes, all 19 tensors, float32 RGB and the decoded PNG. Maximum admitted GPU was 12% and peak process RSS was 208,748,544 bytes. No development or final inputs were read. The wheel stays local. [Wheel and CPU contract](../phase291_320/PHASE339_INSTALLED_WORKFLOW_CONTRACT.md) · [Independent M4 readback](../phase291_320/phase339_installed_m4_readback.json)
+
+## Phases 341–342 authenticated streaming and 640 × 480 restart
+
+The new opt-in streamed trainer separates camera and initialization arrays from a digested ordered target table and fixed 16-view raw RGB8 shards. It retains each actual frame's authenticated bytes through normalization. Validation checks every view, and training reauthenticates each consumed view. The existing dense format retains its 64 MiB cap and distinct checkpoint identity. Eight new streaming CPU cases passed alongside the 18 prepared-training cases.
+
+The exact 640 × 480 Kitchen fixture preserves its 255 training roles, full field of view, sampler, and 4,096 initial rows. It carries 235,008,000 target bytes in 16 shards. CPU preflight independently authenticated all frames and estimated a maximum of 1,314,805 initial interactions with one-pixel padding, under 2 million. The forecast is for initial states.
+
+Four fresh guarded M4 CLI processes passed. The continuous 121 updates and the separate 119+2 run reproduced the scheduled edit (53 clones, 75 splits, 128 prunes), exact checkpoint and all 19 tensors, and exact float32 RGB and linked PNG. Uninterrupted loop time was 12.459 s, or 9.71 updates/s. End-to-end process times were 13.231 s, 10.926 s, 0.450 s and 0.263 s. Peak process RSS was 201,572,352 bytes and peak admitted GPU was 8%. The measured preview used 861,009 tile interactions. The one training-camera score was 15.187 dB. No raw dataset, development or final images were opened by the M4 run.
+
+[Streamed input contract](../phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Frozen benchmark](../phase291_320/PHASE342_STREAMED_TRAINING_BENCHMARK_CONTRACT.md) · [Independent M4 readback](../phase291_320/phase342_streamed_benchmark_readback.json)
