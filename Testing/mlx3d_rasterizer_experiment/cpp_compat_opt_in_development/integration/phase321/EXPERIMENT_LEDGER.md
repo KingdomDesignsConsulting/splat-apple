@@ -257,3 +257,9 @@ A fresh ordinary packer invocation reassembled the 640 × 480 Kitchen store from
 The optional CPU exporter validates the original checkpoint and descriptor, writes the existing 17-field little-endian PLY layout, and commits a receipt for a new output directory. Independent parsing preserved every bit of the five parameter arrays for the 4,096-row corrected Kitchen checkpoint and a synthetic 100,000-row codec-limit checkpoint. Median fresh-process export times were 59.0 ms and 87.3 ms, respectively. Six CPU regression tests passed, including wire format, the row limit and publication failures. This qualifies parameter interchange.
 
 [Export contract](../phase291_320/PHASE354_CHECKPOINT_PLY_EXPORT.md) · [Independent byte readback](../phase291_320/phase354_export_ply_readback.json)
+
+## Phase 348 process-death recovery at training publication
+
+The CPU fault controller killed six owned child processes at named publication boundaries. The guarded M4 campaign then interrupted real corrected training just before and after the step-120 completion marker. The pre-marker directory had authenticated model and preview files, with no completion marker. The post-marker result passed CPU validation of all 255 views and the actual checkpoint. A fresh step-121 recovery matched the uninterrupted Phase 345 checkpoint, all 19 tensors, the preview descriptor and frame hash. The process-death experiment preserved the original and incomplete outputs and used the shared GPU guard.
+
+[Fault experiment and evidence](../phase291_320/PHASE348_PUBLICATION_FAULT_RESULTS.md)
