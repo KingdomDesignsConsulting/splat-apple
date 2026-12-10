@@ -263,3 +263,9 @@ The optional CPU exporter validates the original checkpoint and descriptor, writ
 The CPU fault controller killed six owned child processes at named publication boundaries. The guarded M4 campaign then interrupted real corrected training just before and after the step-120 completion marker. The pre-marker directory had authenticated model and preview files, with no completion marker. The post-marker result passed CPU validation of all 255 views and the actual checkpoint. A fresh step-121 recovery matched the uninterrupted Phase 345 checkpoint, all 19 tensors, the preview descriptor and frame hash. The process-death experiment preserved the original and incomplete outputs and used the shared GPU guard.
 
 [Fault experiment and evidence](../phase291_320/PHASE348_PUBLICATION_FAULT_RESULTS.md)
+
+## Phase 352 offline-installed corrected training and preview
+
+The private 0.3.0.dev352 wheel reproduced byte for byte from the selected GitHub source. A fresh environment passed 46 CPU tests, including incompatible target and mixed-backend restore rejection. Two admitted M4 processes authenticated the installed import paths and reproduced the corrected step-121 checkpoint, all 19 tensors, the preview descriptor and the exact spill PNG and decoded pixels. The wheel qualifies this M4, macOS 26 arm64 and CPython 3.13 configuration.
+
+[Offline corrected results](../phase291_320/PHASE352_INSTALLED_CORRECTED_RESULTS.md) · [Native readback](../phase291_320/phase352_installed_m4_readback.json)
