@@ -1,0 +1,140 @@
+{
+  "status": "PASS",
+  "jobs": [
+    {
+      "stage": "375",
+      "kind": "real",
+      "workload": "kitchen",
+      "density": "4096-native-rows",
+      "block": 0,
+      "mode": "integrated-v3-v4-cotangent-pair",
+      "seed": 368,
+      "gpu_ceiling": 15,
+      "capture_sha256": "09b30d3bf1bc0d7b7b9ab6b5f59804995c7bceaf043e941e82d24933c11de1a8",
+      "rows": [
+        713
+      ]
+    },
+    {
+      "stage": "375",
+      "kind": "real",
+      "workload": "room",
+      "density": "4096-native-rows",
+      "block": 1,
+      "mode": "integrated-v3-v4-cotangent-pair",
+      "seed": 368,
+      "gpu_ceiling": 15,
+      "capture_sha256": "712466a6e91eb519dc0dd031b57ac33c859c7be8225a5ca96d38b7a36afffe5a",
+      "rows": [
+        298,
+        2209
+      ]
+    }
+  ],
+  "scenes": {
+    "kitchen": {
+      "713": {
+        "tiles": [
+          1160
+        ],
+        "cases": {
+          "loss": {
+            "fp64_active_pixels": 256,
+            "fd_convergence": {
+              "max_abs": 2.1711148504022226e-11,
+              "max_scaled": 0.00010621439982529577,
+              "passed": true
+            }
+          },
+          "signed": {
+            "fp64_active_pixels": 256,
+            "fd_convergence": {
+              "max_abs": 1.4954704141700859e-07,
+              "max_scaled": 0.004482467350318876,
+              "passed": true
+            }
+          }
+        }
+      }
+    },
+    "room": {
+      "298": {
+        "tiles": [
+          23,
+          47,
+          71,
+          95,
+          119,
+          143,
+          167,
+          191,
+          215,
+          239,
+          263,
+          287,
+          311,
+          335,
+          359,
+          383
+        ],
+        "cases": {
+          "loss": {
+            "fp64_active_pixels": 4096,
+            "fd_convergence": {
+              "max_abs": 1.4823076576950256e-14,
+              "max_scaled": 7.37572536916614e-08,
+              "passed": true
+            }
+          },
+          "signed": {
+            "fp64_active_pixels": 4096,
+            "fd_convergence": {
+              "max_abs": 7.155734338404329e-12,
+              "max_scaled": 1.2444150638137135e-05,
+              "passed": true
+            }
+          }
+        }
+      },
+      "2209": {
+        "tiles": [
+          23,
+          47,
+          71,
+          95,
+          119,
+          143,
+          167,
+          191,
+          215,
+          239,
+          263,
+          287,
+          311,
+          335,
+          359,
+          383
+        ],
+        "cases": {
+          "loss": {
+            "fp64_active_pixels": 1539,
+            "fd_convergence": {
+              "max_abs": 1.61465655570351e-15,
+              "max_scaled": 8.072834328619323e-09,
+              "passed": true
+            }
+          },
+          "signed": {
+            "fp64_active_pixels": 1539,
+            "fd_convergence": {
+              "max_abs": 1.1926223897340549e-12,
+              "max_scaled": 5.741599897834433e-06,
+              "passed": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "image_pixel_reads": 0
+}
