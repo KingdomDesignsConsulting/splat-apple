@@ -355,3 +355,9 @@ Both formulations processed the same authenticated projections and cotangents on
 The result meets the directional-only gate for an isolated experimental trainer implementation. The selected backend and prior gate decisions are preserved.
 
 [Real-scene results](../phase291_320/PHASE368_REAL_SCENE_MEAN_VJP_RESULTS.md) · [Experimental integration gates](../phase291_320/PHASE369_EXPERIMENTAL_CONDITIONED_BACKEND_GATES.md)
+
+## Phase 370 conservative alpha feasibility
+
+An independent cropped-tile quadratic bound proposed excluding only interactions with a modeled alpha margin below the shader cutoff. Exhaustive CPU emulation checked every proposed pixel visit from the two pinned cameras. The tighter bound retained the active offscreen witness tiles and proposed 57.16% of raw Kitchen interactions and 29.42% in Room. A sampled reachable-work estimate was 60.48% in Kitchen and 4.90% in Room. These are model counts before filter cost.
+
+[Alpha feasibility evidence](../phase291_320/PHASE370_CONSERVATIVE_ALPHA_FEASIBILITY.md)
