@@ -305,3 +305,9 @@ Two actual CLI-entry processes staged valid but distinct corrected checkpoints b
 The guarded capture identified the Phase 349 mismatch as world-position y and z at the same near-plane Gaussian and camera. The deterministic values reproduced the earlier exception exactly. The atomic values shifted inside tolerance in this capture. Both projected gradients passed the independent float64 raster comparison on the captured native inputs, while the signed world-position pullback exceeded tolerance for both native routes. The float32 projected covariance condition was about 86,725 and the determinant floor was inactive. Lifting the same projected cotangents through a float64 projection differential substantially reduced the error and route spread. This points to the conditioned projection derivative and preserves the original failed gate.
 
 [Witness and oracle readback](../phase291_320/PHASE355_CONDITIONED_VJP_RESULTS.md)
+
+## Phase 359 consolidated offline installed workflow
+
+Two exact-source builds of the private 27-module wheel agreed byte for byte. An isolated offline install passed 66 CPU tests and reproduced complete 255-view Kitchen preparation and the corrected two-view spill store. Four fresh admitted CLI processes used the installed packer's synthetic output for training, prefix, resume and preview. The split path matched the direct run on exact checkpoint bytes, all 19 tensors, the preview descriptor and decoded PNG. The installed CPU exporter ran after GPU lease release and preserved all five parameter fields for every row of the same endpoint PLY. All eight admission readings were 0%.
+
+[Consolidated results](../phase291_320/PHASE359_CONSOLIDATED_WORKFLOW_RESULTS.md) · [Readback](../phase291_320/phase359_installed_workflow_readback.json)

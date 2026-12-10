@@ -164,6 +164,8 @@ Create the stream bundle off-GPU with `python -m mlx_gs.pack_prepared_streamed` 
 
 [Recovery after an interrupted run](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE360_CORRECTED_RUN_RECOVERY.md) · [Storage contract](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Corrected workflow and reproducibility](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE345_CORRECTED_STREAMED_WORKFLOW.md)
 
+The opt-in pack, train, resume, preview and PLY export commands also have a reproducible offline wheel verified on an M4 with macOS 26 arm64 and CPython 3.13. [Offline build and qualification](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE359_CONSOLIDATED_WORKFLOW_CONTRACT.md)
+
 ## Benchmarking
 To compare the performance of all implementations on your specific hardware:
 ```bash
