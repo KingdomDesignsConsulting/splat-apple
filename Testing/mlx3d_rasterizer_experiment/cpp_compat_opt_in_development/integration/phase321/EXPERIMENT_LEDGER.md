@@ -269,3 +269,9 @@ The CPU fault controller killed six owned child processes at named publication b
 The private 0.3.0.dev352 wheel reproduced byte for byte from the selected GitHub source. A fresh environment passed 46 CPU tests, including incompatible target and mixed-backend restore rejection. Two admitted M4 processes authenticated the installed import paths and reproduced the corrected step-121 checkpoint, all 19 tensors, the preview descriptor and the exact spill PNG and decoded pixels. The wheel qualifies this M4, macOS 26 arm64 and CPython 3.13 configuration.
 
 [Offline corrected results](../phase291_320/PHASE352_INSTALLED_CORRECTED_RESULTS.md) · [Native readback](../phase291_320/phase352_installed_m4_readback.json)
+
+## Phase 356 preview receipt ordering and reported write failure
+
+The CPU fault matrix found that preview could report a directory-sync failure with a visible success marker. Preview now syncs the PNG directory and parent before installing the completion marker and withdraws the marker if its final directory sync reports failure. The isolated candidate passed 15 CPU tests and eight actual subprocess cases. Successful PNG bytes, decoded pixels and the receipt matched the baseline. The observed process-death behavior on either side of the marker stayed consistent.
+
+[Baseline fault evidence](../phase291_320/PHASE356_PREVIEW_PUBLICATION_FAULT_FINDINGS.md) · [Fix qualification](../phase291_320/PHASE356_PREVIEW_PUBLICATION_FIX_RESULTS.md)

@@ -1,11 +1,13 @@
 """CPU-only contract checks for the checkpoint preview command."""
 
 from contextlib import redirect_stderr, redirect_stdout
+import errno
 from hashlib import sha256
 from io import StringIO
 import json
 import os
 from pathlib import Path
+import stat
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
@@ -247,6 +249,44 @@ raise SystemExit(main())
         self.assertEqual(result.returncode, 0, result.stderr)
         self.assertIsInstance(json.loads(result.stdout), dict)
         self.assertEqual(set(self.root.iterdir()), {self.descriptor, self.checkpoint})
+
+    def test_directory_sync_failures_leave_preview_without_completion_receipt(self):
+        descriptor_digest = self.write_descriptor()
+        frame = np.zeros((192, 256, 3), dtype=np.float32)
+        real_fsync = os.fsync
+        order = ("output-before-marker", "parent-before-marker", "output-after-marker")
+        for index, target in enumerate(order):
+            with self.subTest(target=target):
+                output = self.root / target
+                marker = output / "receipt.json"
+                seen = []
+
+                def fail_selected_sync(fd):
+                    info = os.fstat(fd)
+                    if stat.S_ISDIR(info.st_mode):
+                        if os.path.samestat(info, output.stat()):
+                            operation = "output-after-marker" if marker.exists() else "output-before-marker"
+                        else:
+                            self.assertTrue(os.path.samestat(info, self.root.stat()))
+                            self.assertFalse(marker.exists())
+                            operation = "parent-before-marker"
+                        seen.append(operation)
+                        if operation == target:
+                            raise OSError(errno.EIO, "synthetic directory sync failure")
+                    return real_fsync(fd)
+
+                stdout, stderr = StringIO(), StringIO()
+                with (patch.object(preview, "render_frame", return_value=(frame, {"interactions": 0})),
+                      patch.object(os, "fsync", side_effect=fail_selected_sync),
+                      redirect_stdout(stdout), redirect_stderr(stderr)):
+                    result = preview.main(["--descriptor", str(self.descriptor),
+                                           "--descriptor-sha256", descriptor_digest,
+                                           "--checkpoint", str(self.checkpoint), "--out", str(output)])
+                self.assertEqual(result, 1)
+                self.assertEqual(stdout.getvalue(), "")
+                self.assertIn("synthetic directory sync failure", stderr.getvalue())
+                self.assertEqual(seen, list(order[:index+1]))
+                self.assertEqual(set(output.iterdir()), {output / "preview.png"})
 
     def test_output_created_during_render_is_preserved(self):
         out = self.root / "racing-writer"

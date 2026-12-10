@@ -190,6 +190,14 @@ def render_frame(descriptor, params):
                        device=str(info.get("device_name", "Apple Silicon")))
 
 
+def sync_directory(directory):
+    fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
+    try:
+        os.fsync(fd)
+    finally:
+        os.close(fd)
+
+
 def publish(out, frame, receipt):
     """Write the completion receipt last into a newly created output directory."""
     from PIL import Image
@@ -211,13 +219,15 @@ def publish(out, frame, receipt):
             os.fsync(stream.fileno())
         out.mkdir()
         os.link(png, out / png.name)
-        os.link(complete, out / complete.name)
-        for directory in (out, out.parent):
-            fd = os.open(directory, os.O_RDONLY | os.O_DIRECTORY)
-            try:
-                os.fsync(fd)
-            finally:
-                os.close(fd)
+        sync_directory(out)
+        sync_directory(out.parent)
+        marker = out / complete.name
+        os.link(complete, marker)
+        try:
+            sync_directory(out)
+        except OSError:
+            marker.unlink()
+            raise
 
 
 def main(argv=None):
