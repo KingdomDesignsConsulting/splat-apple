@@ -166,3 +166,20 @@ All 18 independent CPU regression cases passed, including corrupt input, invalid
 Measured entry-point wall times were 4.036 s uninterrupted, 2.253 s for the 119-step leg, and 0.091 s for the resume leg. The separate preview calls took 0.019 and 0.013 s. These calls shared a worker process and a compilation cache; the first training invocation may include cold compilation. Peak sampled allocator live plus cache was 1,639,112,912 bytes, with 58% minimum free system memory and 10% peak admitted GPU utilization. This result qualifies one seed and one population edit. A fresh-process test will separately exercise the ordinary module CLI across a process restart.
 
 [Public workflow](../../../../../README.md#prepared-sh0-training-and-resume-on-apple-silicon) · [Frozen M4 contract](../phase291_320/PHASE336_PREPARED_TRAINING_CONTRACT.md) · [Independent readback](../phase291_320/phase336_prepared_training_readback.json)
+
+## Phase 337 fresh-process CLI restart
+
+The pinned Kitchen fixture completed in four separately admitted Python processes using ordinary module commands. One trained uninterrupted to step 121, one stopped at step 119, a third resumed through steps 120 and 121, and a fourth rendered the resumed checkpoint. The audit authenticated the worker chain and independently verified identical Phase 336 and 337 step-119 and step-121 checkpoint bytes and all 19 tensors, the step-120 edit, the float32 RGB frame, and the decoded PNG and PNG file hash. The run opened no raw dataset images.
+
+| Fresh CLI process | Wall time | Maximum process RSS |
+|---|---:|---:|
+| Uninterrupted to step 121 | 4.521 s | 199.33 MiB |
+| Initial 119 steps | 2.632 s | 197.20 MiB |
+| Resume for two updates | 0.296 s | 180.80 MiB |
+| Preview PNG and receipt | 0.236 s | 61.86 MiB |
+
+Wall times include interpreter startup and CLI I/O. RSS is separate from the sampled MLX live plus cache in Phase 336. This one-seed run measures workflow cost and does not establish performance superiority. Peak admitted utilization was 11%, and the supervisor deferred the resume while measurements were 25% and 18%. The 15% ceiling applied to every launch.
+
+**Decision:** the opt-in train, checkpoint, resume and render milestone is verified for the measured 256 × 192, 4,096-start SH0 fixture and one scheduled population edit on the M4. Capacity, projected overlap, longer recovery and install-from-package qualification remain separately scoped before a default promotion.
+
+[Frozen process contract](../phase291_320/PHASE337_PREPARED_PROCESS_RESTART_CONTRACT.md) · [Independent readback](../phase291_320/phase337_prepared_process_restart_readback.json)
