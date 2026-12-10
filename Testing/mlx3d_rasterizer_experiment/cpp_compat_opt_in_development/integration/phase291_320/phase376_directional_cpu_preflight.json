@@ -1,0 +1,123 @@
+{
+  "status": "PASS",
+  "phase": "376",
+  "jobs": [
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 0,
+      "mode": "observed-reference",
+      "start": 0,
+      "end": 600,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 1,
+      "mode": "to-119",
+      "start": 0,
+      "end": 119,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 2,
+      "mode": "to-239",
+      "start": 119,
+      "end": 239,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 3,
+      "mode": "to-255",
+      "start": 239,
+      "end": 255,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 4,
+      "mode": "to-510",
+      "start": 255,
+      "end": 510,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 5,
+      "mode": "to-600",
+      "start": 510,
+      "end": 600,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    },
+    {
+      "stage": "376",
+      "kind": "real",
+      "workload": "directional-budget",
+      "density": "4096x640x480",
+      "block": 6,
+      "mode": "preview",
+      "start": 600,
+      "end": 600,
+      "seed": 20402,
+      "descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+      "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+      "gpu_ceiling": 15
+    }
+  ],
+  "validation": {
+    "backend": "deterministic-sh0-directional-mean-v3",
+    "identity": "deterministic-sh0-directional-mean-v3:64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+    "mode": "validation",
+    "prepared_sha256": "058ee0ed729c53efb467ffa0e2eafc35dce89f208d0984edde3a9123c8718f53",
+    "protocol_sha256": "194e83e71bafa4b52bc91d6b7ef917f9262cd9b043da0975cf6642ef5e0bb20a",
+    "seed": 20402,
+    "start_step": 0,
+    "status": "PASS",
+    "target_validation": "all_views",
+    "training_descriptor_sha256": "64eb50a790001b7ff89a0938ddbe3540e332ec8bd60b341538b8d70c7bb30b49",
+    "training_views": 255,
+    "version": 4
+  },
+  "incompatible_v3": {
+    "rejected": true,
+    "checkpoint_sha256": "25ed362782bf1c4bb3a500ac5eaa519882ae5408c7f4f0ac05c137cee65521bc",
+    "diagnostic": "Streamed prepared training failed: Checkpoint identity or optimizer protocol mismatch"
+  }
+}
