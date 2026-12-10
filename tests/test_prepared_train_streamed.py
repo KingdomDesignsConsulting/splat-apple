@@ -1,4 +1,4 @@
-"""CPU tests for the version-two prepared target store and resume identity."""
+"""CPU tests for streamed prepared targets, backend dispatch and resume identity."""
 from contextlib import redirect_stderr, redirect_stdout
 from hashlib import sha256
 from io import StringIO
@@ -7,6 +7,7 @@ from pathlib import Path
 import subprocess
 import sys
 from tempfile import TemporaryDirectory
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -14,6 +15,7 @@ import numpy as np
 
 from mlx_gs import prepared_train as v1
 from mlx_gs import prepared_train_streamed as stream
+from mlx_gs.training import keyfix_identity
 from mlx_gs.training import practical_checkpoint as codec
 
 
@@ -67,13 +69,13 @@ class StreamedTest(unittest.TestCase):
             code = stream.main(self.args()+list(more))
         return code, json.loads(out.getvalue()) if code == 0 else None
 
-    def save_checkpoint(self, path, steps):
+    def save_checkpoint(self, path, steps, identity=None):
         arrays = {field: np.zeros(shape, dtype=dtype) for field,(shape,dtype) in codec.layout(128).items()}
         arrays["ids"][:] = np.arange(128)
         arrays["parents"][:] = -1
         run = dict(policy=v1.POLICY,sampler_order=self.spec["sampler_order"],seed=self.spec["seed"],
                    next_id=128,edits=steps//120,rng=np.random.default_rng(19).bit_generator.state)
-        codec.save(path,self.identity,steps,run,arrays)
+        codec.save(path,self.identity if identity is None else identity,steps,run,arrays)
 
     def test_order_and_float_parity_including_partial_shard(self):
         with self.opened() as (descriptor,arrays):
@@ -102,9 +104,17 @@ sys.meta_path.insert(0,DenyMLX())
 from mlx_gs.prepared_train_streamed import main
 sys.exit(main(sys.argv[1:]))
 """
-        out=subprocess.run([sys.executable,"-c",code,*self.args(),"--validate-only"],capture_output=True,text=True,
-                           cwd=Path(__file__).resolve().parents[1],check=True)
-        self.assertEqual(json.loads(out.stdout)["identity"],self.identity)
+        for version, backend in ((2, v1.BACKEND), (3, keyfix_identity.BACKEND)):
+            self.spec.update(version=version, backend=backend)
+            self.reseal()
+            out = subprocess.run([sys.executable,"-c",code,*self.args(),"--validate-only"],
+                                 capture_output=True,text=True,cwd=Path(__file__).resolve().parents[1],check=True)
+            receipt = json.loads(out.stdout)
+            self.assertEqual(receipt["identity"], v1.training_identity(self.spec, self.identity))
+            if version == 3:
+                self.assertEqual(receipt["training_descriptor_sha256"], self.identity)
+            else:
+                self.assertNotIn("training_descriptor_sha256", receipt)
 
     def test_each_read_verified_after_validation_and_short_reads_rejected(self):
         with self.opened() as (_,arrays):
@@ -189,6 +199,90 @@ sys.exit(main(sys.argv[1:]))
             self.assertEqual(self.cli("--out",str(output),"--steps","1")[0],1)
             publish.assert_not_called()
         self.assertFalse(output.exists())
+
+
+    def test_backend_version_pairs_are_exact(self):
+        for version, backend in ((1,v1.BACKEND), (2,keyfix_identity.BACKEND),
+                                 (3,v1.BACKEND), (3,"unknown"), (3.0,keyfix_identity.BACKEND)):
+            with self.subTest(version=version, backend=backend):
+                self.spec.update(version=version, backend=backend)
+                self.reseal()
+                self.assertEqual(self.cli("--validate-only")[0], 1)
+
+    def test_corrected_resume_rejects_legacy_and_other_descriptor(self):
+        legacy = self.root/"legacy.splat"
+        original = dict(self.spec)
+        self.save_checkpoint(legacy, 119)
+        self.spec.update(version=3, backend=keyfix_identity.BACKEND)
+        self.reseal()
+        keyfix = self.root/"keyfix.splat"
+        bound = keyfix_identity.checkpoint_identity(self.identity)
+        self.save_checkpoint(keyfix, 119, bound)
+        def validate(path):
+            return self.cli("--validate-only", "--resume", str(path), "--resume-sha256", digest(path))[0]
+        self.assertEqual(validate(legacy), 1)
+        self.assertEqual(validate(keyfix), 0)
+        raw_identity = self.root/"bare-descriptor-digest.splat"
+        self.save_checkpoint(raw_identity, 119, self.identity)
+        self.assertEqual(validate(raw_identity), 1)
+        # Equivalent parsed descriptor, different authenticated bytes and a different checkpoint identity.
+        self.spec_path.write_bytes(self.spec_path.read_bytes() + b"\n")
+        self.identity = digest(self.spec_path)
+        self.assertEqual(validate(keyfix), 1)
+        self.spec["sampler_order"] = list(reversed(self.spec["sampler_order"]))
+        self.reseal()
+        self.assertEqual(validate(keyfix), 1)
+        self.spec = original
+        self.reseal()
+        self.assertEqual(validate(keyfix), 1)
+        self.assertEqual(validate(legacy), 0)
+
+    def test_corrected_publication_and_preview_downgrade_rejection(self):
+        self.spec.update(version=3, backend=keyfix_identity.BACKEND)
+        self.reseal()
+        bound = keyfix_identity.checkpoint_identity(self.identity)
+        saved = self.root/"saved.splat"
+        self.save_checkpoint(saved, 119, bound)
+        sample = np.zeros((self.h,self.w,3), dtype=np.float32)
+        session = SimpleNamespace(save=lambda output: output.write_bytes(saved.read_bytes()))
+        output = self.root/"published"
+        with (patch.object(v1, "train", return_value=(session, {"step":119,"population":128})) as train,
+              patch.object(v1.preview, "render_frame", return_value=(sample, {"interactions":10})) as render):
+            code, receipt = self.cli("--out",str(output),"--steps","119","--preview-camera","train-16")
+        self.assertEqual(code, 0)
+        self.assertEqual(train.call_args.args[1], bound)
+        self.assertEqual(render.call_args.args[0]["renderer"], v1.preview.KEYFIX_RENDERER)
+        self.assertEqual(receipt["training_descriptor_sha256"], self.identity)
+        self.assertEqual(receipt["identity"], bound)
+        spec, header, _ = v1.preview.load_preview(output/"preview.json",receipt["preview_descriptor_sha256"],output/"model.splat")
+        self.assertEqual((spec["version"],spec["renderer"]), (2,v1.preview.KEYFIX_RENDERER))
+        self.assertEqual(spec["identity"], header["identity"])
+        self.assertEqual(header["identity"], bound)
+        self.assertEqual(spec["camera"]["id"], "train-16")
+        forged = dict(spec, version=1, renderer=v1.preview.RENDERER)
+        forged_path = self.root/"forged.json"
+        with self.assertRaisesRegex(ValueError, "Corrected training checkpoint"):
+            v1.preview.load_preview(forged_path,dump(forged_path,forged),output/"model.splat")
+        with self.assertRaises(ValueError):
+            v1.preview.validate_descriptor(dict(spec, identity=keyfix_identity.BACKEND + ":bad"))
+        # The established explicit corrected preview for older unprefixed checkpoints remains valid.
+        legacy = self.root/"ordinary.splat"
+        legacy_identity = "e" * 64
+        self.save_checkpoint(legacy,119,legacy_identity)
+        upgrade = dict(spec,identity=legacy_identity,checkpoint_sha256=digest(legacy))
+        v1.preview.load_preview(forged_path,dump(forged_path,upgrade),legacy)
+
+    def test_backend_routes_the_training_session_and_depth_guard_together(self):
+        module = SimpleNamespace(KeyfixShapeSession=object())
+        self.spec.update(version=3, backend=keyfix_identity.BACKEND)
+        self.reseal()
+        bound = keyfix_identity.checkpoint_identity(self.identity)
+        with (patch.dict(sys.modules, {"mlx_gs.training.deterministic_shape_keyfix":module}),
+              patch.object(v1.platform,"system",return_value="Darwin"),
+              patch.object(v1.platform,"machine",return_value="arm64"),
+              patch.object(v1,"train_with_session",return_value=("session","metrics")) as loop):
+            self.assertEqual(v1.train(self.spec,bound,{},1,None), ("session","metrics"))
+            loop.assert_called_once_with(self.spec,bound,{},1,None,module.KeyfixShapeSession,v1.preview.KEYFIX_RENDERER)
 
 
 if __name__ == "__main__":

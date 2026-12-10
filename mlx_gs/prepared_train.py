@@ -17,6 +17,7 @@ from zipfile import BadZipFile, ZIP_STORED, ZipFile
 import numpy as np
 
 from mlx_gs import preview_checkpoint as preview
+from mlx_gs.training import keyfix_identity
 from mlx_gs.training import practical_checkpoint as codec
 
 
@@ -30,11 +31,12 @@ ARRAY_DTYPES = {name: np.dtype("<f4") for name in (*codec.FIELDS, "W2C")}
 ARRAY_DTYPES.update(intrinsics=np.dtype("<f8"), targets=np.dtype("u1"))
 
 
-def validate_descriptor(descriptor):
+def validate_descriptor(descriptor, *, streamed=False):
     preview.require_fields(descriptor, ("version", "backend", "prepared_sha256", "protocol_sha256", "size",
                                         "seed", "views", "sampler_order"), "training descriptor")
-    if type(descriptor["version"]) is not int or descriptor["version"] != 1 or descriptor["backend"] != BACKEND:
-        raise ValueError("Unsupported training descriptor version or backend")
+    preview_format(descriptor)
+    if descriptor["version"] not in ((2, 3) if streamed else (1,)):
+        raise ValueError("Training descriptor version does not match the prepared storage format")
     for key in ("prepared_sha256", "protocol_sha256"):
         value = descriptor[key]
         if not isinstance(value, str) or preview.SHA256.fullmatch(value) is None:
@@ -60,8 +62,27 @@ def validate_descriptor(descriptor):
         raise ValueError("Sampler order must be a permutation of the prepared training view indices")
 
 
+def preview_format(descriptor):
+    """Each permitted training descriptor/backend pair has one publication renderer."""
+    version, backend = descriptor["version"], descriptor["backend"]
+    if type(version) is int:
+        if version in (1, 2) and backend == BACKEND:
+            return 1, preview.RENDERER
+        if version == 3 and backend == keyfix_identity.BACKEND:
+            return 2, preview.KEYFIX_RENDERER
+    raise ValueError("Unsupported training descriptor version or backend")
+
+
+def training_identity(descriptor, descriptor_sha256):
+    _, renderer = preview_format(descriptor)
+    return keyfix_identity.checkpoint_identity(descriptor_sha256) if renderer == preview.KEYFIX_RENDERER else descriptor_sha256
+
+
 def preview_descriptor(descriptor, identity, checkpoint_sha256, arrays, index):
-    return dict(version=1, renderer=preview.RENDERER, checkpoint_sha256=checkpoint_sha256, identity=identity,
+    version, renderer = preview_format(descriptor)
+    if renderer == preview.KEYFIX_RENDERER:
+        keyfix_identity.require_identity(identity)
+    return dict(version=version, renderer=renderer, checkpoint_sha256=checkpoint_sha256, identity=identity,
                 provenance={key: descriptor[key] for key in ("protocol_sha256", "prepared_sha256")},
                 camera=dict(**descriptor["views"][index], size=descriptor["size"],
                             intrinsics=arrays["intrinsics"][index].tolist(), w2c=arrays["W2C"][index].tolist()))
@@ -124,7 +145,7 @@ def load_resume(resume_path, resume_sha256, descriptor, descriptor_sha256, snaps
     data = preview.read_verified(resume_path, resume_sha256, preview.CHECKPOINT_LIMIT)
     with snapshot_path.open("xb") as stream:
         stream.write(data)
-    header, _ = codec.load(snapshot_path, descriptor_sha256)
+    header, _ = codec.load(snapshot_path, training_identity(descriptor, descriptor_sha256))
     runtime = header["runtime"]
     preview.require_fields(runtime, ("policy", "sampler_order", "seed", "next_id", "edits", "rng"), "resume runtime")
     if (not 0 < header["steps"] <= MAX_STEPS or
@@ -146,8 +167,16 @@ def load_resume(resume_path, resume_sha256, descriptor, descriptor_sha256, snaps
 def train(descriptor, identity, arrays, steps, resume):
     if platform.system() != "Darwin" or platform.machine() != "arm64":
         raise RuntimeError("Prepared training requires Apple Silicon")
+    _, renderer = preview_format(descriptor)
+    if renderer == preview.KEYFIX_RENDERER:
+        from mlx_gs.training.deterministic_shape_keyfix import KeyfixShapeSession as session_class
+    else:
+        from mlx_gs.training.deterministic_shape import DeterministicShapeSession as session_class
+    return train_with_session(descriptor, identity, arrays, steps, resume, session_class, renderer)
+
+
+def train_with_session(descriptor, identity, arrays, steps, resume, session_class, renderer):
     import mlx.core as mx
-    from mlx_gs.training.deterministic_shape import DeterministicShapeSession
     from mlx_gs.training.practical_session import PopulationPolicy
 
     width, height = descriptor["size"]
@@ -161,7 +190,7 @@ def train(descriptor, identity, arrays, steps, resume):
             cameras = [SimpleNamespace(W=width, H=height, W2C=mx.array(pose), fx=float(k[0]), fy=float(k[1]),
                                        cx=float(k[2]), cy=float(k[3]))
                        for pose, k in zip(arrays["W2C"], arrays["intrinsics"], strict=True)]
-            session = (DeterministicShapeSession.load(resume, identity) if resume else DeterministicShapeSession(
+            session = (session_class.load(resume, identity) if resume else session_class(
                 {name: mx.array(arrays[name]) for name in codec.FIELDS}, identity,
                 PopulationPolicy(**POLICY), order, descriptor["seed"]))
             start = session.steps
@@ -174,7 +203,7 @@ def train(descriptor, identity, arrays, steps, resume):
                 # Match the frozen projection's depth arithmetic before the tile sort.
                 homogeneous = mx.concatenate([means, mx.ones((means.shape[0], 1))], axis=1)
                 depths = (camera.W2C @ homogeneous.T).T[:, 2]
-                preview.check_depth_quantization(depths, depths > 0.01, xp=mx)
+                preview.check_depth_quantization(depths, depths > 0.01, xp=mx, renderer=renderer)
                 target = mx.array(arrays["targets"][index].astype(np.float32) / np.float32(255))
                 loss, _, _ = session.step(target, camera)
                 loss_value = float(loss.item())

@@ -133,9 +133,8 @@ def open_prepared(descriptor_path, descriptor_sha256, prepared_directory):
     """Keep the source directory open throughout validation, training, and publication."""
     raw = preview.read_verified(descriptor_path, descriptor_sha256, preview.DESCRIPTOR_LIMIT * 2)
     descriptor = json.loads(raw, object_pairs_hook=preview.unique_object)
-    if type(descriptor) is not dict or type(descriptor.get("version")) is not int or descriptor["version"] != 2:
-        raise ValueError("Expected a version-two streamed training descriptor")
-    v1.validate_descriptor(dict(descriptor, version=1))
+    v1.validate_descriptor(descriptor, streamed=True)
+    identity = v1.training_identity(descriptor, descriptor_sha256)
     directory = os.open(prepared_directory, os.O_RDONLY | os.O_DIRECTORY | os.O_NOFOLLOW)
     targets = None
     try:
@@ -149,7 +148,7 @@ def open_prepared(descriptor_path, descriptor_sha256, prepared_directory):
         arrays = read_geometry(data, views)
         del data
         for index in range(views):
-            preview.validate_descriptor(v1.preview_descriptor(descriptor, descriptor_sha256, descriptor["prepared_sha256"],
+            preview.validate_descriptor(v1.preview_descriptor(descriptor, identity, descriptor["prepared_sha256"],
                                                               arrays, index))
         hashes = verified_member(directory, "target-index.bin", manifest["target_index_sha256"], 32 * views)
         targets = Targets(directory, descriptor, hashes)
@@ -181,27 +180,30 @@ def main(argv=None):
     if args.out is not None and (args.steps is None or not 0 < args.steps <= v1.MAX_STEPS):
         cli.error(f"--out requires --steps between 1 and {v1.MAX_STEPS}")
 
-    identity = args.descriptor_sha256
     try:
         if args.out is not None:
             if os.path.lexists(args.out):
                 raise FileExistsError(f"Output path already exists: {args.out}")
             if not args.out.parent.is_dir():
                 raise FileNotFoundError(f"Output parent does not exist: {args.out.parent}")
-        with open_prepared(args.descriptor, identity, args.prepared) as (descriptor, arrays), TemporaryDirectory() as folder:
+        with (open_prepared(args.descriptor, args.descriptor_sha256, args.prepared) as (descriptor, arrays),
+              TemporaryDirectory() as folder):
+            identity = v1.training_identity(descriptor, args.descriptor_sha256)
             names = [v["id"] for v in descriptor["views"]]
             camera = descriptor["sampler_order"][0] if args.preview_camera is None else names.index(args.preview_camera)
             start = 0
             resume = None
             if args.resume is not None:
                 resume = Path(folder) / "resume.splat"
-                header = v1.load_resume(args.resume, args.resume_sha256, descriptor, identity, resume)
+                header = v1.load_resume(args.resume, args.resume_sha256, descriptor, args.descriptor_sha256, resume)
                 start = header["steps"]
-            receipt = dict(version=2, status="PASS", mode="validation" if args.validate_only else "training",
+            receipt = dict(version=descriptor["version"], status="PASS", mode="validation" if args.validate_only else "training",
                            identity=identity, backend=descriptor["backend"], protocol_sha256=descriptor["protocol_sha256"],
                            prepared_sha256=descriptor["prepared_sha256"], seed=descriptor["seed"],
                            training_views=len(names), start_step=start,
                            target_validation="all_views" if args.validate_only else "consumed_views")
+            if descriptor["version"] == 3:
+                receipt["training_descriptor_sha256"] = args.descriptor_sha256
             if args.resume_sha256:
                 receipt["resume_sha256"] = args.resume_sha256
             if args.validate_only:
