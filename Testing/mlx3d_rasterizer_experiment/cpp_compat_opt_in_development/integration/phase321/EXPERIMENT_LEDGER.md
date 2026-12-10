@@ -299,3 +299,9 @@ Prepared the 251 registered Room training views at 384 × 256 from the previousl
 Two actual CLI-entry processes staged valid but distinct corrected checkpoints before either reserved the shared fresh path. One reserved the directory, and the other received the expected exclusive-creation failure while it was empty. The winner then published exact control model, preview descriptor and completion receipt bytes. A late same-path invocation preserved them. The other checkpoint published successfully to a fresh path. The test exercised real filesystem publication with synthetic numeric stubs on CPU.
 
 [Contention procedure and result](../phase291_320/PHASE361_TRAINING_PUBLICATION_CONTENTION.md)
+
+## Phase 355 conditioned world-position derivative witness
+
+The guarded capture identified the Phase 349 mismatch as world-position y and z at the same near-plane Gaussian and camera. The deterministic values reproduced the earlier exception exactly. The atomic values shifted inside tolerance in this capture. Both projected gradients passed the independent float64 raster comparison on the captured native inputs, while the signed world-position pullback exceeded tolerance for both native routes. The float32 projected covariance condition was about 86,725 and the determinant floor was inactive. Lifting the same projected cotangents through a float64 projection differential substantially reduced the error and route spread. This points to the conditioned projection derivative and preserves the original failed gate.
+
+[Witness and oracle readback](../phase291_320/PHASE355_CONDITIONED_VJP_RESULTS.md)
