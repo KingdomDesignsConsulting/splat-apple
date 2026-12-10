@@ -217,3 +217,9 @@ Four fresh guarded M4 CLI processes passed. The continuous 121 updates and the s
 Three guarded 32 × 16 synthetic M4 scenes exercised exact ordinary-order parity, an even-tile spill and an odd-tile wrap. Both affected cases recovered the independently enumerated order, with maximum corrected RGB and signed-gradient errors of 1.09e−7 and 5.04e−7. The retained arrays cover all five world-gradient fields. Two live and reloaded branches reproduced the step-120 split from two to four Gaussians and the step-121 continuation. At both steps all 19 tensors and the full checkpoint bytes matched. The backend identity rejected the bare legacy checkpoint identity. Both GPU admission readings were 0% under the shared 15% ceiling. This qualifies the internal trainer on the stated fixtures in one process.
 
 [Result and reproduction](../phase291_320/PHASE343_KEYFIX_TRAINING_RESULTS.md) · [Independent native readback](../phase291_320/phase343_keyfix_training_independent_readback.json)
+
+## Phase 344 installed streamed training and corrected preview
+
+Two builds of the private 0.2.0.dev344 wheel agreed byte for byte. A fresh offline environment passed 40 CPU tests and authenticated all 255 prepared targets. Two serialized M4 processes then reproduced the Phase 342 streamed checkpoint across the scheduled edit and the Phase 340 spill preview, including exact checkpoint bytes, all 19 tensors, and the independent float32 and PNG comparisons. The launch guard preserved an incomplete first attempt and admitted the fresh retry only after the competing process exited. Peak admitted GPU utilization was 7%. Loaded source hashes verify the isolated installed CLI origins. The wheel remains private.
+
+[Installed qualification](../phase291_320/PHASE344_INSTALLED_V2_RESULTS.md) · [Independent readback](../phase291_320/phase344_installed_v2_independent_readback.json)
