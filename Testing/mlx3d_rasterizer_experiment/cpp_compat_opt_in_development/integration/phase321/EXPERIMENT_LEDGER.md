@@ -287,3 +287,9 @@ The frozen 640 × 480 fixture completed 600 uninterrupted updates and a separate
 Two isolated M4 preview commands used analytic 6,061-Gaussian fixtures differing by 20 tile interactions. At 2,000,000 interactions, the corrected renderer produced the expected RGB code on every decoded pixel. At 2,000,020 it emitted the expected capacity error and exit 1, with empty stdout and no output. Independent inspection verified the actual output and the lease. The two-million limit remains fixed.
 
 [Exact-boundary results](../phase291_320/PHASE351_PREVIEW_CAPACITY_BOUNDARY_RESULTS.md) · [Native readback](../phase291_320/phase351_preview_capacity_m4_readback.json)
+
+## Phase 358 independent Room workflow reliability
+
+Prepared the 251 registered Room training views at 384 × 256 from the previously authenticated fixed map. The portable packer made a version-3 store with 74,022,912 target bytes in 16 shards. Independent CPU readback authenticated every frame and the normalized camera geometry. Four guarded M4 CLI processes reproduced the step-120 edit (57 clones, 71 splits, 128 prunes), the exact step-121 checkpoint and all 19 tensors. External corrected preview matched the training frame and decoded PNG. Peak process RSS was 118,063,104 bytes. The prior 255-view Room quality gate remains incomplete and development and final images stayed sealed.
+
+[Room workflow result](../phase291_320/PHASE358_PORTABLE_ROOM_RESULTS.md) · [Independent output readback](../phase291_320/phase358_independent_room_m4_readback.json)
