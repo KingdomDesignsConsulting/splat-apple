@@ -425,3 +425,11 @@ Both native paths produced identical worklists, row ordering, offsets and direct
 With fixed captured inputs, the actual v4 forward and VJP ran on the original and certified ordered survivor lists in Kitchen and Room. Both loss and signed cotangents matched exact RGB and all five native gradient fields in each scene. Independent reopening verified all 24 field comparisons, selected masks and direct position arrays. This establishes exact omission behavior for the tested snapshots, alongside the separate failed Phase 373 cost gate.
 
 [Compact-list derivative result](../phase291_320/PHASE379_COMPACT_DIRECTIONAL_VJP_RESULTS.md)
+
+## Phases 380–381 independent Room recovery and shared projection
+
+Fresh Room v4 training consumed the authenticated 251-view store with a new parameter initialization and identity. The first update activated two rows across 32 directional interactions. Observed uninterrupted training and the cold 239+2 chain matched at step 241 across both nonempty edits, all 19 tensors, full checkpoint bytes and the corrected preview. The observed reference counted 52 active updates.
+
+The isolated projection-reuse diagnostic passed exact native comparison of RGB and all five gradients in six cases. Paired synchronized VJP ratios were 0.9810 and 0.9814 on Kitchen and 0.9327 and 0.9045 on Room. These measure the derivative diagnostic.
+
+[Room results](../phase291_320/PHASE380_DIRECTIONAL_ROOM_RESTART_RESULTS.md) · [Projection reuse](../phase291_320/PHASE381_PROJECTION_FORK_RESULTS.md) · [Workflow handoff](APPLE_SILICON_WORKFLOW_HANDOFF.md)

@@ -1,0 +1,17 @@
+# Apple Silicon workflow handoff
+
+The branch carries the opt-in corrected v3 workflow and a separate experimental v4 directional-mean trainer. The qualified package environment is Apple M4, macOS 26 arm64 and CPython 3.13. GitHub holds the exact source, contracts and source-safe verification. Original inputs, logs, checkpoints, PNGs and wheels remain private on the host.
+
+## Qualified scope
+
+- **Preparation and install.** The packer reproduced the complete 255-view Kitchen target store. Two builds of the v4 offline wheel matched, 67 CPU tests passed, and installed processes reproduced an active update, exact restart, and corrected preview. PLY export preserved every bit of all five SH0 parameter fields. [Installed v4](../phase291_320/PHASE371_INSTALLED_DIRECTIONAL_RESULTS.md)
+- **Directional accuracy.** Independent Kitchen and Room fixed-forward witnesses passed integrated loss and signed gradient checks, including a second active Room row. RGB and unaffected gradients matched byte for byte. [Integrated gradients](../phase291_320/PHASE375_INTEGRATED_DIRECTIONAL_VJP_RESULTS.md)
+- **Recovery and bounds.** Kitchen recovered exactly at step 600 across five edits and two sampler wraps, with 19 directional updates. Room recovered at step 241 across two edits, with 52 directional updates. Both corrected previews reproduced. Step 601 and replay visits above two million refused publication. [Kitchen](../phase291_320/PHASE376_DIRECTIONAL_FULL_BUDGET_RESULTS.md) · [Room](../phase291_320/PHASE380_DIRECTIONAL_ROOM_RESTART_RESULTS.md) · [Replay budget](../phase291_320/PHASE378_DIRECTIONAL_VISIT_BOUNDARY_RESULTS.md) · [Operator recovery](../phase291_320/PHASE360_CORRECTED_RUN_RECOVERY.md)
+
+## Performance decisions
+
+The matched v4/v3 median was 1.00471× on the ordinary camera and 1.05217× on the active camera. The device worklist produced exact plans and gradients and ran slower than the host plan in both captures. Complete renderer compaction preserved the exact frames and gradients and cost 0.861× in Kitchen and 1.695× in Room, failing the two-scene cost gate. [Matched updates](../phase291_320/PHASE374_DIRECTIONAL_THROUGHPUT_RESULTS.md) · [Worklist](../phase291_320/PHASE377_DIRECTIONAL_MECHANISM_RESULTS.md) · [Compaction](../phase291_320/PHASE373_COMPACTION_COST_RESULTS.md)
+
+The isolated shared-projection prototype passed exact native RGB and all five gradients in six cases. Its paired synchronized VJP ratios ranged from 0.905× to 0.981× on the measured cases. [Projection reuse](../phase291_320/PHASE381_PROJECTION_FORK_RESULTS.md)
+
+The earlier elapsed and numerical gates in Phases 332 and 349 remain recorded as failures. Broader reconstruction and Apple Silicon hardware qualification require their own evidence. Native experiments used the machine-wide serial lease and the 15% admission ceiling. [Chronological experiment ledger](EXPERIMENT_LEDGER.md)
