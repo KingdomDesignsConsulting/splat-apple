@@ -15,7 +15,7 @@ import numpy as np
 
 from mlx_gs import prepared_train as v1
 from mlx_gs import prepared_train_streamed as stream
-from mlx_gs.training import keyfix_identity
+from mlx_gs.training import directional_identity, keyfix_identity
 from mlx_gs.training import practical_checkpoint as codec
 
 
@@ -104,14 +104,14 @@ sys.meta_path.insert(0,DenyMLX())
 from mlx_gs.prepared_train_streamed import main
 sys.exit(main(sys.argv[1:]))
 """
-        for version, backend in ((2, v1.BACKEND), (3, keyfix_identity.BACKEND)):
+        for version, backend in ((2, v1.BACKEND), (3, keyfix_identity.BACKEND), (4, directional_identity.BACKEND)):
             self.spec.update(version=version, backend=backend)
             self.reseal()
             out = subprocess.run([sys.executable,"-c",code,*self.args(),"--validate-only"],
                                  capture_output=True,text=True,cwd=Path(__file__).resolve().parents[1],check=True)
             receipt = json.loads(out.stdout)
             self.assertEqual(receipt["identity"], v1.training_identity(self.spec, self.identity))
-            if version == 3:
+            if version in (3, 4):
                 self.assertEqual(receipt["training_descriptor_sha256"], self.identity)
             else:
                 self.assertNotIn("training_descriptor_sha256", receipt)
@@ -203,7 +203,9 @@ sys.exit(main(sys.argv[1:]))
 
     def test_backend_version_pairs_are_exact(self):
         for version, backend in ((1,v1.BACKEND), (2,keyfix_identity.BACKEND),
-                                 (3,v1.BACKEND), (3,"unknown"), (3.0,keyfix_identity.BACKEND)):
+                                 (3,v1.BACKEND), (3,"unknown"), (3.0,keyfix_identity.BACKEND),
+                                 (3,directional_identity.BACKEND), (4,keyfix_identity.BACKEND),
+                                 (4,v1.BACKEND), (4.0,directional_identity.BACKEND)):
             with self.subTest(version=version, backend=backend):
                 self.spec.update(version=version, backend=backend)
                 self.reseal()
@@ -236,6 +238,43 @@ sys.exit(main(sys.argv[1:]))
         self.reseal()
         self.assertEqual(validate(keyfix), 1)
         self.assertEqual(validate(legacy), 0)
+
+    def test_directional_checkpoint_and_preview_are_backend_bound(self):
+        self.spec.update(version=3, backend=keyfix_identity.BACKEND)
+        self.reseal()
+        old_descriptor = dict(self.spec)
+        old_path = self.root / "keyfix.splat"
+        self.save_checkpoint(old_path, 119, keyfix_identity.checkpoint_identity(self.identity))
+
+        self.spec.update(version=4, backend=directional_identity.BACKEND)
+        self.reseal()
+        bound = directional_identity.checkpoint_identity(self.identity)
+        saved = self.root / "directional.splat"
+        self.save_checkpoint(saved, 119, bound)
+
+        def validate(path):
+            return self.cli("--validate-only", "--resume", str(path), "--resume-sha256", digest(path))
+
+        code, receipt = validate(saved)
+        self.assertEqual(code, 0)
+        self.assertEqual(receipt["start_step"], 119)
+        self.assertEqual(receipt["training_descriptor_sha256"], self.identity)
+        self.assertEqual(receipt["identity"], bound)
+        self.assertEqual(validate(old_path)[0], 1)
+        with self.opened() as (descriptor, arrays):
+            spec = v1.preview_descriptor(descriptor, bound, digest(saved), arrays, 16)
+        self.assertEqual((spec["version"], spec["renderer"]), (2, v1.preview.KEYFIX_RENDERER))
+        spec_path = self.root / "preview.json"
+        _, header, _ = v1.preview.load_preview(spec_path, dump(spec_path, spec), saved)
+        self.assertEqual(header["identity"], bound)
+        with self.assertRaisesRegex(ValueError, "Corrected training checkpoint"):
+            v1.preview.validate_descriptor(dict(spec, version=1, renderer=v1.preview.RENDERER))
+        with self.assertRaisesRegex(ValueError, "Wrong checkpoint identity"):
+            v1.preview.validate_descriptor(dict(spec, identity=directional_identity.BACKEND + ":bad"))
+        self.spec = old_descriptor
+        self.reseal()
+        self.assertEqual(validate(saved)[0], 1)
+        self.assertEqual(validate(old_path)[0], 0)
 
     def test_corrected_publication_and_preview_downgrade_rejection(self):
         self.spec.update(version=3, backend=keyfix_identity.BACKEND)
@@ -273,16 +312,21 @@ sys.exit(main(sys.argv[1:]))
         v1.preview.load_preview(forged_path,dump(forged_path,upgrade),legacy)
 
     def test_backend_routes_the_training_session_and_depth_guard_together(self):
-        module = SimpleNamespace(KeyfixShapeSession=object())
-        self.spec.update(version=3, backend=keyfix_identity.BACKEND)
-        self.reseal()
-        bound = keyfix_identity.checkpoint_identity(self.identity)
-        with (patch.dict(sys.modules, {"mlx_gs.training.deterministic_shape_keyfix":module}),
-              patch.object(v1.platform,"system",return_value="Darwin"),
-              patch.object(v1.platform,"machine",return_value="arm64"),
-              patch.object(v1,"train_with_session",return_value=("session","metrics")) as loop):
-            self.assertEqual(v1.train(self.spec,bound,{},1,None), ("session","metrics"))
-            loop.assert_called_once_with(self.spec,bound,{},1,None,module.KeyfixShapeSession,v1.preview.KEYFIX_RENDERER)
+        for version, identity, module_name, cls in (
+            (3, keyfix_identity, "deterministic_shape_keyfix", "KeyfixShapeSession"),
+            (4, directional_identity, "deterministic_shape_directional", "DirectionalShapeSession"),
+        ):
+            session_type = object()
+            module = SimpleNamespace(**{cls: session_type})
+            self.spec.update(version=version, backend=identity.BACKEND)
+            self.reseal()
+            bound = identity.checkpoint_identity(self.identity)
+            with (patch.dict(sys.modules, {"mlx_gs.training." + module_name: module}),
+                  patch.object(v1.platform, "system", return_value="Darwin"),
+                  patch.object(v1.platform, "machine", return_value="arm64"),
+                  patch.object(v1, "train_with_session", return_value=("session", "metrics")) as loop):
+                self.assertEqual(v1.train(self.spec, bound, {}, 1, None), ("session", "metrics"))
+                loop.assert_called_once_with(self.spec, bound, {}, 1, None, session_type, v1.preview.KEYFIX_RENDERER)
 
 
 if __name__ == "__main__":

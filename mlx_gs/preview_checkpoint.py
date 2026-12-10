@@ -16,7 +16,7 @@ from types import SimpleNamespace
 
 import numpy as np
 
-from mlx_gs.training import keyfix_identity
+from mlx_gs.training import directional_identity, keyfix_identity
 from mlx_gs.training import practical_checkpoint as codec
 
 
@@ -73,10 +73,12 @@ def validate_descriptor(descriptor):
     identity = descriptor["identity"]
     if not isinstance(identity, str) or not 0 < len(identity) <= 512 or not identity.isprintable():
         raise ValueError("Invalid expected checkpoint identity")
-    if identity.startswith(keyfix_identity.BACKEND + ":"):
-        keyfix_identity.require_identity(identity)
-        if renderer != KEYFIX_RENDERER:
-            raise ValueError("Corrected training checkpoint requires its corrected preview renderer")
+    for backend_identity in (keyfix_identity, directional_identity):
+        if identity.startswith(backend_identity.BACKEND + ":"):
+            backend_identity.require_identity(identity)
+            if renderer != KEYFIX_RENDERER:
+                raise ValueError("Corrected training checkpoint requires its corrected preview renderer")
+            break
     provenance = descriptor["provenance"]
     require_fields(provenance, ("protocol_sha256", "prepared_sha256"), "provenance")
     if any(not isinstance(digest, str) or SHA256.fullmatch(digest) is None

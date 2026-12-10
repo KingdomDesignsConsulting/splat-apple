@@ -15,7 +15,7 @@ import numpy as np
 
 from mlx_gs import pack_prepared_streamed as packer
 from mlx_gs import prepared_train, prepared_train_streamed
-from mlx_gs.training import keyfix_identity, practical_checkpoint
+from mlx_gs.training import directional_identity, keyfix_identity, practical_checkpoint
 
 
 class PackPreparedStreamedTest(unittest.TestCase):
@@ -103,6 +103,13 @@ class PackPreparedStreamedTest(unittest.TestCase):
         self.assertEqual(result["identity"], corrected["checkpoint_identity"])
         self.assertEqual(result["training_descriptor_sha256"], corrected["descriptor_sha256"])
         self.assertEqual(result["target_validation"], "all_views")
+
+        directional = packer.pack(self.source, manifest, source_digest, self.root / "directional",
+                                  backend=directional_identity.BACKEND)
+        self.assertEqual(directional["descriptor_version"], 4)
+        self.assertEqual(directional["prepared_sha256"], ordinary["prepared_sha256"])
+        self.assertEqual(directional["checkpoint_identity"],
+                         directional_identity.checkpoint_identity(directional["descriptor_sha256"]))
 
     def test_authenticates_png_and_jpeg_as_exact_rgb_from_owned_source_bytes(self):
         from PIL import Image

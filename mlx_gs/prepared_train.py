@@ -17,7 +17,7 @@ from zipfile import BadZipFile, ZIP_STORED, ZipFile
 import numpy as np
 
 from mlx_gs import preview_checkpoint as preview
-from mlx_gs.training import keyfix_identity
+from mlx_gs.training import directional_identity, keyfix_identity
 from mlx_gs.training import practical_checkpoint as codec
 
 
@@ -35,7 +35,7 @@ def validate_descriptor(descriptor, *, streamed=False):
     preview.require_fields(descriptor, ("version", "backend", "prepared_sha256", "protocol_sha256", "size",
                                         "seed", "views", "sampler_order"), "training descriptor")
     preview_format(descriptor)
-    if descriptor["version"] not in ((2, 3) if streamed else (1,)):
+    if descriptor["version"] not in ((2, 3, 4) if streamed else (1,)):
         raise ValueError("Training descriptor version does not match the prepared storage format")
     for key in ("prepared_sha256", "protocol_sha256"):
         value = descriptor[key]
@@ -68,19 +68,23 @@ def preview_format(descriptor):
     if type(version) is int:
         if version in (1, 2) and backend == BACKEND:
             return 1, preview.RENDERER
-        if version == 3 and backend == keyfix_identity.BACKEND:
+        if (version, backend) in ((3, keyfix_identity.BACKEND), (4, directional_identity.BACKEND)):
             return 2, preview.KEYFIX_RENDERER
     raise ValueError("Unsupported training descriptor version or backend")
 
 
 def training_identity(descriptor, descriptor_sha256):
     _, renderer = preview_format(descriptor)
+    if descriptor["backend"] == directional_identity.BACKEND:
+        return directional_identity.checkpoint_identity(descriptor_sha256)
     return keyfix_identity.checkpoint_identity(descriptor_sha256) if renderer == preview.KEYFIX_RENDERER else descriptor_sha256
 
 
 def preview_descriptor(descriptor, identity, checkpoint_sha256, arrays, index):
     version, renderer = preview_format(descriptor)
-    if renderer == preview.KEYFIX_RENDERER:
+    if descriptor["backend"] == directional_identity.BACKEND:
+        directional_identity.require_identity(identity)
+    elif renderer == preview.KEYFIX_RENDERER:
         keyfix_identity.require_identity(identity)
     return dict(version=version, renderer=renderer, checkpoint_sha256=checkpoint_sha256, identity=identity,
                 provenance={key: descriptor[key] for key in ("protocol_sha256", "prepared_sha256")},
@@ -168,7 +172,9 @@ def train(descriptor, identity, arrays, steps, resume):
     if platform.system() != "Darwin" or platform.machine() != "arm64":
         raise RuntimeError("Prepared training requires Apple Silicon")
     _, renderer = preview_format(descriptor)
-    if renderer == preview.KEYFIX_RENDERER:
+    if descriptor["backend"] == directional_identity.BACKEND:
+        from mlx_gs.training.deterministic_shape_directional import DirectionalShapeSession as session_class
+    elif renderer == preview.KEYFIX_RENDERER:
         from mlx_gs.training.deterministic_shape_keyfix import KeyfixShapeSession as session_class
     else:
         from mlx_gs.training.deterministic_shape import DeterministicShapeSession as session_class

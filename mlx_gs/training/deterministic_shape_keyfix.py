@@ -19,7 +19,7 @@ from mlx_gs.training.practical_session import PracticalSession
 from mlx_gs.training.separable_loss import loss_for
 
 
-def render(params, camera):
+def render(params, camera, *, directional=False):
     """Render SH0 with the corrected tile plan shared by forward and backward."""
     height, width = camera.H, camera.W
     n = params["means"].shape[0]
@@ -69,24 +69,64 @@ def render(params, camera):
     forward = forward_kernels()[0]
     pixels = height * width
 
-    @mx.custom_function
-    def raster(m, q, o, c, scales, quaternions):
+    def raster_forward(m, q, o, c):
         return forward(
             inputs=[m, q, o, c, ids, offsets, background, spec],
             output_shapes=[(height, width, 3)], output_dtypes=[mx.float32],
             grid=(pixels, 1, 1), threadgroup=(min(pixels, 128), 1, 1),
         )[0]
 
+    opacity = mx.sigmoid(params["opacities"])
+    scales, quaternions = params["scales"], params["quaternions"]
+    if directional:
+        from mlx_gs.training import directional_mean
+
+        selected = directional_mean.eligibility(mx.stop_gradient(covariances), mx.stop_gradient(depths), clamped)
+        if bool(mx.any(selected).item()):
+            @mx.custom_function
+            def directional_raster(m, q, o, c, s, r, world_means):
+                return raster_forward(m, q, o, c)
+
+            @directional_raster.vjp
+            def directional_vjp(primals, cotangent, _output):
+                projected = primals[:6]
+                world_means = primals[6]
+                local_inputs = {**projection_input, "means": world_means}
+                d_m, d_q, d_o, d_c, d_s, d_r = _backward(
+                    projected, cotangent, local_inputs, camera, ids, offsets, spec, clamped
+                )
+
+                def original_geometry(world):
+                    center, covariance, *_ = project({**local_inputs, "means": world}, camera)
+                    return center, inverse(covariance)
+
+                _, (ordinary_world,) = mx.vjp(original_geometry, [world_means], [d_m, d_q])
+                mask, direct_world = directional_mean.pullback(
+                    projected, cotangent, camera, ids, offsets, covariances, depths, clamped, selected=selected
+                )
+                # Select after accumulating the complete original position VJP.
+                world = mx.where(mask[:, None], direct_world, ordinary_world)
+                return mx.zeros_like(d_m), mx.zeros_like(d_q), d_o, d_c, d_s, d_r, world
+
+            return directional_raster(mx.stop_gradient(means), mx.stop_gradient(conics),
+                                      opacity, colors, scales, quaternions, params["means"])
+
+    @mx.custom_function
+    def raster(m, q, o, c, scales, quaternions):
+        return raster_forward(m, q, o, c)
+
     @raster.vjp
     def raster_vjp(primals, cotangent, _output):
         return _backward(primals, cotangent, projection_input, camera, ids, offsets, spec, clamped)
 
-    return raster(means, conics, mx.sigmoid(params["opacities"]), colors,
-                  params["scales"], params["quaternions"])
+    return raster(means, conics, opacity, colors, scales, quaternions)
 
 
 class _KeyfixAdaptiveSession(AdaptiveSession):
     """Supply the experimental render objective to the practical population policy."""
+
+    def _render(self, params, camera):
+        return render(params, camera)
 
     def step(self, target, camera):
         snapshots = {
@@ -96,7 +136,7 @@ class _KeyfixAdaptiveSession(AdaptiveSession):
         }
 
         def objective(params):
-            image = render(params, camera)
+            image = self._render(params, camera)
             return loss_for(image, target), image
 
         # Match AdaptiveSession's commit/rollback semantics and leave the selected

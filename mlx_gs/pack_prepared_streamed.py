@@ -11,12 +11,12 @@ import sys
 from tempfile import TemporaryDirectory
 
 from mlx_gs import prepared_train, prepared_train_streamed, preview_checkpoint
-from mlx_gs.training import keyfix_identity
+from mlx_gs.training import directional_identity, keyfix_identity
 
 SOURCE_VERSION = 1
 SOURCE_MANIFEST_LIMIT = 4 * preview_checkpoint.DESCRIPTOR_LIMIT
 SOURCE_ENCODINGS = {"rgb8", "png", "jpeg"}
-TRAINING_FORMATS = {prepared_train.BACKEND: 2, keyfix_identity.BACKEND: 3}
+TRAINING_FORMATS = {prepared_train.BACKEND: 2, keyfix_identity.BACKEND: 3, directional_identity.BACKEND: 4}
 
 
 def canonical_json(value):

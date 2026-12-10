@@ -202,7 +202,7 @@ def main(argv=None):
                            prepared_sha256=descriptor["prepared_sha256"], seed=descriptor["seed"],
                            training_views=len(names), start_step=start,
                            target_validation="all_views" if args.validate_only else "consumed_views")
-            if descriptor["version"] == 3:
+            if descriptor["version"] in (3, 4):
                 receipt["training_descriptor_sha256"] = args.descriptor_sha256
             if args.resume_sha256:
                 receipt["resume_sha256"] = args.resume_sha256
