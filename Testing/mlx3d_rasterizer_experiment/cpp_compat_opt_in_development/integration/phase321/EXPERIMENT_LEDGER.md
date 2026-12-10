@@ -317,3 +317,9 @@ Two exact-source builds of the private 27-module wheel agreed byte for byte. An 
 The isolated float32 emulator replaces the conditioned mean pullback after the existing projected reduction. Independent float64 derivatives from the same cotangent agreed with all four stage-local cases. The deterministic signed full fixed-native-forward comparison still exceeded tolerance by about 8.5%. The separate fully float64 projection changed the underlying forward reference. Serial and balanced CPU summation controls showed that accumulated projected precision can materially affect the signed result. The full product gate remains open.
 
 [Reduced pullback contract](../phase291_320/PHASE362_REDUCED_MEAN_PULLBACK_CONTRACT.md) · [Independent transport and reduction controls](../phase291_320/PHASE362_MEAN_TRANSPORT_DIAGNOSTIC.md)
+
+## Phase 365 decomposition of the remaining signed world-mean error
+
+The CPU replay held the Phase 355 native forward inputs and signed image cotangent fixed. With modeled float32 pixel arithmetic, a grouped projected sum gave a 0.789 tolerance ratio and per-pixel directional mean contraction gave 0.485. A float64 sum of the same modeled projected terms gave 0.347. These comparisons identify sensitivity to both term arithmetic and accumulation. The exact native SIMD, fused arithmetic and transfer behavior remains a separate physical test. The captured deterministic projected result still misses under the fixed reference.
+
+[Signed residual results](../phase291_320/PHASE365_SIGNED_PRODUCT_DECOMPOSITION_RESULTS.md)
