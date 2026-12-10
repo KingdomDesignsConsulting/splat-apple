@@ -375,3 +375,9 @@ The new descriptor selects a separate backend and checkpoint identity while usin
 Four subsequent literal CLI processes reproduced the alternating training sequence and step-120 edit (78 clones, 50 splits, 128 prunes). The uninterrupted and restarted step-121 model bytes, all 19 arrays, optimizer and RNG state, and public corrected preview matched. Peak literal process RSS was 178,814,976 bytes. All ten samples admitted at 0% under the 15% shared guard. Incompatible v3/v4 restore was rejected.
 
 [Directional backend](../phase291_320/PHASE369_DIRECTIONAL_BACKEND_CONTRACT.md) · [Native restart result](../phase291_320/PHASE369_DIRECTIONAL_RESTART_RESULTS.md) · [Independent readback](../phase291_320/phase369_directional_restart_readback.json)
+
+## Phase 375 integrated directional gradient across independent scenes
+
+Actual v3 and v4 backward calls used the retained Kitchen and Room projections and cotangents. Both forward frames, all four other parameter gradients, and every unselected position gradient matched exactly. All six selected row and cotangent comparisons met the frozen fixed-native-forward tolerance. Kitchen signed measured 0.405×, and both Room rows were below 0.000138×, including the 16-tile worklist. The separate fully float64 world-projected Kitchen comparison still fell outside tolerance.
+
+[Integrated robustness result](../phase291_320/PHASE375_INTEGRATED_DIRECTIONAL_VJP_RESULTS.md) · [Independent readback](../phase291_320/phase375_integrated_directional_vjp_readback.json)
