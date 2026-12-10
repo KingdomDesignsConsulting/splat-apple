@@ -367,3 +367,11 @@ An independent cropped-tile quadratic bound proposed excluding only interactions
 One admitted M4 worker evaluated the existing Metal alpha helper on all 102,693,376 in-bounds pixel visits in the nominated interactions. Every value was below cutoff. All 4,352 positive witness visits reached cutoff on retained interactions. Survivors kept their original order and both complete native float32 frames matched the original bytes. The original cap accounting and depth normalization remained fixed. The nominations were precomputed, so this verifies the archived forward paths and leaves net filter cost unmeasured.
 
 [Native omission evidence](../phase291_320/PHASE372_NATIVE_ALPHA_OMISSION_RESULTS.md)
+
+## Phase 369 experimental version-4 directional trainer
+
+The new descriptor selects a separate backend and checkpoint identity while using the same streamed storage and corrected preview. A bounded tile replay preserves the native order. In the M4 activation probe the selected position row used the exact directional gradient and persisted a fresh Adam update. All other gradients, forward RGB and loss matched the independently initialized v3 control. The ordinary camera had zero selected rows and matched all five gradients exactly.
+
+Four subsequent literal CLI processes reproduced the alternating training sequence and step-120 edit (78 clones, 50 splits, 128 prunes). The uninterrupted and restarted step-121 model bytes, all 19 arrays, optimizer and RNG state, and public corrected preview matched. Peak literal process RSS was 178,814,976 bytes. All ten samples admitted at 0% under the 15% shared guard. Incompatible v3/v4 restore was rejected.
+
+[Directional backend](../phase291_320/PHASE369_DIRECTIONAL_BACKEND_CONTRACT.md) · [Native restart result](../phase291_320/PHASE369_DIRECTIONAL_RESTART_RESULTS.md) · [Independent readback](../phase291_320/phase369_directional_restart_readback.json)
