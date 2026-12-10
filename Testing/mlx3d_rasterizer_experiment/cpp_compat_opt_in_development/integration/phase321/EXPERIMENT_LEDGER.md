@@ -387,3 +387,15 @@ Actual v3 and v4 backward calls used the retained Kitchen and Room projections a
 Two exact-source builds of the 30-module wheel agreed byte for byte. An offline isolated install passed 67 CPU tests, validated the four retained backend forms, rejected all six mixed v4 restore directions, and checked preview/export identity and the exact 4,096-row PLY. Three serialized M4 CLI processes reproduced the installed active first update, the step-119 to step-121 restart through the real population edit, and the corrected preview. Independent readback verified the loaded module hashes, every checkpoint tensor, the source and restored checkpoint bytes, the selected parameter and Adam moment, and the decoded PNG. All six GPU admission readings were 0%.
 
 [Installed directional result](../phase291_320/PHASE371_INSTALLED_DIRECTIONAL_RESULTS.md) · [Readback](../phase291_320/phase371_installed_directional_readback.json)
+
+## Phase 373 compaction cost and exact forward
+
+The float32 diagnostic proposed only slots inside the native-verified omission set. Every compact list preserved the protected witnesses and original survivor order, with byte-identical full native RGB. Six paired candidate/baseline measurements included eligibility, compaction, allocations, synchronization and render. The median paired ratio was 0.861× on Kitchen and 1.695× on Room, so the frozen two-scene cost gate failed. The original cap remained charged.
+
+[Compaction timing and exactness](../phase291_320/PHASE373_COMPACTION_COST_RESULTS.md)
+
+## Phase 374 matched native directional-step cost
+
+Seven matched warm pairs per camera started from independently fresh identical states outside the stopwatch. The ordinary v4/v3 median paired ratio was 1.00471×. In the active case it was 1.05217× with one selected row and 310 tile visits. Paired forwards, loss and unaffected gradient bytes matched. The time covers a synchronized update on each measured camera and preserves the separate Phase 332 elapsed and Phase 349 numerical decisions.
+
+[Matched timing results](../phase291_320/PHASE374_DIRECTIONAL_THROUGHPUT_RESULTS.md)
