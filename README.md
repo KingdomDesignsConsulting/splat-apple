@@ -162,7 +162,7 @@ Supply the same descriptor and prepared directory on resume, with `--resume run-
 
 Create the stream bundle off-GPU with `python -m mlx_gs.pack_prepared_streamed` from a normalized geometry NPZ and an authenticated ordered training manifest. [Bundle authoring command and source format](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE350_STREAMED_BUNDLE_AUTHORING.md)
 
-[Storage contract](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Corrected workflow and reproducibility](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE345_CORRECTED_STREAMED_WORKFLOW.md)
+[Recovery after an interrupted run](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE360_CORRECTED_RUN_RECOVERY.md) · [Storage contract](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Corrected workflow and reproducibility](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE345_CORRECTED_STREAMED_WORKFLOW.md)
 
 ## Benchmarking
 To compare the performance of all implementations on your specific hardware:
