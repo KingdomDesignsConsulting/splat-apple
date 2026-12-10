@@ -119,6 +119,8 @@ The original preview descriptor uses `version: 1` and `renderer: "bounded-sh0-v1
 
 Preview uses the bounded SH0 Metal forward renderer. Both versions enforce raster, projection and tile interaction bounds. Version 1 also rejects depths that would overflow its packed tile key.
 
+The CPU command `python -m mlx_gs.export_checkpoint_ply` exports the authenticated checkpoint's five SH0 parameter arrays to binary PLY. It uses the same preview descriptor for authentication. [Exporter command and field mapping](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE354_CHECKPOINT_PLY_EXPORT.md)
+
 ## Prepared SH0 training and resume on Apple Silicon
 
 The prepared trainer accepts a training-only NumPy bundle and a byte-pinned descriptor. Validate these inputs on CPU with `--validate-only`, or train a fixed number of additional steps into a new directory.

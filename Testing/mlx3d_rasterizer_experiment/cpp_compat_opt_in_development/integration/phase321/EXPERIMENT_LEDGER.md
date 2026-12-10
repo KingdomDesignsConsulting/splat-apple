@@ -251,3 +251,9 @@ The CPU packer converts an authenticated ordered training manifest and normalize
 A fresh ordinary packer invocation reassembled the 640 × 480 Kitchen store from its authenticated frames. All 255 targets, all 16 shards, the target index, geometry and corrected descriptor matched exactly. The ordinary streamed validation command then authenticated the complete store and the existing corrected step-119 checkpoint. The crossover measured input interoperability on CPU.
 
 [Source authoring contract](../phase291_320/PHASE350_STREAMED_BUNDLE_AUTHORING.md) · [Full-scene crossover](../phase291_320/PHASE357_STREAMED_INGESTION_RESULTS.md)
+
+## Phase 354 authenticated checkpoint-to-PLY export
+
+The optional CPU exporter validates the original checkpoint and descriptor, writes the existing 17-field little-endian PLY layout, and commits a receipt for a new output directory. Independent parsing preserved every bit of the five parameter arrays for the 4,096-row corrected Kitchen checkpoint and a synthetic 100,000-row codec-limit checkpoint. Median fresh-process export times were 59.0 ms and 87.3 ms, respectively. Six CPU regression tests passed, including wire format, the row limit and publication failures. This qualifies parameter interchange.
+
+[Export contract](../phase291_320/PHASE354_CHECKPOINT_PLY_EXPORT.md) · [Independent byte readback](../phase291_320/phase354_export_ply_readback.json)
