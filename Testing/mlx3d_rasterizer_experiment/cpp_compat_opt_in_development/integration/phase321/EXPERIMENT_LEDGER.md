@@ -413,3 +413,9 @@ The observed 600-update run used the directional worklist on 19 updates across 1
 An authenticated one-step experimental v4 CLI used a synthetic single tile with 1,415 selected interactions. The original list fit the raster limit, and the directional replay charged 2,002,225 visits. The native process returned exit 1 with the exact two-million-visit error, empty stdout and no output directory. Independent readback verified the fixture and control arithmetic and the shared lease. The below-ceiling 1,414-row control was checked on CPU.
 
 [Replay budget refusal and readback](../phase291_320/PHASE378_DIRECTIONAL_VISIT_BOUNDARY_RESULTS.md)
+
+## Phase 377 worklist cost and staged directional mechanism
+
+Both native paths produced identical worklists, row ordering, offsets and directional gradients on the two frozen scenes. In seven matched pairs per scene, the device worklist plan cost 1.419× the existing host plan in Kitchen and 5.497× in Room. The separately synchronized ordinary projection VJP was the largest measured isolated component, at 2.693 ms and 1.701 ms. Those component timings describe the fenced diagnostic and cannot be summed into a full-step time. Keep the existing host worklist and focus further investigation on reusing the projection graph.
+
+[Mechanism measurements](../phase291_320/PHASE377_DIRECTIONAL_MECHANISM_RESULTS.md)

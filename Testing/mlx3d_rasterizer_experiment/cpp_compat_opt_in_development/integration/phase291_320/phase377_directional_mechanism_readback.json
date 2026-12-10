@@ -1,0 +1,335 @@
+{
+  "phase": "377",
+  "status": "VERIFIED",
+  "github_source_commit": "87a7b11fe48dadbb21af74e945e756a4256d4be1",
+  "source_git_tree": "a742b78bf68ea4c973f54f7319775a7bbaef7ea2",
+  "verified_source_files": 40,
+  "native_report_sha256": "a9c07478a2625aa886e307a123ea3766ce3d6bb3f4dbb9d45f33a35d6b10cb6c",
+  "integrated_report_sha256": "13416e25fac0d4d7f263a83978a93c9312a8a341eb9d9ff02a9d47b7d0c106fa",
+  "all_gate_readings_pct": [
+    0,
+    0
+  ],
+  "peak_gpu_admitted_pct": 0,
+  "cases": {
+    "kitchen": {
+      "scene": "kitchen",
+      "selected_rows": [
+        713
+      ],
+      "raw_interactions": 668797,
+      "selected_interactions": 1,
+      "checked_tile_visits": 310,
+      "staged_directional_matches_production": true,
+      "device_plan_and_directional_result_exact": true,
+      "ordinary_baseline_matches_retained": true,
+      "plan_sha256": [
+        "929fbd0a58ed40a5307c1ed15bb32a945adb9374475b4731f08e785f5b3e955c",
+        "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119",
+        "dcc2a97edbe76184febddf67d9e6c84251c2b70dfe75b72a23c0235e7d07e71d"
+      ],
+      "directional_gradient_sha256": "be1b0fe532489e2d9a612e915fac130a5bad939b048de979e705887a661ab097",
+      "ordinary_gradient_sha256": "fecd12a3b5f00d3b495e0c2d875c0591df93d3a2956158676e9bc408fd185321",
+      "timings": {
+        "eligibility_and_any_fence": {
+          "samples_ns": [
+            195834,
+            206166,
+            190708,
+            192458,
+            286125,
+            175000,
+            180625
+          ],
+          "median_ms": 0.192458
+        },
+        "ordinary_world_projection_vjp_fenced": {
+          "samples_ns": [
+            2766916,
+            2721834,
+            2738333,
+            2693042,
+            2345667,
+            2159959,
+            2376000
+          ],
+          "median_ms": 2.693042
+        },
+        "host_plan_fenced": {
+          "samples_ns": [
+            829125,
+            779917,
+            745959,
+            806625,
+            757958,
+            788666,
+            734291
+          ],
+          "median_ms": 0.779917
+        },
+        "experimental_device_plan_fenced": {
+          "samples_ns": [
+            1156875,
+            1144125,
+            1134167,
+            1187292,
+            1034083,
+            1079917,
+            1041750
+          ],
+          "median_ms": 1.134167
+        },
+        "host_materialize_mask_ids_offsets": {
+          "samples_ns": [
+            2083,
+            1000,
+            2167,
+            1041,
+            2292,
+            875,
+            1917
+          ],
+          "median_ms": 0.001917
+        },
+        "host_stable_worklist": {
+          "samples_ns": [
+            739833,
+            686417,
+            775250,
+            766666,
+            769834,
+            750708,
+            720625
+          ],
+          "median_ms": 0.750708
+        },
+        "host_plan_array_materialization": {
+          "samples_ns": [
+            4208,
+            4167,
+            4542,
+            4208,
+            4291,
+            3792,
+            3958
+          ],
+          "median_ms": 0.004208
+        },
+        "directional_factors_and_finite_fence": {
+          "samples_ns": [
+            295209,
+            508542,
+            281459,
+            502083,
+            266125,
+            504584,
+            266208
+          ],
+          "median_ms": 0.295209
+        },
+        "tile_replay_separately_fenced": {
+          "samples_ns": [
+            510375,
+            509583,
+            502125,
+            462500,
+            430250,
+            427208,
+            423875
+          ],
+          "median_ms": 0.4625
+        },
+        "ordered_reduction_and_finite_fence": {
+          "samples_ns": [
+            252500,
+            248583,
+            239833,
+            245833,
+            235500,
+            235458,
+            243458
+          ],
+          "median_ms": 0.243458
+        }
+      },
+      "warmups": 2,
+      "samples": 7,
+      "final_allocator": {
+        "active": 7930680,
+        "peak": 14672712,
+        "cache": 12250862,
+        "rss": 113704960
+      },
+      "paired_device_over_host_ratios": [
+        1.3952962460425147,
+        1.4669830251167753,
+        1.520414660859377,
+        1.4719256159925616,
+        1.3643011881924856,
+        1.3692957475027452,
+        1.4187154683905971
+      ],
+      "median_paired_device_over_host": 1.4187154683905971
+    },
+    "room": {
+      "scene": "room",
+      "selected_rows": [
+        298,
+        2209
+      ],
+      "raw_interactions": 64085,
+      "selected_interactions": 32,
+      "checked_tile_visits": 37032,
+      "staged_directional_matches_production": true,
+      "device_plan_and_directional_result_exact": true,
+      "ordinary_baseline_matches_retained": true,
+      "plan_sha256": [
+        "19f944fad7398f2cd9baf824651b49bd334d122f9c13972ff200b5b1c1ffe6ac",
+        "caeda60861bc9f32f375b2fe0aef9f8cfe74cca6edb38fad5e44abe67bf12b07",
+        "d3ff15f6c10673ee6188c6a741abdb2d61c292541f000ef4b03e6d0ecef8c5ee"
+      ],
+      "directional_gradient_sha256": "651e97ea8684152d402019b061c5b4cf7904991b051bd502b0c893775b18a52d",
+      "ordinary_gradient_sha256": "9e96cbf8bdb0d9fc689050052a222640bad2802353c75522d783b0a5c6e4ad18",
+      "timings": {
+        "eligibility_and_any_fence": {
+          "samples_ns": [
+            163541,
+            176500,
+            169625,
+            173791,
+            177542,
+            173000,
+            175416
+          ],
+          "median_ms": 0.173791
+        },
+        "ordinary_world_projection_vjp_fenced": {
+          "samples_ns": [
+            1931042,
+            1756334,
+            1750709,
+            1700875,
+            1658125,
+            1689167,
+            1666584
+          ],
+          "median_ms": 1.700875
+        },
+        "host_plan_fenced": {
+          "samples_ns": [
+            120417,
+            111667,
+            114542,
+            108000,
+            109708,
+            115083,
+            114250
+          ],
+          "median_ms": 0.11425
+        },
+        "experimental_device_plan_fenced": {
+          "samples_ns": [
+            628833,
+            670375,
+            623000,
+            664250,
+            603083,
+            657875,
+            606458
+          ],
+          "median_ms": 0.628833
+        },
+        "host_materialize_mask_ids_offsets": {
+          "samples_ns": [
+            1959,
+            917,
+            1875,
+            833,
+            1000,
+            1000,
+            2042
+          ],
+          "median_ms": 0.001
+        },
+        "host_stable_worklist": {
+          "samples_ns": [
+            103250,
+            99292,
+            100959,
+            98458,
+            99958,
+            100542,
+            104125
+          ],
+          "median_ms": 0.100542
+        },
+        "host_plan_array_materialization": {
+          "samples_ns": [
+            4500,
+            3834,
+            4083,
+            3792,
+            3917,
+            4041,
+            4167
+          ],
+          "median_ms": 0.004041
+        },
+        "directional_factors_and_finite_fence": {
+          "samples_ns": [
+            249709,
+            256625,
+            253167,
+            258708,
+            241375,
+            251959,
+            249459
+          ],
+          "median_ms": 0.251959
+        },
+        "tile_replay_separately_fenced": {
+          "samples_ns": [
+            235083,
+            241625,
+            238041,
+            236833,
+            224584,
+            224209,
+            232375
+          ],
+          "median_ms": 0.235083
+        },
+        "ordered_reduction_and_finite_fence": {
+          "samples_ns": [
+            232250,
+            231291,
+            232000,
+            215458,
+            235209,
+            217208,
+            213542
+          ],
+          "median_ms": 0.231291
+        }
+      },
+      "warmups": 2,
+      "samples": 7,
+      "final_allocator": {
+        "active": 2997320,
+        "peak": 14672712,
+        "cache": 17185374,
+        "rss": 118145024
+      },
+      "paired_device_over_host_ratios": [
+        5.222128104835696,
+        6.003340288536452,
+        5.439052923818338,
+        6.150462962962963,
+        5.497165202173041,
+        5.716526333168235,
+        5.308166301969365
+      ],
+      "median_paired_device_over_host": 5.497165202173041
+    }
+  }
+}
