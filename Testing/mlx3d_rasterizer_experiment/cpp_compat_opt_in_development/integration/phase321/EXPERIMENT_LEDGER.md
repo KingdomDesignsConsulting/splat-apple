@@ -323,3 +323,9 @@ The isolated float32 emulator replaces the conditioned mean pullback after the e
 The CPU replay held the Phase 355 native forward inputs and signed image cotangent fixed. With modeled float32 pixel arithmetic, a grouped projected sum gave a 0.789 tolerance ratio and per-pixel directional mean contraction gave 0.485. A float64 sum of the same modeled projected terms gave 0.347. These comparisons identify sensitivity to both term arithmetic and accumulation. The exact native SIMD, fused arithmetic and transfer behavior remains a separate physical test. The captured deterministic projected result still misses under the fixed reference.
 
 [Signed residual results](../phase291_320/PHASE365_SIGNED_PRODUCT_DECOMPOSITION_RESULTS.md)
+
+## Phase 363 isolated native reduced mean pullback
+
+One guarded M4 worker replayed the retained projected cotangents through the standalone stable mean kernel. Both fixed-native-forward signed comparisons met tolerance (0.884× atomic and 0.940× deterministic). All stage-local comparisons passed and all 4,095 unselected rows retained identical bytes for each capture. The ordinary, conditioned and determinant-floor controls confirmed eligibility and bypass. The fully float64 world-projected products remained outside tolerance. The original Phase 349 result remains a failed comparison. This is a result on one retained witness.
+
+[Native results](../phase291_320/PHASE363_NATIVE_REDUCED_MEAN_VJP_RESULTS.md) · [Readback](../phase291_320/phase363_native_mean_vjp_readback.json)
