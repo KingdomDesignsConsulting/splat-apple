@@ -281,3 +281,9 @@ The CPU fault matrix found that preview could report a directory-sync failure wi
 The frozen 640 × 480 fixture completed 600 uninterrupted updates and a separate continuation from the authenticated step-121 checkpoint through 239, 255, 510 and 600. All 600 sampled view indices, both sampler wraps, the five nonempty edit events, lineage, optimizer, RNG, all 19 tensors and the final bytes matched. The public preview bound to the exact endpoint frame and decoded PNG. A CPU attempt to resume step 600 for one more update was rejected without publishing output. The uninterrupted loop took 52.696 s and the six fresh processes peaked at 228,327,424 bytes RSS. The shared guard preserved the first incomplete admission attempt and admitted the fresh retry after the interfering process exited.
 
 [Full-budget results](../phase291_320/PHASE353_FULL_BUDGET_RESTART_RESULTS.md) · [Readback](../phase291_320/phase353_full_budget_readback.json)
+
+## Phase 351 exact renderer interaction limit
+
+Two isolated M4 preview commands used analytic 6,061-Gaussian fixtures differing by 20 tile interactions. At 2,000,000 interactions, the corrected renderer produced the expected RGB code on every decoded pixel. At 2,000,020 it emitted the expected capacity error and exit 1, with empty stdout and no output. Independent inspection verified the actual output and the lease. The two-million limit remains fixed.
+
+[Exact-boundary results](../phase291_320/PHASE351_PREVIEW_CAPACITY_BOUNDARY_RESULTS.md) · [Native readback](../phase291_320/phase351_preview_capacity_m4_readback.json)
