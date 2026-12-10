@@ -1,11 +1,18 @@
 # Recover an interrupted corrected streamed run
 
-Use this procedure for the opt-in `deterministic-sh0-keyfix-v2` backend. It uses the existing streamed training and preview commands. Default training continues through its own entry point and checkpoint rules.
+Use this procedure for either opt-in corrected streamed backend. Keep the profile from the original prepared descriptor.
+
+| Training descriptor version | Backend and checkpoint identity prefix |
+| --- | --- |
+| 3 | `deterministic-sh0-keyfix-v2` |
+| 4 | `deterministic-sh0-directional-mean-v3` |
+
+The checkpoint identity is the backend name followed by a colon and the exact training descriptor SHA-256.
 
 ## Identify the completed segment
 
-1. Keep the original v3 `descriptor.json` and `prepared/` store together. Obtain the exact training descriptor SHA-256 from the trusted preparation receipt, such as `packed-run/receipt.json` from the streamed packer. The checkpoint identity is `deterministic-sh0-keyfix-v2:<training descriptor SHA-256>`.
-2. In the output of a known run, find `receipt.json` alongside `model.splat` and `preview.json`. The training receipt is the completion marker. Check for `status: "PASS"`, `mode: "training"`, `version: 3`, the corrected backend, and the original `training_descriptor_sha256`. Use the receipt from your trusted execution or compare it with an independently recorded receipt digest. The preparation and completed-run receipts supply the required hashes without separate run notes.
+1. Keep the original `descriptor.json` and `prepared/` store together. Obtain the exact training descriptor SHA-256 from the trusted preparation receipt, such as `packed-run/receipt.json` from the streamed packer.
+2. In the output of a known run, find `receipt.json` alongside `model.splat` and `preview.json`. The training receipt is the completion marker. Check for `status: "PASS"`, `mode: "training"`, the original version and backend, and the original `training_descriptor_sha256`. Use the receipt from your trusted execution or compare it with an independently recorded receipt digest. The preparation and completed-run receipts supply the required hashes without separate run notes.
 3. Leave any output directory without its completion marker in place. For a retry, use the last verified completed segment and a fresh output directory. If several known segments are available, validate each against the same prepared inputs and use the highest authenticated absolute step on the intended branch. Two different checkpoints at the same highest step require a branch choice.
 
 ## Authenticate on CPU
@@ -39,4 +46,4 @@ python -m mlx_gs.prepared_train_streamed \
 
 Step 600 is the training endpoint. Keep its completed artifacts for preview or [PLY export](PHASE354_CHECKPOINT_PLY_EXPORT.md). The validated workflow rejects an additional update at that step before native training and leaves the requested output path absent.
 
-[Process-death verification](PHASE348_PUBLICATION_FAULT_RESULTS.md) · [Full-budget recovery and step-limit verification](PHASE353_FULL_BUDGET_RESTART_RESULTS.md)
+[Process-death verification](PHASE348_PUBLICATION_FAULT_RESULTS.md) · [Version-3 full-budget verification](PHASE353_FULL_BUDGET_RESTART_RESULTS.md) · [Version-4 full-budget verification](PHASE376_DIRECTIONAL_FULL_BUDGET_RESULTS.md)

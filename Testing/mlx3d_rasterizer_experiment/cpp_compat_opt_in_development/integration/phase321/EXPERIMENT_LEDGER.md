@@ -399,3 +399,11 @@ The float32 diagnostic proposed only slots inside the native-verified omission s
 Seven matched warm pairs per camera started from independently fresh identical states outside the stopwatch. The ordinary v4/v3 median paired ratio was 1.00471×. In the active case it was 1.05217× with one selected row and 310 tile visits. Paired forwards, loss and unaffected gradient bytes matched. The time covers a synchronized update on each measured camera and preserves the separate Phase 332 elapsed and Phase 349 numerical decisions.
 
 [Matched timing results](../phase291_320/PHASE374_DIRECTIONAL_THROUGHPUT_RESULTS.md)
+
+## Phase 376 full-budget directional recovery
+
+Seven admitted M4 processes qualified the experimental v4 backend on the authenticated 255-view, 640 × 480 Kitchen stream. The observed reference and five cold literal training segments matched all 600 sampler exposures, both wraps, and all five nonempty edit events. The step-600 model bytes, 19 tensors, optimizer, RNG, lineage and corrected preview matched exactly. The genuine step-601 request refused publication at the authenticated limit.
+
+The observed 600-update run used the directional worklist on 19 updates across 18 camera slots, from step 4 through step 597. The largest worklist selected two rows and charged 864 tile visits. All 14 launch samples admitted at 0% against the shared 15% ceiling.
+
+[Full-budget directional results](../phase291_320/PHASE376_DIRECTIONAL_FULL_BUDGET_RESULTS.md) · [Readback](../phase291_320/phase376_directional_full_budget_readback.json)
