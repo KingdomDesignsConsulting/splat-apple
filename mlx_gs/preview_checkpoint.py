@@ -20,6 +20,7 @@ from mlx_gs.training import practical_checkpoint as codec
 
 
 RENDERER = "bounded-sh0-v1"
+KEYFIX_RENDERER = "bounded-sh0-keyfix-v2"
 DESCRIPTOR_LIMIT = 16_384
 MAX_SIDE = 1024
 MAX_LIVE_CACHE = 13 * 2**30
@@ -65,7 +66,8 @@ def finite_number(value):
 def validate_descriptor(descriptor):
     require_fields(descriptor, ("version", "renderer", "checkpoint_sha256", "identity", "provenance", "camera"),
                    "descriptor")
-    if type(descriptor["version"]) is not int or descriptor["version"] != 1 or descriptor["renderer"] != RENDERER:
+    version, renderer = descriptor["version"], descriptor["renderer"]
+    if type(version) is not int or (version, renderer) not in ((1, RENDERER), (2, KEYFIX_RENDERER)):
         raise ValueError("Unsupported preview descriptor version or renderer")
     identity = descriptor["identity"]
     if not isinstance(identity, str) or not 0 < len(identity) <= 512 or not identity.isprintable():
@@ -113,17 +115,21 @@ def load_preview(descriptor_path, descriptor_sha256, checkpoint_path):
     return descriptor, header, {key: arrays["parameter_" + key] for key in codec.FIELDS}
 
 
-def check_depth_quantization(depths, visible, *, xp):
-    """Reject views that can carry a legacy float32 depth bin into the tile ID."""
+def check_depth_quantization(depths, visible, *, xp, renderer=RENDERER):
+    """Require a finite depth interval and enforce the selected packing rule."""
+    if renderer not in (RENDERER, KEYFIX_RENDERER):
+        raise ValueError("Unsupported preview renderer")
     if not bool(xp.all(xp.isfinite(depths)).item()):
         raise ValueError("Projected depths are nonfinite")
     if not bool(xp.any(visible).item()):
         return
     lower, upper = xp.min(depths), xp.max(depths)
-    farthest = xp.max(xp.where(visible, depths, -float("inf")))
     span = upper - lower
     if not bool(xp.isfinite(span).item()):
         raise ValueError("Projected depth span is nonfinite")
+    if renderer == KEYFIX_RENDERER:
+        return  # The corrected planner saturates the integer depth before packing.
+    farthest = xp.max(xp.where(visible, depths, -float("inf")))
     # Use the same float32 intermediates and rounded multiplier as tile_plan.
     epsilon = xp.array(1e-6, dtype=xp.float32)
     multiplier = xp.array(0xFFFFFFFF, dtype=xp.float32)
@@ -133,14 +139,19 @@ def check_depth_quantization(depths, visible, *, xp):
 
 
 def render_frame(descriptor, params):
-    """Render one authenticated prepared camera using the existing bounded Metal forward path."""
+    """Render one authenticated prepared camera using its named bounded tile planner."""
     if platform.system() != "Darwin" or platform.machine() != "arm64":
         raise RuntimeError("Metal preview requires Apple Silicon")
     import mlx.core as mx
 
     from mlx_gs.renderer.projected_metal import composite
-    from mlx_gs.training.bounded_tiles import TILE_SIZE, tile_plan
+    from mlx_gs.training.bounded_tiles import TILE_SIZE
     from mlx_gs.training.differentiable import inverse, project
+
+    if descriptor["renderer"] == KEYFIX_RENDERER:
+        from mlx_gs.training.bounded_tiles_keyfix import tile_plan
+    else:
+        from mlx_gs.training.bounded_tiles import tile_plan
 
     spec = descriptor["camera"]
     width, height = spec["size"]
@@ -157,7 +168,7 @@ def render_frame(descriptor, params):
         valid = valid & mx.all(mx.isfinite(covariances)) & mx.all(mx.isfinite(colors))
         if not bool(valid.item()):
             raise ValueError("Projection exceeds finite raster coordinate bounds")
-        check_depth_quantization(depths, visible, xp=mx)
+        check_depth_quantization(depths, visible, xp=mx, renderer=descriptor["renderer"])
         ids, offsets = tile_plan(means, radii, visible, depths, height, width)
         rgb = composite(means, conics, mx.sigmoid(params["opacities"]), colors, ids, offsets,
                         mx.zeros((3,), dtype=mx.float32), height, width, TILE_SIZE)
@@ -221,7 +232,7 @@ def main(argv=None):
                 raise FileNotFoundError(f"Output parent does not exist: {args.out.parent}")
         descriptor, header, params = load_preview(args.descriptor, args.descriptor_sha256, args.checkpoint)
         camera = descriptor["camera"]
-        receipt = dict(version=1, status="PASS", mode="validation" if args.validate_only else "preview",
+        receipt = dict(version=descriptor["version"], status="PASS", mode="validation" if args.validate_only else "preview",
                        descriptor_sha256=args.descriptor_sha256, checkpoint_sha256=descriptor["checkpoint_sha256"],
                        identity=header["identity"], camera_id=camera["id"], role=camera["role"], size=camera["size"],
                        step=header["steps"], population=header["population"], renderer=descriptor["renderer"],

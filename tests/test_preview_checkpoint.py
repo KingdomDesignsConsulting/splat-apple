@@ -143,6 +143,39 @@ raise SystemExit(main())
         with self.assertRaisesRegex(ValueError, "Duplicate descriptor field"):
             preview.load_preview(self.descriptor, self.file_sha(self.descriptor), self.checkpoint)
 
+    def test_corrected_descriptor_and_legacy_share_immutable_checkpoint(self):
+        legacy = self.write_descriptor()
+        _, header1, fields1 = preview.load_preview(self.descriptor, legacy, self.checkpoint)
+        self.spec.update(version=2, renderer="bounded-sh0-keyfix-v2")
+        corrected = self.write_descriptor()
+        _, header2, fields2 = preview.load_preview(self.descriptor, corrected, self.checkpoint)
+        self.assertNotEqual(legacy, corrected)
+        self.assertEqual(header1, header2)
+        for name in fields1:
+            np.testing.assert_array_equal(fields1[name], fields2[name])
+        check = self.cli(corrected, "--validate-only")
+        self.assertEqual(check.returncode, 0, check.stderr)
+        receipt = json.loads(check.stdout)
+        self.assertEqual((receipt["version"], receipt["renderer"], receipt["descriptor_sha256"]),
+                         (2, "bounded-sh0-keyfix-v2", corrected))
+
+    def test_version_and_renderer_must_be_an_exact_registered_pair(self):
+        for version, renderer in ((1, "bounded-sh0-keyfix-v2"), (2, "bounded-sh0-v1"),
+                                  (3, "bounded-sh0-keyfix-v2"), (True, "bounded-sh0-v1"),
+                                  (2, "unknown-renderer"), (2, [])):
+            with self.subTest(version=version, renderer=renderer):
+                self.spec.update(version=version, renderer=renderer)
+                with self.assertRaisesRegex(ValueError, "Unsupported preview"):
+                    preview.load_preview(self.descriptor, self.write_descriptor(), self.checkpoint)
+
+    def test_corrected_guard_accepts_endpoint_and_rejects_nonfinite_depth_or_span(self):
+        visible = np.array([True, True])
+        kwargs = dict(xp=np, renderer="bounded-sh0-keyfix-v2")
+        preview.check_depth_quantization(np.array([1, 40], dtype=np.float32), visible, **kwargs)
+        for values in ([0, np.nan], [0, np.inf], [-preview.MAX_FLOAT32, preview.MAX_FLOAT32]):
+            with self.subTest(values=values), np.errstate(over="ignore"), self.assertRaisesRegex(ValueError, "nonfinite"):
+                preview.check_depth_quantization(np.array(values, dtype=np.float32), visible, **kwargs)
+
     def test_ineligible_cameras_are_rejected(self):
         base_camera = self.spec["camera"]
         bad_cameras = (
