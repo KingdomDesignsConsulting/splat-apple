@@ -361,3 +361,9 @@ The result meets the directional-only gate for an isolated experimental trainer 
 An independent cropped-tile quadratic bound proposed excluding only interactions with a modeled alpha margin below the shader cutoff. Exhaustive CPU emulation checked every proposed pixel visit from the two pinned cameras. The tighter bound retained the active offscreen witness tiles and proposed 57.16% of raw Kitchen interactions and 29.42% in Room. A sampled reachable-work estimate was 60.48% in Kitchen and 4.90% in Room. These are model counts before filter cost.
 
 [Alpha feasibility evidence](../phase291_320/PHASE370_CONSERVATIVE_ALPHA_FEASIBILITY.md)
+
+## Phase 372 native alpha omission on the archived lists
+
+One admitted M4 worker evaluated the existing Metal alpha helper on all 102,693,376 in-bounds pixel visits in the nominated interactions. Every value was below cutoff. All 4,352 positive witness visits reached cutoff on retained interactions. Survivors kept their original order and both complete native float32 frames matched the original bytes. The original cap accounting and depth normalization remained fixed. The nominations were precomputed, so this verifies the archived forward paths and leaves net filter cost unmeasured.
+
+[Native omission evidence](../phase291_320/PHASE372_NATIVE_ALPHA_OMISSION_RESULTS.md)
