@@ -183,3 +183,11 @@ Wall times include interpreter startup and CLI I/O. RSS is separate from the sam
 **Decision:** the opt-in train, checkpoint, resume and render milestone is verified for the measured 256 × 192, 4,096-start SH0 fixture and one scheduled population edit on the M4. Capacity, projected overlap, longer recovery and install-from-package qualification remain separately scoped before a default promotion.
 
 [Frozen process contract](../phase291_320/PHASE337_PREPARED_PROCESS_RESTART_CONTRACT.md) · [Independent readback](../phase291_320/phase337_prepared_process_restart_readback.json)
+
+## Phase 338 higher-resolution preparation and restart through two edits
+
+The 336 × 252 Kitchen bundle preserved the full 4:3 raster, all 255 training views, the sampler, and each initial parameter and extrinsic byte. It increased pixel count by 72.27% and serialized to 65,029,934 bytes under the v1 64 MiB cap. The independent audit verified its pixel-center transform and preflighted all 255 initial depth ranges. The prepared fixture and CLI run excluded development and final targets.
+
+Four guarded fresh CLI processes passed. Uninterrupted 241 steps exactly reproduced the 239-step checkpoint plus two-step resume at the final v2 bytes and all 19 tensors. Edits matched at step 120 (58 clone, 70 split, 128 prune) and 240 (45 clone, 83 split, 128 prune), with 4,096 endpoint Gaussians. The independently decoded preview matched the exact float32 RGB hash and 336 × 252 PNG. Peak process RSS was 316,981,248 bytes and peak admitted GPU was 12%. Wall times were 8.946 s uninterrupted, 6.974 s prefix, 0.353 s resume and 0.244 s preview. The training-camera preview diagnostic was 16.182 dB at 248,522 tile interactions. These timings and quality measurements are for the measured fixture.
+
+[Phase 338 contract](../phase291_320/PHASE338_PREPARED_RESOLUTION_CAPACITY_CONTRACT.md) · [Independent M4 readback](../phase291_320/phase338_prepared_capacity_readback.json)
