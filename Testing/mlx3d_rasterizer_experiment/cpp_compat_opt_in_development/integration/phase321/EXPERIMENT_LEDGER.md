@@ -335,3 +335,9 @@ One guarded M4 worker replayed the retained projected cotangents through the sta
 The authenticated Phase 355 witness lies outside the full image under the 1,000-pixel capped radius box. The current clamped planner assigns it to edge tile 191. A fixed-list CPU replay verified its contribution in all 256 pixels. Removing just that row changed 630 decoded channels with a maximum float RGB difference of 0.01838146. Six synthetic controls distinguished overlap from alpha support. Strict capped-box rejection constitutes a separate forward policy and requires paired rendering and reconstruction evidence. The current numerical qualification keeps the existing footprint policy.
 
 [Footprint support evidence](../phase291_320/PHASE366_FOOTPRINT_SUPPORT.md)
+
+## Phase 364 scene-scale conditioning census
+
+CPU geometry and fixed-rule compositor replay examined the pinned Kitchen and Room training cameras at their measured endpoints without opening target pixels. The Phase 362 gate selected 32 camera-row pairs on 25 Kitchen cameras and 160 pairs on 60 Room cameras. None of the nominal capped boxes overlaps the raster. The existing tile and alpha rules still yielded accepted contributions for 30 Kitchen and 113 Room pairs. The census nominates one reproducible witness per scene from the accepted-pixel ranking and records exact checkpoint, camera, role and prepared-target identities for subsequent native measurement.
+
+[Conditioning census and selection](../phase291_320/PHASE364_CONDITIONING_CENSUS.md)
