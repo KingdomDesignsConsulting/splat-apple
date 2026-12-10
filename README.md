@@ -119,6 +119,29 @@ The JSON descriptor uses `version: 1` and `renderer: "bounded-sh0-v1"`. Set `che
 
 Preview uses the bounded SH0 Metal forward renderer. It rejects unsupported dimensions, interaction counts, and camera depths that would overflow the renderer's packed tile keys.
 
+## Prepared SH0 training and resume on Apple Silicon
+
+The prepared trainer accepts a training-only NumPy bundle and a byte-pinned descriptor. Validate these inputs on CPU with `--validate-only`, or train a fixed number of additional steps into a new directory.
+
+```sh
+python -m mlx_gs.prepared_train \
+  --descriptor train.json --descriptor-sha256 "$TRAIN_DESCRIPTOR_SHA256" \
+  --prepared train.npz --steps 119 --out run-119
+
+python -m mlx_gs.prepared_train \
+  --descriptor train.json --descriptor-sha256 "$TRAIN_DESCRIPTOR_SHA256" \
+  --prepared train.npz --resume run-119/model.splat --resume-sha256 "$CHECKPOINT_SHA256" \
+  --steps 2 --out run-121
+```
+
+Use the `checkpoint_sha256` from the completed run's receipt for resume. Each completed run has a v2 `model.splat`, a Phase 335-compatible `preview.json`, and a `receipt.json`. The receipt is the completion marker and records the exact views and edits executed, the checkpoint and preview descriptor hashes, and a frame hash measured by rendering the staged checkpoint. If a run is interrupted before its receipt appears, retry into a new directory. Supply `--preview-camera ID` to select a camera. The default is the first view in the prepared sampler.
+
+Create the bundle with `numpy.savez` and eight C-contiguous arrays. Use little-endian float32 for `means` (`N×3`), `scales` (`N×3` log scales), `quaternions` (`N×4` in wxyz order), `opacities` (`N×1` logits), `sh_coeffs` (`N×1×3`), and `W2C` (`V×4×4`). Use little-endian float64 for `intrinsics` (`V×4` in `fx, fy, cx, cy` order) and uint8 for resized RGB `targets` (`V×H×W×3`). Prepare cameras and points in the same normalized world coordinates and use integer-pixel-center intrinsics at the target size. The order of the camera, intrinsics, and RGB rows must match the descriptor's view list.
+
+The descriptor fields are `version: 1`, `backend: "deterministic-sh0-v1"`, `prepared_sha256` for the exact NPZ bytes, `protocol_sha256` from the training-only preparation provenance, `size: [W, H]`, `seed`, `views` as objects containing `id` and `role: "train"`, and `sampler_order` as a permutation of the zero-based view indices. The sampler repeats that permutation across the absolute step count. Hash the descriptor after preparation and use that exact digest for every segment. Its digest is the checkpoint run identity.
+
+The prepared path allows up to 255 views, a 64 MiB bundle, 1,024 pixels per image side, 128–6,144 Gaussians, and 600 total steps. The frozen renderer also enforces the two-million tile interaction cap. Include only training images in the bundle.
+
 ## Benchmarking
 To compare the performance of all implementations on your specific hardware:
 ```bash
