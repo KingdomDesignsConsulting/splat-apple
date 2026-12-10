@@ -1,0 +1,132 @@
+{
+  "status": "PASS",
+  "jobs": [
+    {
+      "stage": "368",
+      "kind": "real",
+      "workload": "kitchen",
+      "density": "4096x640x480",
+      "mode": "frozen-real-witness",
+      "block": 0,
+      "seed": 368,
+      "gpu_ceiling": 15,
+      "descriptor_sha256": "5dc50b6827fbea825dc6cff9c778f6ba7e483ca6311f6106780c66f9b3a10dcb",
+      "checkpoint_sha256": "569e2a43216bd8971ad47ee858620b23cd74aa1bc12dd5c4182b2300dfb560ca",
+      "target_sha256": "64c0e67621e2ac30bd4d461c93c1d7077486ea4bb3fa2303d4c0d55bc014e60e",
+      "view_index": 49,
+      "gaussian_row": 713,
+      "gaussian_id": 880
+    },
+    {
+      "stage": "368",
+      "kind": "real",
+      "workload": "room",
+      "density": "4096x384x256",
+      "mode": "frozen-real-witness",
+      "block": 1,
+      "seed": 368,
+      "gpu_ceiling": 15,
+      "descriptor_sha256": "a6d0903b63a589e461f2010b4ab60e93fdd92a4c8610ac2e2c4d03f1502dba5d",
+      "checkpoint_sha256": "4880844e568b0db37c264179eb87a17d2728956fcc10406a6ae40f36977369d2",
+      "target_sha256": "ffe9384e66cc48d7a0533af393f04d8800d2ba938619e5673659458188d495d4",
+      "view_index": 138,
+      "gaussian_row": 298,
+      "gaussian_id": 310
+    }
+  ],
+  "scenes": {
+    "kitchen": {
+      "view_index": 49,
+      "row": 713,
+      "stable_id": 880,
+      "image_size": [
+        640,
+        480
+      ],
+      "covered_geometry_views": 255,
+      "checkpoint_rows": 4096,
+      "sampler_sha256": "45d1dfbca463402178a935adfa7e2f94d6f7a0f52b72c9ee3b0acabbd3f2bb03",
+      "witness_selection": {
+        "array_row": 713,
+        "authenticated_target_frame": {
+          "sha256": "64c0e67621e2ac30bd4d461c93c1d7077486ea4bb3fa2303d4c0d55bc014e60e",
+          "shard": 3,
+          "slot": 1
+        },
+        "camera": {
+          "id": "train-0049",
+          "role": "train"
+        },
+        "clipped_tiles": 1,
+        "contributed_pixels": 256,
+        "depth": 0.010215282440185547,
+        "fp32": true,
+        "fp64": true,
+        "gaussian_id": 880,
+        "minimum_extent_gap_px": 202902.734375,
+        "pixel_alpha": true,
+        "preceding_tile_memberships": 0,
+        "raster_overlap": false,
+        "rho": 1.2814998626708984e-06,
+        "rho_fp64": 1.2889340174626618e-06,
+        "source_protocol_sha256": "194e83e71bafa4b52bc91d6b7ef917f9262cd9b043da0975cf6642ef5e0bb20a",
+        "staged_source_metadata": {
+          "file": "DSCF0710.JPG",
+          "role": "train",
+          "sha256": "2a88cedaa7162d7690b6024fdda03a917e9fa8f35680cf5a9d0001e95175aafd"
+        },
+        "trained_checkpoint_sha256": "569e2a43216bd8971ad47ee858620b23cd74aa1bc12dd5c4182b2300dfb560ca",
+        "ulp_outer": true,
+        "view_index": 49,
+        "view_total_planner_interactions": 668797
+      }
+    },
+    "room": {
+      "view_index": 138,
+      "row": 298,
+      "stable_id": 310,
+      "image_size": [
+        384,
+        256
+      ],
+      "covered_geometry_views": 251,
+      "checkpoint_rows": 4096,
+      "sampler_sha256": "1ffc1a118e978e6964ab6903a838c5b21a088114beaf1a02b52f60a68f570272",
+      "witness_selection": {
+        "array_row": 298,
+        "authenticated_target_frame": {
+          "sha256": "ffe9384e66cc48d7a0533af393f04d8800d2ba938619e5673659458188d495d4",
+          "shard": 8,
+          "slot": 10
+        },
+        "camera": {
+          "id": "train-0138",
+          "role": "train"
+        },
+        "clipped_tiles": 16,
+        "contributed_pixels": 4096,
+        "depth": 0.011552512645721436,
+        "fp32": true,
+        "fp64": true,
+        "gaussian_id": 310,
+        "minimum_extent_gap_px": 127111.8671875,
+        "pixel_alpha": true,
+        "preceding_tile_memberships": 1090,
+        "raster_overlap": false,
+        "rho": 5.1338065532036126e-06,
+        "rho_fp64": 5.133822248957927e-06,
+        "source_protocol_sha256": "8169b68661bc2017cfb2caaaade517cca8acaa014d8fe71619918a7ff6d63a21",
+        "staged_source_metadata": {
+          "file": "DSCF4835.JPG",
+          "role": "train",
+          "sha256": "41f61ff605e2362bb0609ce54210e2e72f7fd0cbc7e749616e999f50781a3ce0"
+        },
+        "trained_checkpoint_sha256": "4880844e568b0db37c264179eb87a17d2728956fcc10406a6ae40f36977369d2",
+        "ulp_outer": true,
+        "view_index": 138,
+        "view_total_planner_interactions": 64085
+      }
+    }
+  },
+  "target_pixel_reads": 0
+}

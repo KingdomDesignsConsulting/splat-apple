@@ -341,3 +341,9 @@ The authenticated Phase 355 witness lies outside the full image under the 1,000-
 CPU geometry and fixed-rule compositor replay examined the pinned Kitchen and Room training cameras at their measured endpoints without opening target pixels. The Phase 362 gate selected 32 camera-row pairs on 25 Kitchen cameras and 160 pairs on 60 Room cameras. None of the nominal capped boxes overlaps the raster. The existing tile and alpha rules still yielded accepted contributions for 30 Kitchen and 113 Room pairs. The census nominates one reproducible witness per scene from the accepted-pixel ranking and records exact checkpoint, camera, role and prepared-target identities for subsequent native measurement.
 
 [Conditioning census and selection](../phase291_320/PHASE364_CONDITIONING_CENSUS.md)
+
+## Phase 367 native per-pixel directional pullback
+
+The isolated M4 diagnostic used the same retained tile, native alpha inputs and signed cotangent as the earlier near-plane witness. Directional accumulation before projected reduction met the fixed-native-forward tolerance at 0.050× for the loss cotangent and 0.334× for the signed cotangent. Reduced native signed ratios were 0.884× and 0.940×. Unselected rows and bypass controls retained exact bytes. Independent CPU readback reproduced the native lane totals. Fully float64 forward products still exceeded tolerance. Two independent real-scene witnesses supply the next decision evidence.
+
+[Native directional results](../phase291_320/PHASE367_NATIVE_DIRECTIONAL_MEAN_VJP_RESULTS.md) · [Integration acceptance](../phase291_320/PHASE369_EXPERIMENTAL_CONDITIONED_BACKEND_GATES.md)
