@@ -347,3 +347,11 @@ CPU geometry and fixed-rule compositor replay examined the pinned Kitchen and Ro
 The isolated M4 diagnostic used the same retained tile, native alpha inputs and signed cotangent as the earlier near-plane witness. Directional accumulation before projected reduction met the fixed-native-forward tolerance at 0.050× for the loss cotangent and 0.334× for the signed cotangent. Reduced native signed ratios were 0.884× and 0.940×. Unselected rows and bypass controls retained exact bytes. Independent CPU readback reproduced the native lane totals. Fully float64 forward products still exceeded tolerance. Two independent real-scene witnesses supply the next decision evidence.
 
 [Native directional results](../phase291_320/PHASE367_NATIVE_DIRECTIONAL_MEAN_VJP_RESULTS.md) · [Integration acceptance](../phase291_320/PHASE369_EXPERIMENTAL_CONDITIONED_BACKEND_GATES.md)
+
+## Phase 368 independent conditioned-scene decision
+
+Both formulations processed the same authenticated projections and cotangents on the two preselected scene witnesses. Directional mean contraction passed all four fixed-native-forward comparisons. Its signed ratios were 0.405× in Kitchen and 0.000137× in Room. The reduced method passed Room and missed Kitchen signed (2.887× at the transport stage and 8.601× against the full fixed-forward reference). The Room directional case covered 16 ordered tiles and all 4,096 witness pixels. Independent analytic CPU transport agreed with the frozen finite differences. The fully float64 Kitchen signed product remains outside tolerance. The shared admission samples were 0% in both workers.
+
+The result meets the directional-only gate for an isolated experimental trainer implementation. The selected backend and prior gate decisions are preserved.
+
+[Real-scene results](../phase291_320/PHASE368_REAL_SCENE_MEAN_VJP_RESULTS.md) · [Experimental integration gates](../phase291_320/PHASE369_EXPERIMENTAL_CONDITIONED_BACKEND_GATES.md)
