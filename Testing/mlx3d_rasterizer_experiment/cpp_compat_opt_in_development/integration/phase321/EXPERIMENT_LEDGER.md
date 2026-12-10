@@ -243,3 +243,11 @@ A version-3 streamed descriptor opts into the saturated depth-key trainer and it
 The locked same-state comparison stopped before a valid timing matrix. Both routes rendered identical RGB and loss at the failing comparison. Two Gaussian row-4056 gradient components exceeded the frozen tolerance, with maximum absolute difference 1.6088132e−5. The report isolates the likely camera from the resource sequence and records a highly ill-conditioned near-plane projection. The precise gradient path still requires a named native capture. The optimization selection criterion was not evaluated, and the earlier elapsed gate is unchanged.
 
 [Failure evidence and follow-up](../phase291_320/PHASE349_KITCHEN_TIMING_DIAGNOSIS_RESULTS.md)
+
+## Phases 350 and 357 portable authored streamed inputs
+
+The CPU packer converts an authenticated ordered training manifest and normalized camera geometry into the existing streamed store. It supports raw RGB8 and already-oriented same-size RGB PNG/JPEG, authenticates each bounded regular input from its open descriptor, and validates the result before receipt-last publication. Thirteen CPU tests covered both backend profiles, a streamed bundle above 64 MiB, unsafe members and paths, and a publication failure.
+
+A fresh ordinary packer invocation reassembled the 640 × 480 Kitchen store from its authenticated frames. All 255 targets, all 16 shards, the target index, geometry and corrected descriptor matched exactly. The ordinary streamed validation command then authenticated the complete store and the existing corrected step-119 checkpoint. The crossover measured input interoperability on CPU.
+
+[Source authoring contract](../phase291_320/PHASE350_STREAMED_BUNDLE_AUTHORING.md) · [Full-scene crossover](../phase291_320/PHASE357_STREAMED_INGESTION_RESULTS.md)
