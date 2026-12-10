@@ -275,3 +275,9 @@ The private 0.3.0.dev352 wheel reproduced byte for byte from the selected GitHub
 The CPU fault matrix found that preview could report a directory-sync failure with a visible success marker. Preview now syncs the PNG directory and parent before installing the completion marker and withdraws the marker if its final directory sync reports failure. The isolated candidate passed 15 CPU tests and eight actual subprocess cases. Successful PNG bytes, decoded pixels and the receipt matched the baseline. The observed process-death behavior on either side of the marker stayed consistent.
 
 [Baseline fault evidence](../phase291_320/PHASE356_PREVIEW_PUBLICATION_FAULT_FINDINGS.md) · [Fix qualification](../phase291_320/PHASE356_PREVIEW_PUBLICATION_FIX_RESULTS.md)
+
+## Phase 353 full-budget corrected restart
+
+The frozen 640 × 480 fixture completed 600 uninterrupted updates and a separate continuation from the authenticated step-121 checkpoint through 239, 255, 510 and 600. All 600 sampled view indices, both sampler wraps, the five nonempty edit events, lineage, optimizer, RNG, all 19 tensors and the final bytes matched. The public preview bound to the exact endpoint frame and decoded PNG. A CPU attempt to resume step 600 for one more update was rejected without publishing output. The uninterrupted loop took 52.696 s and the six fresh processes peaked at 228,327,424 bytes RSS. The shared guard preserved the first incomplete admission attempt and admitted the fresh retry after the interfering process exited.
+
+[Full-budget results](../phase291_320/PHASE353_FULL_BUDGET_RESTART_RESULTS.md) · [Readback](../phase291_320/phase353_full_budget_readback.json)
