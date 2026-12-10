@@ -211,3 +211,9 @@ The exact 640 × 480 Kitchen fixture preserves its 255 training roles, full fiel
 Four fresh guarded M4 CLI processes passed. The continuous 121 updates and the separate 119+2 run reproduced the scheduled edit (53 clones, 75 splits, 128 prunes), exact checkpoint and all 19 tensors, and exact float32 RGB and linked PNG. Uninterrupted loop time was 12.459 s, or 9.71 updates/s. End-to-end process times were 13.231 s, 10.926 s, 0.450 s and 0.263 s. Peak process RSS was 201,572,352 bytes and peak admitted GPU was 8%. The measured preview used 861,009 tile interactions. The one training-camera score was 15.187 dB. No raw dataset, development or final images were opened by the M4 run.
 
 [Streamed input contract](../phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Frozen benchmark](../phase291_320/PHASE342_STREAMED_TRAINING_BENCHMARK_CONTRACT.md) · [Independent M4 readback](../phase291_320/phase342_streamed_benchmark_readback.json)
+
+## Phase 343 corrected tile-key training core
+
+Three guarded 32 × 16 synthetic M4 scenes exercised exact ordinary-order parity, an even-tile spill and an odd-tile wrap. Both affected cases recovered the independently enumerated order, with maximum corrected RGB and signed-gradient errors of 1.09e−7 and 5.04e−7. The retained arrays cover all five world-gradient fields. Two live and reloaded branches reproduced the step-120 split from two to four Gaussians and the step-121 continuation. At both steps all 19 tensors and the full checkpoint bytes matched. The backend identity rejected the bare legacy checkpoint identity. Both GPU admission readings were 0% under the shared 15% ceiling. This qualifies the internal trainer on the stated fixtures in one process.
+
+[Result and reproduction](../phase291_320/PHASE343_KEYFIX_TRAINING_RESULTS.md) · [Independent native readback](../phase291_320/phase343_keyfix_training_independent_readback.json)

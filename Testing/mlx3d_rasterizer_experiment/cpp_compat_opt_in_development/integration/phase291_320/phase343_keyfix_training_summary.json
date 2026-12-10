@@ -1,0 +1,401 @@
+{
+  "phase": 343,
+  "source_commit": "a4947d20f7c7d615eb4b3b12f9945a61c70c7ec0",
+  "status": "PASS",
+  "matrix": {
+    "numerically_qualified": true
+  },
+  "original_supervisor": "phase343-keyfix-training-20261209-164559.json",
+  "original_sha256": "b5d8e176b610f11d1c43aee6b767edc1c18e2f1ea68bab956b68e12e00e466fa",
+  "original_worker_report_sha256": "f03dc070edfd60abfc55d01b7ea9dbf2e75de151240834ff23f64bc1b2627e4a",
+  "original_worker_log_sha256": "a4e451d59ea40ea39e1cd3aff1ff7de18135923baed0433a670aa18ae22bf0a8",
+  "runtime_dependency_sha256": "c4ed4b3acba61a083a5a23fbd9388f1ccbdd44579c7b951506393115f4e730fa",
+  "executed_verified": 1,
+  "reused": 0,
+  "gpu_ceiling_pct": 15,
+  "gate_utilization_pct": [
+    0,
+    0
+  ],
+  "dataset_reads": 0,
+  "worker_free_min_pct": 54,
+  "peak_mlx_active_bytes": 406168,
+  "worker_rss_max_bytes": 81412096,
+  "numerical": {
+    "passed": true,
+    "fixtures": [
+      {
+        "fixture": "ordinary",
+        "legacy_ids": [
+          1,
+          0
+        ],
+        "corrected_ids": [
+          1,
+          0
+        ],
+        "corrected_offsets": [
+          0,
+          1,
+          2
+        ],
+        "reference_ids": [
+          1,
+          0
+        ],
+        "reference_offsets": [
+          0,
+          1,
+          2
+        ],
+        "list_correct": true,
+        "legacy_plan_equal": true,
+        "legacy_rgb_exact": true,
+        "legacy_fields_exact": [
+          true,
+          true,
+          true,
+          true,
+          true
+        ],
+        "legacy_rgb_delta": 0.0,
+        "rgb": {
+          "max_abs": 6.15116433969054e-08,
+          "max_scaled": 0.02995725627514286,
+          "passed": true
+        },
+        "repeated_exact": true,
+        "signed_vjp": {
+          "means": {
+            "max_abs": 1.2148359296304534e-07,
+            "max_scaled": 0.00037515611909757547,
+            "passed": true
+          },
+          "scales": {
+            "max_abs": 6.697316655424057e-08,
+            "max_scaled": 0.00027224284430630853,
+            "passed": true
+          },
+          "quaternions": {
+            "max_abs": 3.3683566155046085e-08,
+            "max_scaled": 0.0011299321465116456,
+            "passed": true
+          },
+          "opacities": {
+            "max_abs": 6.882404875174775e-09,
+            "max_scaled": 6.036669484851055e-05,
+            "passed": true
+          },
+          "sh_coeffs": {
+            "max_abs": 1.4842404642140261e-08,
+            "max_scaled": 0.0002215117191396604,
+            "passed": true
+          }
+        },
+        "passed": true,
+        "capture_sha256": "8eed83bce58ed71c371fb43e54c6e819863879c585d13a1a77e8731c374b81b6"
+      },
+      {
+        "fixture": "even-spill",
+        "legacy_ids": [
+          0,
+          1
+        ],
+        "corrected_ids": [
+          1,
+          0
+        ],
+        "corrected_offsets": [
+          0,
+          1,
+          2
+        ],
+        "reference_ids": [
+          1,
+          0
+        ],
+        "reference_offsets": [
+          0,
+          1,
+          2
+        ],
+        "list_correct": true,
+        "legacy_plan_equal": false,
+        "legacy_rgb_exact": false,
+        "legacy_fields_exact": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "legacy_rgb_delta": 0.30055588483810425,
+        "rgb": {
+          "max_abs": 8.610755247717705e-08,
+          "max_scaled": 0.03815692281047124,
+          "passed": true
+        },
+        "repeated_exact": true,
+        "signed_vjp": {
+          "means": {
+            "max_abs": 1.2148359296304534e-07,
+            "max_scaled": 5.47726371626585e-05,
+            "passed": true
+          },
+          "scales": {
+            "max_abs": 6.697316655424057e-08,
+            "max_scaled": 0.00027224284430630853,
+            "passed": true
+          },
+          "quaternions": {
+            "max_abs": 4.974707135119161e-08,
+            "max_scaled": 0.0011298088397441923,
+            "passed": true
+          },
+          "opacities": {
+            "max_abs": 1.326797872264196e-08,
+            "max_scaled": 0.00011637563202640884,
+            "passed": true
+          },
+          "sh_coeffs": {
+            "max_abs": 1.4842404642140261e-08,
+            "max_scaled": 0.0002215117191396604,
+            "passed": true
+          }
+        },
+        "passed": true,
+        "capture_sha256": "e62c9b39e6b34eea98af913c5ac92ec899dacf4376a8f6c5ac495c4efc5f4d88"
+      },
+      {
+        "fixture": "odd-wrap",
+        "legacy_ids": [
+          0,
+          1
+        ],
+        "corrected_ids": [
+          1,
+          0
+        ],
+        "corrected_offsets": [
+          0,
+          0,
+          2
+        ],
+        "reference_ids": [
+          1,
+          0
+        ],
+        "reference_offsets": [
+          0,
+          0,
+          2
+        ],
+        "list_correct": true,
+        "legacy_plan_equal": false,
+        "legacy_rgb_exact": false,
+        "legacy_fields_exact": [
+          false,
+          false,
+          false,
+          false,
+          false
+        ],
+        "legacy_rgb_delta": 0.06286570429801941,
+        "rgb": {
+          "max_abs": 1.0859173921184961e-07,
+          "max_scaled": 0.05159395400587119,
+          "passed": true
+        },
+        "repeated_exact": true,
+        "signed_vjp": {
+          "means": {
+            "max_abs": 5.034055803316943e-07,
+            "max_scaled": 0.01834864259115026,
+            "passed": true
+          },
+          "scales": {
+            "max_abs": 1.8884440589062024e-07,
+            "max_scaled": 0.000360506597771959,
+            "passed": true
+          },
+          "quaternions": {
+            "max_abs": 6.525304920013131e-08,
+            "max_scaled": 0.0007967438697656724,
+            "passed": true
+          },
+          "opacities": {
+            "max_abs": 1.2109427224848979e-08,
+            "max_scaled": 4.893716106410808e-05,
+            "passed": true
+          },
+          "sh_coeffs": {
+            "max_abs": 2.8972865002974135e-08,
+            "max_scaled": 0.0002102667352177519,
+            "passed": true
+          }
+        },
+        "passed": true,
+        "capture_sha256": "27a304294b3a79a61341e109c0e0238357ec9a982aedd08755d0d43537f5f124"
+      }
+    ]
+  },
+  "boundary": {
+    "passed": true,
+    "backend": "deterministic-sh0-keyfix-v2",
+    "descriptor_sha256": "6eb557edec3cda96673a19a0e6f2546ab2d718105ae713de9f77e3a82093a1b3",
+    "identity": "deterministic-sh0-keyfix-v2:6eb557edec3cda96673a19a0e6f2546ab2d718105ae713de9f77e3a82093a1b3",
+    "step119_sha256": "aed8ce985097083e8bf65116b90692a16bacace555eaed79d8669a65f1bd767b",
+    "original": {
+      "changed": true,
+      "same_offsets": true,
+      "interactions": 2,
+      "min_depth": 1.0,
+      "max_depth": 40.0
+    },
+    "before_edit": {
+      "changed": true,
+      "same_offsets": true,
+      "interactions": 4,
+      "min_depth": 0.9351232647895813,
+      "max_depth": 39.944889068603516
+    },
+    "legacy_identity_rejected": true,
+    "scheduled_nonempty": true,
+    "rows": [
+      {
+        "step": 120,
+        "view": 0,
+        "views_match": true,
+        "rgb_exact": true,
+        "loss_exact": true,
+        "gradients_exact": true,
+        "event_live": {
+          "step": 120,
+          "before": 2,
+          "after": 4,
+          "cloned": 0,
+          "split": 2,
+          "pruned": 0,
+          "next_id": 6
+        },
+        "event_restored": {
+          "step": 120,
+          "before": 2,
+          "after": 4,
+          "cloned": 0,
+          "split": 2,
+          "pruned": 0,
+          "next_id": 6
+        },
+        "checkpoint_sha256": [
+          "f24fcb057c3a882456c3ed5f28b1e8f93b54feebbd6b3fc3899028a5d489c21d",
+          "f24fcb057c3a882456c3ed5f28b1e8f93b54feebbd6b3fc3899028a5d489c21d"
+        ],
+        "checkpoint_exact": true
+      },
+      {
+        "step": 121,
+        "view": 1,
+        "views_match": true,
+        "rgb_exact": true,
+        "loss_exact": true,
+        "gradients_exact": true,
+        "event_live": {
+          "step": 120,
+          "before": 2,
+          "after": 4,
+          "cloned": 0,
+          "split": 2,
+          "pruned": 0,
+          "next_id": 6
+        },
+        "event_restored": {
+          "step": 120,
+          "before": 2,
+          "after": 4,
+          "cloned": 0,
+          "split": 2,
+          "pruned": 0,
+          "next_id": 6
+        },
+        "checkpoint_sha256": [
+          "19adb2735411b4170318e2a30f3597dd30c2463211638b6e519995b101be6289",
+          "19adb2735411b4170318e2a30f3597dd30c2463211638b6e519995b101be6289"
+        ],
+        "checkpoint_exact": true
+      }
+    ],
+    "resources": [
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12476,
+          "peak": 46972,
+          "cache": 35540,
+          "rss": 75251712
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12780,
+          "peak": 406008,
+          "cache": 397392,
+          "rss": 77791232
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12780,
+          "peak": 406008,
+          "cache": 397664,
+          "rss": 78364672
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12772,
+          "peak": 406008,
+          "cache": 397674,
+          "rss": 78872576
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12772,
+          "peak": 406008,
+          "cache": 397674,
+          "rss": 79691776
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 12772,
+          "peak": 406168,
+          "cache": 397722,
+          "rss": 79757312
+        }
+      },
+      {
+        "free_pct": 54,
+        "thermal": "Note: No thermal warning level has been recorded\nNote: No performance warning level has been recorded\nNote: No CPU power status has been recorded",
+        "allocator": {
+          "active": 27040,
+          "peak": 406168,
+          "cache": 389726,
+          "rss": 81412096
+        }
+      }
+    ]
+  }
+}

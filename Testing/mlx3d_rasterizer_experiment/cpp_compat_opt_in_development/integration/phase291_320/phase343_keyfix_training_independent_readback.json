@@ -1,0 +1,65 @@
+{
+  "admitted_gpu_pct": [
+    0,
+    0
+  ],
+  "dataset_reads": 0,
+  "exact_continuation": {
+    "before_edit_changed_interactions": 4,
+    "crossed_legacy_identity_rejected": true,
+    "descriptor_sha256": "6eb557edec3cda96673a19a0e6f2546ab2d718105ae713de9f77e3a82093a1b3",
+    "edit": {
+      "after": 4,
+      "before": 2,
+      "cloned": 0,
+      "next_id": 6,
+      "pruned": 0,
+      "split": 2,
+      "step": 120
+    },
+    "exact_steps": [
+      {
+        "checkpoint_sha256": "f24fcb057c3a882456c3ed5f28b1e8f93b54feebbd6b3fc3899028a5d489c21d",
+        "population": 4,
+        "step": 120,
+        "tensors": 19
+      },
+      {
+        "checkpoint_sha256": "19adb2735411b4170318e2a30f3597dd30c2463211638b6e519995b101be6289",
+        "population": 4,
+        "step": 121,
+        "tensors": 19
+      }
+    ],
+    "step119_sha256": "aed8ce985097083e8bf65116b90692a16bacace555eaed79d8669a65f1bd767b"
+  },
+  "phase": 343,
+  "report_sha256": "b5d8e176b610f11d1c43aee6b767edc1c18e2f1ea68bab956b68e12e00e466fa",
+  "status": "VERIFIED",
+  "synthetic_world_vjp": [
+    {
+      "all_five_gradients_repeat_exact": true,
+      "capture_sha256": "8eed83bce58ed71c371fb43e54c6e819863879c585d13a1a77e8731c374b81b6",
+      "corrected_max_rgb_error": 6.15116433969054e-08,
+      "corrected_signed_vjp_max_normalized_error": 0.0011299321465116456,
+      "fixture": "ordinary",
+      "max_legacy_rgb_difference": 0.0
+    },
+    {
+      "all_five_gradients_repeat_exact": true,
+      "capture_sha256": "e62c9b39e6b34eea98af913c5ac92ec899dacf4376a8f6c5ac495c4efc5f4d88",
+      "corrected_max_rgb_error": 8.610755247717705e-08,
+      "corrected_signed_vjp_max_normalized_error": 0.0011298088397441923,
+      "fixture": "even-spill",
+      "max_legacy_rgb_difference": 0.30055588483810425
+    },
+    {
+      "all_five_gradients_repeat_exact": true,
+      "capture_sha256": "27a304294b3a79a61341e109c0e0238357ec9a982aedd08755d0d43537f5f124",
+      "corrected_max_rgb_error": 1.0859173921184961e-07,
+      "corrected_signed_vjp_max_normalized_error": 0.01834864259115026,
+      "fixture": "odd-wrap",
+      "max_legacy_rgb_difference": 0.06286570429801941
+    }
+  ]
+}
