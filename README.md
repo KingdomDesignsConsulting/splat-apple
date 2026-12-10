@@ -115,9 +115,9 @@ python -m mlx_gs.preview_checkpoint \
 
 The output directory must be new. Completion produces `preview.png` and `receipt.json` with the checkpoint step, camera, frame hash, and render diagnostics. Replace `--out preview-result` with `--validate-only` to validate the descriptor and checkpoint on CPU and print a JSON receipt.
 
-The original preview descriptor uses `version: 1` and `renderer: "bounded-sh0-v1"`. For the opt-in corrected depth sort, use `version: 2` with `renderer: "bounded-sh0-keyfix-v2"` and authenticate the new descriptor bytes. This renderer saturates a rounded depth bin before it can change a tile ID. Both preview formats accept the same authenticated v2 SH0 checkpoint. Prepared training continues to emit the original v1 preview descriptor. Set `checkpoint_sha256` to the checkpoint's byte hash and `identity` to its expected run identity. The `provenance` object contains `protocol_sha256` and `prepared_sha256` from preparation. The `camera` object contains `id`, `role` (`train` or `dev`), `size` as `[width, height]`, `intrinsics` as `[fx, fy, cx, cy]`, and `w2c` as a row-major 4×4 world-to-camera matrix in the checkpoint's normalized coordinate system. Use integer-pixel-center intrinsics at the specified output size.
+The original preview descriptor uses `version: 1` and `renderer: "bounded-sh0-v1"`. For the opt-in corrected depth sort, use `version: 2` with `renderer: "bounded-sh0-keyfix-v2"` and authenticate the new descriptor bytes. This renderer saturates a rounded depth bin before it can change a tile ID. Both preview formats read the v2 SH0 checkpoint codec. A checkpoint from the corrected trainer requires the version-2 preview renderer, and an earlier checkpoint can also be previewed with that renderer. Set `checkpoint_sha256` to the checkpoint's byte hash and `identity` to its expected run identity. The `provenance` object contains `protocol_sha256` and `prepared_sha256` from preparation. The `camera` object contains `id`, `role` (`train` or `dev`), `size` as `[width, height]`, `intrinsics` as `[fx, fy, cx, cy]`, and `w2c` as a row-major 4×4 world-to-camera matrix in the checkpoint's normalized coordinate system. Use integer-pixel-center intrinsics at the specified output size.
 
-Preview uses the bounded SH0 Metal forward renderer. It rejects unsupported dimensions, interaction counts, and camera depths that would overflow the renderer's packed tile keys.
+Preview uses the bounded SH0 Metal forward renderer. Both versions enforce raster, projection and tile interaction bounds. Version 1 also rejects depths that would overflow its packed tile key.
 
 ## Prepared SH0 training and resume on Apple Silicon
 
@@ -141,6 +141,24 @@ Create the bundle with `numpy.savez` and eight C-contiguous arrays. Use little-e
 The descriptor fields are `version: 1`, `backend: "deterministic-sh0-v1"`, `prepared_sha256` for the exact NPZ bytes, `protocol_sha256` from the training-only preparation provenance, `size: [W, H]`, `seed`, `views` as objects containing `id` and `role: "train"`, and `sampler_order` as a permutation of the zero-based view indices. The sampler repeats that permutation across the absolute step count. Hash the descriptor after preparation and use that exact digest for every segment. Its digest is the checkpoint run identity.
 
 The prepared path allows up to 255 views, a 64 MiB bundle, 1,024 pixels per image side, 128–6,144 Gaussians, and 600 total steps. The frozen renderer also enforces the two-million tile interaction cap. Include only training images in the bundle.
+
+## Streamed SH0 training on Apple Silicon
+
+The streamed command reads the same normalized geometry and camera fields from a separate geometry NPZ and reads RGB8 targets from authenticated 16-view shards. The prepared directory contains a storage manifest, geometry, a digested ordered target index, and the shards. The descriptor binds the exact storage manifest bytes. CPU validation authenticates every target. Training authenticates the target it consumes at each step.
+
+```sh
+python -m mlx_gs.prepared_train_streamed \
+  --descriptor stream.json --descriptor-sha256 "$TRAIN_DESCRIPTOR_SHA256" \
+  --prepared prepared-targets --validate-only
+
+python -m mlx_gs.prepared_train_streamed \
+  --descriptor stream.json --descriptor-sha256 "$TRAIN_DESCRIPTOR_SHA256" \
+  --prepared prepared-targets --steps 119 --out run-119
+```
+
+Supply the same descriptor and prepared directory on resume, with `--resume run-119/model.splat` and `--resume-sha256` from its completion receipt. Use a fresh output directory. Version 2 selects `deterministic-sh0-v1` and the original preview. Version 3 selects `deterministic-sh0-keyfix-v2` and a version-2 preview, and prefixes the raw descriptor digest in its checkpoint identity. A descriptor change starts a separate run. The two descriptor versions use the same storage layout and bounds.
+
+[Storage contract](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Corrected workflow and reproducibility](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE345_CORRECTED_STREAMED_WORKFLOW.md)
 
 ## Benchmarking
 To compare the performance of all implementations on your specific hardware:

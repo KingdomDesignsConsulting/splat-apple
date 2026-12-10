@@ -231,3 +231,9 @@ The CPU sweep evaluated 16 initial 4:3 sizes and screened candidate fixtures bef
 Each of the two four-process campaigns reproduced the uninterrupted checkpoint, all 19 tensors, and preview bytes. The higher-resolution run crossed edits at 120 and 240 and achieved 8.758 updates/s with 228.11 MiB maximum process RSS. The higher-population run crossed edit 120 at 22.085 updates/s with 296.11 MiB maximum process RSS. Peak GPU admission was 7% for both. The fixtures give separate evidence for these two dimensions of capacity.
 
 [Fixture and sweep design](../phase291_320/KITCHEN_NEXT_CAPACITY_FIXTURES.md) · [Native results](../phase291_320/PHASE346_347_CAPACITY_EXTENSIONS_RESULTS.md)
+
+## Phase 345 corrected streamed training across cold processes
+
+A version-3 streamed descriptor opts into the saturated depth-key trainer and its corrected preview. The checkpoint identity carries both the backend and the exact descriptor digest. Eight fresh M4 processes reproduced both the uninterrupted and restarted endpoint for each fixture. On Kitchen at 640 × 480, the resume crossed edit 120. Every decoded tensor, optimizer and sampler field and the preview also matched the Phase 342 ordinary-backend reference. For the synthetic spill, the independently decoded corrected PNG matched the float64 depth-order oracle on every channel. The reconstructed legacy spill differed on 204 channels. Peak GPU admission was 7%. The campaign used training-only inputs.
+
+[Process results](../phase291_320/PHASE345_PROCESS_RESULTS.md) · [Independent corrected readback](../phase291_320/phase345_independent_process_readback.json) · [Independent capacity readbacks](../phase291_320/phase346_independent_process_readback.json) and [Phase 347](../phase291_320/phase347_independent_process_readback.json)
