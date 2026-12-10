@@ -381,3 +381,9 @@ Four subsequent literal CLI processes reproduced the alternating training sequen
 Actual v3 and v4 backward calls used the retained Kitchen and Room projections and cotangents. Both forward frames, all four other parameter gradients, and every unselected position gradient matched exactly. All six selected row and cotangent comparisons met the frozen fixed-native-forward tolerance. Kitchen signed measured 0.405×, and both Room rows were below 0.000138×, including the 16-tile worklist. The separate fully float64 world-projected Kitchen comparison still fell outside tolerance.
 
 [Integrated robustness result](../phase291_320/PHASE375_INTEGRATED_DIRECTIONAL_VJP_RESULTS.md) · [Independent readback](../phase291_320/phase375_integrated_directional_vjp_readback.json)
+
+## Phase 371 installed experimental directional workflow
+
+Two exact-source builds of the 30-module wheel agreed byte for byte. An offline isolated install passed 67 CPU tests, validated the four retained backend forms, rejected all six mixed v4 restore directions, and checked preview/export identity and the exact 4,096-row PLY. Three serialized M4 CLI processes reproduced the installed active first update, the step-119 to step-121 restart through the real population edit, and the corrected preview. Independent readback verified the loaded module hashes, every checkpoint tensor, the source and restored checkpoint bytes, the selected parameter and Adam moment, and the decoded PNG. All six GPU admission readings were 0%.
+
+[Installed directional result](../phase291_320/PHASE371_INSTALLED_DIRECTIONAL_RESULTS.md) · [Readback](../phase291_320/phase371_installed_directional_readback.json)
