@@ -223,3 +223,11 @@ Three guarded 32 × 16 synthetic M4 scenes exercised exact ordinary-order parity
 Two builds of the private 0.2.0.dev344 wheel agreed byte for byte. A fresh offline environment passed 40 CPU tests and authenticated all 255 prepared targets. Two serialized M4 processes then reproduced the Phase 342 streamed checkpoint across the scheduled edit and the Phase 340 spill preview, including exact checkpoint bytes, all 19 tensors, and the independent float32 and PNG comparisons. The launch guard preserved an incomplete first attempt and admitted the fresh retry only after the competing process exited. Peak admitted GPU utilization was 7%. Loaded source hashes verify the isolated installed CLI origins. The wheel remains private.
 
 [Installed qualification](../phase291_320/PHASE344_INSTALLED_V2_RESULTS.md) · [Independent readback](../phase291_320/phase344_installed_v2_independent_readback.json)
+
+## Phases 346–347 separate resolution and population extensions
+
+The CPU sweep evaluated 16 initial 4:3 sizes and screened candidate fixtures before native testing. Phase 346 kept 4,096 initial Gaussians, scaled the full frame to 704 × 528 and streamed all 255 authenticated targets. Phase 347 kept the earlier 336 × 252 targets and appended 2,048 visible training-map landmarks for 6,144 initial Gaussians. The padded initial interaction estimates were 1,572,419 and 603,253. The original two-million runtime limit applied to both.
+
+Each of the two four-process campaigns reproduced the uninterrupted checkpoint, all 19 tensors, and preview bytes. The higher-resolution run crossed edits at 120 and 240 and achieved 8.758 updates/s with 228.11 MiB maximum process RSS. The higher-population run crossed edit 120 at 22.085 updates/s with 296.11 MiB maximum process RSS. Peak GPU admission was 7% for both. The fixtures give separate evidence for these two dimensions of capacity.
+
+[Fixture and sweep design](../phase291_320/KITCHEN_NEXT_CAPACITY_FIXTURES.md) · [Native results](../phase291_320/PHASE346_347_CAPACITY_EXTENSIONS_RESULTS.md)
