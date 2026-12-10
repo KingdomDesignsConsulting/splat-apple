@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "jobs": [
+    {
+      "stage": "363",
+      "kind": "real",
+      "workload": "reduced-mean-pullback",
+      "density": "4096x256x192",
+      "block": 0,
+      "mode": "fixed-native-projected-cotangent",
+      "seed": 355,
+      "gpu_ceiling": 15,
+      "capture_sha256": "462eb2457a1ab4c1624fcaa6aaa21d4cdf90be7a1107b5c3e4c05e5b169ede5f"
+    }
+  ],
+  "cases": {
+    "loss_atomic": {
+      "selected": 1,
+      "rows": 4096,
+      "input_bytes": 393216,
+      "output_bytes": 65536,
+      "checked_reference_rows": [
+        4056
+      ]
+    },
+    "loss_deterministic": {
+      "selected": 1,
+      "rows": 4096,
+      "input_bytes": 393216,
+      "output_bytes": 65536,
+      "checked_reference_rows": [
+        4056
+      ]
+    },
+    "signed_atomic": {
+      "selected": 1,
+      "rows": 4096,
+      "input_bytes": 393216,
+      "output_bytes": 65536,
+      "checked_reference_rows": [
+        4056
+      ]
+    },
+    "signed_deterministic": {
+      "selected": 1,
+      "rows": 4096,
+      "input_bytes": 393216,
+      "output_bytes": 65536,
+      "checked_reference_rows": [
+        4056
+      ]
+    },
+    "controls": {
+      "selected": 1,
+      "rows": 4,
+      "input_bytes": 384,
+      "output_bytes": 64,
+      "checked_reference_rows": [
+        2
+      ]
+    }
+  },
+  "raw_image_reads": 0
+}

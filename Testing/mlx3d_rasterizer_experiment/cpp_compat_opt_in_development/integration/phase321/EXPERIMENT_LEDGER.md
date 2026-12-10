@@ -311,3 +311,9 @@ The guarded capture identified the Phase 349 mismatch as world-position y and z 
 Two exact-source builds of the private 27-module wheel agreed byte for byte. An isolated offline install passed 66 CPU tests and reproduced complete 255-view Kitchen preparation and the corrected two-view spill store. Four fresh admitted CLI processes used the installed packer's synthetic output for training, prefix, resume and preview. The split path matched the direct run on exact checkpoint bytes, all 19 tensors, the preview descriptor and decoded PNG. The installed CPU exporter ran after GPU lease release and preserved all five parameter fields for every row of the same endpoint PLY. All eight admission readings were 0%.
 
 [Consolidated results](../phase291_320/PHASE359_CONSOLIDATED_WORKFLOW_RESULTS.md) · [Readback](../phase291_320/phase359_installed_workflow_readback.json)
+
+## Phase 362 reduced mean pullback CPU diagnosis
+
+The isolated float32 emulator replaces the conditioned mean pullback after the existing projected reduction. Independent float64 derivatives from the same cotangent agreed with all four stage-local cases. The deterministic signed full fixed-native-forward comparison still exceeded tolerance by about 8.5%. The separate fully float64 projection changed the underlying forward reference. Serial and balanced CPU summation controls showed that accumulated projected precision can materially affect the signed result. The full product gate remains open.
+
+[Reduced pullback contract](../phase291_320/PHASE362_REDUCED_MEAN_PULLBACK_CONTRACT.md) · [Independent transport and reduction controls](../phase291_320/PHASE362_MEAN_TRANSPORT_DIAGNOSTIC.md)
