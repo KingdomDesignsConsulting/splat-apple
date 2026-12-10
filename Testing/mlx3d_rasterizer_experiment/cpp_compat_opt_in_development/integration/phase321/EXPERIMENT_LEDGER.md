@@ -407,3 +407,9 @@ Seven admitted M4 processes qualified the experimental v4 backend on the authent
 The observed 600-update run used the directional worklist on 19 updates across 18 camera slots, from step 4 through step 597. The largest worklist selected two rows and charged 864 tile visits. All 14 launch samples admitted at 0% against the shared 15% ceiling.
 
 [Full-budget directional results](../phase291_320/PHASE376_DIRECTIONAL_FULL_BUDGET_RESULTS.md) · [Readback](../phase291_320/phase376_directional_full_budget_readback.json)
+
+## Phase 378 native directional replay budget refusal
+
+An authenticated one-step experimental v4 CLI used a synthetic single tile with 1,415 selected interactions. The original list fit the raster limit, and the directional replay charged 2,002,225 visits. The native process returned exit 1 with the exact two-million-visit error, empty stdout and no output directory. Independent readback verified the fixture and control arithmetic and the shared lease. The below-ceiling 1,414-row control was checked on CPU.
+
+[Replay budget refusal and readback](../phase291_320/PHASE378_DIRECTIONAL_VISIT_BOUNDARY_RESULTS.md)
