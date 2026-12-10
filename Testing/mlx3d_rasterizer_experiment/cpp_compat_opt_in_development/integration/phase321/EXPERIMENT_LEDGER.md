@@ -195,3 +195,9 @@ Four guarded fresh CLI processes passed. Uninterrupted 241 steps exactly reprodu
 ## Phase 340 saturated-key checkpoint preview
 
 Added the explicit version-2 preview renderer using the separately proven saturated depth-key planner. Version-1 descriptors still use the previous plan and reject unsupported packed depth. On the guarded M4, both versions produced identical float32 RGB and decoded PNG on the no-spill control. The spill witness was rejected by version 1 before publication. The version-2 preview retained both expected tile anchors and agreed with the independent ordered float64 oracle within 6.38e-8. A CPU auditor reopened and verified the receipts and PNG bytes. Peak admitted GPU was 10%. These results apply to the preview path. [Contract](../phase291_320/PHASE340_CORRECTED_PREVIEW_CONTRACT.md) · [Independent result](../phase291_320/phase340_corrected_preview_readback.json)
+
+## Phase 339 offline-installed Apple Silicon workflow
+
+A standalone opt-in wheel built from the pinned Phase 337 source twice to the same SHA-256. An offline scratch installation verified the wheel record, all 21 installed modules and pinned dependencies from an unrelated empty directory. CPU validation, negative digest checks and all 29 source-identical regression tests passed.
+
+Four separate installed-wheel M4 command processes then repeated uninterrupted training, the step-119 checkpoint, resume across the step-120 edit, and preview. Reopened files matched the earlier source-checkout checkpoint bytes, all 19 tensors, float32 RGB and the decoded PNG. Maximum admitted GPU was 12% and peak process RSS was 208,748,544 bytes. No development or final inputs were read. The wheel stays local. [Wheel and CPU contract](../phase291_320/PHASE339_INSTALLED_WORKFLOW_CONTRACT.md) · [Independent M4 readback](../phase291_320/phase339_installed_m4_readback.json)
