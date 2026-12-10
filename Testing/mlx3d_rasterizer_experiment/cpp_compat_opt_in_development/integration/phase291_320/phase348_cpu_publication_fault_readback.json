@@ -1,0 +1,114 @@
+{
+  "phase": 348,
+  "scope": "CPU publisher with authenticated step119 and a synthetic preview frame",
+  "input_checkpoint_sha256": "db5bc94d9e6b830ec9907de5ac59644564402495c8978d1bc286e4f67609c858",
+  "descriptor_sha256": "17d787e096cc12d2988a7e3d5a1dba203559e93381b6f8821ae431bb188a4e4a",
+  "publisher_sha256": "171756f5204ef5052d0bafb41871466cec0da6398934d33ea9bd369d05dda4f0",
+  "cases": [
+    {
+      "edge": "checkpoint-write",
+      "signal": "SIGKILL",
+      "public_files": null,
+      "public_sha256": null,
+      "private_stage": {
+        "partial_checkpoint_bytes": 3031
+      },
+      "same_path_cpu_republish_exact": true
+    },
+    {
+      "edge": "preview-render",
+      "signal": "SIGKILL",
+      "public_files": null,
+      "public_sha256": null,
+      "private_stage": {
+        "staged_members": [
+          "model.splat",
+          "preview.json"
+        ]
+      },
+      "same_path_cpu_republish_exact": true
+    },
+    {
+      "edge": "out-created",
+      "signal": "SIGKILL",
+      "public_files": [],
+      "public_sha256": {},
+      "private_stage": {
+        "staged_members": [
+          "model.splat",
+          "preview.json",
+          "receipt.json"
+        ]
+      },
+      "same_path_public_cli_rejected": true
+    },
+    {
+      "edge": "model-linked",
+      "signal": "SIGKILL",
+      "public_files": [
+        "model.splat"
+      ],
+      "public_sha256": {
+        "model.splat": "db5bc94d9e6b830ec9907de5ac59644564402495c8978d1bc286e4f67609c858"
+      },
+      "private_stage": {
+        "staged_members": [
+          "model.splat",
+          "preview.json",
+          "receipt.json"
+        ]
+      },
+      "same_path_public_cli_rejected": true
+    },
+    {
+      "edge": "before-marker",
+      "signal": "SIGKILL",
+      "public_files": [
+        "model.splat",
+        "preview.json"
+      ],
+      "public_sha256": {
+        "model.splat": "db5bc94d9e6b830ec9907de5ac59644564402495c8978d1bc286e4f67609c858",
+        "preview.json": "402f51578260467370b12428ab6cac848f70e38ccfcbbfd20152e4b5ce6e19ac"
+      },
+      "private_stage": {
+        "staged_members": [
+          "model.splat",
+          "preview.json",
+          "receipt.json"
+        ]
+      },
+      "same_path_public_cli_rejected": true
+    },
+    {
+      "edge": "after-marker",
+      "signal": "SIGKILL",
+      "public_files": [
+        "model.splat",
+        "preview.json",
+        "receipt.json"
+      ],
+      "public_sha256": {
+        "model.splat": "db5bc94d9e6b830ec9907de5ac59644564402495c8978d1bc286e4f67609c858",
+        "preview.json": "402f51578260467370b12428ab6cac848f70e38ccfcbbfd20152e4b5ce6e19ac",
+        "receipt.json": "e0cb9f068f7f459940983cc2a28e7e0bea929e9e50cd25fc44ba77d5305b2b70"
+      },
+      "private_stage": {
+        "staged_members": [
+          "model.splat",
+          "preview.json",
+          "receipt.json"
+        ]
+      },
+      "same_path_public_cli_rejected": true
+    }
+  ],
+  "harness_sha256": "8a8ab516f58413e13cf89e9144ea58ac8e555bfe72883c70b1b6293ca4c36959",
+  "public_restored_validation": {
+    "status": "PASS",
+    "start_step": 119,
+    "resume_sha256": "db5bc94d9e6b830ec9907de5ac59644564402495c8978d1bc286e4f67609c858",
+    "target_validation": "all_views"
+  },
+  "status": "PASS"
+}
