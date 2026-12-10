@@ -1,0 +1,44 @@
+{
+  "phase": 349,
+  "physical_status": "FAIL",
+  "supervisor_sha256": "8a60d97e36230d2f7760a7863e458f433a54ae2ee2aac79b58f6320ba3e45f78",
+  "source_manifest_sha256": "595ee00f2977c1928f16b63705d32189bd71de0b4e9571b682d952711ad48b93",
+  "worker_log_sha256": "a06419b3a07f551082cb90ea8b06d3e3ee9d5b8d9b9f4485c25d561277219e1a",
+  "runner_sha256": "f59dd578177455114dfcef9177b9a4ef2f0d42ddd9d844db28e96e3d3c949c79",
+  "checkpoint_sha256": "950f8dfdf6cfa0e84137aacbd968a3a045b1d9be9004f4a62c2fa05aa24146cb",
+  "gpu_admission": {
+    "ceiling_pct": 15,
+    "consecutive_confirmations_pct": [0, 0],
+    "lease_released": true
+  },
+  "verified_workers": 0,
+  "worker_exit_code": 1,
+  "failure": {
+    "boundary": "native step world-gradient atomic versus deterministic parity",
+    "exact_rgb_and_loss_check_reached_before_failure": true,
+    "absolute_tolerance": 0.000008,
+    "relative_tolerance": 0.0003,
+    "gradient_parameter_field_logged": false,
+    "tensor_elements": 12288,
+    "mismatched_elements": 2,
+    "row": 4056,
+    "stable_gaussian_id": 5051,
+    "components": [1, 2],
+    "atomic_values": [-0.003881974145770073, 0.002059499267488718],
+    "deterministic_values": [-0.003898062277585268, 0.00206884928047657],
+    "maximum_absolute_error": 0.000016088132,
+    "maximum_relative_error": 0.00451943,
+    "camera_view_index_inferred": 243,
+    "camera_inference_basis": "Five logged resource samples. Each case samples before and after, in the fixed order 250, 54, 243.",
+    "camera_243_cpu_geometry": {
+      "camera_depth": 0.01180029800404725,
+      "covariance_determinant": 29537659060714.14,
+      "covariance_condition_number": 86551.36926266196,
+      "ellipse_center": [15990.85063519112, 6565.580609790155],
+      "eigenvalues": [18473.57998180298, 1598913642.6083498]
+    }
+  },
+  "timing_matrix_completed": false,
+  "sort_candidate_signal_available": false,
+  "held_out_images_opened": 0
+}

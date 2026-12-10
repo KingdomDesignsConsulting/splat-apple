@@ -237,3 +237,9 @@ Each of the two four-process campaigns reproduced the uninterrupted checkpoint, 
 A version-3 streamed descriptor opts into the saturated depth-key trainer and its corrected preview. The checkpoint identity carries both the backend and the exact descriptor digest. Eight fresh M4 processes reproduced both the uninterrupted and restarted endpoint for each fixture. On Kitchen at 640 × 480, the resume crossed edit 120. Every decoded tensor, optimizer and sampler field and the preview also matched the Phase 342 ordinary-backend reference. For the synthetic spill, the independently decoded corrected PNG matched the float64 depth-order oracle on every channel. The reconstructed legacy spill differed on 204 channels. Peak GPU admission was 7%. The campaign used training-only inputs.
 
 [Process results](../phase291_320/PHASE345_PROCESS_RESULTS.md) · [Independent corrected readback](../phase291_320/phase345_independent_process_readback.json) · [Independent capacity readbacks](../phase291_320/phase346_independent_process_readback.json) and [Phase 347](../phase291_320/phase347_independent_process_readback.json)
+
+## Phase 349 same-state throughput diagnostic stops at numerical parity
+
+The locked same-state comparison stopped before a valid timing matrix. Both routes rendered identical RGB and loss at the failing comparison. Two Gaussian row-4056 gradient components exceeded the frozen tolerance, with maximum absolute difference 1.6088132e−5. The report isolates the likely camera from the resource sequence and records a highly ill-conditioned near-plane projection. The precise gradient path still requires a named native capture. The optimization selection criterion was not evaluated, and the earlier elapsed gate is unchanged.
+
+[Failure evidence and follow-up](../phase291_320/PHASE349_KITCHEN_TIMING_DIAGNOSIS_RESULTS.md)
