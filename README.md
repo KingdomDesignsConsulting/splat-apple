@@ -156,7 +156,9 @@ python -m mlx_gs.prepared_train_streamed \
   --prepared prepared-targets --steps 119 --out run-119
 ```
 
-Supply the same descriptor and prepared directory on resume, with `--resume run-119/model.splat` and `--resume-sha256` from its completion receipt. Use a fresh output directory. Version 2 selects `deterministic-sh0-v1` and the original preview. Version 3 selects `deterministic-sh0-keyfix-v2` and a version-2 preview, and prefixes the raw descriptor digest in its checkpoint identity. A descriptor change starts a separate run. The two descriptor versions use the same storage layout and bounds.
+Supply the same descriptor and prepared directory on resume, with `--resume run-119/model.splat` and `--resume-sha256` from its completion receipt. Use a fresh output directory. Version 2 selects `deterministic-sh0-v1` and the original preview. Version 3 selects `deterministic-sh0-keyfix-v2` and a version-2 preview, and includes the backend name and raw descriptor digest in its checkpoint identity. A descriptor change starts a separate run. The two descriptor versions use the same storage layout and bounds.
+
+Create the stream bundle off-GPU with `python -m mlx_gs.pack_prepared_streamed` from a normalized geometry NPZ and an authenticated ordered training manifest. [Bundle authoring command and source format](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE350_STREAMED_BUNDLE_AUTHORING.md)
 
 [Storage contract](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE341_STREAMED_TRAINING_CONTRACT.md) · [Corrected workflow and reproducibility](Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE345_CORRECTED_STREAMED_WORKFLOW.md)
 
