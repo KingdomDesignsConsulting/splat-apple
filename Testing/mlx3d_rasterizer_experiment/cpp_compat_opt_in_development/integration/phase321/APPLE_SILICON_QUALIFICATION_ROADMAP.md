@@ -12,9 +12,9 @@ The verified baseline is the opt-in M4 workflow on macOS 26 arm64 and CPython 3.
 
 ## Room recovery
 
-Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px p95 reprojection error and six occupied cells. The camera pool was chosen using a training-camera bracket and the original pose gates were preserved. Rank 300 remains the sole rejection. Its source support concentrates in one corner. Training-only verified pairs suggest a small multiview track audit on scratch data. [Phase 396 result](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md)
+Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px p95 reprojection error and six occupied cells. The camera pool was chosen using a training-camera bracket and the original pose gates were preserved. Rank 300 remains the sole rejection. Its source support concentrates in one corner. The subsequent training-only multiview track audit fell short of the spatial support gate. [Phase 396 result](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md)
 
-1. Form unique multiview candidate tracks from authenticated training-only observations and qualify their geometry on the unchanged calibration. Verify that candidate support extends across multiple proxy grid cells and retain the original map.
+1. The Phase 397 one-hop training graph expansion produced 14 off-corner tracks, a gain of 13 where 15 was required. Only one non-dominant cell supported at least five tracks. Close this variant. A future experiment needs a materially different source of distributed training support. [Feasibility result](../phase291_320/PHASE397_ROOM_RANK300_ONE_HOP_FEASIBILITY_RESULTS.md)
 2. If the audit supports a separately qualified replacement map, revalidate all 15 development poses under the original numerical thresholds. The current 14 accepted poses remain valid for their original map identity.
 3. Once all 15 are independently verified, bind the development companion and freeze the paired Room comparison under the shared GPU lease. Keep all 41 final views sealed. The original 255-registration gate remains incomplete. Renderer qualification can proceed on authenticated training cameras.
 

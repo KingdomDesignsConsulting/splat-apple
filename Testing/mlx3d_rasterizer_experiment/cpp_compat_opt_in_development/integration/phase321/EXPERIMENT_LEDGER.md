@@ -497,3 +497,7 @@ The fresh retry completed six cold workers, 3,600 updates and 60 exact positive-
 ## Phase 396 Room development recovery
 
 Rank 194 passed the unchanged pose gate using a frozen training-only viewpoint pool, with 51 of 186 inliers and six occupied cells. Preserve 14 accepted poses, the original map, and the rank-300 rejection. Train-only diagnostics support a bounded multiview track feasibility audit for rank 300. Room time-to-quality remains blocked and all 41 final views stayed sealed. [Result and next action](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md)
+
+## Phase 397 Room rank-300 support feasibility
+
+A frozen one-hop expansion increased off-cell training tracks from 1 to 14, short of a net gain of 15. Only one non-dominant cell met the five-track minimum, short of three. Close the variant. Preserve all 14 accepted Room development poses, the frozen map, and the 41 sealed final views. [Results](../phase291_320/PHASE397_ROOM_RANK300_ONE_HOP_FEASIBILITY_RESULTS.md)
