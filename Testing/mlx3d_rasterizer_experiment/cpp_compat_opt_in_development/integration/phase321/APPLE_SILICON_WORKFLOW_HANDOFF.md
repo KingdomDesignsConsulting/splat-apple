@@ -2,6 +2,8 @@
 
 The branch carries the opt-in corrected v3 workflow and a separate experimental v4 directional-mean trainer. The qualified package environment is Apple M4, macOS 26 arm64 and CPython 3.13. GitHub holds the exact source, contracts and source-safe verification. Original inputs, logs, checkpoints, PNGs and wheels remain private on the host.
 
+[Open qualification roadmap](APPLE_SILICON_QUALIFICATION_ROADMAP.md)
+
 ## Qualified scope
 
 - **Preparation and install.** The packer reproduced the complete 255-view Kitchen target store. Two builds of the v4 offline wheel matched, 67 CPU tests passed, and installed processes reproduced an active update, exact restart, and corrected preview. PLY export preserved every bit of all five SH0 parameter fields. [Installed v4](../phase291_320/PHASE371_INSTALLED_DIRECTIONAL_RESULTS.md)
