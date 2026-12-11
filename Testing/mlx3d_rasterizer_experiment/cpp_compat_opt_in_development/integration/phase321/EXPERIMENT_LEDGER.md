@@ -521,3 +521,7 @@ Exact profiles route ordinary Kitchen to raster backward and Room to loss. Kitch
 ## Phase 400 mixed-scene installed renderer
 
 One isolated M4 consumer switched between Kitchen and Room for 1,024 frames. Every recorded frame and the four initial PNGs matched Phase 394. Sampled memory peaks agreed in the first and last warm windows. This qualifies the measured run and fixed fixtures. [Soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md)
+
+## Phases 401 and 402 SIMD subgroup reduction
+
+Exact raw 17-field partials and full checkpoints passed on both Kitchen and Room states. Median paired complete-step savings were 10.65% and 12.46% in Kitchen and 4.62% and 6.21% in Room. Advance sustained and cold recovery before installed qualification. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)

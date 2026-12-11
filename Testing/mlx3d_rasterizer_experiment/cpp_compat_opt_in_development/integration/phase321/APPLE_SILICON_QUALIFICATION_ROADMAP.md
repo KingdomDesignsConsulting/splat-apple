@@ -1,6 +1,6 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 400 · December 11, 2026
+Status through Phase 402 · December 11, 2026
 
 The verified baseline is the opt-in M4 workflow on macOS 26 arm64 and CPython 3.13. The private compact-loss CLI passed the installed Room restart, PLY export and corrected preview on the pinned fixture. Phases 392 and 393 established 6.33% and 6.76% median time-to-quality improvements on two separately frozen Kitchen seeds. [Second seeded result](../phase291_320/PHASE393_KITCHEN_SECOND_SEED_RESULTS.md) Keep compact loss experimental while expanding the evidence. [Installed Room qualification](../phase291_320/PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md) · [Kitchen development result](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_RESULTS.md)
 
@@ -21,5 +21,5 @@ Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px
 ## Execution order
 
 1. The second Kitchen gate passed. Retain both common-budget diagnostics when planning a broader development comparison.
-2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. The prospective subgroup test checks liveness, exactness and full-step cost before wider qualification.
+2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. Phases 401 and 402 passed exactness and full-step timing in both scenes. Sustained Kitchen training and cold recovery precede installed testing. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
 3. Reproduce the frozen installed workflow on the first non-M4 configuration and separately expand sustained renderer workload. Publish source identities, acceptance outcomes and resource measurements on the experiment branch. Keep raw artifacts private and preserve the existing single-worker lease and 15% admission ceiling on the shared M4.
