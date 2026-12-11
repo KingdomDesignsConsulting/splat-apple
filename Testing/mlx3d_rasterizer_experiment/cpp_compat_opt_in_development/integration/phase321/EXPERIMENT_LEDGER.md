@@ -493,3 +493,7 @@ The distinct 12-view Kitchen development companion passed CPU assembly and full 
 ## Phase 392 Kitchen compact-loss time-to-quality decision
 
 The fresh retry completed six cold workers, 3,600 updates and 60 exact positive-step checkpoints. All routes first cleared the development target at step 240. Median paired compact/v4 time was 0.936678 and all spread gates passed. The common-budget sample selected compact step 600 and v4 step 540, with compact −0.150812 dB and −0.012332 SSIM on the shared trajectory. Keep the candidate opt-in and repeat on a second frozen Kitchen initialization before broader claims. [Results and decision](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_RESULTS.md)
+
+## Phase 396 Room development recovery
+
+Rank 194 passed the unchanged pose gate using a frozen training-only viewpoint pool, with 51 of 186 inliers and six occupied cells. Preserve 14 accepted poses, the original map, and the rank-300 rejection. Train-only diagnostics support a bounded multiview track feasibility audit for rank 300. Room time-to-quality remains blocked and all 41 final views stayed sealed. [Result and next action](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md)
