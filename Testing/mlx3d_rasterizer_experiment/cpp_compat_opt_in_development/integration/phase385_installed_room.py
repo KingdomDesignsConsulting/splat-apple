@@ -122,23 +122,34 @@ def installed_environment():
             yield work
 
 
+def observed_launch(directory, name, fd, job, mode, args, required):
+    telemetry = directory/f"{name}.telemetry.json"
+    work = Path(os.environ["PHASE344_WORK"]).resolve(strict=True)
+    check(digest(site_packages(work)/f"{OBSERVER}.py") == job["observer_sha256"], "Installed observer differs")
+    process, actual = installed_v4.launch(directory, name, fd, OBSERVER, [mode, telemetry, *args], required)
+    trace = read(telemetry)
+    check(trace["pid"] == process["cli_pid"] and trace["mode"] == mode and
+          trace["cache_limit_bytes"] == trace["ending_cache_limit_bytes"] == 6*2**30 and
+          all(trace[key]["active"] + trace[key]["cache"] <= 13*2**30
+              for key in ("allocator_before", "allocator_after")),
+          "Installed worker resource or subprocess proof differs")
+    return dict(**process, telemetry=trace, telemetry_sha256=digest(telemetry)), actual
+
+
 def observe_resume(directory, name, fd, job, out, reference):
     prefix, endpoint, expected, _, _ = reference
     descriptor, storage, spec = inputs()
     args = [*base_args(descriptor, storage), "--steps", str(LIMIT-SPLIT), "--preview-camera", CAMERA,
             "--resume", prefix/"model.splat", "--resume-sha256", job["prefix_sha256"], "--out", out]
-    telemetry = directory/f"{name}.telemetry.json"
-    work = Path(os.environ["PHASE344_WORK"]).resolve(strict=True)
-    check(digest(site_packages(work)/f"{OBSERVER}.py") == job["observer_sha256"], "Installed observer differs")
-    process, actual = installed_v4.launch(
-        directory, name, fd, OBSERVER, [telemetry, *args], installed_v4.TRAIN_REQUIRED,
+    process, actual = observed_launch(
+        directory, name, fd, job, "resume", args, installed_v4.TRAIN_REQUIRED,
     )
     rec, header, arrays = read_training(out, spec, checkpoint_identity(V4), SPLIT, LIMIT,
                                         job["prefix_sha256"], process["wall_seconds"])
     archived = read(endpoint/"receipt.json")
     compared = set(archived)-{"training_seconds"}
     state = compare_state(endpoint/"model.splat", out/"model.splat", header, arrays)
-    trace = read(telemetry)
+    trace = process["telemetry"]
     check(rec == actual and set(actual) == set(archived) and all(actual[k] == archived[k] for k in compared) and
           state["checkpoint"] and state["header"] and all(state["tensors"].values()) and
           (out/"preview.json").read_bytes() == (endpoint/"preview.json").read_bytes() and
@@ -148,18 +159,17 @@ def observe_resume(directory, name, fd, job, out, reference):
           "Installed active Room continuation, edit or corrected descriptor differs")
     return dict(**process, checkpoint_sha256=rec["checkpoint_sha256"],
                 preview_descriptor_sha256=rec["preview_descriptor_sha256"],
-                receipt_sha256=digest(out/"receipt.json"), telemetry_sha256=digest(telemetry),
-                telemetry=trace, edit=rec["events"][0], exact_checkpoint_bytes=True,
+                receipt_sha256=digest(out/"receipt.json"), edit=rec["events"][0], exact_checkpoint_bytes=True,
                 exact_19_tensors=True, exact_step_outputs=True)
 
 
-def corrected_preview(directory, name, fd, model, out, retained, evidence):
+def corrected_preview(directory, name, fd, job, model, out, retained, evidence):
     from PIL import Image
 
     descriptor, checkpoint = model/"preview.json", model/"model.splat"
     args = ["--descriptor", descriptor, "--descriptor-sha256", digest(descriptor), "--checkpoint", checkpoint]
-    process, actual = installed_v4.launch(
-        directory, name, fd, cpu.RENDER, [*args, "--out", out], installed_v4.PREVIEW_REQUIRED,
+    process, actual = observed_launch(
+        directory, name, fd, job, "preview", [*args, "--out", out], installed_v4.PREVIEW_REQUIRED,
     )
     png = out/"preview.png"
     with Image.open(png, formats=("PNG",)) as image:
@@ -217,7 +227,7 @@ def execute(directory, job, fd):
     if job["mode"] == MODES[0]:
         result = observe_resume(directory, name, fd, job, out, reference)
     else:
-        result = corrected_preview(directory, name, fd, previous_resume(directory), out, *reference[-2:])
+        result = corrected_preview(directory, name, fd, job, previous_resume(directory), out, *reference[-2:])
     check(require_inherited_lease() == fd, "Installed Room worker lost its lease")
     return result
 

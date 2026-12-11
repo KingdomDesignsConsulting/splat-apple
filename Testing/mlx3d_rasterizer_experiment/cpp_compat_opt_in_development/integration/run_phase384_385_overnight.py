@@ -93,6 +93,24 @@ def run_stage(args):
         return campaign(args, args.stage, SCRIPT, lambda stage: matrix, summarize, sources)
 
 
+def retained_kitchen(path):
+    path = path.resolve(strict=True)
+    report = json.loads(path.read_bytes())
+    implementation, matrix, _ = configuration("384", "kitchen")
+    check(report["phase"] == "384" and report["status"] == "PASS" and len(report["workers"]) == 1 and
+          report["manifest"]["jobs"] == matrix and
+          all(digest(HERE / name) == report["manifest"]["scripts"][name] for name in implementation.SOURCES),
+          "Retained Kitchen source or job differs")
+    row = report["workers"][0]
+    artifacts = path.with_name(path.stem + "_artifacts")
+    with patch.object(admission, "CEILING", GPU_CEILING):
+        check(admission.verify(artifacts, row["name"], matrix[0], report["manifest"])
+              == (row["checkpoint"], row["result"]), "Retained Kitchen worker failed verification")
+    check(row["result"]["result"] == report["matrix"] and report["matrix"]["exact_gate"],
+          "Retained Kitchen summary or exact output gate differs")
+    return report
+
+
 def run_queue(args):
     check(args.attest_m4 and not args.out.exists(), "Require attestation and unused queue report path")
     args.out.parent.mkdir(parents=True, exist_ok=True)
@@ -114,10 +132,14 @@ def run_queue(args):
             with subprocess.Popen(argv, cwd=ROOT, start_new_session=True) as process:
                 try:
                     process.wait(timeout=seconds)
-                except subprocess.TimeoutExpired:
+                except (subprocess.TimeoutExpired, KeyboardInterrupt) as exc:
                     os.killpg(process.pid, signal.SIGTERM)
                     process.wait(timeout=15)
-                    entries.append(dict(job=label, attempt=attempt, status="INCOMPLETE", reason="Time budget reached"))
+                    interrupted = isinstance(exc, KeyboardInterrupt)
+                    entries.append(dict(job=label, attempt=attempt, status="INCOMPLETE",
+                                        reason="Interrupted" if interrupted else "Time budget reached"))
+                    if interrupted:
+                        raise
                     return {}
             data = json.loads(report.read_bytes()) if report.exists() else {}
             entries.append(dict(job=label, attempt=attempt, exit_code=process.returncode,
@@ -134,7 +156,12 @@ def run_queue(args):
 
     status = "INCOMPLETE"
     try:
-        kitchen = run("384", "kitchen", "kitchen", 70 * 60)
+        if args.retained_kitchen:
+            kitchen = retained_kitchen(args.retained_kitchen)
+            entries.append(dict(job="kitchen", status="RETAINED", workers=1, report=args.retained_kitchen.name,
+                                report_sha256=digest(args.retained_kitchen)))
+        else:
+            kitchen = run("384", "kitchen", "kitchen", 70 * 60)
         smoke = run("385", "room", "installed-room", 60 * 60)
         mandatory = kitchen.get("status") == smoke.get("status") == "PASS"
         if mandatory and kitchen["matrix"].get("room_confirmation_warranted") is True:
@@ -153,11 +180,14 @@ def main():
     operation = cli.add_mutually_exclusive_group()
     operation.add_argument("--cpu-preflight", action="store_true")
     operation.add_argument("--queue", action="store_true")
+    cli.add_argument("--retained-kitchen", type=Path)
     cli.add_argument("--stage", choices=("384", "385"))
     cli.add_argument("--scene", choices=("kitchen", "room"), default="kitchen")
     args = cli.parse_args()
     if args.worker:
         return worker(args)
+    if args.retained_kitchen and not args.queue:
+        cli.error("--retained-kitchen requires --queue")
     if args.cpu_preflight:
         checks = {}
         for stage, scene in (("384", "kitchen"), ("385", "room"), ("384", "room")):
