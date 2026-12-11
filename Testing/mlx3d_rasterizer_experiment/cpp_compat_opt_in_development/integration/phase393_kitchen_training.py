@@ -28,6 +28,7 @@ SOURCES = tuple(dict.fromkeys(("phase393_kitchen_training.py", "phase291_320/pha
                              "run_phase392_kitchen_dev_score.py", *first.SOURCES)))
 kitchen = first.kitchen
 recovery = first.sustained.recovery
+read_phase392_archive = first.read_archive
 
 
 def fixture():
@@ -99,7 +100,7 @@ def read_archive(directory, job, initial):
         return read(candidate)
 
     with patch.object(first, "read", compatible_read):
-        first.read_archive(directory, job, initial)
+        read_phase392_archive(directory, job, initial)
     return value
 
 
