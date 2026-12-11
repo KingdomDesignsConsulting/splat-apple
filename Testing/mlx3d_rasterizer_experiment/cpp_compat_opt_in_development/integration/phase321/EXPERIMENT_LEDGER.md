@@ -461,3 +461,7 @@ The pinned v4 installation recovered steps 238–241 from the authenticated Phas
 ## Phase 386 exact loss attribution and immutable filter reuse
 
 The original five-moment loss and all four candidate training states matched exactly, including image cotangents, all gradients and full Adam checkpoints. The median paired complete-step ratio missed 0.98 in every case (Kitchen 0.996801 / 0.993631, Room 0.996434 / 1.011222). Keep frozen v4. The independently fenced convolution forwards and input VJPs outweighed filter construction on both scenes. Focus the next experiment there. [Results and decision](../phase291_320/PHASE386_LOSS_WORK_RESULTS.md)
+
+## Phase 387 three-lane convolution input VJP
+
+The candidate preserves the five-lane forward loss and reduces the convolution input VJP to the three RGB-dependent moments. All four states passed exact intermediate adjoints, loss, RGB cotangent, gradients, optimizer and full checkpoint bytes. Median paired complete-step savings were 6.68–8.21% against the existing v4. Advance to sustained and cold training checks, with the candidate experimental. [Native evidence and decision](../phase291_320/PHASE387_THREE_LANE_LOSS_RESULTS.md)
