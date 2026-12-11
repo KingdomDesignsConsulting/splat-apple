@@ -1,13 +1,13 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 397 · December 11, 2026
+Status through Phase 400 · December 11, 2026
 
 The verified baseline is the opt-in M4 workflow on macOS 26 arm64 and CPython 3.13. The private compact-loss CLI passed the installed Room restart, PLY export and corrected preview on the pinned fixture. Phases 392 and 393 established 6.33% and 6.76% median time-to-quality improvements on two separately frozen Kitchen seeds. [Second seeded result](../phase291_320/PHASE393_KITCHEN_SECOND_SEED_RESULTS.md) Keep compact loss experimental while expanding the evidence. [Installed Room qualification](../phase291_320/PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md) · [Kitchen development result](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_RESULTS.md)
 
 | Track | Open blocker | Next qualification gate |
 | --- | --- | --- |
 | **Room development quality** | **Blocked at 14 of 15 accepted development poses** on the fixed 251-camera map. Phase 396 recovered rank 194. Rank 300 remains short on inlier count and spatial coverage. | Audit training-only multiview tracks for distributed support before qualifying any replacement map. Require all 15 poses, an authenticated companion and separately admitted scoring. [Phase 396](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md) |
-| **Sustained renderer coverage** | **Bounded installed coverage passed.** Phase 394 verified 264 installed frames over eight Kitchen and Room camera/raster cases. Higher populations, longer duration and non-M4 coverage remain open. Compaction remains closed under its earlier two-scene gate. | Qualify a separately frozen higher-population or longer-duration workload and reproduce the installed route on a second Apple Silicon configuration. Preserve exact output and resource checks. [Phase 394](../phase291_320/PHASE394_RENDERER_COVERAGE_RESULTS.md) |
+| **Sustained renderer coverage** | **Bounded installed coverage passed.** Phase 394 verified 264 installed frames over eight cases. Phase 400 added 1,024 exact mixed-scene frames in one process. Higher populations, longer runs and non-M4 coverage remain open. [Mixed-scene soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md) Compaction remains closed under its earlier two-scene gate. | Qualify a separately frozen higher-population or longer-duration workload and reproduce the installed route on a second Apple Silicon configuration. Preserve exact output and resource checks. [Phase 394](../phase291_320/PHASE394_RENDERER_COVERAGE_RESULTS.md) |
 | **Broader Apple Silicon testing** | Native workflow evidence is scoped to the pinned M4 environment. Install, training, checkpoint recovery, export, preview and resource behavior are unqualified on other Apple Silicon configurations. | Freeze a support matrix, starting with one available non-M4 configuration. Record SoC, memory, macOS, Python and dependency versions. Run the same authenticated install, train, cold restart, export and corrected preview checks. Define per-device numerical and performance criteria before execution and publish supported configurations only after those checks pass. [Verified environment](APPLE_SILICON_WORKFLOW_HANDOFF.md) · [Non-M4 gate design](../phase291_320/NON_M4_WORKFLOW_PORTABILITY_PROPOSAL.md) |
 
 ## Room recovery
@@ -21,5 +21,5 @@ Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px
 ## Execution order
 
 1. The second Kitchen gate passed. Retain both common-budget diagnostics when planning a broader development comparison.
-2. Preserve passed renderer coverage and Room's 14 accepted poses. Use updated compact-loss attribution to choose another performance experiment.
+2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. The prospective subgroup test checks liveness, exactness and full-step cost before wider qualification.
 3. Reproduce the frozen installed workflow on the first non-M4 configuration and separately expand sustained renderer workload. Publish source identities, acceptance outcomes and resource measurements on the experiment branch. Keep raw artifacts private and preserve the existing single-worker lease and 15% admission ceiling on the shared M4.

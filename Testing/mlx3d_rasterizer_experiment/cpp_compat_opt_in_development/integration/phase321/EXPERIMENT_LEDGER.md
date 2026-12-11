@@ -513,3 +513,11 @@ Four fresh leased workers passed source/installed parity and historical anchors 
 ## Phase 395 direct RGB moment pullback
 
 All four exactness checks passed and all four paired full-step timings missed the 0.98 gate against compact loss. Retain the Phase 387 route and refresh attribution before selecting another optimization. [Result](../phase291_320/PHASE395_DIRECT_RGB_PULLBACK_RESULTS.md)
+
+## Phases 398 and 399 compact-loss and backward attribution
+
+Exact profiles route ordinary Kitchen to raster backward and Room to loss. Kitchen active was effectively tied. The Kitchen split isolated tile partials at 26.377 and 29.962 ms, ahead of sort and row reduction, with exact checkpoints. Measure subgroup liveness before timing a fixed-order dead-group reduction candidate. [Current profile](../phase291_320/PHASE398_COMPACT_LOSS_PROFILE_RESULTS.md) · [Kitchen substage](../phase291_320/PHASE399_RASTER_BACKWARD_PROFILE_RESULTS.md)
+
+## Phase 400 mixed-scene installed renderer
+
+One isolated M4 consumer switched between Kitchen and Room for 1,024 frames. Every recorded frame and the four initial PNGs matched Phase 394. Sampled memory peaks agreed in the first and last warm windows. This qualifies the measured run and fixed fixtures. [Soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md)
