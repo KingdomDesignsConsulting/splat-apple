@@ -469,3 +469,7 @@ The candidate preserves the five-lane forward loss and reduces the convolution i
 ## Phase 388 sustained and cold Room qualification
 
 The Phase 387 three-lane loss candidate passed 241 uninterrupted steps and an independent 124-step cold suffix starting at 117. Both real edits, complete exposure and worklist traces, all 19 tensors, whole endpoint checkpoint bytes and corrected preview agreed with the verified v4 control. The initial attempt admitted no workers, while the retry admitted three independently. Progress to a longer paired and installed experimental integration gate. [Exact evidence and scope](../phase291_320/PHASE388_COMPACT_LOSS_RESTART_RESULTS.md)
+
+## Phase 389 sustained paired compact-loss training
+
+Eight cold CLI launches completed 3,364 updates with exact checkpoints and camera/edit/worklist traces. Both scenes passed the predeclared exactness, jitter and 0.98 elapsed ratio gates. Median paired training ratios were 0.949374 Kitchen and 0.922547 Room. Room's two pairs were close to the preset spread ceiling. Advance to an isolated candidate-installed Room workflow. [Results and scope](../phase291_320/PHASE389_PAIRED_LOSS_TRAINING_RESULTS.md)
