@@ -489,3 +489,7 @@ All four frozen targeted methods on the two remaining Room rejections failed. Ra
 ## Phase 392 Kitchen time-to-quality preparation and first native attempt
 
 The distinct 12-view Kitchen development companion passed CPU assembly and full target readback at 640×480. The frozen training and scoring workers use separate native admission. Native training attempt 1 stopped after three exact, fresh 600-step workers when worker 4 could not meet the existing 15% admission gate. Thirty checkpoints and 570 tensor fields passed independent readback. The scorer requires a fresh and complete exact six-worker report. [Companion](../phase291_320/PHASE392_KITCHEN_DEV_COMPANION_RESULTS.md) · [Attempt 1](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_ATTEMPT_1.md)
+
+## Phase 392 Kitchen compact-loss time-to-quality decision
+
+The fresh retry completed six cold workers, 3,600 updates and 60 exact positive-step checkpoints. All routes first cleared the development target at step 240. Median paired compact/v4 time was 0.936678 and all spread gates passed. The common-budget sample selected compact step 600 and v4 step 540, with compact −0.150812 dB and −0.012332 SSIM on the shared trajectory. Keep the candidate opt-in and repeat on a second frozen Kitchen initialization before broader claims. [Results and decision](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_RESULTS.md)
