@@ -45,3 +45,14 @@ The cold restart gate passed and the cost screen rejected integration. The lead 
 | Serial M4 scheduling and GitHub closeout | Lead architect | Four native workers complete, queue closed |
 
 The next performance experiment targets exact loss and image VJP work. [Results and next action](PHASE384_385_OVERNIGHT_RESULTS.md)
+
+## Phases 389–390 · Sustained and installed compact-loss qualification
+
+| Work | Owner | Result |
+| --- | --- | --- |
+| Sustained paired test | Performance specialist | Exact full trajectories on Kitchen and Room, both speed gates passed |
+| Explicit opt-in wheel and installed native workflow | Numerical and performance specialists | Reproducible package and exact Room resume, export and preview passed |
+| Independent evidence readback | Qualification specialist | Sustained, resource and installed evidence audited |
+| Serial GPU queue and GitHub closeout | Lead architect | Eight sustained and two installed workers complete |
+
+Next validation scope is broader installed coverage and held-out time to quality. [Installed qualification](PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md)
