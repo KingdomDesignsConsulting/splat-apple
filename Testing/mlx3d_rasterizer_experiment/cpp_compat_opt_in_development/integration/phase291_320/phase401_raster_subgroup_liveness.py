@@ -121,7 +121,7 @@ def _flag_kernel():
                                 ["group_flags"], source, header=alpha)
 
 
-def liveness(mx, means, conics, opacity, ids, offsets, spec):
+def liveness(mx, means, conics, opacity, ids, offsets, spec, out=None):
     """Separate diagnostic with one family-owned flag per original slot and SIMD group."""
     from phase140_gpu_lease import require_inherited_lease
     import numpy as np
@@ -144,6 +144,9 @@ def liveness(mx, means, conics, opacity, ids, offsets, spec):
     native = np.asarray(flags)
     require(native.dtype == np.uint16 and native.shape == (total, 8) and np.max(native) <= 1,
             "Native group liveness flags differ from their exact domain")
+    if out is not None:
+        with Path(out).open("xb") as stream:
+            np.save(stream, native, allow_pickle=False)
     dead = native.size - int(np.count_nonzero(native))
     return dict(original_slots=total, groups=native.size, dead_groups=dead, dead_fraction=dead/native.size, dead_floor=DEAD_FLOOR,
                 opportunity_gate=5*dead >= native.size, flags_sha256=source_hash(native.tobytes()))
