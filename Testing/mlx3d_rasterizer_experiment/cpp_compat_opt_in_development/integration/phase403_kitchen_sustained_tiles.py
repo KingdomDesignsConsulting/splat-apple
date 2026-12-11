@@ -1,6 +1,7 @@
 """Verify sustained Kitchen tiles and a genuinely cold resumed endpoint."""
 
 from hashlib import sha256
+from pathlib import Path
 from statistics import median
 from struct import pack
 
