@@ -501,3 +501,15 @@ Rank 194 passed the unchanged pose gate using a frozen training-only viewpoint p
 ## Phase 397 Room rank-300 support feasibility
 
 A frozen one-hop expansion increased off-cell training tracks from 1 to 14, short of a net gain of 15. Only one non-dominant cell met the five-track minimum, short of three. Close the variant. Preserve all 14 accepted Room development poses, the frozen map, and the 41 sealed final views. [Results](../phase291_320/PHASE397_ROOM_RANK300_ONE_HOP_FEASIBILITY_RESULTS.md)
+
+## Phase 393 second Kitchen seed qualification
+
+Seed 20403 passed after a scoped archive-reader fix and fresh retry. All 60 checkpoints were exact. Compact loss reached step-240 development quality 6.76% sooner by median paired time. Its latest common-budget observation was −0.194231 dB and −0.003855 SSIM below v4's earlier snapshot on the shared trajectory. [Result](../phase291_320/PHASE393_KITCHEN_SECOND_SEED_RESULTS.md)
+
+## Phase 394 sustained installed renderer
+
+Four fresh leased workers passed source/installed parity and historical anchors across eight camera/raster cases and 264 installed frames. Peak count was 1,628,067 interactions. The existing renderer passes bounded repeated preview on these two M4 fixtures. [Result](../phase291_320/PHASE394_RENDERER_COVERAGE_RESULTS.md)
+
+## Phase 395 direct RGB moment pullback
+
+All four exactness checks passed and all four paired full-step timings missed the 0.98 gate against compact loss. Retain the Phase 387 route and refresh attribution before selecting another optimization. [Result](../phase291_320/PHASE395_DIRECT_RGB_PULLBACK_RESULTS.md)
