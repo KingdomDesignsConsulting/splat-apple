@@ -442,6 +442,10 @@ Independent CPU readback reopened the native Kitchen outputs and four checkpoint
 
 ## Phase 383 cold recovery and full-step timing contract
 
-The source freeze adds a four-process Room recovery comparison against v4 and the Phase 380 endpoint. The cold suffix exercises an active directional step, ordinary steps and the second population edit. After exact recovery, the guarded matrix measures twelve synchronized update pairs per active and ordinary camera on Kitchen and Room. The predeclared median fork/v4 limits are 0.98 for active and 1.02 for ordinary, separately in each scene. CPU preflight authenticated both fixtures and all six job definitions. Native disposition is pending.
+The source freeze adds a four-process Room recovery comparison against v4 and the Phase 380 endpoint. The cold suffix exercises an active directional step, ordinary steps and the second population edit. After exact recovery, the guarded matrix measures twelve synchronized update pairs per active and ordinary camera on Kitchen and Room. The predeclared median fork/v4 limits are 0.98 for active and 1.02 for ordinary, separately in each scene. CPU preflight authenticated both fixtures and all six job definitions. The contract was frozen before native execution.
 
 [Qualification contract and commands](../phase291_320/PHASE383_PROJECTION_QUALIFICATION_CONTRACT.md)
+
+**Native disposition.** Six fresh workers passed cold Room recovery and exact timed update parity. The fork matched v4 and the retained Phase 380 endpoint at step 241, including exact outputs over the active and ordinary resumed suffix. Median paired fork/v4 ratios were 0.98706 active and 1.00121 ordinary on Kitchen, and 0.97896 active and 0.99202 ordinary on Room. Kitchen active missed its 0.98 limit. Keep projection reuse experimental and profile the complete Kitchen v4 step before selecting another optimization.
+
+[Native qualification and independent readback](../phase291_320/PHASE383_PROJECTION_QUALIFICATION_RESULTS.md)
