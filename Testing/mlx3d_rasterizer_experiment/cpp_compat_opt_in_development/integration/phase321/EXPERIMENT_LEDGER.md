@@ -485,3 +485,7 @@ The primary localization accepted 12 of 15 frozen development views. The preregi
 ## Phase 391C targeted Room matching and Phase 392 Kitchen preflight
 
 All four frozen targeted methods on the two remaining Room rejections failed. Rank 194 reached 25.27% consensus with 47 inliers, short of 50. Rank 300 reached two inlier cells at best, short of four. Room remains at 13 of 15 with all 41 final roles sealed. The separate CPU Kitchen preflight verified the 12 existing development camera poses and 640×480 calibration against the frozen v4 training fixture. Prepare the next development-only comparison on Kitchen. [Room results and decision](../phase291_320/PHASE391C_ROOM_DEV_TARGETED_MATCHING_RESULTS.md) · [Kitchen preflight](../phase291_320/PHASE392_KITCHEN_DEV_METADATA_PREFLIGHT.md)
+
+## Phase 392 Kitchen time-to-quality preparation and first native attempt
+
+The distinct 12-view Kitchen development companion passed CPU assembly and full target readback at 640×480. The frozen training and scoring workers use separate native admission. Native training attempt 1 stopped after three exact, fresh 600-step workers when worker 4 could not meet the existing 15% admission gate. Thirty checkpoints and 570 tensor fields passed independent readback. The scorer requires a fresh and complete exact six-worker report. [Companion](../phase291_320/PHASE392_KITCHEN_DEV_COMPANION_RESULTS.md) · [Attempt 1](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_ATTEMPT_1.md)
