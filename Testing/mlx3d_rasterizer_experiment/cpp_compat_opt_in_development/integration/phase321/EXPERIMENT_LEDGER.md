@@ -449,3 +449,11 @@ The source freeze adds a four-process Room recovery comparison against v4 and th
 **Native disposition.** Six fresh workers passed cold Room recovery and exact timed update parity. The fork matched v4 and the retained Phase 380 endpoint at step 241, including exact outputs over the active and ordinary resumed suffix. Median paired fork/v4 ratios were 0.98706 active and 1.00121 ordinary on Kitchen, and 0.97896 active and 0.99202 ordinary on Room. Kitchen active missed its 0.98 limit. Keep projection reuse experimental and profile the complete Kitchen v4 step before selecting another optimization.
 
 [Native qualification and independent readback](../phase291_320/PHASE383_PROJECTION_QUALIFICATION_RESULTS.md)
+
+## Phase 384 two-scene v4 training profile
+
+Twelve synchronized complete updates and five separate diagnostics per case passed exact Phase 383 output and checkpoint checks. Loss plus image VJP ranked highest on both Kitchen and both Room states. Sampled image cotangents matched the training step. The conditional Room profile ran after the installed smoke passed. Prioritize an exact loss/image-VJP candidate, then apply a matched full-step cost gate. [Native and independent readback](../phase291_320/PHASE384_385_OVERNIGHT_RESULTS.md)
+
+## Phase 385 installed Room restart, export and preview
+
+The pinned v4 installation recovered steps 238–241 from the authenticated Phase 383 fork prefix, including directional activation at 238 and the edit at 240. Full checkpoint bytes and 19 tensors matched v4. CPU PLY export preserved all five parameter fields, and corrected preview reproduced the retained float and decoded RGB and PNG bytes. Two individually admitted installed native workers verified explicit cache-cap coverage. The overnight queue is closed. [Qualification and decision](../phase291_320/PHASE384_385_OVERNIGHT_RESULTS.md)

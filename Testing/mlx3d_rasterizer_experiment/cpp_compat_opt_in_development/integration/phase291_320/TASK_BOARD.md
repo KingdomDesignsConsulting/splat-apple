@@ -34,3 +34,14 @@ GitHub `86518ec2b9a300fce35dbdeea14f13a71bde53c2` and local `3aa72d211b5b12f90c7
 The cold restart gate passed and the cost screen rejected integration. The lead closed the Phase 383 queue. Profile Kitchen v4 before opening another optimization task.
 
 [Phase 382 evidence](PHASE382_FORK_OPTIMIZER_RESULTS.md) · [Phase 383 qualification contract](PHASE383_PROJECTION_QUALIFICATION_CONTRACT.md) · [Phase 383 result](PHASE383_PROJECTION_QUALIFICATION_RESULTS.md)
+
+## Phases 384–385 overnight closeout
+
+| Work | Owner | Result |
+| --- | --- | --- |
+| Complete step profile and stage diagnostics | Performance specialist | Exact Kitchen and Room profiles complete |
+| Installed Room resume, export and preview | Numerical specialist | Exact native smoke complete |
+| Independent evidence and evaluation prerequisites | Qualification specialist | Native evidence verified, fresh Room development gate scoped |
+| Serial M4 scheduling and GitHub closeout | Lead architect | Four native workers complete, queue closed |
+
+The next performance experiment targets exact loss and image VJP work. [Results and next action](PHASE384_385_OVERNIGHT_RESULTS.md)

@@ -19,3 +19,7 @@ The isolated shared-projection prototype passed exact native RGB and all five gr
 Phase 383 verified exact Room cold continuation from step 237 to 241 against uninterrupted v4 and the archived Phase 380 endpoint. Projection reuse failed its full-step cost gate on active Kitchen (0.98706× vs 0.98×). Active Room and both ordinary cases passed. Projection reuse stays experimental. The next performance investigation is a complete-step Kitchen v4 profile. [Qualification and disposition](../phase291_320/PHASE383_PROJECTION_QUALIFICATION_RESULTS.md)
 
 The earlier elapsed and numerical gates in Phases 332 and 349 remain recorded as failures. Broader reconstruction and Apple Silicon hardware qualification require their own evidence. Native experiments used the machine-wide serial lease and the 15% admission ceiling. [Chronological experiment ledger](EXPERIMENT_LEDGER.md)
+
+## Overnight qualification
+
+Phase 384 profiled exact v4 updates in Kitchen and Room. The isolated loss and image VJP ranked first in every tested state. The next target is a loss implementation with exact outputs and a measured complete-step benefit. Phase 385 verified installed v4 recovery from the authenticated fork prefix, exact PLY parameter export and corrected preview on the Room fixture. The linked report records the scope, resource checks and Room development-evaluation prerequisites. [Overnight results](../phase291_320/PHASE384_385_OVERNIGHT_RESULTS.md)
