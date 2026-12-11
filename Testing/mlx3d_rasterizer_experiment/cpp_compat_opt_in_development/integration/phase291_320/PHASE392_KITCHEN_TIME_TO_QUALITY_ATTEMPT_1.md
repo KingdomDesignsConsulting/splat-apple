@@ -16,3 +16,22 @@ The completed workers covered 1,800 updates and 30 positive-step checkpoints plu
 | Private training supervisor log | `5d3597bfec2a4912eb85b3981ca75bdbcdba2fcf298fa8bd827cfc9b40d690d9` |
 
 [Protocol](PHASE392_KITCHEN_TIME_TO_QUALITY_CONTRACT.md) · [Verified development companion](PHASE392_KITCHEN_DEV_COMPANION_RESULTS.md)
+
+## Reproduction
+
+From `Phases/active` with the pinned Splat-Apple Python 3.13 environment:
+
+```sh
+d=Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration
+p="$PWD/results/phase291-320"
+export PHASE376_INPUT_ROOT="$p"
+export PHASE376_DESCRIPTOR="$p/phase376-directional-full-budget-fixture-20261209-180126/descriptor.json"
+export PHASE389_P376_REPORT="$p/phase376-directional-full-budget-20261209-180332.json"
+export PHASE392_P389_REPORT="$p/phase389-paired-loss-20261211-100352-retry.json"
+run_id="$(date -u +%Y%m%d-%H%M%S)"
+umask 077
+python "$d/run_phase392_kitchen_training.py" --cpu-preflight --out "$p/phase392-kitchen-training-preflight-$run_id.json"
+python "$d/run_phase392_kitchen_training.py" --attest-m4 --out "$p/phase392-kitchen-training-$run_id.json"
+```
+
+After independent validation of a complete exact six-worker report, set `PHASE392_TRAIN_REPORT` to that report and `PHASE392_TRAIN_REPORT_SHA256` to its verified digest. Set `PHASE392_KITCHEN_COMPANION` to the private companion directory and `PHASE392_KITCHEN_COMPANION_SHA256` to its verified receipt digest. Run `run_phase392_kitchen_dev_score.py --cpu-preflight --out <fresh-report>`, then the same script with `--attest-m4 --out <fresh-report>` for native scoring under the lease.
