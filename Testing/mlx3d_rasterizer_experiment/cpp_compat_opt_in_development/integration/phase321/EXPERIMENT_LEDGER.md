@@ -477,3 +477,7 @@ Eight cold CLI launches completed 3,364 updates with exact checkpoints and camer
 ## Phase 390 installed compact-loss CLI
 
 The reproducible private wheel adds the exact Phase 387 loss and a distinct opt-in entry. Installed Room steps 118–241 matched the native candidate's sampled signatures, the genuine v4 checkpoint in all 19 fields and whole bytes, the corrected PNG and the five PLY parameter fields. Two workers completed under the shared admission policy. Scope is the isolated installed M4 workflow. [Results and qualification](../phase291_320/PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md)
+
+## Phases 391 and 391B Room development pose qualification
+
+The primary localization accepted 12 of 15 frozen development views. The preregistered CPU fallback accepted rank 236 and brought the independently verified count to 13 of 15. Ranks 194 and 300 still fail inlier ratio and spatial coverage, respectively. Wider search added landmarks without passing those checks. Keep time-to-quality blocked. Test distinct matching mechanisms on the two rejected views before readmitting scoring. The Phase 392 assembler authenticated the training fixture and rejected the incomplete receipt before any development pixel reads or output creation. All 41 final views stayed sealed. [Primary results](../phase291_320/PHASE391_ROOM_251_DEV_LOCALIZATION_RESULTS.md) · [Fallback results and decision](../phase291_320/PHASE391B_ROOM_DEV_FALLBACK_RESULTS.md)
