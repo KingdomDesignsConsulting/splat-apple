@@ -439,3 +439,9 @@ The isolated projection-reuse diagnostic passed exact native comparison of RGB a
 Independent CPU readback reopened the native Kitchen outputs and four checkpoints. The isolated projection fork matched v4 on both actual Adam updates, including one directional-active and one ordinary view. Loss, RGB, all five gradients, 19 decoded tensors and complete checkpoint bytes matched at both steps. The auditor tied all 49 source-manifest files to the verified GitHub checkpoint. Advance to cold recovery and paired complete-step cost with the fork still experimental.
 
 [Optimizer results and evidence hashes](../phase291_320/PHASE382_FORK_OPTIMIZER_RESULTS.md)
+
+## Phase 383 cold recovery and full-step timing contract
+
+The source freeze adds a four-process Room recovery comparison against v4 and the Phase 380 endpoint. The cold suffix exercises an active directional step, ordinary steps and the second population edit. After exact recovery, the guarded matrix measures twelve synchronized update pairs per active and ordinary camera on Kitchen and Room. The predeclared median fork/v4 limits are 0.98 for active and 1.02 for ordinary, separately in each scene. CPU preflight authenticated both fixtures and all six job definitions. Native disposition is pending.
+
+[Qualification contract and commands](../phase291_320/PHASE383_PROJECTION_QUALIFICATION_CONTRACT.md)

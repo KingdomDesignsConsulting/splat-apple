@@ -18,3 +18,17 @@ The numerical reviewer checked the replay harness and corrected a historical fix
 ## Phase 320 closeout
 
 P297-REPLAY and P297-REVIEW finished original-state attribution, P297-QUALITY completed the retained trajectories, and P298/P299-DERIVATIVE and the independent reviewer completed the bounded shape pilot. P316–319 qualification was split between the physical operator and independent receipt reviewer. The final cohort was scored once per seed, and the five-step recovery claim failed for seed 20404. The lead accepted the diagnostics and retained the existing trainer. The queue is closed. See the [engineering report](../SPLAT_APPLE_PHASE291_320_ADAPTIVE_RECONSTRUCTION_ENGINEERING_REPORT.md) for exact outcomes, source and successor priorities.
+
+## Phase 382–383 architect handoff
+
+GitHub `86518ec2b9a300fce35dbdeea14f13a71bde53c2` and local `3aa72d211b5b12f90c79f840de0d5f48b6c1acfa` share tree `ec259eb43217c87a0862221eb0d0793d1f5893cf`. Local shell reads and writes in the active checkout were verified. Native agent spawning, messaging, follow-up assignments, status and result collection worked, including specialist access to the local checkout. Interruption, waiting and nested delegation are exposed by the orchestration tools. This campaign uses at most three active specialists and one lead-controlled physical GPU worker across the existing shared lease. The host sandbox restricts process inventory and CPU identification.
+
+| ID | Owner | Scope | State |
+| --- | --- | --- | --- |
+| P382-INDEPENDENT-EVIDENCE | Qualification specialist | Reopen private artifacts and match GitHub source and worker evidence | Verified |
+| P383-RESTART-REVIEW | Numerical specialist | Room cold restart, suffix gradient coverage and population edit | Harness prepared |
+| P383-COST-REVIEW | Performance specialist | Paired synchronized update cost on Kitchen and Room | Harness prepared |
+| P383-GPU | Lead architect | Source freeze, admission, serial execution and publication | Pending native evidence |
+| P383-QUALIFICATION | Qualification specialist | Independent source and native evidence audit | In review |
+
+[Phase 382 evidence](PHASE382_FORK_OPTIMIZER_RESULTS.md) · [Phase 383 qualification contract](PHASE383_PROJECTION_QUALIFICATION_CONTRACT.md)
