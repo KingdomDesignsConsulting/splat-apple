@@ -27,3 +27,5 @@ Phase 384 profiled exact v4 updates in Kitchen and Room. The isolated loss and i
 Phase 386 found that immutable Gaussian-filter reuse preserved exact training state and missed the material complete-step cost gate in all four states. Separately fenced loss attribution puts the grouped convolutions and their input VJPs ahead of filter creation as the next investigation. [Phase 386 results](../phase291_320/PHASE386_LOSS_WORK_RESULTS.md)
 
 Phase 387 passed exact convolution adjoint and full-update parity and the two-scene cost gate. The next qualification is sustained training and cold recovery, with the candidate restricted to the fixed-target experimental path. [Phase 387 qualification](../phase291_320/PHASE387_THREE_LANE_LOSS_RESULTS.md)
+
+Phase 388 verified the frozen three-lane loss candidate through an uninterrupted Room run and a cold 117→241 continuation across both edits. Both endpoints matched the genuine v4 checkpoint and corrected preview exactly. Preserve the candidate as experimental for longer paired and installed-workflow qualification. [Sustained recovery qualification](../phase291_320/PHASE388_COMPACT_LOSS_RESTART_RESULTS.md)

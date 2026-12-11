@@ -465,3 +465,7 @@ The original five-moment loss and all four candidate training states matched exa
 ## Phase 387 three-lane convolution input VJP
 
 The candidate preserves the five-lane forward loss and reduces the convolution input VJP to the three RGB-dependent moments. All four states passed exact intermediate adjoints, loss, RGB cotangent, gradients, optimizer and full checkpoint bytes. Median paired complete-step savings were 6.68–8.21% against the existing v4. Advance to sustained and cold training checks, with the candidate experimental. [Native evidence and decision](../phase291_320/PHASE387_THREE_LANE_LOSS_RESULTS.md)
+
+## Phase 388 sustained and cold Room qualification
+
+The Phase 387 three-lane loss candidate passed 241 uninterrupted steps and an independent 124-step cold suffix starting at 117. Both real edits, complete exposure and worklist traces, all 19 tensors, whole endpoint checkpoint bytes and corrected preview agreed with the verified v4 control. The initial attempt admitted no workers, while the retry admitted three independently. Progress to a longer paired and installed experimental integration gate. [Exact evidence and scope](../phase291_320/PHASE388_COMPACT_LOSS_RESTART_RESULTS.md)
