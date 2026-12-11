@@ -433,3 +433,9 @@ Fresh Room v4 training consumed the authenticated 251-view store with a new para
 The isolated projection-reuse diagnostic passed exact native comparison of RGB and all five gradients in six cases. Paired synchronized VJP ratios were 0.9810 and 0.9814 on Kitchen and 0.9327 and 0.9045 on Room. These measure the derivative diagnostic.
 
 [Room results](../phase291_320/PHASE380_DIRECTIONAL_ROOM_RESTART_RESULTS.md) · [Projection reuse](../phase291_320/PHASE381_PROJECTION_FORK_RESULTS.md) · [Workflow handoff](APPLE_SILICON_WORKFLOW_HANDOFF.md)
+
+## Phase 382 exact optimizer updates
+
+Independent CPU readback reopened the native Kitchen outputs and four checkpoints. The isolated projection fork matched v4 on both actual Adam updates, including one directional-active and one ordinary view. Loss, RGB, all five gradients, 19 decoded tensors and complete checkpoint bytes matched at both steps. The auditor tied all 49 source-manifest files to the verified GitHub checkpoint. Advance to cold recovery and paired complete-step cost with the fork still experimental.
+
+[Optimizer results and evidence hashes](../phase291_320/PHASE382_FORK_OPTIMIZER_RESULTS.md)
