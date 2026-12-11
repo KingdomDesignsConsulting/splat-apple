@@ -457,3 +457,7 @@ Twelve synchronized complete updates and five separate diagnostics per case pass
 ## Phase 385 installed Room restart, export and preview
 
 The pinned v4 installation recovered steps 238–241 from the authenticated Phase 383 fork prefix, including directional activation at 238 and the edit at 240. Full checkpoint bytes and 19 tensors matched v4. CPU PLY export preserved all five parameter fields, and corrected preview reproduced the retained float and decoded RGB and PNG bytes. Two individually admitted installed native workers verified explicit cache-cap coverage. The overnight queue is closed. [Qualification and decision](../phase291_320/PHASE384_385_OVERNIGHT_RESULTS.md)
+
+## Phase 386 exact loss attribution and immutable filter reuse
+
+The original five-moment loss and all four candidate training states matched exactly, including image cotangents, all gradients and full Adam checkpoints. The median paired complete-step ratio missed 0.98 in every case (Kitchen 0.996801 / 0.993631, Room 0.996434 / 1.011222). Keep frozen v4. The independently fenced convolution forwards and input VJPs outweighed filter construction on both scenes. Focus the next experiment there. [Results and decision](../phase291_320/PHASE386_LOSS_WORK_RESULTS.md)

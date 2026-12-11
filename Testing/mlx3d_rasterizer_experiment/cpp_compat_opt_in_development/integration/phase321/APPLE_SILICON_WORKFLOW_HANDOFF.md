@@ -23,3 +23,5 @@ The earlier elapsed and numerical gates in Phases 332 and 349 remain recorded as
 ## Overnight qualification
 
 Phase 384 profiled exact v4 updates in Kitchen and Room. The isolated loss and image VJP ranked first in every tested state. The next target is a loss implementation with exact outputs and a measured complete-step benefit. Phase 385 verified installed v4 recovery from the authenticated fork prefix, exact PLY parameter export and corrected preview on the Room fixture. The linked report records the scope, resource checks and Room development-evaluation prerequisites. [Overnight results](../phase291_320/PHASE384_385_OVERNIGHT_RESULTS.md)
+
+Phase 386 found that immutable Gaussian-filter reuse preserved exact training state and missed the material complete-step cost gate in all four states. Separately fenced loss attribution puts the grouped convolutions and their input VJPs ahead of filter creation as the next investigation. [Phase 386 results](../phase291_320/PHASE386_LOSS_WORK_RESULTS.md)
