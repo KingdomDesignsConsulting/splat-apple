@@ -1,0 +1,7 @@
+# Phase 500 · Private M4 production-readiness review
+
+Use the [490 private viewer](PHASE490_CLOSURE_RESULTS.md), its authenticated two-model catalog and the existing installed renderer. Rebuild the app from reviewed source in a new private directory. Keep the prior signed executable, inputs and all checkpoints immutable. Verify arm64, signature, bundle inventory, checksums, both models and all eight recorded previews. Require the five negative fixtures to fail closed and the clean library to pass after the failures.
+
+Re-run CPU native bridge preflight on Room 0 and Kitchen 0 before any native render. Recheck installed source and dependency pins and use separate fresh guarded runs with the signed CLI, shared lease, resource limits and independent readback. Compare both returned PNGs, decoded RGB, float hashes, interactions and AppKit display verification against the qualified controls. Keep the app pinned to the original private catalog. Do not auto-enroll a newly trained model.
+
+Require the [491 recovery](PHASE491_RESULTS.md) evidence and an authenticated step-255 PLY round trip using the existing public exporter and independent 17-column verifier on the 255-view control. Check checkpoint and descriptor tamper rejection in disposable copies. Keep the signed viewer catalog separate from the new geometry. Report supported versions, observed failure behavior, unresolved limitations and remaining 500+ work. No upload of binaries, release, notarization, dependency replacement or change to defaults. Keep 451–460 last.

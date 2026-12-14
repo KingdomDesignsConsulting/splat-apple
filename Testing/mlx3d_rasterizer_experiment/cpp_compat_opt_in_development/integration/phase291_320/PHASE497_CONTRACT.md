@@ -1,0 +1,7 @@
+# Phase 497 · Room quality reference
+
+Freeze the 496 disposition before opening any targets. Require both support and all 15 approved development poses before development scoring. Otherwise perform an explicitly training-only diagnostic across all 255 prepared targets, with zero development and final reads. Never score an accepted subset. No claims on the sealed 41 final roles.
+
+Use the [475G verified workflow](PHASE475E_G_RESULTS.md), first audited F map, normalized camera convention, trained v3 SH0 backend, 384 × 256, 4,096 initial points and seed 20402. Bind the original preparation, model and optimizer identities, including step 239 and the cold-resumed step 255. For the development route convert all poses once with the same center and radius, scale pixel-corner intrinsics and subtract half a pixel once. Verify source hashes and the frozen split before preparation. Keep development pixels and per-view evidence private.
+
+Compare initialization, step 239 and step 255 without parameter updates. Use float RGB, the original SSIM calculation and per-view PSNR from MSE with the 1e-10 floor. Report unweighted means. Two fresh supervised M4 workers must agree on every float frame, interaction count and metric. Preserve finite checks, the two-million interaction cap and all [admission and memory rules](PHASE491_493_CONTRACT.md). Use CPU preflight and independent review. No LPIPS or elapsed-time quality claim. A single seed is a reference only. Require matched multi-seed evidence before changing any appearance or population policy.
