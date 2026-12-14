@@ -120,3 +120,7 @@ P415 complete. The installed opt-in trainer reproduced Room continuation from st
 P416-N. One fresh installed Kitchen job, seed 20403, with Phase 393 and Phase 406 controls after independent review. End the queue after this trial.
 
 P416 complete. The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.
+
+## [Phases 417–450](CAMPAIGN_417_450.md)
+
+P417–418. Room specialist implements the profiles and owns native execution after clearance. Evidence specialist checks preflights and receipts independently. Packaging specialist drafts the Kitchen quality harness separately. Room geometry feasibility is a CPU-only assignment for the evidence specialist with a different reviewer. The lead owns all integration and queue decisions. No later native work queued.
