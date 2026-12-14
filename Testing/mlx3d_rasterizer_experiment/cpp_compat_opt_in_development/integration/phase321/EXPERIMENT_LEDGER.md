@@ -705,3 +705,9 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 488 · PASS. Verified busy failure, evidence preservation and rejection of 12 invalid libraries.
 - 489 · PASS. Relocated viewer verified eight frames offline.
 - 490 · INCOMPLETE. Review recorded. Both live render checks remain open.
+
+## [Phase 490 · Native M4 viewer qualification](../phase291_320/PHASE490_CLOSURE_RESULTS.md)
+
+- 486 · PASS. Room step 241, train-0138, 384 × 256, 147598 interactions.
+- 487 · PASS. Kitchen step 600, train-0090, 640 × 480, 647594 interactions.
+- 490 · PASS. The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.

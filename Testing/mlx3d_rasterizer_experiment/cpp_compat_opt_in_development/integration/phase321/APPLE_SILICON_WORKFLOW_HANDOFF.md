@@ -78,6 +78,6 @@ Phases 412–416 qualified the opt-in fixed forward filter on M4. The median pai
 
 Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Review and evidence](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
-The private arm64 viewer verified two M4 checkpoints and eight recorded training views. Fresh Room and Kitchen renders remain unqualified. GPU contention blocked Room admission. No new renderer frame was produced.
+The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.
 
-Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts. [Phase 490 review](../phase291_320/PHASE485_490_RESULTS.md)
+Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts. [Qualification](../phase291_320/PHASE490_CLOSURE_RESULTS.md)

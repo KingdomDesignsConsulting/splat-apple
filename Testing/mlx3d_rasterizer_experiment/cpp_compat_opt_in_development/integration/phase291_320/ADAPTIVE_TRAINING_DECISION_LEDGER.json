@@ -746,6 +746,33 @@
         "PHASE485_490_RESULTS.md"
       ],
       "decision": "Review recorded. Both live render checks remain open."
+    },
+    {
+      "phase": 486,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE490_CLOSURE_RESULTS.md"
+      ],
+      "decision": "Room step 241, train-0138, 384 × 256, 147598 interactions."
+    },
+    {
+      "phase": 487,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE490_CLOSURE_RESULTS.md"
+      ],
+      "decision": "Kitchen step 600, train-0090, 640 × 480, 647594 interactions."
+    },
+    {
+      "phase": 490,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE490_CLOSURE_RESULTS.md"
+      ],
+      "decision": "The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches."
     }
   ],
   "tasks": {
@@ -884,5 +911,10 @@
     "decision": "The private arm64 viewer verified two M4 checkpoints and eight recorded training views. Fresh Room and Kitchen renders remain unqualified. GPU contention blocked Room admission. No new renderer frame was produced.",
     "next_phase": 486,
     "next": "Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts."
+  },
+  "review_490_CLOSURE": {
+    "status": "PASS",
+    "summary": "The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.",
+    "next": "Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts."
   }
 }

@@ -4,11 +4,11 @@ Status through Phase 450 · December 14, 2026
 
 ## Owner priorities after Phase 490 · December 14, 2026
 
-Follow this order even where the phase numbers decrease. Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts.
+Follow this order even where the phase numbers decrease. Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts.
 
 | Order | Phases | Campaign | First objective |
 | --- | --- | --- | --- |
-| Active | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Fresh renders remain open. |
+| Done | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Both fresh renders matched. |
 | 1 | **461–475** | **End-to-end reconstruction** | Connect image preparation, pose estimation, training, recovery, export and preview in a reproducible workflow. |
 | 2 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
 | 3 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
@@ -60,6 +60,8 @@ Phases 412–416 qualified the opt-in fixed forward filter on M4. The median pai
 
 Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Review and evidence](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
-Follow the owner priorities at the top of this roadmap.
+The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.
+
+Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts. [Qualification](../phase291_320/PHASE490_CLOSURE_RESULTS.md)
 
 [Phase 490 review](../phase291_320/PHASE485_490_RESULTS.md)
