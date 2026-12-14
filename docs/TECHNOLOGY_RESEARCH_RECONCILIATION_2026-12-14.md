@@ -1,19 +1,25 @@
 # Technology research decisions through Phase 475G
 
-December 14, 2026 · Planning record · Phase 491 unstarted
+December 14, 2026 · Original planning record through 475G
+
+## Update through Phase 493
+
+Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+
+The following assessment records the pre-491 decisions. The 493 update supersedes its execution order.
 
 The [December 11 advisory](https://github.com/KingdomDesignsConsulting/splat-apple/blob/49e7084f8f75ce6b0521bc1ca84cf053262f5d8f/docs/TECHNOLOGY_RESEARCH_2026-12-11.md) proposed 20 campaigns. The [original assessment](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/TECHNOLOGY_RESEARCH_ASSESSMENT_2026-12-11.md) reviewed them through Phase 402. This update retains those decisions and uses the [experiment ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase321/EXPERIMENT_LEDGER.md) through 475G. The original impact and risk estimates are hypotheses. No external numbers are reproduced here as M4 results.
 
-## Engineering order after Phase 475G · December 14, 2026
+## Engineering order after Phase 493 · December 14, 2026
 
-Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
 These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
 
-| Planned phases | Focus | Research IDs | Decision |
+| Phases | Focus | Research IDs | Decision |
 | --- | --- | --- | --- |
-| **491–493** | Benchmarking and dependency controls | SA-R03, SA-R05, SA-R08 | 491 isolates observer imports. 492 measures matched Kitchen and Room baselines and timing spread. 493 compares compatible external designs and ranks one isolated experiment. |
-| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Test the measured bottleneck first. Require exactness, restart, sustained cost and a cross-scene regression check. Retain the control if evidence fails. |
+| **491–493 · reviewed** | Benchmarking and dependency controls | SA-R03, SA-R05, SA-R08 | Observer parity passed. Room timing remains inconclusive. External source review completed without a paired engine speed claim. |
+| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Resolve Room timing first. Select a kernel only if the evidence supports it. Require exactness, restart, sustained cost and a cross-scene regression check. Retain the control if evidence fails. |
 | **496–497** | Reconstruction quality | SA-R09, SA-R11, SA-R17, SA-R19 | Validate Room development geometry on the repaired map before scoring. Establish matched-quality baselines before changing one policy. |
 | **498–499** | Scale and memory | SA-R12, SA-R13, SA-R16, SA-R18, SA-R20 | Measure learned scene growth, resident memory and dense QHD latency independently. Retain all resource limits. |
 | **500+** | Production readiness | SA-R15 | Requalify packaging, failure recovery, supported versions, exports and private viewer compatibility. Require separate owner approval for promotion. |
