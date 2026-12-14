@@ -581,3 +581,8 @@ The installed opt-in trainer reproduced Room continuation from step 117 to 241. 
 ## Phase 416 · Installed Kitchen fixed-filter fresh start
 
 The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. [Installed Kitchen fixed-filter fresh start](../phase291_320/phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md). Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.
+
+## [Phases 417–418 · Different training bottlenecks on Kitchen and Room](../phase291_320/PHASE417_418_FIXED_PROFILE_RESULTS.md)
+
+- 417 · PASS. Split Kitchen raster backward into its measured substages.
+- 418 · PASS. Keep the loss and image gradient as the leading Room target. Require a Room regression check on any Kitchen change.
