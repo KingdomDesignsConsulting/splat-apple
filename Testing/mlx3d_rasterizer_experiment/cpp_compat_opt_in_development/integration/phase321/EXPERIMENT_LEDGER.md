@@ -557,3 +557,7 @@ Three [incomplete admissions](../phase291_320/PHASE407_ADMISSION_READBACK.md) re
 ## Phase 410 Kitchen and Phase 411 Room
 
 Phases 407–411 identified loss and image VJP as the leading cost and qualified an experimental 11-tap forward filter on four fixed M4 states. Median paired complete-step time fell 20.87% to 30.06% with exact checkpoints. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel. [Evidence and five-phase review](../phase291_320/PHASE410_411_FILTER_COST_RESULTS.md)
+
+## Phase 412 pre-lease contention
+
+[Two initial attempts](../phase291_320/PHASE412_ADMISSION_READBACK.md) stopped on concurrent project workers. Keep the original six-worker contract unchanged.

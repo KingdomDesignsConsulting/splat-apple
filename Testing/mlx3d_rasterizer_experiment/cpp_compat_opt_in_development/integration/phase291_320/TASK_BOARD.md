@@ -98,3 +98,5 @@ P410-P, P410-N, P411-N and P410-R complete and accepted. All four states passed.
 ## Phases 412–416
 
 P412-N owns the [six-worker Kitchen test](PHASE412_KITCHEN_SUSTAINED_FILTER_CONTRACT.md). P412-R independently reviewed the CPU preflight and will audit the retained receipts. The lead owns the serial queue. Room cold recovery follows accepted Kitchen evidence. P414-P prepares a separate private package conditional on both gates. Installed Room and Kitchen checks require verified wheel and CPU provenance. No promotion.
+
+P412-R confirmed both initial attempts incomplete. No worker launched. Original sources frozen. Later admission requires fresh paths.
