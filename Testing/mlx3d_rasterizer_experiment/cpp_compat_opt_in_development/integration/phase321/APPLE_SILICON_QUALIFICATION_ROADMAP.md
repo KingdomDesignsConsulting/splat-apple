@@ -1,5 +1,19 @@
 # Apple Silicon qualification roadmap
 
+## Resolution and frame-rate targets after v0.65 RC1
+
+| Output | Target | Evaluation |
+|---|---|---|
+| 1920 × 1080 | Sustained 30 displayed FPS in Room and Kitchen, then 60 FPS | Repeat longer changing-camera paths on the M4. Measure presentations, missed frames, p95 and p99 intervals, resolved detail and peak memory. Use a 33.33 ms frame budget for 30 FPS and 16.67 ms for 60 FPS. |
+| 3840 × 2160 | Full-quality stills first, then measure interactive 4K and work toward sustained 30 FPS | Verify real 4K raster output and compare close-up detail and coverage against the 1080p path. |
+| Full resolution | Full native display drawable during interactive use where qualified. Full calibrated source size for reconstruction comparisons. | Report exact pixel dimensions. Preserve the camera field of view or document the crop. Available training inputs in this campaign are 1557 × 1038 for Room and 1558 × 1039 for Kitchen. Larger renders can resolve more of the model, while source texture detail still depends on capture and reconstruction. |
+
+Keep 720p and 360p as selectable fallback modes. For native display resolution use drawable pixels, including the backing scale. Any adaptive resolution mode must report both internal and presented resolution. Keep full-resolution still export available independently of moving-camera rate.
+
+RC1 currently accepts up to 1280 × 720 and retains its 48M projected-area guard. A CPU projection estimate at two training camera anchors per scene gives projected half-extent multipliers of approximately 0.56–0.61 at 720p, 0.43–0.47 at 1080p and 0.25–0.27 at 4K with the unchanged area and 128-pixel footprint caps. These are planning estimates from the current pinned scene models. They do not measure render time or display throughput.
+
+Start with an opt-in 1080p renderer. Improve coverage per unit of work through tighter Gaussian bounds and evaluate explicit level of detail. Profile projection, sorting, compositing and actual presentation before spending GPU time on higher modes. Record resolution, quality and frame timing together on the same paths. Use the existing shared guard and yield between test workers for Triangle Splatting.
+
 ## v0.65 RC1
 
 Splat Apple 0.65 RC1 is installed privately and verified at both resolutions offscreen. The selected 640-pixel fits improve the 51-view training comparison, with pooled PSNR gains of 0.726 dB in Room and 1.084 dB in Kitchen over the v0.6 base. Sustained displayed 720p at 30 FPS and final v0.65 signoff remain pending an unlocked display. [Model selection](../phase291_320/PHASE586_590_RESULTS.md) · [Flight results](../phase291_320/PHASE591_600_RESULTS.md)
