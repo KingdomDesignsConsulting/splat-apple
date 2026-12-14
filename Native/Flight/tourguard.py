@@ -27,31 +27,44 @@ BUSY = "GPU admission did not obtain two consecutive readings at or below 15%"
 
 
 def telemetry(lines):
-    """DISPLAY contains presentation timestamps in seconds, including the first frame."""
+    """Keep all 120 requested slots. Only positive timestamps denote presentations."""
     first, second, result = lines.splitlines()
     g.check(result == "PASS tour", "Missing tour completion")
-    previous = 0.
+    previous_start = previous_shown = 0.
     summary = {}
     for scene, line in zip(("room","kitchen"), (first,second)):
-        label, actual, count, width, rate, raw = line.split(maxsplit=5)
+        label, actual, count, width, rate, raw, bounds = line.split(maxsplit=6)
         stamps = json.loads(raw)
+        span = json.loads(bounds)
         g.check((label,actual,count,width) == ("DISPLAY",scene,"120","1280") and
                 isinstance(stamps,list) and len(stamps) == 120 and
-                all(type(t) in (float,int) and math.isfinite(t) and t > 0 for t in stamps) and
-                stamps[0] > previous and all(a < b for a,b in zip(stamps, stamps[1:])),
+                isinstance(span,list) and len(span) == 2 and
+                all(type(t) in (float,int) and math.isfinite(t) and t >= 0 for t in stamps+span),
                 "Display timestamps, dimensions or order differ")
-        fps = 119/(stamps[-1]-stamps[0])
+        start,end = span
+        shown = [t for t in stamps if t > 0]
+        missed = [i for i,t in enumerate(stamps) if t == 0]
+        g.check(previous_start < start < end and all(start <= t <= end for t in shown) and
+                (not shown or previous_shown < shown[0]) and
+                all(a < b for a,b in zip(shown, shown[1:])), "Nonmonotone or unbounded display times")
+        fps = len(shown)/(end-start)
         g.check(math.isclose(fps,float(rate),rel_tol=1e-9), "Displayed frame rate differs")
-        intervals = [1000*(b-a) for a,b in zip(stamps, stamps[1:])]
+        intervals = [1000*(b-a) for a,b in zip(shown, shown[1:])]
         ordered = sorted(intervals)
         def quantile(p):
-            j = p*118
+            if not ordered:
+                return None
+            j = p*(len(ordered)-1)
             i = int(j)
-            return ordered[i]+(j-i)*(ordered[i+1]-ordered[i])
-        summary[scene] = dict(width=1280, height=720, presentations=120, timestamps=stamps, fps=fps,
+            return ordered[i]+(j-i)*(ordered[math.ceil(j)]-ordered[i])
+        summary[scene] = dict(width=1280, height=720, slots=120, presentations=len(shown),
+                              drops=len(missed), dropped_slots=missed, timestamps=stamps, wall=span,
+                              duration_seconds=end-start, fps=fps, meets_15_fps=fps >= 15,
                               intervals_ms=intervals, median_ms=quantile(.5), p95_ms=quantile(.95),
-                              p99_ms=quantile(.99), max_ms=max(intervals))
-        previous = stamps[-1]
+                              p99_ms=quantile(.99), max_ms=max(intervals,default=None))
+        previous_start = start
+        if shown:
+            previous_shown = shown[-1]
     return summary
 
 
@@ -59,7 +72,7 @@ def inventory(args):
     # Reuse signed app, hardware, library and source verification. Only the job envelope differs.
     item = g.inventory(argparse.Namespace(build=args.build, binary_sha256=args.binary_sha256,
                                           synthetic=None, bench=ORDER[0]))
-    item["job"] = dict(mode="tour", frames_per_scene=120, width=1280, height=720) if args.tour else dict(
+    item["job"] = dict(mode="tour", slots_per_scene=120, width=1280, height=720, minimum_display_fps=15) if args.tour else dict(
         mode="sequence", ordered_jobs=[list(pair) for pair in ORDER], yield_seconds=5)
     return item
 
@@ -93,7 +106,9 @@ def tour(args, proof, folder, report):
             report["after"] = g.guard.host_guard()
         g.check(child.returncode == 0 and 0 < report["children_peak_rss"] <= g.LIMIT, "Tour exit or RSS")
     g.check(report["lock_events"][-1]["event"] == "owner_closed" and inventory(args) == proof, "Tour provenance")
-    report.update(stdout=g.verified_file(out), stderr=g.verified_file(err), display=telemetry(out.read_text()))
+    report.update(stdout=g.verified_file(out), stderr=g.verified_file(err))
+    report["display"] = telemetry(out.read_text())
+    g.check(all(v["meets_15_fps"] for v in report["display"].values()), "Below 15 displayed fps")
 
 
 def bench(args, root, pair, folder, preflight=None):
