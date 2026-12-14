@@ -1,14 +1,20 @@
-# Technology research decisions through Phase 500
+# Technology research decisions through Phase 550
 
 December 14, 2026 · Original planning record through 475G
 
-## Update through Phase 500
+## Update through Phase 550
+
+Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim.
+
+Retain all 20 original research IDs. Interactive native Metal progress informs SA-R01, SA-R12 and SA-R15. The training-only comparisons do not establish development quality. The separate viewer does not change the qualified training renderer or lift its dimension limits.
+
+## Earlier Phase 500 review
 
 The private M4 viewer reproduced both installed renders and all eight recorded previews. The 4,096-point PLY matched the archived export. Room retained 255/255 training cameras, but the development screen missed spatial coverage at 25% and in the stable subset. Two runs reproduced all 765 training frames each. The 6,144-point model recovered exactly. Host checks shifted training spikes. Wide preview p99 varied 11.9%, above the 10% tolerance. QHD exceeded both limits and was never dispatched. No kernel, model, dependency, default or release was promoted.
 
 ## Earlier Phase 493 review
 
-Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. Review flight quality with the owner before assigning a new version. Investigate low-support surfaces, calibrated view-dependent appearance and close-up clipping with held-out evidence. Room development scoring still requires rank 300 support and 15/15 approved poses. Keep 451–460 last, share the GPU between guarded runs and announce each phase. No public release or package promotion.
 
 The following assessment records the pre-491 decisions. The 500 update supersedes its execution order.
 
@@ -16,7 +22,7 @@ The [December 11 advisory](https://github.com/KingdomDesignsConsulting/splat-app
 
 ## Engineering order after Phase 500 · December 14, 2026
 
-Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Review flight quality with the owner before assigning a new version. Investigate low-support surfaces, calibrated view-dependent appearance and close-up clipping with held-out evidence. Room development scoring still requires rank 300 support and 15/15 approved poses. Keep 451–460 last, share the GPU between guarded runs and announce each phase. No public release or package promotion.
 
 These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
 
