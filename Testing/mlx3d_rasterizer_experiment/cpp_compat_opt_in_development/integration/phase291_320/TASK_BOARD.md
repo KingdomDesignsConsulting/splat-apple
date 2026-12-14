@@ -102,3 +102,5 @@ P412-N owns the [six-worker Kitchen test](PHASE412_KITCHEN_SUSTAINED_FILTER_CONT
 P412-R confirmed both initial attempts incomplete. No worker launched. Original sources frozen. Later admission requires fresh paths.
 
 P412-B retains the original six-worker matrix. Apply the owner clarification to unrelated background tasks. Preserve the common lease and thresholds. Repeated CPU preflight 7cd9afc708f89d3d1b9d3e22b02e72ccadfaedc514d2b83930639b60a8dc720b covers 81 source entries.
+
+P412 complete. The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.

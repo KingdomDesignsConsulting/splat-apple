@@ -561,3 +561,7 @@ Phases 407–411 identified loss and image VJP as the leading cost and qualified
 ## Phase 412 pre-lease contention
 
 [Two initial attempts](../phase291_320/PHASE412_ADMISSION_READBACK.md) stopped on concurrent project workers. Keep the original six-worker contract unchanged.
+
+## Phase 412 · Sustained Kitchen fixed-filter comparison
+
+The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. [Sustained Kitchen fixed-filter comparison](../phase291_320/phase291_320/PHASE412_KITCHEN_SUSTAINED_FILTER_RESULTS.md). Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.
