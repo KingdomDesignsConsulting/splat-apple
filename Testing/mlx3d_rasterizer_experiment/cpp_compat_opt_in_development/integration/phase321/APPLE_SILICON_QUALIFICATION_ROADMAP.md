@@ -1,6 +1,6 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 406 · December 13, 2026
+Status through Phase 411 · December 14, 2026
 
 ## Phase 405 installed Room
 
@@ -31,4 +31,8 @@ Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px
 
 ## Phase 406 installed Kitchen
 
-Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Result and scope](../phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
+Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. The subsequent fixed-state comparison is recorded below. [Result and scope](../phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
+
+## Phase 410 Kitchen and Phase 411 Room
+
+Phases 407–411 identified loss and image VJP as the leading cost and qualified an experimental 11-tap forward filter on four fixed M4 states. Median paired complete-step time fell 20.87% to 30.06% with exact checkpoints. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel. [Evidence and five-phase review](../phase291_320/PHASE410_411_FILTER_COST_RESULTS.md)

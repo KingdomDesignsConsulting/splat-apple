@@ -223,6 +223,34 @@
         "PHASE409_FIXED_FILTER_RESULTS.md"
       ],
       "decision": "Run paired exactness and complete-step cost gates."
+    },
+    {
+      "phase": 410,
+      "source": "033e895e19fd051a7c622c4635e5a4b51e953ea6",
+      "status": "PASS fixed-state exactness and paired cost",
+      "evidence": [
+        "PHASE410_411_FILTER_COST_RESULTS.md"
+      ],
+      "decision": "Confirm Room independently.",
+      "next_candidates": [
+        "sustained Kitchen and restart",
+        "Room recovery",
+        "isolated private wheel"
+      ]
+    },
+    {
+      "phase": 411,
+      "source": "033e895e19fd051a7c622c4635e5a4b51e953ea6",
+      "status": "PASS fixed-state exactness and paired cost",
+      "evidence": [
+        "PHASE410_411_FILTER_COST_RESULTS.md"
+      ],
+      "decision": "Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel.",
+      "next_candidates": [
+        "sustained Kitchen and restart",
+        "Room recovery",
+        "isolated private wheel"
+      ]
     }
   ],
   "tasks": {

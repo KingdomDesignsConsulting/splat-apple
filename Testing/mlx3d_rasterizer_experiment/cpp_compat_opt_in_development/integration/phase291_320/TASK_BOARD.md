@@ -92,3 +92,5 @@ P407-R verified the three incomplete attempts. Await a quiet window for the froz
 P407-D and P408 complete, independently verified. P409-C prepares exact forward filter witness. No integrated timing until numerical clearance.
 
 P409-C, P409-N and P409-R complete. P410-P prepares paired gates, P410-R reviews independently. P410 Kitchen precedes P411 Room under separate admission.
+
+P410-P, P410-N, P411-N and P410-R complete and accepted. All four states passed. Shared lease closed, queue empty. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel.
