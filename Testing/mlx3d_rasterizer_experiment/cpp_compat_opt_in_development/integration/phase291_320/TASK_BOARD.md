@@ -132,3 +132,5 @@ P417/418 accepted after independent review. Split Kitchen raster costs next. Pre
 P419. Kitchen alone routed to raster diagnostics. Require authenticated Phase 417 checkpoints and identical dispatch.
 
 P431–433. Independent of performance timings. Evidence specialist implements CPU geometry audit, packaging specialist reviews. Preserve all Room poses and camera roles. Stage each decision separately.
+
+P419 accepted. Tile partials lead both states. Test the dependency proof and native stress before training.

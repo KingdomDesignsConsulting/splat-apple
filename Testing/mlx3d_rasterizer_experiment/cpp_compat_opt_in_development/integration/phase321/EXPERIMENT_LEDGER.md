@@ -586,3 +586,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 
 - 417 · PASS. Split Kitchen raster backward into its measured substages.
 - 418 · PASS. Keep the loss and image gradient as the leading Room target. Require a Room regression check on any Kitchen change.
+
+## [Phase 419 · Kitchen backward breakdown](../phase291_320/PHASE419_FIXED_RASTER_RESULTS.md)
+
+- 419 · PASS. Test alternating subtotal buffers in the tile kernel. Retain order and prove partials before timing.
