@@ -53,3 +53,7 @@ Phase 393 replicated Kitchen time-to-quality on seed 20403. It reached the share
 Phases 398–399 isolated Kitchen's tile partials as the leading raster substage, while Room still favors loss. Phase 400 verified 1,024 mixed-scene installed frames. The first non-M4 gate remains a proposal. [Raster substage](../phase291_320/PHASE399_RASTER_BACKWARD_PROFILE_RESULTS.md) · [Mixed-scene soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md)
 
 Phases 401 and 402 passed exactness and cost on four fixed training states. Keep the route experimental pending sustained and installed workflow evidence. Room development scoring remains blocked by rank 300. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
+
+## Phase 403 sustained Kitchen qualification
+
+Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)

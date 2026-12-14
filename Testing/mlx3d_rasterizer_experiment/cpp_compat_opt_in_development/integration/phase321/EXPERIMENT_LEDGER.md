@@ -525,3 +525,7 @@ One isolated M4 consumer switched between Kitchen and Room for 1,024 frames. Eve
 ## Phases 401 and 402 SIMD subgroup reduction
 
 Exact raw 17-field partials and full checkpoints passed on both Kitchen and Room states. Median paired complete-step savings were 10.65% and 12.46% in Kitchen and 4.62% and 6.21% in Room. Advance sustained and cold recovery before installed qualification. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
+
+## Phase 403 sustained Kitchen qualification
+
+Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)

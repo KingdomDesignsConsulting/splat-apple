@@ -56,3 +56,9 @@ The next performance experiment targets exact loss and image VJP work. [Results 
 | Serial GPU queue and GitHub closeout | Lead architect | Eight sustained and two installed workers complete |
 
 Next validation scope is broader installed coverage and held-out time to quality. [Installed qualification](PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md)
+
+## Phase 403 sustained Kitchen qualification
+
+Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)
+
+P403-E accepted by lead. P404-P packaging assigned. P405-Q review assigned, native blocked on 404 and fresh admission. GPU queue closed.
