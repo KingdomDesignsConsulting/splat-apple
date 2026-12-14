@@ -128,3 +128,5 @@ P417–418. Room specialist implements the profiles and owns native execution af
 P417/418 preflight 090803 verified 67 checkout entries. Require per-update dispatch and archived numerical identity before routing.
 
 P417/418 accepted after independent review. Split Kitchen raster costs next. Preserve the Room loss lead and the first Room admission stop.
+
+P419. Kitchen alone routed to raster diagnostics. Require authenticated Phase 417 checkpoints and identical dispatch.
