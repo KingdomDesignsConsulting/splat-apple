@@ -10,7 +10,7 @@ private func hashFrame(_ bytes: Data) -> String {
     SHA256.hash(data: bytes).map { String(format: "%02x", $0) }.joined()
 }
 
-private func requireBenchLease() throws {
+func requireBenchLease() throws {
     let env = ProcessInfo.processInfo.environment
     guard let fd = Int32(env["SPLAT_LEASE_FD"] ?? ""), fd >= 3,
           let pid = Int32(env["SPLAT_LEASE_PID"] ?? ""), pid > 1, pid == getppid() else {
