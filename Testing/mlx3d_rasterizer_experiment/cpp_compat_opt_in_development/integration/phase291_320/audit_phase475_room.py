@@ -18,7 +18,7 @@ HERE = Path(__file__).resolve().parent
 SPLIT = "adce91b1fb6ee72c700b60c729d5942db96ab9ceb0348292dbe07593f28f8952"
 PINS = "59f65b141f17213e3d8d133f17fe4949106f84826f2aa2a425705764695af40f"
 DB = "db322cc805d886b8951fda9ad46520d59eeb0af2a4577d74a433aaec55ab4a7c"
-MATCHED = "561c3f8f80d6915a15b4246432e19bd0bbfb49eb63a6ca9f157458e1a4ca945e"
+MATCHED = "11bf7c7ec6122c542b8997e0bca5fd01704ae22ca0f278c2ae6e45e201e493f6"
 MAPPER = "2025e5d4c7ed7efdf179e6071cb0872c389c5c9e5d81cb16ca4c782449dd0794"
 FILES = ("cameras", "images", "points3D", "frames", "rigs")
 FEATURE = np.dtype([("xy", "<f8", (2,)), ("pid", "<i8")])
@@ -239,6 +239,27 @@ def orientation_bound(primary, secondary):
                 max_all=bound(shared), max_eligible=bound(eligible), required=15)
 
 
+def adjacency(poses, names):
+    """Diagnostic only. Sort by the frozen image names, never by database IDs."""
+    ordered = sorted(poses, key=names.get)
+    centers = np.array([-poses[i][0].T @ poses[i][1] for i in ordered])
+    rms = float(np.sqrt(np.mean(np.sum((centers - centers.mean(axis=0))**2, axis=1))))
+    distances = np.linalg.norm(np.diff(centers, axis=0), axis=1)
+    check(np.isfinite(distances).all() and len(distances) and math.isfinite(rms), "Invalid trajectory")
+    # Normalize to remove global map scale. A zero-radius track is fully collapsed.
+    normalized = distances / rms if rms else np.zeros_like(distances)
+    quantiles = (0, 1, 5, 10, 25, 50, 75, 90, 95, 99, 100)
+    small = normalized < .001
+    bounds = np.flatnonzero(np.diff(np.r_[False, small, False])).reshape(-1, 2)
+    runs = [dict(first=names[ordered[i]], last=names[ordered[j]], edges=int(j-i),
+                 max_normalized_step=float(normalized[i:j].max())) for i, j in bounds]
+    return dict(views=len(ordered), rms_radius=rms, edges=len(distances), threshold_fraction=.001,
+                percentiles=list(quantiles), step_map_units=np.percentile(distances, quantiles).tolist(),
+                step_over_radius=np.percentile(normalized, quantiles).tolist(),
+                collapsed_edges=int(small.sum()), collapsed_runs=runs,
+                longest_run=max((row["edges"] for row in runs), default=0))
+
+
 def trajectory(poses, secondary, names):
     def center(rt):
         R, t = rt
@@ -268,7 +289,7 @@ def trajectory(poses, secondary, names):
     step_ratio = None
     if earlier and later and earlier["median_step"]:
         step_ratio = later["median_step"] / earlier["median_step"]
-    return dict(before_4950=earlier, from_4950=later, median_step_ratio=step_ratio,
+    return dict(adjacent=adjacency(poses, names), before_4950=earlier, from_4950=later, median_step_ratio=step_ratio,
                 overlap=summary(shared), secondary_scale_p10_50_90=np.percentile(ratios, [10, 50, 90]).tolist()
                 if ratios else None)
 
