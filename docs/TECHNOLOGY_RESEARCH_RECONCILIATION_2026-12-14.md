@@ -1,5 +1,9 @@
 # Technology research decisions through Phase 550
 
+## v0.66 RC2 · 1080p qualification
+
+Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available. [Evidence and build status](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f12e69f875c4d5f61bca31c32e91f03d1f42abd8/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE601_610_RESULTS.md).
+
 December 14, 2026 · Original planning record through 475G
 
 ## v0.65 RC1 checkpoint
