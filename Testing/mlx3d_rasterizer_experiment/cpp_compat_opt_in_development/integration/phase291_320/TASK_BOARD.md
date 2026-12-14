@@ -166,3 +166,5 @@ P446–450. CPU bindings then guarded sustained Kitchen comparison, independent 
 P427 seed 20402 exact, timing INCOMPLETE. Withhold the speed claim. Retain all three pairs for budget diagnostics.
 
 P428 seed 20403 exact, timing INCOMPLETE. Withhold the speed claim on the second seed too. Preserve scores and timings for diagnostics.
+
+P429/430 diagnostic readback passed. No holdout access or change to the two inconclusive timing decisions.

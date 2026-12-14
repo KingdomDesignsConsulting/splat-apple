@@ -617,3 +617,8 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 428 · Kitchen seed 20403 time to quality](../phase291_320/PHASE428_KITCHEN_CLOCK_RESULTS.md)
 
 - 428 · EXACT PASS · TIMING INCOMPLETE. Withhold the speed claim on the second seed too. Preserve scores and timings for diagnostics.
+
+## [Phases 429–430 · Common budgets and threshold sensitivity](../phase291_320/PHASE429_430_BUDGETS_RESULTS.md)
+
+- 429 · DIAGNOSTIC PASS. Retain all common-budget differences, including four lower halfway SSIM values.
+- 430 · DIAGNOSTIC PASS. Keep the original threshold. Neither seed qualified a speed claim.
