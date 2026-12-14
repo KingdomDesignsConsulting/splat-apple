@@ -15,11 +15,8 @@ SEQUENCE = "phase501-sequence-native-20261214-201739"
 SEQUENCE_SHA = "5c63751a95f9a7a4297a853e6a6ab3d68b363cedb2f6dfaec579c0b67c5deeff"
 
 
-original_metrics = reference.metrics
-
-
 def metrics(image, target):
-    result = original_metrics(image, target)
+    result = {}
     image = image.astype(float) / 255
     target = target.astype(float) / 255
     vectors = []
