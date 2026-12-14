@@ -188,3 +188,5 @@ P447. Two incomplete AB attempts. Monitor GPU utilization outside the lease. Res
 P447 exact but no sustained cost acceptance. First two attempts excluded. Recovery only on complete, independently verified groups.
 
 P448–449 verified. GPU queue closed after Room. CPU resource readback only.
+
+P450 CPU replay accepted. Both GPU and CPU queues closed. The cache setting was preserved and measured excess reported. No promotion.

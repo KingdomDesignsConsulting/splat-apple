@@ -672,3 +672,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 
 - 448 · PASS. Kitchen recovery and public preview matched. Phase 447 timing decision unchanged.
 - 449 · PASS. Room recovery and corrected preview matched. Advance to memory readback only.
+
+## [Phase 450 · Matched allocator and process memory](../phase291_320/PHASE450_MEMORY_RESULTS.md)
+
+- 450 · PASS WITH CACHE OBSERVATION. Keep the existing configuration and observation ceiling. Retain the fixed-forward baseline pending consistent speed evidence.
