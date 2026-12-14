@@ -529,3 +529,7 @@ Exact raw 17-field partials and full checkpoints passed on both Kitchen and Room
 ## Phase 403 sustained Kitchen qualification
 
 Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)
+
+## Phase 404 private package
+
+Reproducible CPU package passed. [Audit](../phase291_320/PHASE404_SUBGROUP_TILES_WHEEL_RESULTS.md) and [installed Room gate](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_CONTRACT.md). CPU preflight ac3d4e487e4868dda2d0431ceed177a681507e9ae1744b99d3cdce284b06feed passed with zero image reads.

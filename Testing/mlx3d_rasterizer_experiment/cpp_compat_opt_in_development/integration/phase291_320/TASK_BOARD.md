@@ -62,3 +62,5 @@ Next validation scope is broader installed coverage and held-out time to quality
 Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)
 
 P403-E accepted by lead. P404-P packaging assigned. P405-Q review assigned, native blocked on 404 and fresh admission. GPU queue closed.
+
+P404-P accepted after P405-R review. P405-Q CPU preflight passed. P405-N reserved for two guarded Room jobs in order, resume then preview. P405-R independently reviews receipts. Stop on failed admission or worker error.
