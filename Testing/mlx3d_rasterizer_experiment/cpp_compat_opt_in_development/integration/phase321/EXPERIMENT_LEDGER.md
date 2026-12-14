@@ -839,3 +839,11 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 578 · RETAIN FIRST ORDER. Full-image gains justify first-order validation. Higher orders remain future experiments.
 - 579 · PASS · DESIGN. Use 48 bytes per point for twelve float32 coefficients. Bound reads and coefficients.
 - 580 · PASS · TRAINING ONLY. Retain first-order direction for native evaluation. Improvement persists at 1024 matched target width.
+
+## [Phases 566–570 · Calibrated progressive training](../phase291_320/PHASE566_570_RESULTS.md)
+
+- 566 · PASS. Prepare and verify all 1530 training targets at native-supported widths.
+- 567 · PASS. Preserve 510 world-to-camera transforms and verify intrinsics and RGB digests independently.
+- 568 · PASS. Freeze identical per-epoch camera order and 255 updates per arm. Keep matched 384 reference.
+- 569 · PASS. Replace materialized rays with numerically exact replay in isolated 640 and 1024 experiments.
+- 570 · PASS · SELECT 640. Select epoch four at width 640. Further 640 or 1024 updates missed the earlier anchor quality.
