@@ -1,0 +1,102 @@
+{
+  "phase": 553,
+  "status": "PASS",
+  "scope": "Kitchen historical evaluations only. No Flight holdout evaluation.",
+  "source_sha256": "ef6779c31e46c9905855582072a74ea0025e95327671e42ad7fb3dc5938965e8",
+  "split_sha256": "9852514bfa8cad69bd78e760749eda4ad20c894e4d650803c0d8afa38f94fdaa",
+  "roles": {
+    "dev": 12,
+    "final": 12,
+    "train": 255
+  },
+  "image_reads": 0,
+  "development": {
+    "size": [
+      640,
+      480
+    ],
+    "views": 12,
+    "distinct_states": 22,
+    "observations_per_seed": 11,
+    "per_view_scores": 264,
+    "interval": 60,
+    "seeds": [
+      {
+        "seed": 20402,
+        "phase": "392",
+        "score_sha256": "df1203456b52d42b4a37f0c28b3cce9c8a7595a940f89e77426887c1a859dc01",
+        "training_sha256": "a5d20273063947347bd107387c3c2b3ab65acba985893eadea26aeb5abab7ea1",
+        "initial": {
+          "step": 0,
+          "psnr": 12.862348494130796,
+          "ssim": 0.31252114723126095
+        },
+        "endpoint": {
+          "step": 600,
+          "psnr": 17.587302441707042,
+          "ssim": 0.3704999213417371
+        },
+        "first_crossing": {
+          "step": 240,
+          "psnr": 16.024778979485465,
+          "ssim": 0.34726834545532864
+        }
+      },
+      {
+        "seed": 20403,
+        "phase": "393",
+        "score_sha256": "031265497a5d353d1b681aa3e76be445774860324db6e21c8a5ad73ce62abaeb",
+        "training_sha256": "e768794adbdc78ffe3e6248f674846abea94b60f91c074a2f5bdd16a825c5d37",
+        "initial": {
+          "step": 0,
+          "psnr": 12.899695841286984,
+          "ssim": 0.3139831945300102
+        },
+        "endpoint": {
+          "step": 600,
+          "psnr": 17.585190370111782,
+          "ssim": 0.3743452976147334
+        },
+        "first_crossing": {
+          "step": 240,
+          "psnr": 15.964548158470844,
+          "ssim": 0.346128411591053
+        }
+      }
+    ],
+    "oracle_sha256": "cbee9a0555775cf3dec6d59ed8347254aa05b7b2c4b82ef92a4e6328b416651f",
+    "companion_sha256": "61ec5441a5f526886a0624a6a7a39cf9c276edaa5975999a784efbf499b35f92",
+    "qualification": "Archived directional v4 training only"
+  },
+  "sealed_final": {
+    "size": [
+      256,
+      192
+    ],
+    "views": 12,
+    "seeds": [
+      20402,
+      20403,
+      20404
+    ],
+    "labels_per_seed": 4,
+    "labeled_scores": 144,
+    "distinct_per_seed_states_total": 10,
+    "unique_renders_within_seed": 120,
+    "metrics": {
+      "endpoint": {
+        "median_psnr_delta": 3.371816278210863,
+        "minimum_ssim_delta": 0.06407477582494414
+      },
+      "matched-time": {
+        "median_psnr_delta": 3.369380902068885,
+        "minimum_ssim_delta": 0.06433556477228797
+      }
+    },
+    "elapsed_ratio": 1.0821474215090012,
+    "elapsed_limit": 1.05,
+    "qualified": false,
+    "report_sha256": "33cfd38762e8f086988869ba424c504dfc22f265af44ce47d9395c90f1db4a55",
+    "qualification": "Archived Phase 334 selection only. Final reservations remain consumed."
+  }
+}
