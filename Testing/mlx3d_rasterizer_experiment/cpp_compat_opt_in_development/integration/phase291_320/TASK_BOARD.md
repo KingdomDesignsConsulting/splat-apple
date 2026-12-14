@@ -136,3 +136,5 @@ P431–433. Independent of performance timings. Evidence specialist implements C
 P419 accepted. Tile partials lead both states. Test the dependency proof and native stress before training.
 
 P420 packaging specialist implements, GPU specialist executes, evidence specialist independently verifies. No training before native witness approval.
+
+P426–430. Packaging specialist authenticates the historical score grid, evidence specialist independently reviews. Require fresh guarded pair clocks on both seeds before equal-budget or sensitivity decisions. No development image access.
