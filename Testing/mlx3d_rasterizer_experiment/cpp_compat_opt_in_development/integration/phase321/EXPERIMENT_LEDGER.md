@@ -794,3 +794,11 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [501–550 · Interactive 0.6](../phase291_320/PHASE501_550_RESULTS.md)
 
 Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim.
+
+## [Phases 551–555 · v0.65 evaluation baseline](../phase291_320/PHASE551_555_RESULTS.md)
+
+- 551 · PASS. Verified installed 0.6 signature, library, navigation and 720p presentation receipts.
+- 552 · INSUFFICIENT. Retain 255 training views and leave development closed. Both maps fail two breadth tests even before rejection.
+- 553 · REVIEWED. Authenticate historical Kitchen development observations. Establish Flight quality with its own matched evaluation.
+- 554 · PASS · TRAINING ONLY. Edge alignment improves on all four matched training views. Keep PSNR, SSIM, edge and bandpass metrics alongside visual review.
+- 555 · FROZEN. Freeze existing path and a new wider path with translation, yaw, vertical movement, approach and zoom.
