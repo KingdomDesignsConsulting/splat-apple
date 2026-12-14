@@ -595,3 +595,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 
 - 420 · PASS. Synthetic full-array parity supported the Kitchen trial.
 - 421 · COST FAIL. Reject the candidate. Withhold the planned Phase 422 Room trial. Keep Phase 401 subgroup tiles.
+
+## [Phase 422 · Kitchen order sensitivity](../phase291_320/PHASE422_PAIRED_COST_RESULTS.md)
+
+- 422 · ROOM BLOCKED · CPU ANALYSIS PASS. Close the two-bank experiment. Both run orders missed the ordinary-state threshold.

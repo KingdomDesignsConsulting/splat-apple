@@ -148,3 +148,5 @@ P420 exact. P421 cost rejection. P422 native blocked. Route Room to the independ
 P422. Withhold Room GPU expansion. Analyze the two frozen Kitchen timing distributions only. This cannot reverse Phase 421.
 
 P423 descending order exact on all 40 checks. P424 Room then P425 Kitchen cost against Phase 409, excluding two-bank change.
+
+P422 order readback complete. No native Room expansion under the failed Kitchen gate.
