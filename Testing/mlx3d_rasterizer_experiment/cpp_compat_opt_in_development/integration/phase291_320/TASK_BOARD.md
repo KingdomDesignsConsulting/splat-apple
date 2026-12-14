@@ -158,3 +158,5 @@ P426 authenticated both score grids. P427 and P428 require independent verificat
 P434–435. Separate 239 source cameras from 12 training-only witnesses. No image access or refit on withheld cameras. Independent packaging review passed.
 
 P436–440. Packaging specialist owns control authentication and CPU drift analysis. GPU operator runs one admitted schedule at a time after review. Require unchanged public preview and eight original references.
+
+P441–445. Simulation-only expansion of immutable Room fields under the original projection, camera and interaction ceilings. Require numerical and independent review before native expansion.
