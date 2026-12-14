@@ -160,3 +160,5 @@ P434–435. Separate 239 source cameras from 12 training-only witnesses. No imag
 P436–440. Packaging specialist owns control authentication and CPU drift analysis. GPU operator runs one admitted schedule at a time after review. Require unchanged public preview and eight original references.
 
 P441–445. Simulation-only expansion of immutable Room fields under the original projection, camera and interaction ceilings. Require numerical and independent review before native expansion.
+
+P446–450. CPU bindings then guarded sustained Kitchen comparison, independent cold and Room tests and memory readback. No production change.
