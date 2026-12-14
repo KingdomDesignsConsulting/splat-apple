@@ -258,3 +258,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 571–580 · Density reallocation fell short. First-order direction advanced to viewer tests.
 
 566–570 · Verified calibrated 640 and 1024 CPU fitting. Select the earlier 640 fit under matched training evidence.
+
+586–590 · Select two 640 candidates. Refit Room constant color and keep Kitchen bare.

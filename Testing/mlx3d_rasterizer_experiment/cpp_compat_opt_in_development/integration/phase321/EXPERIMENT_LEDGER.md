@@ -847,3 +847,11 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 568 · PASS. Freeze identical per-epoch camera order and 255 updates per arm. Keep matched 384 reference.
 - 569 · PASS. Replace materialized rays with numerically exact replay in isolated 640 and 1024 experiments.
 - 570 · PASS · SELECT 640. Select epoch four at width 640. Further 640 or 1024 updates missed the earlier anchor quality.
+
+## [Phases 586–590 · Extended training and model selection](../phase291_320/PHASE586_590_RESULTS.md)
+
+- 586 · PASS. Match 255-update epoch budget with pinned order, resource checks and separate candidate stages.
+- 587 · PASS. Complete Room 640 and 1024 fits. Use 640 epoch four and verified constant correction.
+- 588 · PASS. Complete Kitchen 640 and 1024 fits. Use bare 640 epoch four.
+- 589 · DEFERRED. Keep 350000 rows, since reallocation did not meet baseline gain and larger workloads require a sparse trainer.
+- 590 · SELECTED. Verify exact assets and preserve the 51-view evaluation scope.
