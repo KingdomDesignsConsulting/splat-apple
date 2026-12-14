@@ -146,3 +146,5 @@ P423. Independent loss target from Room profile. Keep Phase 409 forward and Phas
 P420 exact. P421 cost rejection. P422 native blocked. Route Room to the independently scoped input adjoint and preserve all earlier controls.
 
 P422. Withhold Room GPU expansion. Analyze the two frozen Kitchen timing distributions only. This cannot reverse Phase 421.
+
+P423 descending order exact on all 40 checks. P424 Room then P425 Kitchen cost against Phase 409, excluding two-bank change.
