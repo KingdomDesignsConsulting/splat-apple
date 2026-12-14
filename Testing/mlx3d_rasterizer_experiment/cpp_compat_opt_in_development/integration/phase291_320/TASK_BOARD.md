@@ -138,3 +138,5 @@ P419 accepted. Tile partials lead both states. Test the dependency proof and nat
 P420 packaging specialist implements, GPU specialist executes, evidence specialist independently verifies. No training before native witness approval.
 
 P426–430. Packaging specialist authenticates the historical score grid, evidence specialist independently reviews. Require fresh guarded pair clocks on both seeds before equal-budget or sensitivity decisions. No development image access.
+
+P420 synthetic PASS on all four rotations. P421 requires paired Kitchen partials and full-step cost.
