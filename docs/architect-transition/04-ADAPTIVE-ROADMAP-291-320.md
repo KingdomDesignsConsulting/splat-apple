@@ -1,15 +1,10 @@
-# 04 — Adaptive engineering roadmap after Phase 403
+# 04 — Adaptive engineering roadmap after Phase 405
 
 The filename is retained for existing links. The [original Phases 291–320 roadmap](https://github.com/KingdomDesignsConsulting/splat-apple/tree/d5ef8f9c1b0023e4e3df745a4bbf3ea439cac169/docs/architect-transition) remains in its immutable transition snapshot. Start with the current disposition in [Technical state](02-TECHNICAL-STATE.md) and use the chronological ledger for actual historical decisions.
 
 ## Resume in this order
 
-| Gate | State at handoff | Acceptance and next action |
-| --- | --- | --- |
-| Phase 403 evidence closure | Native supervisor PASS with local archive and verified checkpoint/PNG hashes. | Independently reconcile the six fresh workers, exact source/dependency inventory, signed traces and cost arithmetic. Publish the concise result plus original failed attempt and next action to the experiment branch. The raw receipt and artifacts stay private. [Contract and reproduction](https://github.com/KingdomDesignsConsulting/splat-apple/blob/25c3c43d8bccb4ccae2da9f9670dac46f0b0ed5f/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_CONTRACT.md) |
-| Phase 404 private wheel | Local draft, CPU planning only. | Authenticate the independent Phase 403 receipt, freeze the separate explicit subgroup trainer and prove reproducible wheel bytes plus isolated CPU install, entry-point provenance, shader integrity, parity and fail-closed behavior without a lease. Preserve the Phase 390 artifacts and imports. |
-| Phase 405 installed Room | Local draft, native test pending. | Require Phase 404 PASS and fresh M4 admission. Cold-resume the installed explicit candidate from 117 to 241, demonstrate actual candidate tile dispatch, cover edits 120 and 240, compare authenticated traces and all 19 state fields with Phase 390 and the continuous compact-loss control, export exact CPU PLY and run a separately admitted corrected preview. |
-| Independent installed Kitchen coverage | Optional follow-on after Phase 405. | A fresh installed start on seed 20403 has distinct value if the Phase 393 controls and exact 600-step contract can be authenticated. Freeze requirements before execution. Include real edits and sampler wraps. It is a proposed experiment. |
+Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
 
 ## Other qualification tracks
 

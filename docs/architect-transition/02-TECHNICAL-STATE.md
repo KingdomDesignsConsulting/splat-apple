@@ -1,4 +1,4 @@
-# 02 — Technical state through Phase 403
+# 02 — Technical state through Phase 405
 
 ## Repository and host
 
@@ -35,9 +35,9 @@ The sustaining Kitchen gate used the same subgroup shader, 4,096-start Kitchen a
 Median ratio was **0.870699**, a **12.93%** reduction on the instrumented training clock. Ratio spread was 1.035862, and within-arm spreads were 1.030562 and 1.005142. The predeclared median (0.98), ratio spread (1.10) and arm spread (1.15) limits passed. The symmetric prefix serialization and hash pause, cold worker and preview are outside the paired clock. Treat this as one seeded trajectory, with scope defined by the contract.
 
 - Successful private receipt is `results/phase291-320/phase403-kitchen-20261211-230547.json` relative to `Phases/active`. SHA-256 is `f3e9a6954a14a45996b90266c2cf722fe9401e93a07f9975832397f5c93b8568`. The adjacent `_artifacts` directory and log remain private.
-- Handoff readback rehashed all four step-119 captures, all five step-600 checkpoints, and the preview against the archived Phase 376 PNG. The original step-119 and step-600 control hashes are pinned in the receipt. Complete source/worker audit and experiment-ledger publication remain successor tasks.
+- Handoff readback rehashed all four step-119 captures, all five step-600 checkpoints, and the preview against the archived Phase 376 PNG. The original step-119 and step-600 control hashes are pinned in the receipt. Independent readback and experiment ledger publication are complete.
 - The first attempt, `phase403-kitchen-20261211-230331.json`, stopped before training due to a missing Python import. Its SHA-256 is `74d3fd1f05b6cefbb2a49ab54a9643d10d5aac0c2507e49a7ac7c850cc855748`. The correction was frozen at [`bc342452`](https://github.com/KingdomDesignsConsulting/splat-apple/commit/bc342452855e99ad0c31808484d8d425f6fa11d0). [Failure readback](https://github.com/KingdomDesignsConsulting/splat-apple/blob/25c3c43d8bccb4ccae2da9f9670dac46f0b0ed5f/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE403_FIRST_ATTEMPT_READBACK.md) · [Frozen contract and reproduction](https://github.com/KingdomDesignsConsulting/splat-apple/blob/25c3c43d8bccb4ccae2da9f9670dac46f0b0ed5f/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_CONTRACT.md)
 
-## Pending work and claims
+## Installed qualification
 
-Phase 404 has local draft source and a CPU planning receipt. It still needs independently verified eligibility, a frozen deterministic-build contract, and an actual isolated installed CPU audit. Phase 405 has a prepared local draft for installed Room restart, export and preview, pending Phase 404 and native admission. The new tiles path stays experimental. No default change, public package or broader Apple Silicon support was authorized. [Adaptive roadmap](04-ADAPTIVE-ROADMAP-291-320.md)
+Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)

@@ -1,6 +1,6 @@
 # Qualification index
 
-This index begins with the recovered Phase 36–40 campaign and continues through Phase 260. The source link identifies the candidate or a representative archived checkout. Individual worker manifests may pin narrower source and dependency identities. Evidence links use full Git commits.
+This index begins with the recovered Phase 36–40 campaign and includes historical coverage through Phase 260 and selected later experimental gates. The source link identifies the candidate or a representative archived checkout. Individual worker manifests may pin narrower source and dependency identities. Evidence links use full Git commits.
 
 ## Evidence coverage
 
@@ -175,3 +175,7 @@ Qualified bounded clone, split and prune and version-two recovery. The populatio
 ## Project-wide records
 
 [Renderer experiment ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/a287d22c1422a2fa75a2fa5c471cc3a33c0cbf11/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/EXPERIMENT_LEDGER.md) · [Training decision ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/a287d22c1422a2fa75a2fa5c471cc3a33c0cbf11/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/ADAPTIVE_TRAINING_DECISION_LEDGER.json) · [Phase 260 integrity manifest](https://github.com/KingdomDesignsConsulting/splat-apple/blob/a287d22c1422a2fa75a2fa5c471cc3a33c0cbf11/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/qualification_evidence/phase231_260/SHA256SUMS)
+
+## Experimental M4 workflow through Phase 405
+
+[Phase 403 sustained Kitchen](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md) passed exact cold recovery and the instrumented clock gate on seed 20402. [Phase 404 private package](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE404_SUBGROUP_TILES_WHEEL_RESULTS.md) passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. [Phase 405 scope and evidence](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md). Production defaults and releases remain unchanged.
