@@ -2,6 +2,10 @@
 
 December 14, 2026 · Original planning record through 475G
 
+## v0.65 experiments through Phase 565
+
+Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE556_560_RESULTS.md) · [Training tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE561_565_RESULTS.md)
+
 ## Update through Phase 550
 
 Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim.

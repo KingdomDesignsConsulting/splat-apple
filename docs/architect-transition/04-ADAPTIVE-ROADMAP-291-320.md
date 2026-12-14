@@ -1,4 +1,4 @@
-# 04 — Adaptive engineering roadmap after Phase 550
+# 04 — Adaptive engineering roadmap through Phase 565
 
 The filename is retained for existing links. The [original Phases 291–320 roadmap](https://github.com/KingdomDesignsConsulting/splat-apple/tree/d5ef8f9c1b0023e4e3df745a4bbf3ea439cac169/docs/architect-transition) remains in its immutable transition snapshot. Start with the current disposition in [Technical state](02-TECHNICAL-STATE.md) and use the chronological ledger for actual historical decisions.
 
@@ -97,6 +97,8 @@ These windows guide planning. Choose one change at a time from measured evidence
 Completed work followed the owner’s order of 476–490 native integration, 461–475 registered reconstruction, then 475A–G Room recovery. Preserve dev414, the Phase 390 renderer, existing checkpoints and held-out roles.
 
 [All 20 technology research decisions](../TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
+
+**v0.65 checkpoint through Phase 565.** Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE556_560_RESULTS.md) · [Training tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE561_565_RESULTS.md)
 
 **Phase 550 checkpoint.** Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim. [Evidence and limitations](https://github.com/KingdomDesignsConsulting/splat-apple/blob/4ce3308f537d7d6bc0c8bba499f248a20956c924/Native/Flight/RESULTS.md) · [Viewer controls](https://github.com/KingdomDesignsConsulting/splat-apple/blob/4ce3308f537d7d6bc0c8bba499f248a20956c924/Native/Flight/README.md)
 
