@@ -152,3 +152,5 @@ P423 descending order exact on all 40 checks. P424 Room then P425 Kitchen cost a
 P422 order readback complete. No native Room expansion under the failed Kitchen gate.
 
 P423–425 complete. Descending adjoint passes fixed-state gates. Keep historical Phase 409 for the frozen quality study.
+
+P426 authenticated both score grids. P427 and P428 require independent verification between new matched pairs.

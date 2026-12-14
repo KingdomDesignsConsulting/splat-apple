@@ -605,3 +605,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 - 423 · PASS. Select descending source offsets globally. Reject ascending.
 - 424 · PASS WITH TAIL CAVEAT. Room passed both median cost gates. Retain the noisy active p90.
 - 425 · PASS. Advance to a separate sustained and memory comparison against Phase 409. Keep Phase 414 wheel unchanged.
+
+## [Phase 426 · Two-seed Kitchen score verification](../phase291_320/PHASE426_KITCHEN_ORACLE_RESULTS.md)
+
+- 426 · PASS. Require byte-identical training checkpoints before reusing any grid score. Collect new paired clocks.
