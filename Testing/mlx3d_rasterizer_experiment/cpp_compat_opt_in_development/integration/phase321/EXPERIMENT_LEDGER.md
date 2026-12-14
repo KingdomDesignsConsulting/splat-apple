@@ -696,3 +696,12 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 482 · PASS. Verified zoom ×2 and Fit. Drag panning is implemented but has no measured accuracy claim.
 - 483 · PASS. Matched both checkpoints and rejected a PNG as a model.
 - 484 · PASS. Exported all eight original PNGs and refused overwrites.
+
+## [Phases 485–490 · Guarded preview integration and open GPU gates](../phase291_320/PHASE485_490_RESULTS.md)
+
+- 485 · PASS. Pinned native bridge passed both CPU preflights and mock failure checks.
+- 486 · INCOMPLETE. Room GPU admission busy. No worker ran.
+- 487 · INCOMPLETE. Kitchen CPU checks passed. Fresh render queued behind Room.
+- 488 · PASS. Verified busy failure, evidence preservation and rejection of 12 invalid libraries.
+- 489 · PASS. Relocated viewer verified eight frames offline.
+- 490 · INCOMPLETE. Review recorded. Both live render checks remain open.

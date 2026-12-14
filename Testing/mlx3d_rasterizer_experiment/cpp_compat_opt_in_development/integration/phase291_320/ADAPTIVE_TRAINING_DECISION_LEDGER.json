@@ -692,6 +692,60 @@
         "PHASE476_484_RESULTS.md"
       ],
       "decision": "Exported all eight original PNGs and refused overwrites."
+    },
+    {
+      "phase": 485,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Pinned native bridge passed both CPU preflights and mock failure checks."
+    },
+    {
+      "phase": 486,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "INCOMPLETE",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Room GPU admission busy. No worker ran."
+    },
+    {
+      "phase": 487,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "INCOMPLETE",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Kitchen CPU checks passed. Fresh render queued behind Room."
+    },
+    {
+      "phase": 488,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Verified busy failure, evidence preservation and rejection of 12 invalid libraries."
+    },
+    {
+      "phase": 489,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Relocated viewer verified eight frames offline."
+    },
+    {
+      "phase": 490,
+      "source": "7ae2d643bbc0ed3848172ba5b2b96787667d9bc9",
+      "status": "INCOMPLETE",
+      "evidence": [
+        "PHASE485_490_RESULTS.md"
+      ],
+      "decision": "Review recorded. Both live render checks remain open."
     }
   ],
   "tasks": {
@@ -824,5 +878,11 @@
       "451–460"
     ],
     "instruction": "Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts."
+  },
+  "phase490_review": {
+    "status": "INCOMPLETE",
+    "decision": "The private arm64 viewer verified two M4 checkpoints and eight recorded training views. Fresh Room and Kitchen renders remain unqualified. GPU contention blocked Room admission. No new renderer frame was produced.",
+    "next_phase": 486,
+    "next": "Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts."
   }
 }

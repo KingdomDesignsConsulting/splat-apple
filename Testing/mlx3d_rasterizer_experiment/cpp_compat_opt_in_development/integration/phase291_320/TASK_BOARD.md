@@ -198,3 +198,7 @@ Lead checkpoint through 450. Next investigate timing variability with a counterb
 Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts. This supersedes the earlier timing-first recommendation. No phase has started under this order.
 
 P476–484 viewer passed on archived frames. P485 guarded bridge pending corrected job identity and independent review. No default changes.
+
+The private arm64 viewer verified two M4 checkpoints and eight recorded training views. Fresh Room and Kitchen renders remain unqualified. GPU contention blocked Room admission. No new renderer frame was produced.
+
+Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts.
