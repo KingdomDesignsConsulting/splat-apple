@@ -348,14 +348,20 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             status.stringValue = "Waiting for GPU"
             return
         }
-        guard let drawable = (view.layer as? CAMetalLayer)?.nextDrawable(), let command = queue.makeCommandBuffer() else {
-            flock(lockFD, LOCK_UN); return
+        guard let layer = view.layer as? CAMetalLayer else { if !tour { flock(lockFD,LOCK_UN) }; return }
+        let requested = CGSize(width:width,height:width*9/16)
+        if layer.drawableSize != requested {
+            if tour { fputs("Restoring requested drawable from \(layer.drawableSize) to \(requested)\n",stderr) }
+            layer.drawableSize = requested
+        }
+        guard let drawable = layer.nextDrawable(), let command = queue.makeCommandBuffer() else {
+            if !tour { flock(lockFD, LOCK_UN) }; return
         }
         let w = drawable.texture.width, h = drawable.texture.height
         do {
             try engine.encode(command,target:drawable.texture,camera:pilot.pose.scaled(w,h,zoom:pilot.zoom))
         } catch {
-            flock(lockFD, LOCK_UN)
+            if !tour { flock(lockFD, LOCK_UN) }
             if tour { exit(6) }
             status.stringValue = "Frame unavailable · R to reset"
             dirty = false; return
@@ -363,7 +369,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
         let capture = shot
         shot = false; busy = true; dirty = false
         lastActive = now
-        let fd = lockFD
+        let fd = tour ? -1 : lockFD
         readback = nil
         if capture, let storage = device.makeBuffer(length:w*h*4,options:.storageModeShared),
             let blit = command.makeBlitCommandEncoder() {
@@ -375,8 +381,12 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
         }
         if tour && !tourDone {
             let frame = tourStep
+            let inherited = (try? requireBenchLease()) != nil
             guard scene.name == (frame < 120 ? "room" : "kitchen"), device.name == "Apple M4",
-                  (try? requireBenchLease()) != nil, frame < 240, width == 1280, w == width, h == 720, device.currentAllocatedSize < 13*1024*1024*1024 else { exit(3) }
+                  inherited, frame < 240, width == 1280, w == width, h == 720, device.currentAllocatedSize < 13*1024*1024*1024 else {
+                fputs("Bad tour frame \(frame) scene \(scene.name) GPU \(device.name) lease \(inherited) target \(width) actual \(w)x\(h) allocated \(device.currentAllocatedSize)\n",stderr)
+                exit(3)
+            }
             tourStep += 1
             drawable.addPresentedHandler { [weak self] shown in
                 let time = shown.presentedTime
@@ -387,7 +397,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
         command.present(drawable)
         command.addCompletedHandler { [weak self] done in
             let ok = done.status == .completed
-            flock(fd, LOCK_UN)
+            if fd >= 0 { flock(fd, LOCK_UN) }
             DispatchQueue.main.async { [weak self] in
                 guard let self else { return }
                 var pixels:Data?
