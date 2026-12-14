@@ -782,3 +782,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 498 · Room at 6,144 learned points](../phase291_320/PHASE498_RESULTS.md)
 
 - 498 · PASS. Cold recovery reproduced both real edits, 19 fields, final loss and preview. Preserve the smaller control.
+
+## [Phase 499 · Dense Room renderer tails](../phase291_320/PHASE499_RESULTS.md)
+
+- 499 · EXACT · TIMING INCONCLUSIVE. Retain the 1,024-side limit. QHD exceeds both dimension and projected interaction limits.
