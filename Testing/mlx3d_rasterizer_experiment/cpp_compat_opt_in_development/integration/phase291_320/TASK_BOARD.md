@@ -74,3 +74,9 @@ P405-Q and P405-N complete, P405-R independent review accepted by lead. Closed l
 ## Phase 406 installed Kitchen
 
 P406-C controls and P406-N runner prepared. CPU preflight 8559939488042a14b50a98b1ee892d940efce28b3fe2c293979d7a7b0db6b411 passed. P406-R independent review required. Lead reserves a single fresh installed-fresh worker under the [frozen safeguards and commands](PHASE406_INSTALLED_KITCHEN_CONTRACT.md) after review. No concurrent GPU work.
+
+## Phase 406 installed Kitchen
+
+Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Result and scope](../phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
+
+P406-C, P406-N and P406-R complete. Lead accepted. Queue empty, lease closed. No subsequent job scheduled.

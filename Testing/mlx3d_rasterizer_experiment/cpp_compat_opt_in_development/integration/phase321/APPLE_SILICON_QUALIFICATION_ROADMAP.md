@@ -1,9 +1,10 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 405 · December 13, 2026
+Status through Phase 406 · December 13, 2026
+
 ## Phase 405 installed Room
 
-Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
+Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. See Phase 406 below. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
 
 
 The verified baseline is the opt-in M4 workflow on macOS 26 arm64 and CPython 3.13. The private compact-loss CLI passed the installed Room restart, PLY export and corrected preview on the pinned fixture. Phases 392 and 393 established 6.33% and 6.76% median time-to-quality improvements on two separately frozen Kitchen seeds. [Second seeded result](../phase291_320/PHASE393_KITCHEN_SECOND_SEED_RESULTS.md) Keep compact loss experimental while expanding the evidence. [Installed Room qualification](../phase291_320/PHASE390_INSTALLED_COMPACT_LOSS_RESULTS.md) · [Kitchen development result](../phase291_320/PHASE392_KITCHEN_TIME_TO_QUALITY_RESULTS.md)
@@ -25,5 +26,9 @@ Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px
 ## Execution order
 
 1. The second Kitchen gate passed. Retain both common-budget diagnostics when planning a broader development comparison.
-2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. Phases 401 and 402 passed exactness and full-step timing in both scenes. Sustained Kitchen and installed Room recovery passed. Next test installed Kitchen on a second seed. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
+2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. Phases 401 and 402 passed exactness and full-step timing in both scenes. Sustained Kitchen and installed Room recovery passed. Installed Kitchen passed on the second seed. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
 3. Reproduce the frozen installed workflow on the first non-M4 configuration and separately expand sustained renderer workload. Publish source identities, acceptance outcomes and resource measurements on the experiment branch. Keep raw artifacts private and preserve the existing single-worker lease and 15% admission ceiling on the shared M4.
+
+## Phase 406 installed Kitchen
+
+Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Result and scope](../phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
