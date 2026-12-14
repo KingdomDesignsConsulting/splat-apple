@@ -564,23 +564,23 @@ Phases 407–411 identified loss and image VJP as the leading cost and qualified
 
 ## Phase 412 · Sustained Kitchen fixed-filter comparison
 
-The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. [Sustained Kitchen fixed-filter comparison](../phase291_320/phase291_320/PHASE412_KITCHEN_SUSTAINED_FILTER_RESULTS.md). Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.
+The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. [Sustained Kitchen fixed-filter comparison](../phase291_320/PHASE412_KITCHEN_SUSTAINED_FILTER_RESULTS.md). Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.
 
 ## Phase 413 · Room fixed-filter recovery
 
-Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. [Room fixed-filter recovery](../phase291_320/phase291_320/PHASE413_ROOM_FILTER_RESULTS.md). Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.
+Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. [Room fixed-filter recovery](../phase291_320/PHASE413_ROOM_FILTER_RESULTS.md). Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.
 
 ## Phase 414 · Private fixed-filter wheel
 
-Two isolated CPU builds of 0.5.0.dev414 matched byte for byte. The Phase 404 wheel and all 34 inherited project modules remained unchanged. [Private fixed-filter wheel](../phase291_320/phase291_320/PHASE414_FIXED_FILTER_WHEEL_RESULTS.md). Keep dev414 private. Test installed Room cold recovery, export and preview before a fresh installed Kitchen trial.
+Two isolated CPU builds of 0.5.0.dev414 matched byte for byte. The Phase 404 wheel and all 34 inherited project modules remained unchanged. [Private fixed-filter wheel](../phase291_320/PHASE414_FIXED_FILTER_WHEEL_RESULTS.md). Keep dev414 private. Test installed Room cold recovery, export and preview before a fresh installed Kitchen trial.
 
 ## Phase 415 · Installed Room fixed-filter recovery
 
-The installed opt-in trainer reproduced Room continuation from step 117 to 241. Corrected preview and all five PLY parameter fields matched, including byte-identical PNG and PLY files. [Installed Room fixed-filter recovery](../phase291_320/phase291_320/PHASE415_INSTALLED_FIXED_FILTER_RESULTS.md). Qualify fresh installed Kitchen seed 20403 using the identical wheel. Retain the Phase 405 and 406 controls.
+The installed opt-in trainer reproduced Room continuation from step 117 to 241. Corrected preview and all five PLY parameter fields matched, including byte-identical PNG and PLY files. [Installed Room fixed-filter recovery](../phase291_320/PHASE415_INSTALLED_FIXED_FILTER_RESULTS.md). Qualify fresh installed Kitchen seed 20403 using the identical wheel. Retain the Phase 405 and 406 controls.
 
 ## Phase 416 · Installed Kitchen fixed-filter fresh start
 
-The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. [Installed Kitchen fixed-filter fresh start](../phase291_320/phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md). Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.
+The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. [Installed Kitchen fixed-filter fresh start](../phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md). Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.
 
 ## [Phases 417–418 · Different training bottlenecks on Kitchen and Room](../phase291_320/PHASE417_418_FIXED_PROFILE_RESULTS.md)
 
