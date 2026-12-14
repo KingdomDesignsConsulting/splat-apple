@@ -192,3 +192,7 @@ P448–449 verified. GPU queue closed after Room. CPU resource readback only.
 P450 CPU replay accepted. Both GPU and CPU queues closed. The cache setting was preserved and measured excess reported. No promotion.
 
 Lead checkpoint through 450. Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence. Announce each new phase at its start.
+
+## Owner reorder after Phase 450 · December 14, 2026
+
+Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts. This supersedes the earlier timing-first recommendation. No phase has started under this order.

@@ -2,9 +2,20 @@
 
 Status through Phase 450 · December 14, 2026
 
-## Current priorities
+## Owner priorities after Phase 450 · December 14, 2026
 
-Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence. [Decisions through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
+Follow this order even where the phase numbers decrease. Phase 450 remains the last completed checkpoint.
+
+| Order | Phases | Campaign | First objective |
+| --- | --- | --- | --- |
+| 1 | **476–490** | **Native application integration** | Define the macOS app boundary and demonstrate loading a qualified checkpoint and displaying a verified frame on the M4. |
+| 2 | **461–475** | **End-to-end reconstruction** | Connect image preparation, pose estimation, training, recovery, export and preview in a reproducible workflow. |
+| 3 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
+| 4 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
+
+For Phase 476, inventory existing interfaces and choose a small first test against the pinned renderer. Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. It does not block the integration campaign. Announce each phase when it starts.
+
+Review the prior evidence. [Decisions through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
 ## Phase 405 installed Room
 
@@ -49,4 +60,4 @@ Phases 412–416 qualified the opt-in fixed forward filter on M4. The median pai
 
 Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Review and evidence](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
-Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence.
+Follow the owner priorities at the top of this roadmap.
