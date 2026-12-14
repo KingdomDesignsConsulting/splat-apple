@@ -76,7 +76,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             for start in [0,120] {
                 let times = (start..<(start+120)).map{shown[$0]!}
                 let span = times.last! - times.first!
-                guard span > 0, times[0] > 0 else { exit(2) }
+                guard span > 0, times.allSatisfy({ $0 > 0 }) else { exit(2) }
                 print("DISPLAY",start == 0 ? "room" : "kitchen",120,width,119/span,times)
             }
             tourDone = true
@@ -356,6 +356,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             try engine.encode(command,target:drawable.texture,camera:pilot.pose.scaled(w,h,zoom:pilot.zoom))
         } catch {
             flock(lockFD, LOCK_UN)
+            if tour { exit(6) }
             status.stringValue = "Frame unavailable · R to reset"
             dirty = false; return
         }
@@ -374,7 +375,8 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
         }
         if tour && !tourDone {
             let frame = tourStep
-            guard frame < 240, width == 1280, w == width, h == 720, device.currentAllocatedSize < 13*1024*1024*1024 else { exit(3) }
+            guard scene.name == (frame < 120 ? "room" : "kitchen"), device.name == "Apple M4",
+                  (try? requireBenchLease()) != nil, frame < 240, width == 1280, w == width, h == 720, device.currentAllocatedSize < 13*1024*1024*1024 else { exit(3) }
             tourStep += 1
             drawable.addPresentedHandler { [weak self] shown in
                 let time = shown.presentedTime
@@ -394,6 +396,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
                 }
                 self.readback = nil
                 self.busy = false
+                if self.tour && !ok { exit(5) }
                 if !ok { self.status.stringValue = "Metal error · R to reset"; return }
                 if ending {
                     guard w == 640, h == 360, self.scene.name == "room" else { exit(4) }
