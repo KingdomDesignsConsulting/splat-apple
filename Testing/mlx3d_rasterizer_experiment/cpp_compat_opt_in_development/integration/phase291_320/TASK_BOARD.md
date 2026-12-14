@@ -250,3 +250,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 551–555 · Evaluation baseline verified. Room requires additional training landmarks. Kitchen historical scope recorded.
 
 556–560 · Taper softened clipped seams with a measured cost. Retain the installed control.
+
+561–565 · M4 fixed-camera learner passed CPU parity, exact repeat and cold recovery.

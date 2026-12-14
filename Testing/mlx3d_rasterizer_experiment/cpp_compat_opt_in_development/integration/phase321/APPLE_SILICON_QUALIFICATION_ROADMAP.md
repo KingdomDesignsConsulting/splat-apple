@@ -1,5 +1,30 @@
 # Apple Silicon qualification roadmap
 
+## Phase 565 · v0.65 checkpoint
+
+Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual evidence](../phase291_320/PHASE556_560_RESULTS.md) · [Metal training evidence](../phase291_320/PHASE561_565_RESULTS.md)
+
+## v0.65 · Phases 551–600
+
+Improve Room and Kitchen toward photorealism and qualify sustained 1280 × 720 at 30 FPS on the 24 GB M4. Select geometry, appearance and density based on matched evaluation and prescribed flights. Keep actual presentation, timing tails, memory and quality in the acceptance record. Report the net rate and missed presentations. A capped nominal frame rate or a short single-camera path is insufficient for the final claim.
+
+| Phases | Work |
+|---|---|
+| 551–555 | Verify 0.6, review Room and Kitchen evaluation eligibility, pin matched metrics and motion paths. |
+| 556–560 | Diagnose footprint clipping, test smooth termination, tighter visibility bounds and moving output. |
+| 561–565 | Use an independent CPU oracle to verify a bounded GPU forward, gradient, update and checkpoint. |
+| 566–570 | Prepare authenticated higher-resolution training targets, preserve calibration and compare progressive 640- and 1,024-pixel schedules. |
+| 571–575 | Compare bounded error-driven clone, split and prune policies at increasing density. |
+| 576–580 | Begin with first-order directional appearance, score full images, then consider higher orders and memory impact. |
+| 581–585 | Address floaters, depth inconsistency, surface orientation and missing background geometry. |
+| 586–590 | Compare extended Room and Kitchen fits, selecting density and duration from observed quality gains. |
+| 591–595 | Profile high-density 720p projection, sorting, compositing and presentation. Qualify longer representative flights. |
+| 596–600 | Integrate selected models and complete private viewer, stability and recovery qualification for Build/0.65. |
+
+Keep the 360p option. Preserve signed private builds and evidence, gate development access on the scene-specific geometry and role receipts, and keep all final views sealed. Use serial guarded GPU work and yield to Triangle Splatting. Keep Phases 451–460 last.
+
+
+
 ## Phase 550 · Interactive 0.6
 
 Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim. [Evidence and limitations](../../../../../Native/Flight/RESULTS.md) · [Viewer controls](../../../../../Native/Flight/README.md)

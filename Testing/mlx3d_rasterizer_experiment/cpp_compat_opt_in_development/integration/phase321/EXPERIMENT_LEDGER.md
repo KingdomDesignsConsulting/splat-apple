@@ -810,3 +810,11 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 558 · PASS · EXPERIMENT. Used opacity-aware conservative bounds and retained work caps.
 - 559 · PASS. Independent geometry and order oracle passed. Guarded M4 synthetic error was within one RGB code value.
 - 560 · REVIEWED · RETAIN CONTROL. Visible seam reduction with small score losses and slower draws. Keep experimental.
+
+## [Phases 561–565 · Verified bounded Metal training](../phase291_320/PHASE561_565_RESULTS.md)
+
+- 561 · PASS. Independent CPU float64 oracle, numeric gradients and original CPU learner match.
+- 562 · PASS · FIXTURE. Verified buffer-resident parameters, target and trace workspace on M4.
+- 563 · PASS · FIXTURE. Forward image and exact support matched CPU reference thresholds.
+- 564 · PASS · FIXTURE. Deterministic color, opacity and footprint gradients matched CPU tolerances.
+- 565 · PASS · FIXTURE. Full replay and cold recovery matched byte-for-byte. Begin higher-resolution preparation before scaling training.

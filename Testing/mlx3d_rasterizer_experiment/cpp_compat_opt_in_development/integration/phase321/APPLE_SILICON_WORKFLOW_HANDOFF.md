@@ -1,5 +1,11 @@
 # Apple Silicon workflow handoff
 
+## Phase 565 · v0.65 checkpoint
+
+Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual evidence](../phase291_320/PHASE556_560_RESULTS.md) · [Metal training evidence](../phase291_320/PHASE561_565_RESULTS.md)
+
+
+
 ## Phase 550 · Interactive 0.6
 
 Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim. [Evidence and limitations](../../../../../Native/Flight/RESULTS.md) · [Viewer controls](../../../../../Native/Flight/README.md)

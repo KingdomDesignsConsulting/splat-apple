@@ -1,5 +1,11 @@
 # Technology research decisions through Phase 550
 
+## Phase 565 · v0.65 checkpoint
+
+Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual evidence](PHASE556_560_RESULTS.md) · [Metal training evidence](PHASE561_565_RESULTS.md)
+
+
+
 December 14, 2026 · Original planning record through 475G
 
 ## Update through Phase 550
