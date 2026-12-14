@@ -236,3 +236,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 494 · Sixteen active warmups removed the early-to-late imbalance in all four trials. Worker spread 1.33257 failed 1.10. Retain all runs and investigate host checks.
 
 495 · Keep the numerical controls and defer kernel selection. The timing spike tracks check placement in both states, but neither schedule qualifies.
+
+496–497 · Geometry breadth insufficient. Reproduced 765 training frames twice. No development or final access.

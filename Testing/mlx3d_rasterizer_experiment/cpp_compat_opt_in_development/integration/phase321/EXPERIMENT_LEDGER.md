@@ -773,3 +773,8 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 495 · Host check placement](../phase291_320/PHASE495_RESULTS.md)
 
 - 495 · ASSOCIATED · TIMING INCONCLUSIVE. Keep the numerical controls and defer kernel selection. The timing spike tracks check placement in both states, but neither schedule qualifies.
+
+## [Phases 496–497 · Room support and training quality](../phase291_320/PHASE496_497_RESULTS.md)
+
+- 496 · INSUFFICIENT. Retain 255/255 training registration. Keep development closed pending broader support.
+- 497 · PASS · TRAINING ONLY. Two independent runs matched all 765 frames each. Keep population and appearance defaults unchanged.
