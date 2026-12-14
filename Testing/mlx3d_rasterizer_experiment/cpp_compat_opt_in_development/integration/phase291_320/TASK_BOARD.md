@@ -112,3 +112,5 @@ P413 complete. Continuous Room training and cold continuation matched the 19-fie
 P414-P builds private dev414 from the Phase 404 archive under the Phase 412 and 413 pins. P414-R independently checks provenance. CPU only.
 
 P414 complete. Two isolated CPU builds of 0.5.0.dev414 matched byte for byte. The Phase 404 wheel and all 34 inherited project modules remained unchanged. Keep dev414 private. Test installed Room cold recovery, export and preview before a fresh installed Kitchen trial.
+
+P415-N. Two separately admitted installed workers using the reviewed private Phase 414 wheel. CPU preflight and independent review passed.
