@@ -106,3 +106,5 @@ P412-B retains the original six-worker matrix. Apply the owner clarification to 
 P412 complete. The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.
 
 P413-N. Three serial Room jobs after independent CPU review. Require exact recovery and corrected preview.
+
+P413 complete. Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.

@@ -565,3 +565,7 @@ Phases 407–411 identified loss and image VJP as the leading cost and qualified
 ## Phase 412 · Sustained Kitchen fixed-filter comparison
 
 The fixed filter reduced median paired instrumented training time by 19.30% on prepared Kitchen seed 20402. All frozen exactness, jitter and cost gates passed. [Sustained Kitchen fixed-filter comparison](../phase291_320/phase291_320/PHASE412_KITCHEN_SUSTAINED_FILTER_RESULTS.md). Proceed to checkout Room cold recovery. Keep the filter opt-in and retain the compact control.
+
+## Phase 413 · Room fixed-filter recovery
+
+Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. [Room fixed-filter recovery](../phase291_320/phase291_320/PHASE413_ROOM_FILTER_RESULTS.md). Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.
