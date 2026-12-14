@@ -25,7 +25,7 @@ LIMIT = 48_000_000
 
 def build(out):
     src = (p.ROOT/"cpu.cpp").read_text()
-    for key,value in [("w > 1280 || h > 720","w > 1920 || h > 1080"),
+    for key,value in [("w > 1280 || h <= 0 || h > 720","w > 1920 || h <= 0 || h > 1080"),
                       ("if (std::fwrite(image", 'std::fprintf(stderr,"%lld\\n",boxes);\n    if (std::fwrite(image')]:
         check(src.count(key)==1,"Compositor drift")
         src = src.replace(key,value)
