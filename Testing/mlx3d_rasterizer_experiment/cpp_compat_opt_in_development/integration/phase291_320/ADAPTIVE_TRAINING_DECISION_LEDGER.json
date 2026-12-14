@@ -908,6 +908,42 @@
         "PHASE468_475_RESULTS.md"
       ],
       "decision": "The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read."
+    },
+    {
+      "phase": "475A",
+      "source": "8bba6b311c96642b3af8a85f5ba95f9682af8532",
+      "status": "PASS",
+      "evidence": [
+        "PHASE475A_D_RESULTS.md"
+      ],
+      "decision": "Authenticated both partial maps and measured the loss of support."
+    },
+    {
+      "phase": "475B",
+      "source": "8bba6b311c96642b3af8a85f5ba95f9682af8532",
+      "status": "REJECTED",
+      "evidence": [
+        "PHASE475A_D_RESULTS.md"
+      ],
+      "decision": "Landmark fit failed the transfer criteria."
+    },
+    {
+      "phase": "475C",
+      "source": "68a4b57845b98e9746fb71080904941bdb873ad0",
+      "status": "REJECTED",
+      "evidence": [
+        "PHASE475A_D_RESULTS.md"
+      ],
+      "decision": "Camera fit failed. No global similarity can meet the frozen criteria."
+    },
+    {
+      "phase": "475D",
+      "source": "68a4b57845b98e9746fb71080904941bdb873ad0",
+      "status": "PASS",
+      "evidence": [
+        "PHASE475A_D_RESULTS.md"
+      ],
+      "decision": "Expanded the training graph from 1,785 to 4,364 pairs without modifying the original."
     }
   ],
   "tasks": {

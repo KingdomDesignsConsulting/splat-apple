@@ -732,3 +732,10 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 473 · PASS. Fresh preview matched the native Room control and archive.
 - 474 · PASS. Signed viewer verified the staged library, eight view rasters and original exports.
 - 475 · PASS. The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read.
+
+## [Room 475A–D · Map diagnosis and training graph](../phase291_320/PHASE475A_D_RESULTS.md)
+
+- 475A · PASS. Authenticated both partial maps and measured the loss of support.
+- 475B · REJECTED. Landmark fit failed the transfer criteria.
+- 475C · REJECTED. Camera fit failed. No global similarity can meet the frozen criteria.
+- 475D · PASS. Expanded the training graph from 1,785 to 4,364 pairs without modifying the original.

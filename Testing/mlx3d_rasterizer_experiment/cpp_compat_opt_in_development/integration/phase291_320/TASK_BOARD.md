@@ -208,3 +208,5 @@ The private M4 viewer verified eight archived previews. The signed native comman
 P461–467 inputs verified. P468–471 run serially under one supervisor after independent clearance.
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
+
+475A–D close the alignment branch. Evaluate a fresh training-only reconstruction before 491.
