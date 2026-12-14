@@ -1,10 +1,10 @@
-# 02 — Technical state through Phase 406
+# 02 — Technical state through Phase 411
 
 ## Repository and host
 
 | Item | Verified at handoff |
 | --- | --- |
-| Authoritative experiment | `experiment/m4-phase291-reconstruction-foundation` at [`25c3c43d`](https://github.com/KingdomDesignsConsulting/splat-apple/commit/25c3c43d8bccb4ccae2da9f9670dac46f0b0ed5f) |
+| Authoritative experiment | `experiment/m4-phase291-reconstruction-foundation` at [`2344e1fc`](https://github.com/KingdomDesignsConsulting/splat-apple/commit/2344e1fcbcd870476a43f41a70be7552e7472a39) |
 | Local experiment checkout | `Phases/active`, same branch, HEAD `3aa72d211b5b12f90c79f840de0d5f48b6c1acfa`. Later campaign files are present as local overlays, including untracked files. Authenticate the needed runtime against GitHub and the receipt manifest. |
 | Local root checkout | `main`, HEAD `bdc574338446b8394e4817b3548e75f25d463176` at handoff, with preserved local changes. GitHub `main` was `b009a87ff2b98f106d36bea2c52be1afedbe377f` before this documentation publication. |
 | Qualified native environment | Mac mini M4 with 24 GiB unified memory, macOS 26.7.3 arm64, CPython 3.13.15 in `splat_apple`, MLX/MLX-Metal 0.32.4 and MLX3D 0.3.0. Verify local dependency inventories and wheel hashes again. |
@@ -40,4 +40,4 @@ Median ratio was **0.870699**, a **12.93%** reduction on the instrumented traini
 
 ## Installed qualification
 
-Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/da53097c89c8ea9d0c92d25ee16b344c90fd9cac/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
+Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Phases 407–411 identified loss and image VJP as the leading cost and qualified an experimental 11-tap forward filter on four fixed M4 states. Median paired complete-step time fell 20.87% to 30.06% with exact checkpoints. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/2344e1fcbcd870476a43f41a70be7552e7472a39/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE410_411_FILTER_COST_RESULTS.md)
