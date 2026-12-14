@@ -140,3 +140,5 @@ P420 packaging specialist implements, GPU specialist executes, evidence speciali
 P426–430. Packaging specialist authenticates the historical score grid, evidence specialist independently reviews. Require fresh guarded pair clocks on both seeds before equal-budget or sensitivity decisions. No development image access.
 
 P420 synthetic PASS on all four rotations. P421 requires paired Kitchen partials and full-step cost.
+
+P423. Independent loss target from Room profile. Keep Phase 409 forward and Phase 401 tiles, require exact image gradients before cost tests.
