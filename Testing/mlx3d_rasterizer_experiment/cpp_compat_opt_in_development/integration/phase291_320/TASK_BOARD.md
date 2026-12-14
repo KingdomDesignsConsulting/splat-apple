@@ -94,3 +94,7 @@ P407-D and P408 complete, independently verified. P409-C prepares exact forward 
 P409-C, P409-N and P409-R complete. P410-P prepares paired gates, P410-R reviews independently. P410 Kitchen precedes P411 Room under separate admission.
 
 P410-P, P410-N, P411-N and P410-R complete and accepted. All four states passed. Shared lease closed, queue empty. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel.
+
+## Phases 412–416
+
+P412-N owns the [six-worker Kitchen test](PHASE412_KITCHEN_SUSTAINED_FILTER_CONTRACT.md). P412-R independently reviewed the CPU preflight and will audit the retained receipts. The lead owns the serial queue. Room cold recovery follows accepted Kitchen evidence. P414-P prepares a separate private package conditional on both gates. Installed Room and Kitchen checks require verified wheel and CPU provenance. No promotion.
