@@ -190,3 +190,5 @@ P447 exact but no sustained cost acceptance. First two attempts excluded. Recove
 P448–449 verified. GPU queue closed after Room. CPU resource readback only.
 
 P450 CPU replay accepted. Both GPU and CPU queues closed. The cache setting was preserved and measured excess reported. No promotion.
+
+Lead checkpoint through 450. Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence. Announce each new phase at its start.

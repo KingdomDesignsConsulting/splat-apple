@@ -1,6 +1,10 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 416 · December 14, 2026
+Status through Phase 450 · December 14, 2026
+
+## Current priorities
+
+Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence. [Decisions through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
 ## Phase 405 installed Room
 
@@ -11,8 +15,8 @@ The verified baseline is the opt-in M4 workflow on macOS 26 arm64 and CPython 3.
 
 | Track | Open blocker | Next qualification gate |
 | --- | --- | --- |
-| **Room development quality** | **Blocked at 14 of 15 accepted development poses** on the fixed 251-camera map. Phase 396 recovered rank 194. Rank 300 remains short on inlier count and spatial coverage. | Audit training-only multiview tracks for distributed support before qualifying any replacement map. Require all 15 poses, an authenticated companion and separately admitted scoring. [Phase 396](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md) |
-| **Sustained renderer coverage** | **Bounded installed coverage passed.** Phase 394 verified 264 installed frames over eight cases. Phase 400 added 1,024 exact mixed-scene frames in one process. Higher populations, longer runs and non-M4 coverage remain open. [Mixed-scene soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md) Compaction remains closed under its earlier two-scene gate. | Qualify a separately frozen higher-population or longer-duration workload and reproduce the installed route on a second Apple Silicon configuration. Preserve exact output and resource checks. [Phase 394](../phase291_320/PHASE394_RENDERER_COVERAGE_RESULTS.md) |
+| **Room development quality** | **Blocked at 14 of 15 accepted development poses** on the fixed 251-camera map. Phase 396 recovered rank 194. Rank 300 remains short on inlier count and spatial coverage. | The omission and disjoint-source tests failed to add sufficient distributed evidence. Require a new source of support before qualifying any replacement map. Require all 15 poses, an authenticated companion and separately admitted scoring. [Phase 396](../phase291_320/PHASE396_ROOM_RANK194_TRAINING_POSE_POOL_RESULTS.md) |
+| **Sustained renderer coverage** | **Bounded installed coverage passed.** Phase 394 verified 264 installed frames over eight cases. Phase 400 added 1,024 exact mixed-scene frames in one process. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Mixed-scene soak](../phase291_320/PHASE400_RENDERER_SOAK_RESULTS.md) Compaction remains closed under its earlier two-scene gate. | Require separate evidence for larger trained models and repeat the installed workflow on a second Apple Silicon configuration. Preserve exact output and resource checks. [Phase 394](../phase291_320/PHASE394_RENDERER_COVERAGE_RESULTS.md) |
 | **Broader Apple Silicon testing** | Native workflow evidence is scoped to the pinned M4 environment. Install, training, checkpoint recovery, export, preview and resource behavior are unqualified on other Apple Silicon configurations. | Freeze a support matrix, starting with one available non-M4 configuration. Record SoC, memory, macOS, Python and dependency versions. Run the same authenticated install, train, cold restart, export and corrected preview checks. Define per-device numerical and performance criteria before execution and publish supported configurations only after those checks pass. [Verified environment](APPLE_SILICON_WORKFLOW_HANDOFF.md) · [Non-M4 gate design](../phase291_320/NON_M4_WORKFLOW_PORTABILITY_PROPOSAL.md) |
 
 ## Room recovery
@@ -23,7 +27,7 @@ Phase 396 recovered rank 194 with 51 of 186 inliers, 27.42% consensus, 3.6042 px
 2. If the audit supports a separately qualified replacement map, revalidate all 15 development poses under the original numerical thresholds. The current 14 accepted poses remain valid for their original map identity.
 3. Once all 15 are independently verified, bind the development companion and freeze the paired Room comparison under the shared GPU lease. Keep all 41 final views sealed. The original 255-registration gate remains incomplete. Renderer qualification can proceed on authenticated training cameras.
 
-## Execution order
+## Earlier execution order through Phase 406
 
 1. The second Kitchen gate passed. Retain both common-budget diagnostics when planning a broader development comparison.
 2. Preserve passed renderer coverage and Room's 14 accepted poses. Kitchen attribution routes to deterministic tile partials. Phases 401 and 402 passed exactness and full-step timing in both scenes. Sustained Kitchen and installed Room recovery passed. Installed Kitchen passed on the second seed. [Kitchen](../phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_RESULTS.md) · [Room](../phase291_320/PHASE402_ROOM_SUBGROUP_LIVENESS_RESULTS.md)
@@ -39,4 +43,10 @@ Phases 407–411 identified loss and image VJP as the leading cost and qualified
 
 ## Phases 412–416 · Private fixed-filter verification
 
-Phases 412–416 qualified the opt-in fixed forward filter on M4. The median paired instrumented training interval fell 19.30% on prepared Kitchen seed 20402. Private 0.5.0.dev414 reproduced Room recovery, export and preview and the complete fresh Kitchen seed 20403 checkpoint. Installed checks establish parity only. Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts. [Review and evidence](../phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md).
+Phases 412–416 qualified the opt-in fixed forward filter on M4. The median paired instrumented training interval fell 19.30% on prepared Kitchen seed 20402. Private 0.5.0.dev414 reproduced Room recovery, export and preview and the complete fresh Kitchen seed 20403 checkpoint. Installed checks establish parity only. See the subsequent profile and campaign review below. [Review and evidence](../phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md).
+
+## Phases 417–450 · Performance, quality and scale
+
+Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Review and evidence](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
+
+Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence.

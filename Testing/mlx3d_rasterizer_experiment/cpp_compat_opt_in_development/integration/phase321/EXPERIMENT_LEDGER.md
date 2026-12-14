@@ -676,3 +676,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 450 · Matched allocator and process memory](../phase291_320/PHASE450_MEMORY_RESULTS.md)
 
 - 450 · PASS WITH CACHE OBSERVATION. Keep the existing configuration and observation ceiling. Retain the fixed-forward baseline pending consistent speed evidence.
+
+## [Campaign checkpoint through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md)
+
+Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. Next investigate timing variability with a counterbalanced design across separate sessions. Freeze run order, dispatch checks and spread limits before collecting new data. Keep the compact pullback in the private fixed-forward package pending sustained evidence.
