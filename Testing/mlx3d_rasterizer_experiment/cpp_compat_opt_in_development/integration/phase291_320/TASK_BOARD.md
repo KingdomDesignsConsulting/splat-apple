@@ -86,3 +86,5 @@ P406-C, P406-N and P406-R complete. Lead accepted. Queue empty, lease closed. No
 P407/408 profile owner runs Kitchen then Room serially under the [profile contract](PHASE407_408_SUBGROUP_PROFILE_CONTRACT.md). Both CPU preflights passed. P407-R independently verifies the evidence. The lead controls admission. P409-C may prepare a fixed-width loss filter on CPU pending routing. P410 and P411 depend on numerical screening.
 
 P407-A incomplete before lease acquisition. Triangle testing was active. Retain host record 8e7fe1c1dbbeb86411ea65ccc578d544989002c3f6b42593912d825eb6daa112. P407-B rejects the observed test wrapper and workers, including during periodic checks. Both scene preflights repeated under unchanged thresholds.
+
+P407-R verified the three incomplete attempts. Await a quiet window for the frozen profiles. P409-C and P410-P CPU drafts remain conditional.
