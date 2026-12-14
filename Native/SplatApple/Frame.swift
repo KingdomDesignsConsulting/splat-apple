@@ -6,9 +6,9 @@ struct Frame {
     let image: CGImage
     let data: Data
 
-    init(root: URL, record: Record) throws {
+    init(root: URL, record: Record, file: URL? = nil) throws {
         self.record = record
-        data = try checkedBytes(root.appendingPathComponent(record.key + ".png"),
+        data = try checkedBytes(file ?? root.appendingPathComponent(record.key + ".png"),
                                 limit: 8 << 20, expected: record.png)
         guard let source = CGImageSourceCreateWithData(data as CFData, nil),
               CGImageSourceGetCount(source) == 1,

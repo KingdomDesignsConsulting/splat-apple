@@ -5,7 +5,25 @@ import AppKit
 struct SplatApple {
     @MainActor static func main() {
         let args = CommandLine.arguments
-        if args.count == 3 && ["--verify", "--display-test"].contains(args[1]) {
+        if args.count > 1 && args[1].hasPrefix("--") {
+            if ["--render", "--preflight"].contains(args[1]) {
+                guard args.count == 4 else { exit(64) }
+                do {
+                    let library = Bundle.main.bundleURL.deletingLastPathComponent().appendingPathComponent("Library")
+                    let frames = try Frame.load(library)
+                    guard let anchor = frames.first(where: { $0.record.key == args[2] }) else { exit(64) }
+                    let output = URL(fileURLWithPath: args[3], isDirectory: true)
+                    if let rendered = try render(anchor.record, output: output, live: args[1] == "--render") {
+                        _ = NSApplication.shared
+                        try displayFrame(rendered)
+                    }
+                } catch {
+                    print("Renderer verification failed: \(error)")
+                    exit(1)
+                }
+                return
+            }
+            guard args.count == 3, ["--verify", "--display-test"].contains(args[1]) else { exit(64) }
             do {
                 let frames = try Frame.load(URL(fileURLWithPath: args[2], isDirectory: true))
                 if args[1] == "--display-test" {
