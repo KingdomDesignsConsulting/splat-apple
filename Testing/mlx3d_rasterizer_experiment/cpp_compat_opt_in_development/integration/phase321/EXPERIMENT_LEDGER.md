@@ -790,3 +790,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 500 · Private M4 viewer and export qualification](../phase291_320/PHASE500_RESULTS.md)
 
 - 500 · PASS · PRIVATE M4. Preserve both controls and all sealed roles. No distribution, default changes or promotion.
+
+## [501–550 · Interactive 0.6](../phase291_320/PHASE501_550_RESULTS.md)
+
+Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim.

@@ -1,5 +1,9 @@
 # Apple Silicon qualification roadmap
 
+## Phase 550 · Interactive 0.6
+
+Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim. [Evidence and limitations](../../../../../Native/Flight/RESULTS.md) · [Viewer controls](../../../../../Native/Flight/README.md)
+
 ## Phase 500 · Private M4 review
 
 The private M4 viewer reproduced both installed renders and all eight recorded previews. The 4,096-point PLY matched the archived export. Room retained 255/255 training cameras, but the development screen missed spatial coverage at 25% and in the stable subset. Two runs reproduced all 765 training frames each. The 6,144-point model recovered exactly. Host checks shifted training spikes. Wide preview p99 varied 11.9%, above the 10% tolerance. QHD exceeded both limits and was never dispatched. No kernel, model, dependency, default or release was promoted. [Warmups](../phase291_320/PHASE494_RESULTS.md) · [Host checks](../phase291_320/PHASE495_RESULTS.md) · [Room support and quality](../phase291_320/PHASE496_497_RESULTS.md) · [Population](../phase291_320/PHASE498_RESULTS.md) · [Renderer tails](../phase291_320/PHASE499_RESULTS.md) · [Private readiness](../phase291_320/PHASE500_RESULTS.md)
@@ -8,9 +12,9 @@ The private M4 viewer reproduced both installed renders and all eight recorded p
 
 Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. [491 observer](../phase291_320/PHASE491_RESULTS.md) · [492 measurements](../phase291_320/PHASE492_RESULTS.md) · [493 decision](../phase291_320/PHASE493_RESULTS.md)
 
-Status through Phase 500 · December 14, 2026
+Status through Phase 550 · December 14, 2026
 
-## Interactive v0.6 campaign · Phases 501–550
+## Completed v0.6 campaign · Phases 501–550
 
 One private version for this whole campaign. Preserve Build/0.5 and all qualified workflows. Target 1280 × 720 at 15 FPS on M4, then 640 × 360 at 15 FPS if needed. Measure both scenes under changing camera poses. Separate completed frame times from display presentation and quality. Use verified training assets only, no development or final data. Keep the original training and preview caps intact. New native renderer limits are independent. Use the shared GPU lease, existing admission and resource checks and gaps for Triangle Splatting. No distribution or default promotion.
 
@@ -69,7 +73,7 @@ The team can implement supporting code in parallel. Each phase records its own o
 
 ## Prior engineering order after Phase 500 · December 14, 2026
 
-The owner prioritized interactive Room and Kitchen viewing through Phase 550 as private v0.6. Keep development scoring blocked.
+Review flight quality with the owner before assigning a new version. Investigate low-support surfaces, calibrated view-dependent appearance and close-up clipping with held-out evidence. Room development scoring still requires rank 300 support and 15/15 approved poses. Keep 451–460 last, share the GPU between guarded runs and announce each phase. No public release or package promotion.
 
 These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
 
@@ -145,4 +149,4 @@ The private M4 viewer verified eight archived previews. The signed native comman
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
 
-Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Review flight quality with the owner before assigning a new version. Investigate low-support surfaces, calibrated view-dependent appearance and close-up clipping with held-out evidence. Room development scoring still requires rank 300 support and 15/15 approved poses. Keep 451–460 last, share the GPU between guarded runs and announce each phase. No public release or package promotion.
