@@ -90,3 +90,5 @@ P407-A incomplete before lease acquisition. Triangle testing was active. Retain 
 P407-R verified the three incomplete attempts. Await a quiet window for the frozen profiles. P409-C and P410-P CPU drafts remain conditional.
 
 P407-D and P408 complete, independently verified. P409-C prepares exact forward filter witness. No integrated timing until numerical clearance.
+
+P409-C, P409-N and P409-R complete. P410-P prepares paired gates, P410-R reviews independently. P410 Kitchen precedes P411 Room under separate admission.

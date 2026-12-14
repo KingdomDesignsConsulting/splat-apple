@@ -549,3 +549,7 @@ Three [incomplete admissions](../phase291_320/PHASE407_ADMISSION_READBACK.md) re
 ## Phases 407 and 408 subgroup profiles
 
 [Four exact states](../phase291_320/PHASE407_408_SUBGROUP_PROFILE_RESULTS.md) route to loss. Screen the fixed 11-tap forward filter.
+
+## Phase 409 forward filter
+
+[All 12 axis comparisons passed](../phase291_320/PHASE409_FIXED_FILTER_RESULTS.md). Check integrated parity before interpreting timing.
