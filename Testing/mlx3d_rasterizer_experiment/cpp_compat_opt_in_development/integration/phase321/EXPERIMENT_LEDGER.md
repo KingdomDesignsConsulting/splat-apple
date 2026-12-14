@@ -721,3 +721,14 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 465 · PASS. Two packs matched. Seven mutations and output reuse rejected.
 - 466 · PASS. Verified warm-start parameters and unchanged calibration with no optimizer carryover.
 - 467 · PASS. Bound a fresh four-job CPU preflight to the rebuilt store.
+
+## [Phases 468–475 · M4 recovery, export and native display](../phase291_320/PHASE468_475_RESULTS.md)
+
+- 468 · PASS. Uninterrupted 241-step reference matched Phase 380.
+- 469 · PASS. Independent prefix stopped at step 239.
+- 470 · PASS. Cold resume through the second edit recovered the entire checkpoint.
+- 471 · PASS. Resource and trace verification passed for all four instrumented processes.
+- 472 · PASS. All 17 PLY columns matched across 4,096 rows.
+- 473 · PASS. Fresh preview matched the native Room control and archive.
+- 474 · PASS. Signed viewer verified the staged library, eight view rasters and original exports.
+- 475 · PASS. The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read.

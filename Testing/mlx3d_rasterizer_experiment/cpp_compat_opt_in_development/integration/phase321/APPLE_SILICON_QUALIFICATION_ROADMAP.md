@@ -2,18 +2,18 @@
 
 Status through Phase 450 · December 14, 2026
 
-## Owner priorities after Phase 490 · December 14, 2026
+## Owner priorities after Phase 475 · December 14, 2026
 
-Follow this order even where the phase numbers decrease. Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts.
+Follow this order even where the phase numbers decrease. Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
 
 | Order | Phases | Campaign | First objective |
 | --- | --- | --- | --- |
 | Done | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Both fresh renders matched. |
-| 1 | **461–475** | **End-to-end reconstruction** | Connect image preparation, pose estimation, training, recovery, export and preview in a reproducible workflow. |
-| 2 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
-| 3 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
+| Done | **461–475** | **End-to-end reconstruction** | Verified the registered Room subset through export and native display. |
+| 1 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
+| 2 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
 
-For Phase 461, inventory existing image, pose, training and export interfaces. Freeze one reproducible training-only path with explicit provenance, recovery points and failure behavior before scheduling new reconstruction. Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. It does not block the integration campaign. Announce each phase when it starts.
+Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. Announce each phase when it starts.
 
 Review the prior evidence. [Decisions through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 
@@ -62,6 +62,12 @@ Phases 417–450 closed with the private dev414 package unchanged. The two-bank 
 
 The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.
 
-Proceed with 461–475, then 491–500+ and finally 451–460. Announce each phase when it starts. [Qualification](../phase291_320/PHASE490_CLOSURE_RESULTS.md)
+[Phase 490 closure](../phase291_320/PHASE490_CLOSURE_RESULTS.md)
 
-[Phase 490 review](../phase291_320/PHASE485_490_RESULTS.md)
+[Earlier Phase 490 review](../phase291_320/PHASE485_490_RESULTS.md)
+
+## Phase 475 · Registered Room integration
+
+The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
+
+Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
