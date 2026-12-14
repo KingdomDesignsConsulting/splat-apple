@@ -108,3 +108,5 @@ P412 complete. The fixed filter reduced median paired instrumented training time
 P413-N. Three serial Room jobs after independent CPU review. Require exact recovery and corrected preview.
 
 P413 complete. Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.
+
+P414-P builds private dev414 from the Phase 404 archive under the Phase 412 and 413 pins. P414-R independently checks provenance. CPU only.
