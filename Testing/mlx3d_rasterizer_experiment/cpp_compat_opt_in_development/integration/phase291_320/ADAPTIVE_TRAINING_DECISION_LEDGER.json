@@ -1709,6 +1709,96 @@
         "PHASE581_585_RESULTS.md"
       ],
       "decision": "Inspect four novel views using identical positions, different color fits. Geometry limitations still visible."
+    },
+    {
+      "phase": "571",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "PASS · PROBE",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Collect sparse visibility and residual moments under fixed compute and scene bounds."
+    },
+    {
+      "phase": "572",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "PASS · TRIAL",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Split high-residual supported rows while preserving their initial moments."
+    },
+    {
+      "phase": "573",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "PASS · TRIAL",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Reallocate at most 8192 weak rows. Keep 350000 and preserve the shell."
+    },
+    {
+      "phase": "574",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "RETAIN CONTROL",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Density trial did not deliver the predeclared improvement over the original model."
+    },
+    {
+      "phase": "575",
+      "source": "bc1fa17d4db5e263328a6528cb6348e9796ca32f",
+      "status": "DEFERRED",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Larger populations exceed the current viewer row cap and require sparse training memory."
+    },
+    {
+      "phase": "576",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "PASS · RESEARCH",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Fit first-order color coefficients on top of the verified 765 assets."
+    },
+    {
+      "phase": "577",
+      "source": "4a72d73497d82026d73cd568ae74882d1129dfb9",
+      "status": "PASS",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Check known angular fits, stable support and matched constant-color comparator."
+    },
+    {
+      "phase": "578",
+      "source": "23e1467b09ab6cf90e493243d6f5bbc103340206",
+      "status": "RETAIN FIRST ORDER",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Full-image gains justify first-order validation. Higher orders remain future experiments."
+    },
+    {
+      "phase": "579",
+      "source": "633f970f1887a1ed9a3604f0c15a2621c9f65785",
+      "status": "PASS · DESIGN",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Use 48 bytes per point for twelve float32 coefficients. Bound reads and coefficients."
+    },
+    {
+      "phase": "580",
+      "source": "23e1467b09ab6cf90e493243d6f5bbc103340206",
+      "status": "PASS · TRAINING ONLY",
+      "evidence": [
+        "PHASE571_580_RESULTS.md"
+      ],
+      "decision": "Retain first-order direction for native evaluation. Improvement persists at 1024 matched target width."
     }
   ],
   "tasks": {

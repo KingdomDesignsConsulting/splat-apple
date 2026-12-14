@@ -826,3 +826,16 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 583 · REVIEWED. Contraction toward well-observed surface normals produced negligible improvements. Retain the existing covariance.
 - 584 · REVIEWED. Reducing the background shell opacity worsened three of four matched views. Preserve the shell and require additional training depth evidence for reconstruction.
 - 585 · PASS · VISUAL REVIEW. Inspect four novel views using identical positions, different color fits. Geometry limitations still visible.
+
+## [Phases 571–580 · Fixed-budget density and directional color](../phase291_320/PHASE571_580_RESULTS.md)
+
+- 571 · PASS · PROBE. Collect sparse visibility and residual moments under fixed compute and scene bounds.
+- 572 · PASS · TRIAL. Split high-residual supported rows while preserving their initial moments.
+- 573 · PASS · TRIAL. Reallocate at most 8192 weak rows. Keep 350000 and preserve the shell.
+- 574 · RETAIN CONTROL. Density trial did not deliver the predeclared improvement over the original model.
+- 575 · DEFERRED. Larger populations exceed the current viewer row cap and require sparse training memory.
+- 576 · PASS · RESEARCH. Fit first-order color coefficients on top of the verified 765 assets.
+- 577 · PASS. Check known angular fits, stable support and matched constant-color comparator.
+- 578 · RETAIN FIRST ORDER. Full-image gains justify first-order validation. Higher orders remain future experiments.
+- 579 · PASS · DESIGN. Use 48 bytes per point for twelve float32 coefficients. Bound reads and coefficients.
+- 580 · PASS · TRAINING ONLY. Retain first-order direction for native evaluation. Improvement persists at 1024 matched target width.

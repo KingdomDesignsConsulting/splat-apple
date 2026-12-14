@@ -254,3 +254,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 561–565 · M4 fixed-camera learner passed CPU parity, exact repeat and cold recovery.
 
 581–585 · Geometry cleanup variants reviewed. Keep v0.6 geometry. Novel view inspection completed.
+
+571–580 · Density reallocation fell short. First-order direction advanced to viewer tests.
