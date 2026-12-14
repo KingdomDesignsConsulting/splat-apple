@@ -68,6 +68,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
     let tour = CommandLine.arguments.dropFirst().first == "--tour"
     var tourStep = 0
     var shown = [Int:Double]()
+    var began = [0.0,0.0], ended = [0.0,0.0]
     var tourDone = false
     func tourTick() {
         if tourDone { return }
@@ -75,9 +76,17 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             if shown.count < 240 { return }
             for start in [0,120] {
                 let times = (start..<(start+120)).map{shown[$0]!}
-                let span = times.last! - times.first!
-                guard span > 0, times.allSatisfy({ $0 > 0 }) else { exit(2) }
-                print("DISPLAY",start == 0 ? "room" : "kitchen",120,width,119/span,times)
+                let group = start / 120
+                let span = ended[group] - began[group]
+                let presented = times.filter { $0 > 0 }
+                let rate = Double(presented.count)/span
+                let raw = "[" + times.map { String($0) }.joined(separator:",") + "]"
+                let bounds = "[\(began[group]),\(ended[group])]"
+                print("DISPLAY",start == 0 ? "room" : "kitchen",120,width,rate,raw,bounds)
+                fflush(stdout)
+                guard span > 0, times.allSatisfy({ $0 >= 0 && $0.isFinite }),
+                      rate >= 15, zip(presented,presented.dropFirst()).allSatisfy({$0 < $1})
+                else { exit(2) }
             }
             tourDone = true
             scenes.selectedSegment = 0; changeScene()
@@ -207,7 +216,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
         window.makeKeyAndOrderFront(nil)
         window.makeFirstResponder(view)
         NSApp.activate(ignoringOtherApps:true)
-        let t = Timer(timeInterval:1.0/60,target:self,selector:#selector(tick),userInfo:nil,repeats:true)
+        let t = Timer(timeInterval:1.0/30,target:self,selector:#selector(tick),userInfo:nil,repeats:true)
         RunLoop.main.add(t,forMode:.common)
         timer = t
         refresh()
@@ -358,6 +367,8 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             if !tour { flock(lockFD, LOCK_UN) }; return
         }
         let w = drawable.texture.width, h = drawable.texture.height
+        let sample = tour && !tourDone ? tourStep : -1
+        if sample == 0 || sample == 120 { began[sample/120] = now }
         do {
             try engine.encode(command,target:drawable.texture,camera:pilot.pose.scaled(w,h,zoom:pilot.zoom))
         } catch {
@@ -390,7 +401,12 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
             tourStep += 1
             drawable.addPresentedHandler { [weak self] shown in
                 let time = shown.presentedTime
-                DispatchQueue.main.async { self?.shown[frame] = time }
+                let callback = CACurrentMediaTime()
+                DispatchQueue.main.async { [weak self] in
+                    guard let self else { return }
+                    self.shown[frame] = time
+                    self.ended[frame/120] = max(self.ended[frame/120],callback)
+                }
             }
         }
         let ending = tourDone
@@ -405,6 +421,7 @@ private let graphite = NSColor(srgbRed:0.066,green:0.076,blue:0.092,alpha:1)
                     pixels = Data(bytes:readback.contents(),count:w*h*4)
                 }
                 self.readback = nil
+                if sample >= 0 { self.ended[sample/120] = max(self.ended[sample/120],CACurrentMediaTime()) }
                 self.busy = false
                 if self.tour && !ok { exit(5) }
                 if !ok { self.status.stringValue = "Metal error · R to reset"; return }
