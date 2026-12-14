@@ -569,3 +569,7 @@ The fixed filter reduced median paired instrumented training time by 19.30% on p
 ## Phase 413 · Room fixed-filter recovery
 
 Continuous Room training and cold continuation matched the 19-field step-241 checkpoint and corrected preview. [Room fixed-filter recovery](../phase291_320/phase291_320/PHASE413_ROOM_FILTER_RESULTS.md). Build an isolated private development wheel for CPU verification. Room quality remains blocked at 14/15 development poses. All 41 final views remain sealed.
+
+## Phase 414 · Private fixed-filter wheel
+
+Two isolated CPU builds of 0.5.0.dev414 matched byte for byte. The Phase 404 wheel and all 34 inherited project modules remained unchanged. [Private fixed-filter wheel](../phase291_320/phase291_320/PHASE414_FIXED_FILTER_WHEEL_RESULTS.md). Keep dev414 private. Test installed Room cold recovery, export and preview before a fresh installed Kitchen trial.
