@@ -162,3 +162,5 @@ P436–440. Packaging specialist owns control authentication and CPU drift analy
 P441–445. Simulation-only expansion of immutable Room fields under the original projection, camera and interaction ceilings. Require numerical and independent review before native expansion.
 
 P446–450. CPU bindings then guarded sustained Kitchen comparison, independent cold and Room tests and memory readback. No production change.
+
+P427 seed 20402 exact, timing INCOMPLETE. Withhold the speed claim. Retain all three pairs for budget diagnostics.

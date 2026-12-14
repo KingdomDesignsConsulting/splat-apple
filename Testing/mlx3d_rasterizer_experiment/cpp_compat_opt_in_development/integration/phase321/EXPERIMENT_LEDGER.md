@@ -609,3 +609,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 426 · Two-seed Kitchen score verification](../phase291_320/PHASE426_KITCHEN_ORACLE_RESULTS.md)
 
 - 426 · PASS. Require byte-identical training checkpoints before reusing any grid score. Collect new paired clocks.
+
+## [Phase 427 · Kitchen seed 20402 time to quality](../phase291_320/PHASE427_KITCHEN_CLOCK_RESULTS.md)
+
+- 427 · EXACT PASS · TIMING INCOMPLETE. Withhold the speed claim. Retain all three pairs for budget diagnostics.
