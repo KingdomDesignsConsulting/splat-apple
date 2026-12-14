@@ -637,3 +637,10 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 436 · Installed renderer control recovery](../phase291_320/PHASE436_RENDERER_CONTROLS_RESULTS.md)
 
 - 436 · PASS. Begin the 4,096-frame four-case duration test before widening the schedule.
+
+## [Phases 437–440 · Installed mixed-scene endurance](../phase291_320/PHASE437_440_RENDERER_RESULTS.md)
+
+- 437 · PASS. Preserve the four-case 4,096-frame duration control.
+- 438 · PASS. Eight alternating cases passed the same duration.
+- 439 · PASS. Grouping by scene preserved the same eight cases.
+- 440 · DIAGNOSTIC PASS. No increase in early-to-late median live plus cache in any case series. Limit conclusions to these schedules.
