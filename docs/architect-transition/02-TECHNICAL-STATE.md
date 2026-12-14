@@ -1,4 +1,4 @@
-# 02 — Technical state through Phase 405
+# 02 — Technical state through Phase 406
 
 ## Repository and host
 
@@ -40,4 +40,4 @@ Median ratio was **0.870699**, a **12.93%** reduction on the instrumented traini
 
 ## Installed qualification
 
-Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/86ce50cd1d8b872afd10a8d7b4f3c6fd729f115c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
+Phase 403 passed independent source and worker readback. Phase 404 passed isolated CPU qualification. Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Campaign checkpoint](https://github.com/KingdomDesignsConsulting/splat-apple/blob/da53097c89c8ea9d0c92d25ee16b344c90fd9cac/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
