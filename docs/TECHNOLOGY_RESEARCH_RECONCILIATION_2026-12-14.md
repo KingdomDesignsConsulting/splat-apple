@@ -2,6 +2,10 @@
 
 December 14, 2026 · Original planning record through 475G
 
+## v0.65 RC1 checkpoint
+
+Splat Apple 0.65 RC1 is installed privately and verified at both resolutions offscreen. The selected 640-pixel fits improve the 51-view training comparison, with pooled PSNR gains of 0.726 dB in Room and 1.084 dB in Kitchen over the v0.6 base. Sustained displayed 720p at 30 FPS and final v0.65 signoff remain pending an unlocked display. [Model selection](https://github.com/KingdomDesignsConsulting/splat-apple/blob/707623bf4098f54d0a4ad194d68d15c41260f4a0/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE586_590_RESULTS.md) · [Flight and package results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/707623bf4098f54d0a4ad194d68d15c41260f4a0/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE591_600_RESULTS.md)
+
 ## v0.65 experiments through Phase 565
 
 Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE556_560_RESULTS.md) · [Training tests](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f57ccab75ac6c544988ecbce631531a8b47ee595/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE561_565_RESULTS.md)
