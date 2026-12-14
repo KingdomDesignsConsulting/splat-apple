@@ -667,3 +667,8 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 447 · Sustained Kitchen adjoint comparison](../phase291_320/PHASE447_SUSTAINED_ADJOINT_RESULTS.md)
 
 - 447 · EXACT PASS · COST NOT ACCEPTED. Preserve the fixed-forward control. Exactness permits independent cold recovery. Do not claim a sustained speedup.
+
+## [Phases 448–449 · Exact checkout adjoint recovery](../phase291_320/PHASE448_449_COLD_ADJOINT_RESULTS.md)
+
+- 448 · PASS. Kitchen recovery and public preview matched. Phase 447 timing decision unchanged.
+- 449 · PASS. Room recovery and corrected preview matched. Advance to memory readback only.

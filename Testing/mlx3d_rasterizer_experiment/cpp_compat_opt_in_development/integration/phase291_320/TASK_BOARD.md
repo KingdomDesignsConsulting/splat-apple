@@ -186,3 +186,5 @@ P446 CPU review complete. P447–450 under the same source freeze. No later GPU 
 P447. Two incomplete AB attempts. Monitor GPU utilization outside the lease. Resume only on a new window. Announce each new phase to the owner at its start.
 
 P447 exact but no sustained cost acceptance. First two attempts excluded. Recovery only on complete, independently verified groups.
+
+P448–449 verified. GPU queue closed after Room. CPU resource readback only.
