@@ -1070,6 +1070,15 @@
         "PHASE499_RESULTS.md"
       ],
       "decision": "Retain the 1,024-side limit. QHD exceeds both dimension and projected interaction limits."
+    },
+    {
+      "phase": "500",
+      "source": "9bb879d51f5eda82323cf44ff70f799751f71706",
+      "status": "PASS · PRIVATE M4",
+      "evidence": [
+        "PHASE500_RESULTS.md"
+      ],
+      "decision": "Preserve both controls and all sealed roles. No distribution, default changes or promotion."
     }
   ],
   "tasks": {
@@ -1448,6 +1457,16 @@
       "SA-R03": "Source comparison complete. Matched external timings remain open.",
       "SA-R05": "Balanced profiles complete. Only stage timestamp exposed. Resolve Room variability.",
       "SA-R08": "Observer equivalence passed on pinned stack. No dependency upgrade tested."
+    }
+  },
+  "review_500": {
+    "summary": "The private M4 viewer reproduced both installed renders and all eight recorded previews. The 4,096-point PLY matched the archived export. Room retained 255/255 training cameras, but the development screen missed spatial coverage at 25% and in the stable subset. Two runs reproduced all 765 training frames each. The 6,144-point model recovered exactly. Host checks shifted training spikes. Wide preview p99 varied 11.9%, above the 10% tolerance. QHD exceeded both limits and was never dispatched. No kernel, model, dependency, default or release was promoted.",
+    "next": "Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.",
+    "research": {
+      "SA-R05": "Host check placement associated with spike position. Timing remains inconclusive.",
+      "SA-R09, SA-R11, SA-R17, SA-R19": "Spatial breadth insufficient. Training diagnostic only.",
+      "SA-R12, SA-R13, SA-R16, SA-R18, SA-R20": "6144 learned rows tested. QHD blocked. Wide p99 unstable.",
+      "SA-R15": "Private viewer and separate control export tested. No distribution approval."
     }
   }
 }

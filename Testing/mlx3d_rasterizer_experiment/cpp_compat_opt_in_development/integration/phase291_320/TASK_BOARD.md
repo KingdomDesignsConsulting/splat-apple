@@ -242,3 +242,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 498 · 6,144 learned points passed exact recovery, with higher sampled memory. Keep defaults.
 
 499 · Exact renderer output, timing INCONCLUSIVE. QHD blocked on CPU.
+
+500 · Private M4 checks passed. Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.

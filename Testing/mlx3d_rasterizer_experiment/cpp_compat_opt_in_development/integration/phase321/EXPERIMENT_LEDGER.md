@@ -786,3 +786,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 499 · Dense Room renderer tails](../phase291_320/PHASE499_RESULTS.md)
 
 - 499 · EXACT · TIMING INCONCLUSIVE. Retain the 1,024-side limit. QHD exceeds both dimension and projected interaction limits.
+
+## [Phase 500 · Private M4 viewer and export qualification](../phase291_320/PHASE500_RESULTS.md)
+
+- 500 · PASS · PRIVATE M4. Preserve both controls and all sealed roles. No distribution, default changes or promotion.

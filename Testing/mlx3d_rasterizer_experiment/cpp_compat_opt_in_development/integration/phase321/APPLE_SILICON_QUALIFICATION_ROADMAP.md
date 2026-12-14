@@ -1,24 +1,28 @@
 # Apple Silicon qualification roadmap
 
+## Phase 500 · Private M4 review
+
+The private M4 viewer reproduced both installed renders and all eight recorded previews. The 4,096-point PLY matched the archived export. Room retained 255/255 training cameras, but the development screen missed spatial coverage at 25% and in the stable subset. Two runs reproduced all 765 training frames each. The 6,144-point model recovered exactly. Host checks shifted training spikes. Wide preview p99 varied 11.9%, above the 10% tolerance. QHD exceeded both limits and was never dispatched. No kernel, model, dependency, default or release was promoted. [Warmups](../phase291_320/PHASE494_RESULTS.md) · [Host checks](../phase291_320/PHASE495_RESULTS.md) · [Room support and quality](../phase291_320/PHASE496_497_RESULTS.md) · [Population](../phase291_320/PHASE498_RESULTS.md) · [Renderer tails](../phase291_320/PHASE499_RESULTS.md) · [Private readiness](../phase291_320/PHASE500_RESULTS.md)
+
 ## Phase 493 · M4 benchmark review
 
 Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. [491 observer](../phase291_320/PHASE491_RESULTS.md) · [492 measurements](../phase291_320/PHASE492_RESULTS.md) · [493 decision](../phase291_320/PHASE493_RESULTS.md)
 
-Status through Phase 493 · December 14, 2026
+Status through Phase 500 · December 14, 2026
 
-## Engineering order after Phase 493 · December 14, 2026
+## Engineering order after Phase 500 · December 14, 2026
 
-Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
 These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
 
 | Phases | Focus | Research IDs | Decision |
 | --- | --- | --- | --- |
 | **491–493 · reviewed** | Benchmarking and dependency controls | SA-R03, SA-R05, SA-R08 | Observer parity passed. Room timing remains inconclusive. External source review completed without a paired engine speed claim. |
-| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Resolve Room timing first. Select a kernel only if the evidence supports it. Require exactness, restart, sustained cost and a cross-scene regression check. Retain the control if evidence fails. |
-| **496–497** | Reconstruction quality | SA-R09, SA-R11, SA-R17, SA-R19 | Validate Room development geometry on the repaired map before scoring. Establish matched-quality baselines before changing one policy. |
-| **498–499** | Scale and memory | SA-R12, SA-R13, SA-R16, SA-R18, SA-R20 | Measure learned scene growth, resident memory and dense QHD latency independently. Retain all resource limits. |
-| **500+** | Production readiness | SA-R15 | Requalify packaging, failure recovery, supported versions, exports and private viewer compatibility. Require separate owner approval for promotion. |
+| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Host check placement shifted the spike. Neither schedule qualified. Isolate host measurement cost under unchanged safety checks before selecting any kernel. |
+| **496–497** | Reconstruction quality | SA-R09, SA-R11, SA-R17, SA-R19 | Training coverage is complete. Development geometry failed two breadth checks. Require 15/15 poses and matched multi-seed quality evidence before changing policy. |
+| **498–499** | Scale and memory | SA-R12, SA-R13, SA-R16, SA-R18, SA-R20 | Review learned population and memory separately from renderer tails. QHD needs a separate bounded rendering design and independent approval before raising any cap. |
+| **500+** | Production readiness | SA-R15 | Keep the private catalog pinned. Assess new model compatibility and distribution requirements separately. Require owner approval for promotion. |
 | **451–460 last** | Broader Apple Silicon | SA-R10 | Use a separately authorized host and platform-specific controls. Evaluate M5 acceleration only where available. |
 
 Completed work followed the owner’s order of 476–490 native integration, 461–475 registered reconstruction, then 475A–G Room recovery. Preserve dev414, the Phase 390 renderer, existing checkpoints and held-out roles.
@@ -84,4 +88,4 @@ The private M4 viewer verified eight archived previews. The signed native comman
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
 
-Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
+Next proposed work is a training-only search for broader landmark coverage near Room rank 300. Freeze the candidate construction and use an independent map audit before repeating the unchanged support screen. Keep development scoring blocked until geometry and all 15 poses pass. Leave all 41 final roles sealed. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
