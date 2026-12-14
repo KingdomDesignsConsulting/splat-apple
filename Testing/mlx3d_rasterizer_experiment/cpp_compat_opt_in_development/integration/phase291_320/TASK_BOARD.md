@@ -262,3 +262,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 586–590 · Select two 640 candidates. Refit Room constant color and keep Kitchen bare.
 
 591–600 · Private 0.65 RC1 installed. Sustained displayed 720p gate pending unlocked screen.
+
+601–610 · Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available.

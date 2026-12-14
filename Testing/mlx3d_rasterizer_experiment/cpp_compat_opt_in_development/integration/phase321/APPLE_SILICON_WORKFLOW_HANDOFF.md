@@ -1,5 +1,9 @@
 # Apple Silicon workflow handoff
 
+## Phases 601–610 · 1080p Flight RC2
+
+Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available. [Signed benchmark and qualification record](../phase291_320/PHASE601_610_RESULTS.md).
+
 ## v0.65 RC1
 
 Splat Apple 0.65 RC1 is installed privately and verified at both resolutions offscreen. The selected 640-pixel fits improve the 51-view training comparison, with pooled PSNR gains of 0.726 dB in Room and 1.084 dB in Kitchen over the v0.6 base. Sustained displayed 720p at 30 FPS and final v0.65 signoff remain pending an unlocked display. [Model selection](../phase291_320/PHASE586_590_RESULTS.md) · [Flight results](../phase291_320/PHASE591_600_RESULTS.md)

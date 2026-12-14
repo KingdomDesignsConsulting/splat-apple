@@ -868,3 +868,16 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 598 · PASS · OFFSCREEN. Validate changing frames and GPU pacing at both resolutions. Longer actual presentation remains pending.
 - 599 · PASS · PACKAGE. Verify signing, navigation, six negative cases, relocation and clean recovery.
 - 600 · RC1 INSTALLED · FINAL PENDING. Build/0.65-rc1 ready for private testing. Final acceptance still requires unlocked on-screen tests.
+
+## [Phases 601–610 · Native 1080p RC2 and bounded UHD results](../phase291_320/PHASE601_610_RESULTS.md)
+
+- 601 · PASS. Verify RC1 package and scene identity.
+- 602 · PASS. Select 1920 by 1080 in the isolated app. Keep 720p and 360p available.
+- 603 · REVIEWED. Viewport and opacity-aware clipping recovered training detail under the same 48M cap. Keep opt-in for native followup.
+- 604 · PASS OFFSCREEN · DISPLAY PENDING. Verify both 1080p outputs and independent timing. Locked display blocks on-screen test.
+- 605 · PASS · RC1. Install the signed scalar 1080p app in Build/0.66-rc1.
+- 606 · PASS. SIMD planner exact and faster in CPU sweep and paired offscreen comparison.
+- 607 · DISPLAY PENDING. Prepare both 36 and 72 Hz pacing modes. Actual presentation remains unmeasured.
+- 608 · PASS · OFFSCREEN. Verify 3840 by 2160 captured frames and resource bounds in both scenes.
+- 609 · REVIEWED. Reject interactive 4K promotion due to coverage loss and lower matched scores.
+- 610 · RC2 INSTALLED · DISPLAY PENDING. Install signed SIMD candidate and document the remaining display and coverage gates.
