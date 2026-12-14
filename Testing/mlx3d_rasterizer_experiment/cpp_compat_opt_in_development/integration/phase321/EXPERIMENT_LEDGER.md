@@ -684,3 +684,15 @@ Phases 417–450 closed with the private dev414 package unchanged. The two-bank 
 ## Owner reorder after Phase 450 · December 14, 2026
 
 Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts. This supersedes the earlier timing-first recommendation. No phase has started under this order.
+
+## [Phases 476–484 · Native checkpoint viewer](../phase291_320/PHASE476_484_RESULTS.md)
+
+- 476 · PASS. Fixed the native boundary at two 4,096-row SH0 checkpoints and eight training-camera controls.
+- 477 · PASS. Authenticated and exported both models and all eight installed previews.
+- 478 · PASS. Validated pinned bytes, SPLATGS2 metadata and 19 tensors through EOF in Swift.
+- 479 · PASS. Matched all eight independent decoded RGB hashes.
+- 480 · PASS. Presented the Room anchor and matched the 384 × 256 AppKit raster.
+- 481 · PASS. Navigated both scenes, four cameras and all eight size presets in SwiftUI.
+- 482 · PASS. Verified zoom ×2 and Fit. Drag panning is implemented but has no measured accuracy claim.
+- 483 · PASS. Matched both checkpoints and rejected a PNG as a model.
+- 484 · PASS. Exported all eight original PNGs and refused overwrites.

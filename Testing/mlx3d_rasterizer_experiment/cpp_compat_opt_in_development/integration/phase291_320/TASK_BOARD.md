@@ -196,3 +196,5 @@ Lead checkpoint through 450. Next investigate timing variability with a counterb
 ## Owner reorder after Phase 450 · December 14, 2026
 
 Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts. This supersedes the earlier timing-first recommendation. No phase has started under this order.
+
+P476–484 viewer passed on archived frames. P485 guarded bridge pending corrected job identity and independent review. No default changes.
