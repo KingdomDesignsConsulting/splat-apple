@@ -234,3 +234,5 @@ Phase 491 removed three observer reload warnings and reproduced both Room checkp
 Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
 494 · Sixteen active warmups removed the early-to-late imbalance in all four trials. Worker spread 1.33257 failed 1.10. Retain all runs and investigate host checks.
+
+495 · Keep the numerical controls and defer kernel selection. The timing spike tracks check placement in both states, but neither schedule qualifies.

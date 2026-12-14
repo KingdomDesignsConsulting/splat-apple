@@ -769,3 +769,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 494 · Room warmup stability](../phase291_320/PHASE494_RESULTS.md)
 
 - 494 · EXACT PASS · TIMING INCONCLUSIVE. Sixteen active warmups removed the early-to-late imbalance in all four trials. Worker spread 1.33257 failed 1.10. Retain all runs and investigate host checks.
+
+## [Phase 495 · Host check placement](../phase291_320/PHASE495_RESULTS.md)
+
+- 495 · ASSOCIATED · TIMING INCONCLUSIVE. Keep the numerical controls and defer kernel selection. The timing spike tracks check placement in both states, but neither schedule qualifies.
