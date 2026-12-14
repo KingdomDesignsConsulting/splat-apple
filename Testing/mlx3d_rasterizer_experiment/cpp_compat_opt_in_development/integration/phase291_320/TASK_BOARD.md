@@ -150,3 +150,5 @@ P422. Withhold Room GPU expansion. Analyze the two frozen Kitchen timing distrib
 P423 descending order exact on all 40 checks. P424 Room then P425 Kitchen cost against Phase 409, excluding two-bank change.
 
 P422 order readback complete. No native Room expansion under the failed Kitchen gate.
+
+P423–425 complete. Descending adjoint passes fixed-state gates. Keep historical Phase 409 for the frozen quality study.

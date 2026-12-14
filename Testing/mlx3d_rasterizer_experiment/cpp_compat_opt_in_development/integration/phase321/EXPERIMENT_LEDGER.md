@@ -599,3 +599,9 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 422 · Kitchen order sensitivity](../phase291_320/PHASE422_PAIRED_COST_RESULTS.md)
 
 - 422 · ROOM BLOCKED · CPU ANALYSIS PASS. Close the two-bank experiment. Both run orders missed the ordinary-state threshold.
+
+## [Phases 423–425 · Exact fixed-filter input gradient](../phase291_320/PHASE423_425_ADJOINT_RESULTS.md)
+
+- 423 · PASS. Select descending source offsets globally. Reject ascending.
+- 424 · PASS WITH TAIL CAVEAT. Room passed both median cost gates. Retain the noisy active p90.
+- 425 · PASS. Advance to a separate sustained and memory comparison against Phase 409. Keep Phase 414 wheel unchanged.
