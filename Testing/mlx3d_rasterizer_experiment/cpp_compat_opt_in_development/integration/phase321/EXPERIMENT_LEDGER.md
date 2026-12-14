@@ -711,3 +711,13 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 486 · PASS. Room step 241, train-0138, 384 × 256, 147598 interactions.
 - 487 · PASS. Kitchen step 600, train-0090, 640 × 480, 647594 interactions.
 - 490 · PASS. The private M4 viewer verified eight archived previews. The signed native command also rendered fresh Room and Kitchen controls with exact float, PNG, decoded RGB and AppKit view matches.
+
+## [Phases 461–467 · Registered Room reconstruction inputs](../phase291_320/PHASE461_467_RESULTS.md)
+
+- 461 · PASS. Froze the training-only integration contract.
+- 462 · PASS. Verified 251 registered roles and 44,676 points.
+- 463 · PASS. Re-estimated all registered poses. Two have fewer than 12 observations.
+- 464 · PASS. Rebuilt 16 shards containing 74,022,912 target bytes.
+- 465 · PASS. Two packs matched. Seven mutations and output reuse rejected.
+- 466 · PASS. Verified warm-start parameters and unchanged calibration with no optimizer carryover.
+- 467 · PASS. Bound a fresh four-job CPU preflight to the rebuilt store.
