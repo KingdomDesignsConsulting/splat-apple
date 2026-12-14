@@ -1664,6 +1664,51 @@
         "PHASE561_565_RESULTS.md"
       ],
       "decision": "Full replay and cold recovery matched byte-for-byte. Begin higher-resolution preparation before scaling training."
+    },
+    {
+      "phase": "581",
+      "source": "1c0d4cc62386d031eb88718b27f1e13fedb43823",
+      "status": "REVIEWED",
+      "evidence": [
+        "PHASE581_585_RESULTS.md"
+      ],
+      "decision": "Downweighting 5,227 Room and 1,275 Kitchen candidates did not consistently improve matched anchors."
+    },
+    {
+      "phase": "582",
+      "source": "ba3eb1b8ddc364158b788399b7b37e7ca5e95bcd",
+      "status": "PASS · DIAGNOSTIC",
+      "evidence": [
+        "PHASE581_585_RESULTS.md"
+      ],
+      "decision": "Nearby sparse depths provide a limited witness. Test broader depth and free-view coverage before general cleanup."
+    },
+    {
+      "phase": "583",
+      "source": "1c0d4cc62386d031eb88718b27f1e13fedb43823",
+      "status": "REVIEWED",
+      "evidence": [
+        "PHASE581_585_RESULTS.md"
+      ],
+      "decision": "Contraction toward well-observed surface normals produced negligible improvements. Retain the existing covariance."
+    },
+    {
+      "phase": "584",
+      "source": "1c0d4cc62386d031eb88718b27f1e13fedb43823",
+      "status": "REVIEWED",
+      "evidence": [
+        "PHASE581_585_RESULTS.md"
+      ],
+      "decision": "Reducing the background shell opacity worsened three of four matched views. Preserve the shell and require additional training depth evidence for reconstruction."
+    },
+    {
+      "phase": "585",
+      "source": "df29858320c8acf4f85610225faa3f5ab3a2eaa1",
+      "status": "PASS · VISUAL REVIEW",
+      "evidence": [
+        "PHASE581_585_RESULTS.md"
+      ],
+      "decision": "Inspect four novel views using identical positions, different color fits. Geometry limitations still visible."
     }
   ],
   "tasks": {

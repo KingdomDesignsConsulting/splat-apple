@@ -818,3 +818,11 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 563 · PASS · FIXTURE. Forward image and exact support matched CPU reference thresholds.
 - 564 · PASS · FIXTURE. Deterministic color, opacity and footprint gradients matched CPU tolerances.
 - 565 · PASS · FIXTURE. Full replay and cold recovery matched byte-for-byte. Begin higher-resolution preparation before scaling training.
+
+## [Phases 581–585 · Geometry and close-up review](../phase291_320/PHASE581_585_RESULTS.md)
+
+- 581 · REVIEWED. Downweighting 5,227 Room and 1,275 Kitchen candidates did not consistently improve matched anchors.
+- 582 · PASS · DIAGNOSTIC. Nearby sparse depths provide a limited witness. Test broader depth and free-view coverage before general cleanup.
+- 583 · REVIEWED. Contraction toward well-observed surface normals produced negligible improvements. Retain the existing covariance.
+- 584 · REVIEWED. Reducing the background shell opacity worsened three of four matched views. Preserve the shell and require additional training depth evidence for reconstruction.
+- 585 · PASS · VISUAL REVIEW. Inspect four novel views using identical positions, different color fits. Geometry limitations still visible.
