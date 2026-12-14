@@ -13,7 +13,7 @@ import phase140_gpu_lease as lease
 import phase398_compact_loss_profile as compact
 import run_phase398_compact_loss_profile as prior
 from phase291_320 import phase401_raster_subgroup_liveness as tiles
-from phase291_320.phase405_installed_tile_probe import host_guard
+from phase291_320.phase405_installed_tile_probe import host_guard as resource_guard
 from qualification_common import HERE, command, digest, invariants, inventory, metadata, write_report
 from run_phase297_replay import check, resource
 
@@ -29,6 +29,34 @@ ARCHIVES = {
 }
 LEGACY = re.compile(r"(?:^profile_tilelist\.py$|" + lease.LEGACY.pattern + ")")
 profile = compact.profile
+original_legacy_pids = lease.legacy_pids
+
+
+def campaign_legacy_pids(table, current):
+    """Recognize relative and absolute Triangle test commands even with unquoted spaces."""
+    found = set(original_legacy_pids(table, current))
+    for line in table.splitlines():
+        fields = line.split(maxsplit=2)
+        if len(fields) != 3 or not fields[0].isdigit() or int(fields[0]) == current:
+            continue
+        command_line = fields[2]
+        executable = command_line.split(maxsplit=1)[0].strip("'\"")
+        if ("/envs/triangle_splatting/bin/python" in executable and
+                ("Testing/" in command_line or "profile_tilelist.py" in command_line)):
+            found.add(int(fields[0]))
+    return sorted(found)
+
+
+def host_guard():
+    """Check for new non-cooperating workers outside update clocks."""
+    rc, table, _ = command(["ps", "-axo", "pid=,ppid=,command="], timeout=10)
+    if rc or not table.strip():
+        raise lease.AdmissionBusy("Process inventory unavailable")
+    with patch.object(lease, "LEGACY", LEGACY):
+        running = campaign_legacy_pids(table, os.getpid())
+    if running:
+        raise lease.AdmissionBusy(f"Concurrent project workers: {running}")
+    return dict(resource_guard(), legacy_workers=[])
 
 
 def archive(scene, index):
@@ -171,11 +199,24 @@ def main():
     phase = STAGES[args.scene]
     matrix = [binding(args.scene)[0]]
     with patch.object(lease, "LEGACY", LEGACY):
-        table = "1234 1 /envs/triangle_splatting/bin/python profile_tilelist.py"
-        check(lease.legacy_pids(table, 9999) == [1234], "Triangle profiler was not detected")
+        python = "/opt/envs/triangle_splatting/bin/python"
+        table = "\n".join((
+            f"1234 1 {python} profile_tilelist.py",
+            f"1235 1 {python} -B Testing/run.py",
+            f"1236 1 {python} -B /Main Drive/triangle-splatting/Testing/TS-T312/run_runtime.py",
+            f'1237 1 {python} -B "/Main Drive/Testing/Other test/unknown.py"',
+            f"1238 1 {python} -V",
+            "1239 1 /another/bin/python Testing/other.py",
+            "1240 1 /another/bin/python run_phase405_installed_subgroup_tiles.py",
+            f"1241 1 /bin/zsh -c {python} -B Testing/run.py",
+            "9999 1 /other/bin/python run_phase407_subgroup_profile.py --worker",
+
+        ))
+        check(campaign_legacy_pids(table, 9999) == [1234, 1235, 1236, 1237, 1240],
+              "Triangle or prior campaign worker classification differs")
     if args.cpu_preflight:
         write_report(args.out, dict(status="PASS", phase=phase, jobs=matrix, image_reads=0,
-                                   triangle_profiler_rejected=True,
+                                   triangle_profiler_rejected=True, triangle_testing_rejected=True,
                                    source_sha256={name: digest(HERE / name) for name in SOURCES}))
         return 0
     rc, cpu, _ = command(["sysctl", "-n", "machdep.cpu.brand_string"], timeout=10)
@@ -186,7 +227,8 @@ def main():
         result, = prior.indexed(rows, matrix).values()
         return result["result"]
 
-    with (patch.object(lease, "LEGACY", LEGACY), patch.object(prior.admission, "CEILING", prior.GPU_CEILING),
+    with (patch.object(lease, "LEGACY", LEGACY), patch.object(lease, "legacy_pids", campaign_legacy_pids),
+          patch.object(prior.admission, "CEILING", prior.GPU_CEILING),
           patch.object(prior.training_lease, "stable_gate", admission)):
         return prior.campaign(args, phase, Path(__file__).name, lambda stage: matrix, summarize, SOURCES)
 
