@@ -765,3 +765,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 493 · External design comparison and measurement decision](../phase291_320/PHASE493_RESULTS.md)
 
 - 493 · SOURCE REVIEW COMPLETE. Select the Room warmup experiment first. No external timing or adoption claim.
+
+## [Phase 494 · Room warmup stability](../phase291_320/PHASE494_RESULTS.md)
+
+- 494 · EXACT PASS · TIMING INCONCLUSIVE. Sixteen active warmups removed the early-to-late imbalance in all four trials. Worker spread 1.33257 failed 1.10. Retain all runs and investigate host checks.
