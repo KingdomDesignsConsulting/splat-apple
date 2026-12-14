@@ -2,6 +2,26 @@
 
 The filename is retained for existing links. The [original Phases 291–320 roadmap](https://github.com/KingdomDesignsConsulting/splat-apple/tree/d5ef8f9c1b0023e4e3df745a4bbf3ea439cac169/docs/architect-transition) remains in its immutable transition snapshot. Start with the current disposition in [Technical state](02-TECHNICAL-STATE.md) and use the chronological ledger for actual historical decisions.
 
+
+## v0.65 · Phases 551–600
+
+Improve Room and Kitchen toward photorealism and qualify sustained 1280 × 720 at 30 FPS on the 24 GB M4. Select geometry, appearance and density based on matched evaluation and prescribed flights. Keep actual presentation, timing tails, memory and quality in the acceptance record. Report the net rate and missed presentations. A capped nominal frame rate or a short single-camera path is insufficient for the final claim.
+
+| Phases | Work |
+|---|---|
+| 551–555 | Verify 0.6, review Room and Kitchen evaluation eligibility, pin matched metrics and motion paths. |
+| 556–560 | Diagnose footprint clipping, test smooth termination, tighter visibility bounds and moving output. |
+| 561–565 | Use an independent CPU oracle to verify a bounded GPU forward, gradient, update and checkpoint. |
+| 566–570 | Prepare authenticated higher-resolution training targets, preserve calibration and compare progressive 640- and 1,024-pixel schedules. |
+| 571–575 | Compare bounded error-driven clone, split and prune policies at increasing density. |
+| 576–580 | Begin with first-order directional appearance, score full images, then consider higher orders and memory impact. |
+| 581–585 | Address floaters, depth inconsistency, surface orientation and missing background geometry. |
+| 586–590 | Compare extended Room and Kitchen fits, selecting density and duration from observed quality gains. |
+| 591–595 | Profile high-density 720p projection, sorting, compositing and presentation. Qualify longer representative flights. |
+| 596–600 | Integrate selected models and complete private viewer, stability and recovery qualification for Build/0.65. |
+
+Keep the 360p option. Preserve signed private builds and evidence, gate development access on the scene-specific geometry and role receipts, and keep all final views sealed. Use serial guarded GPU work and yield to Triangle Splatting. Keep Phases 451–460 last.
+
 ## Completed v0.6 campaign · Phases 501–550
 
 One private version for this whole campaign. Preserve Build/0.5 and all qualified workflows. Target 1280 × 720 at 15 FPS on M4, then 640 × 360 at 15 FPS if needed. Measure both scenes under changing camera poses. Separate completed frame times from display presentation and quality. Use verified training assets only, no development or final data. Keep the original training and preview caps intact. New native renderer limits are independent. Use the shared GPU lease, existing admission and resource checks and gaps for Triangle Splatting. No distribution or default promotion.
