@@ -753,3 +753,7 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
 Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](../phase291_320/TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
+
+## [Phase 491 · Observer isolation and exact M4 replay](../phase291_320/PHASE491_RESULTS.md)
+
+- 491 · PASS. Direct entry-point calls removed all three reload warnings. Both workflows reproduced their archived checkpoints and pixels. Keep the dependency pins.

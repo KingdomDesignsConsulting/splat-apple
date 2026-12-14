@@ -222,3 +222,5 @@ Phase 491 starts production readiness. First isolate the observer imports that c
 Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
 Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
+
+491 passed. Preserve 468 and 475G. Use the unchanged matched-state profiles for 492.
