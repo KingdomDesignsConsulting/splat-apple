@@ -224,3 +224,5 @@ Phase 491 is next and has not started. Isolate observer imports and confirm unch
 Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
 
 491 passed. Preserve 468 and 475G. Use the unchanged matched-state profiles for 492.
+
+492 exactness passed. Retain the Room timing failure for the 493 decision.

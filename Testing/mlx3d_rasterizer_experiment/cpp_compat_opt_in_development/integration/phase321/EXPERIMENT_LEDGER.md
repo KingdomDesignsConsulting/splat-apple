@@ -757,3 +757,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 491 · Observer isolation and exact M4 replay](../phase291_320/PHASE491_RESULTS.md)
 
 - 491 · PASS. Direct entry-point calls removed all three reload warnings. Both workflows reproduced their archived checkpoints and pixels. Keep the dependency pins.
+
+## [Phase 492 · Matched M4 timing and attribution](../phase291_320/PHASE492_RESULTS.md)
+
+- 492 · EXACT PASS · TIMING INCONCLUSIVE. Kitchen consistently led in raster backward. Room active spread 1.10367 exceeded 1.10. Preserve every run and resolve measurement before optimizing.
