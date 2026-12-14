@@ -622,3 +622,9 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 
 - 429 · DIAGNOSTIC PASS. Retain all common-budget differences, including four lower halfway SSIM values.
 - 430 · DIAGNOSTIC PASS. Keep the original threshold. Neither seed qualified a speed claim.
+
+## [Phases 431–433 · Room training-track recovery](../phase291_320/PHASE431_433_ROOM_GEOMETRY_RESULTS.md)
+
+- 431 · PASS. Reproduced both Phase 397 comparators. Investigate 384 eligible components.
+- 432 · INSUFFICIENT. Reject one-omission repair. The center gain is seven against a floor of 15.
+- 433 · INSUFFICIENT. Only one additional stable track. Preserve the map and all 14 poses.

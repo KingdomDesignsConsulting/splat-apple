@@ -168,3 +168,5 @@ P427 seed 20402 exact, timing INCOMPLETE. Withhold the speed claim. Retain all t
 P428 seed 20403 exact, timing INCOMPLETE. Withhold the speed claim on the second seed too. Preserve scores and timings for diagnostics.
 
 P429/430 diagnostic readback passed. No holdout access or change to the two inconclusive timing decisions.
+
+P431–433 independently reviewed. One omission fails distribution and sensitivity. Do not repeat this mechanism.
