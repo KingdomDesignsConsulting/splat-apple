@@ -57,3 +57,7 @@ Phases 401 and 402 passed exactness and cost on four fixed training states. Keep
 ## Phase 403 sustained Kitchen qualification
 
 Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Median paired instrumented training time fell 12.93%. Proceed to isolated CPU packaging only. Phase 390 remains the installed control. [Phase 403 audit](../phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)
+
+## Phase 405 installed Room
+
+Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)

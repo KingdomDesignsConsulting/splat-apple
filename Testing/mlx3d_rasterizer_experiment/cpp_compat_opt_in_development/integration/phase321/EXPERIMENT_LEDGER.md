@@ -533,3 +533,7 @@ Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Media
 ## Phase 404 private package
 
 Reproducible CPU package passed. [Audit](../phase291_320/PHASE404_SUBGROUP_TILES_WHEEL_RESULTS.md) and [installed Room gate](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_CONTRACT.md). CPU preflight ac3d4e487e4868dda2d0431ceed177a681507e9ae1744b99d3cdce284b06feed passed with zero image reads.
+
+## Phase 405 installed Room
+
+Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)

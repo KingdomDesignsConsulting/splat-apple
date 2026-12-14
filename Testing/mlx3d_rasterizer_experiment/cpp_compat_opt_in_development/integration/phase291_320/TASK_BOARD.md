@@ -64,3 +64,9 @@ Six fresh workers passed exact recovery and preview on Kitchen seed 20402. Media
 P403-E accepted by lead. P404-P packaging assigned. P405-Q review assigned, native blocked on 404 and fresh admission. GPU queue closed.
 
 P404-P accepted after P405-R review. P405-Q CPU preflight passed. P405-N reserved for two guarded Room jobs in order, resume then preview. P405-R independently reviews receipts. Stop on failed admission or worker error.
+
+## Phase 405 installed Room
+
+Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
+
+P405-Q and P405-N complete, P405-R independent review accepted by lead. Closed lease, empty queue. P406-S screening complete. P406 implementation and independent review planned.
