@@ -1,8 +1,8 @@
 # Apple Silicon qualification roadmap
 
-Status through Phase 450 · December 14, 2026
+Status through Phase 475G · December 14, 2026
 
-## Owner priorities after Phase 475 · December 14, 2026
+## Owner priorities after Phase 475G · December 14, 2026
 
 Follow this order even where the phase numbers decrease. Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
 
@@ -10,10 +10,15 @@ Follow this order even where the phase numbers decrease. Phase 491 starts produc
 | --- | --- | --- | --- |
 | Done | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Both fresh renders matched. |
 | Done | **461–475** | **End-to-end reconstruction** | Verified the registered Room subset through export and native display. |
+| Done | **475A–G** | **Room recovery** | Verified all 255 training cameras twice and replayed training through step 255. |
 | 1 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
 | 2 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
 
 Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. Announce each phase when it starts.
+
+## [Phase 475G · Room 255/255](../phase291_320/PHASE475E_G_RESULTS.md)
+
+Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.
 
 Review the prior evidence. [Decisions through Phase 450](../phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
 

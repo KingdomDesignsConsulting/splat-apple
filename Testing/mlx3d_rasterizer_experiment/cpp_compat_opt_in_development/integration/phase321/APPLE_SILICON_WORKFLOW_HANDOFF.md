@@ -82,7 +82,11 @@ The private M4 viewer verified eight archived previews. The signed native comman
 
 [Phase 490 closure](../phase291_320/PHASE490_CLOSURE_RESULTS.md)
 
-## Phase 475 · Registered Room integration
+## [Phase 475G · Room 255/255](../phase291_320/PHASE475E_G_RESULTS.md)
+
+Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.
+
+## Earlier Phase 475 · Registered Room integration
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
 

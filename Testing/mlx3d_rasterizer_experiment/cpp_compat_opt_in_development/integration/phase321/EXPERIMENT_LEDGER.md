@@ -739,3 +739,11 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 475B · REJECTED. Landmark fit failed the transfer criteria.
 - 475C · REJECTED. Camera fit failed. No global similarity can meet the frozen criteria.
 - 475D · PASS. Expanded the training graph from 1,785 to 4,364 pairs without modifying the original.
+
+## [Room 255/255 · Phases 475E–G](../phase291_320/PHASE475E_G_RESULTS.md)
+
+- 475E · REJECTED. The first graph split and failed the copy check. Retain both models.
+- 475D2 · PASS. Verified every training pair and retained all original matches.
+- 475E · PASS. Registered 255 cameras in one connected reconstruction.
+- 475F · PASS. Refined all views and 76,919 landmarks together.
+- 475G · PASS. Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.
