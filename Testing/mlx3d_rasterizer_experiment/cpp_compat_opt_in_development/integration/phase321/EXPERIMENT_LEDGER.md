@@ -778,3 +778,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 
 - 496 · INSUFFICIENT. Retain 255/255 training registration. Keep development closed pending broader support.
 - 497 · PASS · TRAINING ONLY. Two independent runs matched all 765 frames each. Keep population and appearance defaults unchanged.
+
+## [Phase 498 · Room at 6,144 learned points](../phase291_320/PHASE498_RESULTS.md)
+
+- 498 · PASS. Cold recovery reproduced both real edits, 19 fields, final loss and preview. Preserve the smaller control.

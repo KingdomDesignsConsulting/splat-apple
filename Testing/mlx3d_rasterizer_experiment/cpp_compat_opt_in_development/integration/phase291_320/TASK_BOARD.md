@@ -238,3 +238,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 495 · Keep the numerical controls and defer kernel selection. The timing spike tracks check placement in both states, but neither schedule qualifies.
 
 496–497 · Geometry breadth insufficient. Reproduced 765 training frames twice. No development or final access.
+
+498 · 6,144 learned points passed exact recovery, with higher sampled memory. Keep defaults.
