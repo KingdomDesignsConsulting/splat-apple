@@ -164,3 +164,5 @@ P441–445. Simulation-only expansion of immutable Room fields under the origina
 P446–450. CPU bindings then guarded sustained Kitchen comparison, independent cold and Room tests and memory readback. No production change.
 
 P427 seed 20402 exact, timing INCOMPLETE. Withhold the speed claim. Retain all three pairs for budget diagnostics.
+
+P428 seed 20403 exact, timing INCOMPLETE. Withhold the speed claim on the second seed too. Preserve scores and timings for diagnostics.

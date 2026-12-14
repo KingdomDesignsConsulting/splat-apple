@@ -613,3 +613,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 427 · Kitchen seed 20402 time to quality](../phase291_320/PHASE427_KITCHEN_CLOCK_RESULTS.md)
 
 - 427 · EXACT PASS · TIMING INCOMPLETE. Withhold the speed claim. Retain all three pairs for budget diagnostics.
+
+## [Phase 428 · Kitchen seed 20403 time to quality](../phase291_320/PHASE428_KITCHEN_CLOCK_RESULTS.md)
+
+- 428 · EXACT PASS · TIMING INCOMPLETE. Withhold the speed claim on the second seed too. Preserve scores and timings for diagnostics.
