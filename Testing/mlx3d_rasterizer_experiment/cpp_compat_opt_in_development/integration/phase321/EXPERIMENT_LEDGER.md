@@ -655,3 +655,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 - 443 · PASS. Four physical copies passed all four cases.
 - 444 · PASS. Twelve copies passed both native raster controls.
 - 445 · PASS. Fourteen copies passed case 2 only. Keep density and scale claims bounded.
+
+## [Phase 446 · Sustained adjoint control authentication](../phase291_320/PHASE446_ADJOINT_BINDING_RESULTS.md)
+
+- 446 · PASS. Admit the first pair only after the independent preflight. Keep measured costs separate from recovery.
