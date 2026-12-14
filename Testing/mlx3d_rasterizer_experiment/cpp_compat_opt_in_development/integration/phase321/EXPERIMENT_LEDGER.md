@@ -663,3 +663,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## Phase 447 · Initial contention
 
 [Two incomplete attempts](../phase291_320/PHASE447_ADMISSION_READBACK.md). The second worker never started. Exclude partial arms and keep the original gates.
+
+## [Phase 447 · Sustained Kitchen adjoint comparison](../phase291_320/PHASE447_SUSTAINED_ADJOINT_RESULTS.md)
+
+- 447 · EXACT PASS · COST NOT ACCEPTED. Preserve the fixed-forward control. Exactness permits independent cold recovery. Do not claim a sustained speedup.
