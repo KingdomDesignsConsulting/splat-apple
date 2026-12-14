@@ -70,7 +70,7 @@ def refine(scene, binary, out, steps, width):
         f.write(meta.read_bytes())
     print(scene,fit.digest(target),flush=True)
     return dict(scene=scene, rows=len(points), binary=fit.digest(target), cameras=info["cameras"],
-                training_reads=255, dev_reads=0, final_reads=0, order=order.tolist())
+                train_targets=255, raw_reads=0, training_reads=255, dev_reads=0, final_reads=0, order=order.tolist())
 
 
 if __name__ == "__main__":
