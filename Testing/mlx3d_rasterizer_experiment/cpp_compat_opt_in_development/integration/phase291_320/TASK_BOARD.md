@@ -154,3 +154,5 @@ P422 order readback complete. No native Room expansion under the failed Kitchen 
 P423–425 complete. Descending adjoint passes fixed-state gates. Keep historical Phase 409 for the frozen quality study.
 
 P426 authenticated both score grids. P427 and P428 require independent verification between new matched pairs.
+
+P434–435. Separate 239 source cameras from 12 training-only witnesses. No image access or refit on withheld cameras. Independent packaging review passed.
