@@ -130,3 +130,5 @@ P417/418 preflight 090803 verified 67 checkout entries. Require per-update dispa
 P417/418 accepted after independent review. Split Kitchen raster costs next. Preserve the Room loss lead and the first Room admission stop.
 
 P419. Kitchen alone routed to raster diagnostics. Require authenticated Phase 417 checkpoints and identical dispatch.
+
+P431–433. Independent of performance timings. Evidence specialist implements CPU geometry audit, packaging specialist reviews. Preserve all Room poses and camera roles. Stage each decision separately.
