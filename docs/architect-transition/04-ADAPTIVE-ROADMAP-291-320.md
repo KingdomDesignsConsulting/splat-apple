@@ -1,19 +1,21 @@
-# 04 — Adaptive engineering roadmap after Phase 450
+# 04 — Adaptive engineering roadmap after Phase 490
 
 The filename is retained for existing links. The [original Phases 291–320 roadmap](https://github.com/KingdomDesignsConsulting/splat-apple/tree/d5ef8f9c1b0023e4e3df745a4bbf3ea439cac169/docs/architect-transition) remains in its immutable transition snapshot. Start with the current disposition in [Technical state](02-TECHNICAL-STATE.md) and use the chronological ledger for actual historical decisions.
 
-## Owner priorities after Phase 450 · December 14, 2026
+## Owner priorities after Phase 490 · December 14, 2026
 
-Follow this order even where the phase numbers decrease. Phase 450 remains the last completed checkpoint.
+Follow this order even where the phase numbers decrease. Resume Phase 486 Room, then Phase 487 Kitchen, using the guarded native command when GPU admission permits. Finish the Phase 490 review before Phase 461. Keep 461–475 next, 491–500+ after that and 451–460 last. Announce each phase when it starts.
 
 | Order | Phases | Campaign | First objective |
 | --- | --- | --- | --- |
-| 1 | **476–490** | **Native application integration** | Define the macOS app boundary and demonstrate loading a qualified checkpoint and displaying a verified frame on the M4. |
-| 2 | **461–475** | **End-to-end reconstruction** | Connect image preparation, pose estimation, training, recovery, export and preview in a reproducible workflow. |
-| 3 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
-| 4 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
+| Active | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Fresh renders remain open. |
+| 1 | **461–475** | **End-to-end reconstruction** | Connect image preparation, pose estimation, training, recovery, export and preview in a reproducible workflow. |
+| 2 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
+| 3 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
 
-For Phase 476, inventory existing interfaces and choose a small first test against the pinned renderer. Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. It does not block the integration campaign. Announce each phase when it starts.
+For Phase 461, inventory existing image, pose, training and export interfaces. Freeze one reproducible training-only path with explicit provenance, recovery points and failure behavior before scheduling new reconstruction. Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. It does not block the integration campaign. Announce each phase when it starts.
+
+The private arm64 viewer verified two M4 checkpoints and eight recorded training views. Fresh Room and Kitchen renders remain unqualified. GPU contention blocked Room admission. No new renderer frame was produced. [Native qualification](https://github.com/KingdomDesignsConsulting/splat-apple/blob/278a89928773c702cf96b8baecbad78cd3d6cdb0/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE485_490_RESULTS.md) · [Viewer guide](https://github.com/KingdomDesignsConsulting/splat-apple/blob/278a89928773c702cf96b8baecbad78cd3d6cdb0/Native/SplatApple/README.md)
 
 ## Completed checkpoint
 
@@ -26,4 +28,4 @@ Phase 403 passed independent source and worker readback. Phase 404 passed isolat
 - **Broader Apple Silicon.** Confirm a genuinely accessible non-M4 Mac, record SoC, memory, OS, Python and dependency inventory, then freeze a platform-specific install/train/restart/PLY/preview gate. The M1 Pro is a possible host if available and authorized. Define numerical and resource scope before execution. [Portability gate](https://github.com/KingdomDesignsConsulting/splat-apple/blob/25c3c43d8bccb4ccae2da9f9670dac46f0b0ed5f/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/NON_M4_WORKFLOW_PORTABILITY_PROPOSAL.md)
 - **Performance after packaging.** The fixed filter moved Kitchen to raster backward. Room remained loss-led. Retain the two-bank cost rejection and all three timing-spread decisions. Revisit timing variability in a separate counterbalanced study before making new performance claims.
 
-Route numerical failures to correctness first, contention to deferred native work, and harness failures to verified CPU readback or a newly frozen retry when needed. Maintain predeclared costs and gates. Broader production promotion, unbounded scale, deployment and alternative training policies need their own evidence and authority. [Experiment ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/c1bfd2f48340b74a5ee937b274bed76f15063d5c/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase321/EXPERIMENT_LEDGER.md)
+Route numerical failures to correctness first, contention to deferred native work, and harness failures to verified CPU readback or a newly frozen retry when needed. Maintain predeclared costs and gates. Broader production promotion, unbounded scale, deployment and alternative training policies need their own evidence and authority. [Experiment ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/278a89928773c702cf96b8baecbad78cd3d6cdb0/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase321/EXPERIMENT_LEDGER.md)
