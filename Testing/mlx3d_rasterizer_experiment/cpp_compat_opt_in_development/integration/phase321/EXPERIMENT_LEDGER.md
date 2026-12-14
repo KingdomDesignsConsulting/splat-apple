@@ -802,3 +802,11 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 553 · REVIEWED. Authenticate historical Kitchen development observations. Establish Flight quality with its own matched evaluation.
 - 554 · PASS · TRAINING ONLY. Edge alignment improves on all four matched training views. Keep PSNR, SSIM, edge and bandpass metrics alongside visual review.
 - 555 · FROZEN. Freeze existing path and a new wider path with translation, yaw, vertical movement, approach and zoom.
+
+## [Phases 556–560 · Bounded footprint taper](../phase291_320/PHASE556_560_RESULTS.md)
+
+- 556 · PASS. Verified a hard boundary when projected rectangles are shortened.
+- 557 · PASS · EXPERIMENT. Implemented continuous taper on shortened support.
+- 558 · PASS · EXPERIMENT. Used opacity-aware conservative bounds and retained work caps.
+- 559 · PASS. Independent geometry and order oracle passed. Guarded M4 synthetic error was within one RGB code value.
+- 560 · REVIEWED · RETAIN CONTROL. Visible seam reduction with small score losses and slower draws. Keep experimental.

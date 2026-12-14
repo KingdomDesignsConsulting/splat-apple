@@ -248,3 +248,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 501–550 · Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured camera poses per scene. The installed viewer presented Room at 29.76 FPS and Kitchen at 29.80 FPS at 1280 × 720 on the test M4, above the 15 FPS target on short paths. Keep 640 × 360 available. Both 350,000-splat models improved the four matched training views. Reflections, close-ups and weakly observed surfaces remain limited. No held-out quality or public release claim. [Review](PHASE501_550_RESULTS.md)
 
 551–555 · Evaluation baseline verified. Room requires additional training landmarks. Kitchen historical scope recorded.
+
+556–560 · Taper softened clipped seams with a measured cost. Retain the installed control.
