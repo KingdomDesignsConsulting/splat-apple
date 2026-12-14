@@ -80,3 +80,7 @@ P406-C controls and P406-N runner prepared. CPU preflight 8559939488042a14b50a98
 Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgroup trainer used its candidate kernel in all 600 backward calls and matched the complete step-600 checkpoint from all six Phase 393 controls. Next reprofile synchronized complete updates on Kitchen and Room against the Phase 390 compact control before selecting another optimization. [Result and scope](../phase291_320/PHASE406_INSTALLED_KITCHEN_RESULTS.md)
 
 P406-C, P406-N and P406-R complete. Lead accepted. Queue empty, lease closed. No subsequent job scheduled.
+
+## Phases 407–411
+
+P407/408 profile owner runs Kitchen then Room serially under the [profile contract](PHASE407_408_SUBGROUP_PROFILE_CONTRACT.md). Both CPU preflights passed. P407-R independently verifies the evidence. The lead controls admission. P409-C may prepare a fixed-width loss filter on CPU pending routing. P410 and P411 depend on numerical screening.
