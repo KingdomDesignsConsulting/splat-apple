@@ -70,3 +70,7 @@ P404-P accepted after P405-R review. P405-Q CPU preflight passed. P405-N reserve
 Phase 405 qualified the private opt-in 0.5.0.dev404 subgroup trainer for installed M4 Room continuation from step 117 to 241, five-field PLY and corrected preview. Phase 390 remains the installed compact-loss control. Next freeze a separate Phase 406 installed Kitchen fresh-start test on Phase 393 seed 20403. Extend monitoring through step 600 before admission. No Phase 406 native work has run. [Evidence and decisions](../phase291_320/PHASE405_INSTALLED_SUBGROUP_TILES_RESULTS.md)
 
 P405-Q and P405-N complete, P405-R independent review accepted by lead. Closed lease, empty queue. P406-S screening complete. P406 implementation and independent review planned.
+
+## Phase 406 installed Kitchen
+
+P406-C controls and P406-N runner prepared. CPU preflight 8559939488042a14b50a98b1ee892d940efce28b3fe2c293979d7a7b0db6b411 passed. P406-R independent review required. Lead reserves a single fresh installed-fresh worker under the [frozen safeguards and commands](PHASE406_INSTALLED_KITCHEN_CONTRACT.md) after review. No concurrent GPU work.
