@@ -1007,6 +1007,15 @@
         "PHASE492_RESULTS.md"
       ],
       "decision": "Kitchen consistently led in raster backward. Room active spread 1.10367 exceeded 1.10. Preserve every run and resolve measurement before optimizing."
+    },
+    {
+      "phase": "493",
+      "source": "b9de7611cde71f588abbb9c033fdfa3cb3bec3a9",
+      "status": "SOURCE REVIEW COMPLETE",
+      "evidence": [
+        "PHASE493_RESULTS.md"
+      ],
+      "decision": "Select the Room warmup experiment first. No external timing or adoption claim."
     }
   ],
   "tasks": {
@@ -1374,5 +1383,17 @@
         "next": "Benchmark real learned scenes at 2560 × 1440 within existing limits. Record frame parity, p50/p95/p99, worst frame, memory and contention. Report capacity refusals separately."
       }
     ]
+  },
+  "review_493": {
+    "status": "REVIEW COMPLETE · ROOM TIMING INCONCLUSIVE",
+    "summary": "Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified.",
+    "next_phase": 494,
+    "next": "Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.",
+    "benchmarks": "PHASE492_TIMINGS.json",
+    "research": {
+      "SA-R03": "Source comparison complete. Matched external timings remain open.",
+      "SA-R05": "Balanced profiles complete. Only stage timestamp exposed. Resolve Room variability.",
+      "SA-R08": "Observer equivalence passed on pinned stack. No dependency upgrade tested."
+    }
   }
 }

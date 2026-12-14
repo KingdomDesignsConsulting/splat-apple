@@ -761,3 +761,7 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 ## [Phase 492 · Matched M4 timing and attribution](../phase291_320/PHASE492_RESULTS.md)
 
 - 492 · EXACT PASS · TIMING INCONCLUSIVE. Kitchen consistently led in raster backward. Room active spread 1.10367 exceeded 1.10. Preserve every run and resolve measurement before optimizing.
+
+## [Phase 493 · External design comparison and measurement decision](../phase291_320/PHASE493_RESULTS.md)
+
+- 493 · SOURCE REVIEW COMPLETE. Select the Room warmup experiment first. No external timing or adoption claim.

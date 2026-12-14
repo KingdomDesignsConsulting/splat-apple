@@ -226,3 +226,9 @@ Two mechanisms are established within tested limits, six have partial evidence, 
 491 passed. Preserve 468 and 475G. Use the unchanged matched-state profiles for 492.
 
 492 exactness passed. Retain the Room timing failure for the 493 decision.
+
+## Phase 493 · M4 benchmark review
+
+Phase 491 removed three observer reload warnings and reproduced both Room checkpoints and previews. Phase 492 verified 192 synchronized M4 updates. Kitchen consistently ranked raster backward first. Room’s active-state worker spread was 1.10367× against the 1.10× limit, so its timing remains inconclusive. Phase 493 compared external source designs. No external speed comparison qualified. [491 observer](PHASE491_RESULTS.md) · [492 measurements](PHASE492_RESULTS.md) · [493 decision](PHASE493_RESULTS.md)
+
+Phase 494 is next and has not started. Test two versus sixteen active-state Room warmups before changing a kernel. Preserve the host checks, every sample and the original timing gates. Triangle Splatting may use the GPU between guarded runs. Keep timed qualification exclusive. Broader hardware work (451–460) stays last. Announce each phase when it starts. Release and default decisions remain with the owner.
