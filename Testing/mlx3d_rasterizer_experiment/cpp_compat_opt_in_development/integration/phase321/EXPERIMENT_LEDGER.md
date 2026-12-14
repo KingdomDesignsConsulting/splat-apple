@@ -545,3 +545,7 @@ Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgrou
 ## Phase 407 initial admissions
 
 Three [incomplete admissions](../phase291_320/PHASE407_ADMISSION_READBACK.md) retained. No GPU worker started. Keep Phase 406 and all existing controls unchanged.
+
+## Phases 407 and 408 subgroup profiles
+
+[Four exact states](../phase291_320/PHASE407_408_SUBGROUP_PROFILE_RESULTS.md) route to loss. Screen the fixed 11-tap forward filter.

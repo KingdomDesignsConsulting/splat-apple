@@ -88,3 +88,5 @@ P407/408 profile owner runs Kitchen then Room serially under the [profile contra
 P407-A incomplete before lease acquisition. Triangle testing was active. Retain host record 8e7fe1c1dbbeb86411ea65ccc578d544989002c3f6b42593912d825eb6daa112. P407-B rejects the observed test wrapper and workers, including during periodic checks. Both scene preflights repeated under unchanged thresholds.
 
 P407-R verified the three incomplete attempts. Await a quiet window for the frozen profiles. P409-C and P410-P CPU drafts remain conditional.
+
+P407-D and P408 complete, independently verified. P409-C prepares exact forward filter witness. No integrated timing until numerical clearance.
