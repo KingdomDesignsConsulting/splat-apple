@@ -176,3 +176,5 @@ P434/435 closed. Keep rank 300 blocked and 41 final views sealed. Additional wor
 P436 controls independently authenticated. Only reference-bound renderer scope is cleared.
 
 P437–440 complete. All three installed schedules matched. Explore bounded physical row counts separately.
+
+P441 CPU projection and oracle controls passed. Native admission requires independent verification at every row count.

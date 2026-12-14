@@ -644,3 +644,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 - 438 · PASS. Eight alternating cases passed the same duration.
 - 439 · PASS. Grouping by scene preserved the same eight cases.
 - 440 · DIAGNOSTIC PASS. No increase in early-to-late median live plus cache in any case series. Limit conclusions to these schedules.
+
+## [Phase 441 · Physical row bounds and tie controls](../phase291_320/PHASE441_POPULATION_RESULTS.md)
+
+- 441 · PASS. Check the equal-depth tiny raster in checkout and installed consumers before physical expansion.
