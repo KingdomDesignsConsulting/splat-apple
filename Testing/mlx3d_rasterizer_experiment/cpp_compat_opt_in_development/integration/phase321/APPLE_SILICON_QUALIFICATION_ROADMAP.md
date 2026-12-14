@@ -1,5 +1,9 @@
 # Apple Silicon qualification roadmap
 
+## v0.65 RC1
+
+Splat Apple 0.65 RC1 is installed privately and verified at both resolutions offscreen. The selected 640-pixel fits improve the 51-view training comparison, with pooled PSNR gains of 0.726 dB in Room and 1.084 dB in Kitchen over the v0.6 base. Sustained displayed 720p at 30 FPS and final v0.65 signoff remain pending an unlocked display. [Model selection](../phase291_320/PHASE586_590_RESULTS.md) · [Flight results](../phase291_320/PHASE591_600_RESULTS.md)
+
 ## Phase 565 · v0.65 checkpoint
 
 Room development eligibility remains blocked by spatial coverage. The wide 720p taper reduced visible seams but lost 0.06–0.26 dB across four training views and increased draw time, so it remains experimental. The bounded Metal learner matched CPU tolerances and passed exact fresh replay and cold restart on M4. Phase 566 starts with higher-resolution training preparation. The sustained displayed 30 FPS target remains a later qualification. [Visual evidence](../phase291_320/PHASE556_560_RESULTS.md) · [Metal training evidence](../phase291_320/PHASE561_565_RESULTS.md)

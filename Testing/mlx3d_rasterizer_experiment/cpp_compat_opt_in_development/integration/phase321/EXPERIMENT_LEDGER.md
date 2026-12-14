@@ -855,3 +855,16 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 588 · PASS. Complete Kitchen 640 and 1024 fits. Use bare 640 epoch four.
 - 589 · DEFERRED. Keep 350000 rows, since reallocation did not meet baseline gain and larger workloads require a sparse trainer.
 - 590 · SELECTED. Verify exact assets and preserve the 51-view evaluation scope.
+
+## [Phases 591–600 · v0.65 RC1 and pending presentation qualification](../phase291_320/PHASE591_600_RESULTS.md)
+
+- 591 · PASS · PROFILE. Measure 600 changing 720p draw slots. Capture CPU projection, radix and GPU timings.
+- 592 · REVIEWED. CPU projection dominated measured stage times. Prioritize reducing CPU projection work.
+- 593 · RETAIN CONTROL. Preserve the current bounded footprint path pending better visual and timing results.
+- 594 · PASS · ACCOUNTING. Separate completed and presented frames. Verify rejected, missing and stalled presentation telemetry.
+- 595 · BLOCKED · DISPLAY LOCKED. Both scenes passed 720p offscreen. Actual sustained display remains pending on an unlocked Mac.
+- 596 · PASS · RC1. Integrate and authenticate the selected 640 Room and Kitchen assets.
+- 597 · PASS · REVIEW. Private before-and-after captures and pacing diagnostics are available.
+- 598 · PASS · OFFSCREEN. Validate changing frames and GPU pacing at both resolutions. Longer actual presentation remains pending.
+- 599 · PASS · PACKAGE. Verify signing, navigation, six negative cases, relocation and clean recovery.
+- 600 · RC1 INSTALLED · FINAL PENDING. Build/0.65-rc1 ready for private testing. Final acceptance still requires unlocked on-screen tests.

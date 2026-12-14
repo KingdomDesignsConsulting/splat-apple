@@ -1889,6 +1889,96 @@
         "PHASE586_590_RESULTS.md"
       ],
       "decision": "Verify exact assets and preserve the 51-view evaluation scope."
+    },
+    {
+      "phase": "591",
+      "source": "bd40c76cf4d19702c9443572a3a080bbfab2ba81",
+      "status": "PASS · PROFILE",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Measure 600 changing 720p draw slots. Capture CPU projection, radix and GPU timings."
+    },
+    {
+      "phase": "592",
+      "source": "bd40c76cf4d19702c9443572a3a080bbfab2ba81",
+      "status": "REVIEWED",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "CPU projection dominated measured stage times. Prioritize reducing CPU projection work."
+    },
+    {
+      "phase": "593",
+      "source": "633f970f1887a1ed9a3604f0c15a2621c9f65785",
+      "status": "RETAIN CONTROL",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Preserve the current bounded footprint path pending better visual and timing results."
+    },
+    {
+      "phase": "594",
+      "source": "633f970f1887a1ed9a3604f0c15a2621c9f65785",
+      "status": "PASS · ACCOUNTING",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Separate completed and presented frames. Verify rejected, missing and stalled presentation telemetry."
+    },
+    {
+      "phase": "595",
+      "source": "7bb581201201bf12e4ec2bee4c20719f33793248",
+      "status": "BLOCKED · DISPLAY LOCKED",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Both scenes passed 720p offscreen. Actual sustained display remains pending on an unlocked Mac."
+    },
+    {
+      "phase": "596",
+      "source": "b98d80dd735b80e33374e406f26185335b3020d3",
+      "status": "PASS · RC1",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Integrate and authenticate the selected 640 Room and Kitchen assets."
+    },
+    {
+      "phase": "597",
+      "source": "7bb581201201bf12e4ec2bee4c20719f33793248",
+      "status": "PASS · REVIEW",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Private before-and-after captures and pacing diagnostics are available."
+    },
+    {
+      "phase": "598",
+      "source": "7bb581201201bf12e4ec2bee4c20719f33793248",
+      "status": "PASS · OFFSCREEN",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Validate changing frames and GPU pacing at both resolutions. Longer actual presentation remains pending."
+    },
+    {
+      "phase": "599",
+      "source": "7bb581201201bf12e4ec2bee4c20719f33793248",
+      "status": "PASS · PACKAGE",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Verify signing, navigation, six negative cases, relocation and clean recovery."
+    },
+    {
+      "phase": "600",
+      "source": "7bb581201201bf12e4ec2bee4c20719f33793248",
+      "status": "RC1 INSTALLED · FINAL PENDING",
+      "evidence": [
+        "PHASE591_600_RESULTS.md"
+      ],
+      "decision": "Build/0.65-rc1 ready for private testing. Final acceptance still requires unlocked on-screen tests."
     }
   ],
   "tasks": {
