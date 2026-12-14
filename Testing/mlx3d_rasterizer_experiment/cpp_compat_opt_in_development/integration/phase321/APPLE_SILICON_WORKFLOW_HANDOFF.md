@@ -68,4 +68,8 @@ Phase 406 passed a fresh installed Kitchen run on seed 20403. The opt-in subgrou
 
 ## Phase 410 Kitchen and Phase 411 Room
 
-Phases 407–411 identified loss and image VJP as the leading cost and qualified an experimental 11-tap forward filter on four fixed M4 states. Median paired complete-step time fell 20.87% to 30.06% with exact checkpoints. Next freeze a sustained Kitchen comparison and cold restart against the subgroup control, then verify Room recovery before considering a separate private wheel. [Evidence and five-phase review](../phase291_320/PHASE410_411_FILTER_COST_RESULTS.md)
+Phases 407–411 identified loss and image VJP as the leading cost and qualified an experimental 11-tap forward filter on four fixed M4 states. Median paired complete-step time fell 20.87% to 30.06% with exact checkpoints. Phase 412 tested the sustained interval separately. [Evidence and five-phase review](../phase291_320/PHASE410_411_FILTER_COST_RESULTS.md)
+
+## Phases 412–416 · Private fixed-filter verification
+
+Phases 412–416 qualified the opt-in fixed forward filter on M4. The median paired instrumented training interval fell 19.30% on prepared Kitchen seed 20402. Private 0.5.0.dev414 reproduced Room recovery, export and preview and the complete fresh Kitchen seed 20403 checkpoint. Installed checks establish parity only. Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts. [Review and evidence](../phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md).

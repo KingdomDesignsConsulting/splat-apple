@@ -577,3 +577,7 @@ Two isolated CPU builds of 0.5.0.dev414 matched byte for byte. The Phase 404 whe
 ## Phase 415 · Installed Room fixed-filter recovery
 
 The installed opt-in trainer reproduced Room continuation from step 117 to 241. Corrected preview and all five PLY parameter fields matched, including byte-identical PNG and PLY files. [Installed Room fixed-filter recovery](../phase291_320/phase291_320/PHASE415_INSTALLED_FIXED_FILTER_RESULTS.md). Qualify fresh installed Kitchen seed 20403 using the identical wheel. Retain the Phase 405 and 406 controls.
+
+## Phase 416 · Installed Kitchen fixed-filter fresh start
+
+The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. [Installed Kitchen fixed-filter fresh start](../phase291_320/phase291_320/PHASE416_INSTALLED_KITCHEN_FILTER_RESULTS.md). Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.

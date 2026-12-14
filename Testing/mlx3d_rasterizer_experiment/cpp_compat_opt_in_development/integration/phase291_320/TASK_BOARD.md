@@ -118,3 +118,5 @@ P415-N. Two separately admitted installed workers using the reviewed private Pha
 P415 complete. The installed opt-in trainer reproduced Room continuation from step 117 to 241. Corrected preview and all five PLY parameter fields matched, including byte-identical PNG and PLY files. Qualify fresh installed Kitchen seed 20403 using the identical wheel. Retain the Phase 405 and 406 controls.
 
 P416-N. One fresh installed Kitchen job, seed 20403, with Phase 393 and Phase 406 controls after independent review. End the queue after this trial.
+
+P416 complete. The private dev414 installed trainer reproduced the complete step-600 Kitchen checkpoint on seed 20403 against Phase 406 and all six Phase 393 controls. Next profile the fixed-filter route on the same two Kitchen and two Room states as Phases 407–408. Use complete-step costs to choose the next target. Preserve all quality budgets and holdouts.
