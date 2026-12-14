@@ -13,7 +13,7 @@ from phase291_320 import phase409_fixed_filter as fixed
 import qualification_common as common
 from run_phase164_dense import memory
 from run_phase297_replay import check
-from run_phase407_subgroup_profile import host_guard
+from phase412_gpu_admission import host_guard
 
 
 def sample():

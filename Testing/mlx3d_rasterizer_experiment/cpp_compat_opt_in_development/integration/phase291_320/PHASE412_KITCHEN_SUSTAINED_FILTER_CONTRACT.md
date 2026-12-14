@@ -10,6 +10,10 @@ Test whether the [fixed-state benefit](PHASE410_411_FILTER_COST_RESULTS.md) at 2
 
 Use the existing exclusive machine-wide lease, inherited child ownership and competing process checks including Triangle testing. One worker at a time. Require two consecutive utilization readings ≤15% at least two seconds apart, resetting on busy, free system memory ≥20%, clean thermal status, four-second settling and bounded retries. Retain the 6 GiB cache, 13 GiB observational active plus cache ceiling, two-million interaction and replay bounds and 240-second installed or training CLI timeout. Monitor live memory and thermal state during long runs. Stop on nonfinite state, resource failure or instability. Preserve failures and classify contention as incomplete. No raw, development or final image reads.
 
+## GPU admission clarification
+
+After the [initial pre-lease stops](PHASE412_ADMISSION_READBACK.md), the owner directed that unrelated processes should not veto admission. Check the shared lease, active GPU worker signatures and the two measured utilization samples. A background test, build or controller wrapper alone does not establish GPU contention. Preserve all prior resource limits, timing gates and competing GPU worker checks. Apply this scope to the later Room and installed trials too.
+
 ## Reproduction
 
 Use Phases/active and the pinned M4 splat_apple environment on macOS 26.7.3 arm64, CPython 3.13.15, MLX and MLX-Metal 0.32.4 and MLX3D 0.3.0. Keep commands, reports and artifacts private. Each native campaign requires independent preflight review and lead queue clearance.

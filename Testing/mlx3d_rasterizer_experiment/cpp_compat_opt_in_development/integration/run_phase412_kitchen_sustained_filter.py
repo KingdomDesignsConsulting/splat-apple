@@ -10,7 +10,7 @@ from unittest.mock import patch
 import phase140_gpu_lease as lease
 import phase403_kitchen_sustained_tiles as prior
 import run_phase403_kitchen_sustained_tiles as supervisor
-import run_phase407_subgroup_profile as guard
+import phase412_gpu_admission as guard
 import run_phase410_filter_cost as screen
 from phase291_320 import phase409_fixed_filter as fixed
 from qualification_common import HERE, command, digest, invariants, inventory, metadata, write_report
@@ -21,7 +21,8 @@ WORKLOAD = "kitchen-sustained-filter"
 CONTRACT = "phase291_320/PHASE412_KITCHEN_SUSTAINED_FILTER_CONTRACT.md"
 MODULE = prior.MODULE.rsplit(".", 1)[0] + ".phase412_observe_filter"
 SOURCES = tuple(dict.fromkeys((Path(__file__).name, CONTRACT, "phase291_320/phase412_observe_filter.py",
-                             "run_phase403_kitchen_sustained_tiles.py", *supervisor.SOURCES, *screen.SOURCES)))
+                             "phase412_gpu_admission.py", "run_phase403_kitchen_sustained_tiles.py",
+                             *supervisor.SOURCES, *screen.SOURCES)))
 PINS = {"410": "8f4dbacda5b503c9c06800db36e50aca4f6ac4124149ed47c9dfba11c49d713a",
         "411": "630d0f055066f6d2bc5232924b3fdcd4825fbcb37aae46d73c81a915fcead1b2"}
 
