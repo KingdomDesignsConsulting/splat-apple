@@ -659,3 +659,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 446 · Sustained adjoint control authentication](../phase291_320/PHASE446_ADJOINT_BINDING_RESULTS.md)
 
 - 446 · PASS. Admit the first pair only after the independent preflight. Keep measured costs separate from recovery.
+
+## Phase 447 · Initial contention
+
+[Two incomplete attempts](../phase291_320/PHASE447_ADMISSION_READBACK.md). The second worker never started. Exclude partial arms and keep the original gates.

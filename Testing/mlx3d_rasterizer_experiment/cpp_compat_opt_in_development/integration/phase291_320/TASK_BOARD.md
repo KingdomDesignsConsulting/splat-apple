@@ -182,3 +182,5 @@ P441 CPU projection and oracle controls passed. Native admission requires indepe
 P442–445 verified. 57,344 physical rows on Room case 2 only. No checkpoint expansion or change in supported training scale.
 
 P446 CPU review complete. P447–450 under the same source freeze. No later GPU work authorized.
+
+P447. Two incomplete AB attempts. Monitor GPU utilization outside the lease. Resume only on a new window. Announce each new phase to the owner at its start.
