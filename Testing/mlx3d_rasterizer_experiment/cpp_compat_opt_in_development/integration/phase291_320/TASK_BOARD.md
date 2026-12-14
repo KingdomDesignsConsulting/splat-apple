@@ -142,3 +142,5 @@ P426–430. Packaging specialist authenticates the historical score grid, eviden
 P420 synthetic PASS on all four rotations. P421 requires paired Kitchen partials and full-step cost.
 
 P423. Independent loss target from Room profile. Keep Phase 409 forward and Phase 401 tiles, require exact image gradients before cost tests.
+
+P420 exact. P421 cost rejection. P422 native blocked. Route Room to the independently scoped input adjoint and preserve all earlier controls.

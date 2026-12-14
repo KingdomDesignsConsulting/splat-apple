@@ -590,3 +590,8 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 419 · Kitchen backward breakdown](../phase291_320/PHASE419_FIXED_RASTER_RESULTS.md)
 
 - 419 · PASS. Test alternating subtotal buffers in the tile kernel. Retain order and prove partials before timing.
+
+## [Phases 420–421 · Two-bank tile reduction](../phase291_320/PHASE420_421_BANKS_RESULTS.md)
+
+- 420 · PASS. Synthetic full-array parity supported the Kitchen trial.
+- 421 · COST FAIL. Reject the candidate. Withhold the planned Phase 422 Room trial. Keep Phase 401 subgroup tiles.
