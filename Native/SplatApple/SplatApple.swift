@@ -33,8 +33,9 @@ struct Workbench: App {
 
 struct CanvasView: NSViewRepresentable {
     let image: CGImage
+    let zoom: CGFloat
     func makeNSView(context: Context) -> FrameView { FrameView() }
-    func updateNSView(_ view: FrameView, context: Context) { view.image = image }
+    func updateNSView(_ view: FrameView, context: Context) { view.zoom = zoom; view.image = image }
 }
 
 struct Viewer: View {
@@ -43,8 +44,8 @@ struct Viewer: View {
 
     var body: some View {
         Group {
-            if let frame = frames.first {
-                CanvasView(image: frame.image).padding(24)
+            if !frames.isEmpty {
+                Browser(frames: frames)
             } else if failed {
                 ContentUnavailableView("Library verification failed", systemImage: "lock.trianglebadge.exclamationmark",
                     description: Text("Restore the original Library folder beside Splat Apple."))

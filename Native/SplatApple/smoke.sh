@@ -19,6 +19,7 @@ tmp=$(/usr/bin/mktemp -d "$logs/negative fixtures.XXXXXXXX")
 printf 'Smoke logs %s\n' "$logs"
 "$binary" --verify "$library" > "$logs/original.log" 2>&1
 cat "$logs/original.log"
+/usr/bin/grep -Fxq "Verified 8 frames" "$logs/original.log"
 reject() {
     local name=$1 code
     if "$binary" --verify "$tmp/$name" > "$logs/$name.log" 2>&1; then
@@ -27,7 +28,7 @@ reject() {
     else
         code=$?
     fi
-    [[ $code -gt 0 && $code -lt 126 ]] || { echo "Unexpected exit $code on $name" >&2; exit 1; }
+    [[ $code == 1 ]] && /usr/bin/grep -q "^Verification failed:" "$logs/$name.log" || { echo "Expected verification failure, got exit $code on $name" >&2; exit 1; }
     printf 'Rejected %s with exit %d\n' "$name" "$code"
 }
 for name in corrupt-checkpoint corrupt-frame corrupt-catalog missing-frame linked-checkpoint; do

@@ -39,10 +39,25 @@ struct Frame {
 final class FrameView: NSView {
     var image: CGImage? { didSet { needsDisplay = true } }
 
+    var zoom: CGFloat = 1 { didSet { if oldValue != zoom { offset = .zero; needsDisplay = true } } }
+    private var offset = CGPoint.zero
+
+    override func mouseDragged(with event: NSEvent) {
+        guard zoom > 1 else { return }
+        offset.x += event.deltaX
+        offset.y -= event.deltaY
+        needsDisplay = true
+    }
+
     override func draw(_ dirtyRect: NSRect) {
         guard let image, let context = NSGraphicsContext.current?.cgContext else { return }
-        let scale = min(bounds.width / CGFloat(image.width), bounds.height / CGFloat(image.height))
+        let scale = zoom * min(bounds.width / CGFloat(image.width), bounds.height / CGFloat(image.height))
         let w = CGFloat(image.width) * scale, h = CGFloat(image.height) * scale
+        let x = max(0, (w - bounds.width)/2), y = max(0, (h - bounds.height)/2)
+        offset.x = min(x, max(-x, offset.x))
+        offset.y = min(y, max(-y, offset.y))
+        context.clip(to: bounds)
+        context.translateBy(x: offset.x, y: offset.y)
         context.interpolationQuality = scale == 1 ? .none : .high
         context.draw(image, in: CGRect(x: bounds.midX - w/2, y: bounds.midY - h/2, width: w, height: h))
     }
