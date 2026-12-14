@@ -172,3 +172,5 @@ P429/430 diagnostic readback passed. No holdout access or change to the two inco
 P431–433 independently reviewed. One omission fails distribution and sensitivity. Do not repeat this mechanism.
 
 P434/435 closed. Keep rank 300 blocked and 41 final views sealed. Additional work requires materially different evidence.
+
+P436 controls independently authenticated. Only reference-bound renderer scope is cleared.

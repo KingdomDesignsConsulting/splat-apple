@@ -633,3 +633,7 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 
 - 434 · SOURCE SCREEN PASS. Test the optimistic bound against the 12 reserved training cameras.
 - 435 · INSUFFICIENT. No additional validated midpoint tracks. Preserve the map and withhold development scoring.
+
+## [Phase 436 · Installed renderer control recovery](../phase291_320/PHASE436_RENDERER_CONTROLS_RESULTS.md)
+
+- 436 · PASS. Begin the 4,096-frame four-case duration test before widening the schedule.
