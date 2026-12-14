@@ -747,3 +747,9 @@ Start with Phase 476, native macOS integration. Follow with end-to-end reconstru
 - 475E · PASS. Registered 255 cameras in one connected reconstruction.
 - 475F · PASS. Refined all views and 76,919 landmarks together.
 - 475G · PASS. Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.
+
+## December 14 · Research reconciliation after 475G
+
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
+
+Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](../phase291_320/TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)

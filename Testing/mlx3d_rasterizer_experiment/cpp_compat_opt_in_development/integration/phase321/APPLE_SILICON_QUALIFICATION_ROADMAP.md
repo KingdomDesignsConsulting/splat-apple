@@ -2,19 +2,24 @@
 
 Status through Phase 475G · December 14, 2026
 
-## Owner priorities after Phase 475G · December 14, 2026
+## Engineering order after Phase 475G · December 14, 2026
 
-Follow this order even where the phase numbers decrease. Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
 
-| Order | Phases | Campaign | First objective |
+These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
+
+| Planned phases | Focus | Research IDs | Decision |
 | --- | --- | --- | --- |
-| Done | **476–490** | **Native application integration** | Verified two private models and eight recorded views. Both fresh renders matched. |
-| Done | **461–475** | **End-to-end reconstruction** | Verified the registered Room subset through export and native display. |
-| Done | **475A–G** | **Room recovery** | Verified all 255 training cameras twice and replayed training through step 255. |
-| 1 | **491–500+** | **Production readiness** | Verify packaging, compatibility, regression coverage and failure recovery for supported configurations. Release decisions remain with the owner. |
-| 2 | **451–460** | **Broader Apple Silicon qualification** | Reproduce the workflow on a separately authorized non-M4 host before extending hardware claims. |
+| **491–493** | Benchmarking and dependency controls | SA-R03, SA-R05, SA-R08 | 491 isolates observer imports. 492 measures matched Kitchen and Room baselines and timing spread. 493 compares compatible external designs and ranks one isolated experiment. |
+| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Test the measured bottleneck first. Require exactness, restart, sustained cost and a cross-scene regression check. Retain the control if evidence fails. |
+| **496–497** | Reconstruction quality | SA-R09, SA-R11, SA-R17, SA-R19 | Validate Room development geometry on the repaired map before scoring. Establish matched-quality baselines before changing one policy. |
+| **498–499** | Scale and memory | SA-R12, SA-R13, SA-R16, SA-R18, SA-R20 | Measure learned scene growth, resident memory and dense QHD latency independently. Retain all resource limits. |
+| **500+** | Production readiness | SA-R15 | Requalify packaging, failure recovery, supported versions, exports and private viewer compatibility. Require separate owner approval for promotion. |
+| **451–460 last** | Broader Apple Silicon | SA-R10 | Use a separately authorized host and platform-specific controls. Evaluate M5 acceleration only where available. |
 
-Preserve the private dev414 package, Phase 390 renderer, original checkpoints and held-out roles. Timing variability remains open for later performance work. Announce each phase when it starts.
+Completed work followed the owner’s order of 476–490 native integration, 461–475 registered reconstruction, then 475A–G Room recovery. Preserve dev414, the Phase 390 renderer, existing checkpoints and held-out roles.
+
+[All 20 technology research decisions](../phase291_320/TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
 
 ## [Phase 475G · Room 255/255](../phase291_320/PHASE475E_G_RESULTS.md)
 
@@ -75,4 +80,4 @@ The private M4 viewer verified eight archived previews. The signed native comman
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
 
-Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.

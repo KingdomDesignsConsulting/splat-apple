@@ -216,3 +216,9 @@ The registered Room workflow rebuilt 251 training images twice, verified poses a
 Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.
 
 Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
+
+## December 14 · Research reconciliation after 475G
+
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
+
+Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)

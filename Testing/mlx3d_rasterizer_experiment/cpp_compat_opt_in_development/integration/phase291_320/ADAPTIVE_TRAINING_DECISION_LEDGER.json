@@ -1144,5 +1144,217 @@
     "summary": "Room reached 255/255 training cameras in two fresh reconstructions from the same exhaustive matches. Independent audits verified 76,919 landmarks and 657,670 observations in each. Training on the first map reproduced step 255 exactly after a cold restart from 239. All 19 checkpoint tensors and 4,096 × 17 exported PLY fields passed. The recovered training preview remains very blurry. Coverage and recovery are verified. Visual quality remains open. No development or final images were read. The 251-view baseline, native viewer catalog, renderer, defaults and release status are unchanged. Phase 491 has not started.",
     "next_phase": 491,
     "next": "Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions."
+  },
+  "research_after_475g": {
+    "date": "2026-12-14",
+    "status": "PLANNING_ONLY",
+    "report": "docs/TECHNOLOGY_RESEARCH_2026-12-11.md",
+    "original_assessment": "TECHNOLOGY_RESEARCH_ASSESSMENT_2026-12-11.md",
+    "decisions": "TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md",
+    "through": "1f86db522ceef04538dac6bee2f77304fe7e0c4d",
+    "next_phase": 491,
+    "next": "Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.",
+    "campaigns": [
+      {
+        "id": "SA-R01",
+        "campaign": "Fused SSIM, L1 and image VJP",
+        "impact": "Very high",
+        "risk": "Medium",
+        "window": "494–495",
+        "status": "Partial",
+        "evidence": "387–390 compacted the loss pullback and 409–416 qualified fixed filters. Room was loss-led at 418. The adjoint recovered at 448–449, but 447 spread was 1.1112 against 1.10. Cached targets previously changed dynamic outcomes.",
+        "next": "Compare SprintGS and fused-ssim designs against the fixed filter. Require matching borders, stopped target gradients, image derivatives, edits and stable whole-step savings."
+      },
+      {
+        "id": "SA-R02",
+        "campaign": "Native Metal projection and VJP",
+        "impact": "Very high",
+        "risk": "Medium",
+        "window": "494–495",
+        "status": "Partial",
+        "evidence": "Metal already handles directional components. 381–383 projection reuse passed exact recovery but missed Kitchen’s 0.98 cost gate at 0.98706. The full native derivative remains open.",
+        "next": "Profile larger learned populations. Only if projection leads, test an isolated Metal VJP against finite differences and all parameter gradients, including clipped cases."
+      },
+      {
+        "id": "SA-R03",
+        "campaign": "PERF-GS, msplat, SplatX comparison",
+        "impact": "Very high",
+        "risk": "Low",
+        "window": "491–493",
+        "status": "Open",
+        "evidence": "401 explicitly drew on SplatX Metal subgroup liveness while preserving local arithmetic. No controlled three-engine M4 comparison was found.",
+        "next": "Pin PERF-GS, msplat and SplatX revisions and review licenses. Compare supported M4 workloads with identical settings. Record incompatible stages and unsupported backends separately."
+      },
+      {
+        "id": "SA-R04",
+        "campaign": "SIMD-group gradient aggregation",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "494–495",
+        "status": "Established in scope",
+        "evidence": "SIMD sums already exist. 401–402 added a dead-group check preserving 17-field partials. 403 saved 12.93% median paired instrumented Kitchen time. 420–422 rejected two banks at 0.99370 against 0.98.",
+        "next": "Keep the qualified subgroup path as control. Reopen reduction only with new evidence of contention and a different mechanism. Require exact partials and cross-scene recovery."
+      },
+      {
+        "id": "SA-R05",
+        "campaign": "GPU hardware-counter profiling",
+        "impact": "High",
+        "risk": "Low",
+        "window": "491–493",
+        "status": "Partial",
+        "evidence": "Software timings in 398–399 and 417–419 identified raster backward on Kitchen and loss on Room. Timing spread blocked 427, 428 and 447. Hardware counters remain unverified.",
+        "next": "Measure counterbalanced, synchronized full updates first. Capture traffic, atomics, occupancy and stalls where supported. Measure capture overhead separately and label missing counters."
+      },
+      {
+        "id": "SA-R06",
+        "campaign": "Fused backward projection and Adam",
+        "impact": "Very high",
+        "risk": "High",
+        "window": "494–495",
+        "status": "Conditional",
+        "evidence": "382 established exact optimizer comparisons. 475G protects checkpoint continuity across edits. Neither establishes a fused update.",
+        "next": "After SA-R02, isolate one backward-to-Adam boundary. Verify gradient order, moments, row changes, cancellation and cold restart before timing."
+      },
+      {
+        "id": "SA-R07",
+        "campaign": "HiGS-inspired load balancing",
+        "impact": "High",
+        "risk": "High",
+        "window": "494–495",
+        "status": "Conditional",
+        "evidence": "419 located expensive Kitchen tile partials. The two-bank result did not establish that imbalance was the cause.",
+        "next": "Measure work distribution and idle lanes. Test HiGS-style redistribution only on measured skew. Preserve sorting, ties and reduction order."
+      },
+      {
+        "id": "SA-R08",
+        "campaign": "MLX dependency qualification",
+        "impact": "Medium",
+        "risk": "Low",
+        "window": "491–493",
+        "status": "Partial",
+        "evidence": "414–416 qualified a private stack with MLX and MLX-Metal 0.32.4. 468–475 exposed observer import warnings. The advisory’s 0.32.5 candidate remains unqualified.",
+        "next": "Isolate the observer first. Record Python, macOS, MLX, MLX-Metal and MLX3D pins. Change one dependency at a time in separate installs and verify rollback, checkpoint and pixel parity."
+      },
+      {
+        "id": "SA-R09",
+        "campaign": "Second-order optimization",
+        "impact": "Very high",
+        "risk": "High",
+        "window": "496–497",
+        "status": "Conditional",
+        "evidence": "475G provides an Adam recovery reference. No matched-quality second-order win is established.",
+        "next": "Start with fixed populations, a separate optimizer identity and matched memory accounting. Require lower elapsed time at equal quality across seeds before adding edits."
+      },
+      {
+        "id": "SA-R10",
+        "campaign": "M5 neural accelerator backend",
+        "impact": "Uncertain",
+        "risk": "High",
+        "window": "451–460 last",
+        "status": "Deferred",
+        "evidence": "M4 qualification cannot establish M5 behavior. The advisory reports uncertain benefit.",
+        "next": "Only on separately authorized hardware, verify feature availability, numerical behavior, fallback and whole-step benefit. Keep the M4 path."
+      },
+      {
+        "id": "SA-R11",
+        "campaign": "FastGS/SSF-GS population policies",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "496–497",
+        "status": "Conditional",
+        "evidence": "441–445 duplicated rendering rows. 475G ended with 4,096 learned rows. Neither demonstrates learned scale or an optimal population policy.",
+        "next": "Compare FastGS and SSF-GS policy ideas separately against the frozen policy. Record births, deaths, active rows, memory, quality and exact same-policy restart."
+      },
+      {
+        "id": "SA-R12",
+        "campaign": "Mixed-precision scene storage",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "498–499",
+        "status": "Conditional",
+        "evidence": "450 measured allocator and process memory. 475G verified full checkpoint and PLY fields. These controls do not establish reduced precision accuracy.",
+        "next": "Measure which arrays dominate. Vary one storage type at a time. Retain full-precision accumulation and optimizer controls. Check drift and compatible restore."
+      },
+      {
+        "id": "SA-R13",
+        "campaign": "Sparse active-tile execution",
+        "impact": "Medium-high",
+        "risk": "Medium",
+        "window": "498–499",
+        "status": "Conditional",
+        "evidence": "189’s exact hierarchy was slower. Phase 373 compaction cost ratios were 0.86142 on Kitchen and 1.69461 on Room. Both scenes had to clear 0.95.",
+        "next": "Require a sparse workload and measure compaction, sorting and dispatch costs together. Compare dense fallback, empty tiles, tie order and full-frame parity."
+      },
+      {
+        "id": "SA-R14",
+        "campaign": "GPU-resident training state",
+        "impact": "Very high",
+        "risk": "High",
+        "window": "494–495",
+        "status": "Partial",
+        "evidence": "198 tested resident MLX optimizer state. 341–345 bounded streaming and 475G verified restart. Host-managed edits and cross-stage synchronization still need measurement.",
+        "next": "Measure transfers and synchronization. Move one buffer boundary behind the opt-in API. Check resource lifetime, checkpoint publication, interrupted writes and peak memory."
+      },
+      {
+        "id": "SA-R15",
+        "campaign": "SPZ, glTF, RealityKit interoperability",
+        "impact": "Medium",
+        "risk": "Medium",
+        "window": "500+",
+        "status": "Partial",
+        "evidence": "354 and 475G verify checkpoint-to-PLY export. 476–490 cover the private viewer and signed controls. SPZ, glTF and RealityKit remain separate.",
+        "next": "Specify axes, units, SH conventions, color, covariance and opacity. Qualify each adapter separately with round trips and independent renders. Report lossy formats explicitly."
+      },
+      {
+        "id": "SA-R16",
+        "campaign": "Bounded training-image streaming",
+        "impact": "High at scale",
+        "risk": "Medium",
+        "window": "498–499",
+        "status": "Established in scope",
+        "evidence": "341–345 authenticated 16-view shards and cold restart. 475G verified 255 targets totaling 75,202,560 bytes.",
+        "next": "Reuse streamed v3. Extend resolution and view count independently. Verify bounded resident memory, shard corruption rejection, sampler order and restart at boundaries."
+      },
+      {
+        "id": "SA-R17",
+        "campaign": "Progressive SH scheduling",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "496–497",
+        "status": "Conditional",
+        "evidence": "287–290 found lower final PSNR and SSIM in four SH1 trials. Phase 369 directional gradients are a separate change. 475G used SH0.",
+        "next": "Keep SH0. Require a measured appearance limitation before testing progressive schedules. Version activation state, test restart across degree changes and measure quality per byte."
+      },
+      {
+        "id": "SA-R18",
+        "campaign": "Automated kernel configuration search",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "498–499",
+        "status": "Conditional",
+        "evidence": "101–102 swept scatter settings and 153 retained the existing kernel. 420–422 rejected a tile variant. There is no general tuning qualification.",
+        "next": "Only after profiling produces stable pairs, freeze a small legal parameter grid and a separate confirmation workload. Include compilation costs and keep a deterministic fallback."
+      },
+      {
+        "id": "SA-R19",
+        "campaign": "Redundancy-aware training-view selection",
+        "impact": "High",
+        "risk": "Medium",
+        "window": "496–497",
+        "status": "Conditional",
+        "evidence": "324 tested ordering, not omission. 475G used all training views. Room’s older development localization remains 14/15.",
+        "next": "Protect the 255-view control. Test redundancy-aware ordering before sampling fewer views. Preserve role membership and rare camera coverage. Compare equal-time and equal-update quality."
+      },
+      {
+        "id": "SA-R20",
+        "campaign": "Dense QHD tail-latency reduction",
+        "impact": "High",
+        "risk": "High",
+        "window": "498–499",
+        "status": "Open",
+        "evidence": "Earlier synthetic QHD trials retained Phase 155 at 190. 437–440 verified 12,288 frames and 441–445 repeated physical rows. Dense learned QHD tails remain open.",
+        "next": "Benchmark real learned scenes at 2560 × 1440 within existing limits. Record frame parity, p50/p95/p99, worst frame, memory and contention. Report capacity refusals separately."
+      }
+    ]
   }
 }

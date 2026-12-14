@@ -1,0 +1,110 @@
+# Technology research decisions through Phase 475G
+
+December 14, 2026 · Planning record · Phase 491 unstarted
+
+The [December 11 advisory](https://github.com/KingdomDesignsConsulting/splat-apple/blob/49e7084f8f75ce6b0521bc1ca84cf053262f5d8f/docs/TECHNOLOGY_RESEARCH_2026-12-11.md) proposed 20 campaigns. The [original assessment](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/TECHNOLOGY_RESEARCH_ASSESSMENT_2026-12-11.md) reviewed them through Phase 402. This update retains those decisions and uses the [experiment ledger](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase321/EXPERIMENT_LEDGER.md) through 475G. The original impact and risk estimates are hypotheses. No external numbers are reproduced here as M4 results.
+
+## Engineering order after Phase 475G · December 14, 2026
+
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
+
+These windows guide planning. Choose one change at a time from measured evidence. A window can close with a documented rejection or deferral. Research IDs retain their December 11 meaning.
+
+| Planned phases | Focus | Research IDs | Decision |
+| --- | --- | --- | --- |
+| **491–493** | Benchmarking and dependency controls | SA-R03, SA-R05, SA-R08 | 491 isolates observer imports. 492 measures matched Kitchen and Room baselines and timing spread. 493 compares compatible external designs and ranks one isolated experiment. |
+| **494–495** | Native Metal training | SA-R01, SA-R02, SA-R04, SA-R06, SA-R07, SA-R14 | Test the measured bottleneck first. Require exactness, restart, sustained cost and a cross-scene regression check. Retain the control if evidence fails. |
+| **496–497** | Reconstruction quality | SA-R09, SA-R11, SA-R17, SA-R19 | Validate Room development geometry on the repaired map before scoring. Establish matched-quality baselines before changing one policy. |
+| **498–499** | Scale and memory | SA-R12, SA-R13, SA-R16, SA-R18, SA-R20 | Measure learned scene growth, resident memory and dense QHD latency independently. Retain all resource limits. |
+| **500+** | Production readiness | SA-R15 | Requalify packaging, failure recovery, supported versions, exports and private viewer compatibility. Require separate owner approval for promotion. |
+| **451–460 last** | Broader Apple Silicon | SA-R10 | Use a separately authorized host and platform-specific controls. Evaluate M5 acceleration only where available. |
+
+Completed work followed the owner’s order of 476–490 native integration, 461–475 registered reconstruction, then 475A–G Room recovery. Preserve dev414, the Phase 390 renderer, existing checkpoints and held-out roles.
+
+## Decisions by research ID
+
+Established in scope means a bounded mechanism passed. Partial means related work exists with gaps. Open means the proposed comparison lacks a qualifying result. Conditional work requires the trigger in its row. Deferred work needs different hardware.
+
+### 491–493 · Benchmarking and dependency controls
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R03** PERF-GS, msplat, SplatX comparison | Open | 401 explicitly drew on SplatX Metal subgroup liveness while preserving local arithmetic. No controlled three-engine M4 comparison was found. | Pin PERF-GS, msplat and SplatX revisions and review licenses. Compare supported M4 workloads with identical settings. Record incompatible stages and unsupported backends separately. |
+| **SA-R05** GPU hardware-counter profiling | Partial | Software timings in 398–399 and 417–419 identified raster backward on Kitchen and loss on Room. Timing spread blocked 427, 428 and 447. Hardware counters remain unverified. | Measure counterbalanced, synchronized full updates first. Capture traffic, atomics, occupancy and stalls where supported. Measure capture overhead separately and label missing counters. |
+| **SA-R08** MLX dependency qualification | Partial | 414–416 qualified a private stack with MLX and MLX-Metal 0.32.4. 468–475 exposed observer import warnings. The advisory’s 0.32.5 candidate remains unqualified. | Isolate the observer first. Record Python, macOS, MLX, MLX-Metal and MLX3D pins. Change one dependency at a time in separate installs and verify rollback, checkpoint and pixel parity. |
+
+### 494–495 · Native Metal training
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R01** Fused SSIM, L1 and image VJP | Partial | 387–390 compacted the loss pullback and 409–416 qualified fixed filters. Room was loss-led at 418. The adjoint recovered at 448–449, but 447 spread was 1.1112 against 1.10. Cached targets previously changed dynamic outcomes. | Compare SprintGS and fused-ssim designs against the fixed filter. Require matching borders, stopped target gradients, image derivatives, edits and stable whole-step savings. |
+| **SA-R02** Native Metal projection and VJP | Partial | Metal already handles directional components. 381–383 projection reuse passed exact recovery but missed Kitchen’s 0.98 cost gate at 0.98706. The full native derivative remains open. | Profile larger learned populations. Only if projection leads, test an isolated Metal VJP against finite differences and all parameter gradients, including clipped cases. |
+| **SA-R04** SIMD-group gradient aggregation | Established in scope | SIMD sums already exist. 401–402 added a dead-group check preserving 17-field partials. 403 saved 12.93% median paired instrumented Kitchen time. 420–422 rejected two banks at 0.99370 against 0.98. | Keep the qualified subgroup path as control. Reopen reduction only with new evidence of contention and a different mechanism. Require exact partials and cross-scene recovery. |
+| **SA-R06** Fused backward projection and Adam | Conditional | 382 established exact optimizer comparisons. 475G protects checkpoint continuity across edits. Neither establishes a fused update. | After SA-R02, isolate one backward-to-Adam boundary. Verify gradient order, moments, row changes, cancellation and cold restart before timing. |
+| **SA-R07** HiGS-inspired load balancing | Conditional | 419 located expensive Kitchen tile partials. The two-bank result did not establish that imbalance was the cause. | Measure work distribution and idle lanes. Test HiGS-style redistribution only on measured skew. Preserve sorting, ties and reduction order. |
+| **SA-R14** GPU-resident training state | Partial | 198 tested resident MLX optimizer state. 341–345 bounded streaming and 475G verified restart. Host-managed edits and cross-stage synchronization still need measurement. | Measure transfers and synchronization. Move one buffer boundary behind the opt-in API. Check resource lifetime, checkpoint publication, interrupted writes and peak memory. |
+
+### 496–497 · Reconstruction quality
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R09** Second-order optimization | Conditional | 475G provides an Adam recovery reference. No matched-quality second-order win is established. | Start with fixed populations, a separate optimizer identity and matched memory accounting. Require lower elapsed time at equal quality across seeds before adding edits. |
+| **SA-R11** FastGS/SSF-GS population policies | Conditional | 441–445 duplicated rendering rows. 475G ended with 4,096 learned rows. Neither demonstrates learned scale or an optimal population policy. | Compare FastGS and SSF-GS policy ideas separately against the frozen policy. Record births, deaths, active rows, memory, quality and exact same-policy restart. |
+| **SA-R17** Progressive SH scheduling | Conditional | 287–290 found lower final PSNR and SSIM in four SH1 trials. Phase 369 directional gradients are a separate change. 475G used SH0. | Keep SH0. Require a measured appearance limitation before testing progressive schedules. Version activation state, test restart across degree changes and measure quality per byte. |
+| **SA-R19** Redundancy-aware training-view selection | Conditional | 324 tested ordering, not omission. 475G used all training views. Room’s older development localization remains 14/15. | Protect the 255-view control. Test redundancy-aware ordering before sampling fewer views. Preserve role membership and rare camera coverage. Compare equal-time and equal-update quality. |
+
+### 498–499 · Scale and memory
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R12** Mixed-precision scene storage | Conditional | 450 measured allocator and process memory. 475G verified full checkpoint and PLY fields. These controls do not establish reduced precision accuracy. | Measure which arrays dominate. Vary one storage type at a time. Retain full-precision accumulation and optimizer controls. Check drift and compatible restore. |
+| **SA-R13** Sparse active-tile execution | Conditional | 189’s exact hierarchy was slower. Phase 373 compaction cost ratios were 0.86142 on Kitchen and 1.69461 on Room. Both scenes had to clear 0.95. | Require a sparse workload and measure compaction, sorting and dispatch costs together. Compare dense fallback, empty tiles, tie order and full-frame parity. |
+| **SA-R16** Bounded training-image streaming | Established in scope | 341–345 authenticated 16-view shards and cold restart. 475G verified 255 targets totaling 75,202,560 bytes. | Reuse streamed v3. Extend resolution and view count independently. Verify bounded resident memory, shard corruption rejection, sampler order and restart at boundaries. |
+| **SA-R18** Automated kernel configuration search | Conditional | 101–102 swept scatter settings and 153 retained the existing kernel. 420–422 rejected a tile variant. There is no general tuning qualification. | Only after profiling produces stable pairs, freeze a small legal parameter grid and a separate confirmation workload. Include compilation costs and keep a deterministic fallback. |
+| **SA-R20** Dense QHD tail-latency reduction | Open | Earlier synthetic QHD trials retained Phase 155 at 190. 437–440 verified 12,288 frames and 441–445 repeated physical rows. Dense learned QHD tails remain open. | Benchmark real learned scenes at 2560 × 1440 within existing limits. Record frame parity, p50/p95/p99, worst frame, memory and contention. Report capacity refusals separately. |
+
+### 500+ · Production readiness
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R15** SPZ, glTF, RealityKit interoperability | Partial | 354 and 475G verify checkpoint-to-PLY export. 476–490 cover the private viewer and signed controls. SPZ, glTF and RealityKit remain separate. | Specify axes, units, SH conventions, color, covariance and opacity. Qualify each adapter separately with round trips and independent renders. Report lossy formats explicitly. |
+
+### 451–460 last · Broader Apple Silicon
+
+| Research campaign | Status | Evidence and limits | Next decision |
+| --- | --- | --- | --- |
+| **SA-R10** M5 neural accelerator backend | Deferred | M4 qualification cannot establish M5 behavior. The advisory reports uncertain benefit. | Only on separately authorized hardware, verify feature availability, numerical behavior, fallback and whole-step benefit. Keep the M4 path. |
+
+## How to choose the next experiment
+
+1. **Protect the controls.** For 491 reproduce the observer warning on the original affected path. Compare an isolated import fix with its own control, including CLI behavior, checkpoint bytes, 19 tensors, descriptor, float frame, PNG and decoded RGB. Check the clean 475G path for regression. Keep v3 replay, experimental v4 training and installed renderer measurements separate. A failure returns to correctness.
+2. **Get credible timings.** Freeze workload, worker versions, warm-up, paired order, sample count, spread and cost gates before running. Preserve earlier thresholds for repeated work. Measure synchronized whole steps and install-to-output time separately. Never add overlapping stage times. Retain incomplete and failed attempts. Unstable pairs cannot support a speed claim. Screen msplat, PERF-GS, SplatX, SprintGS, fused-ssim and HiGS for compatible mechanisms and license terms before reuse. No runtime dependency change is implied.
+3. **Use the leading cost on each scene.** Recheck Kitchen tile partials and Room loss on current inputs. Record active and total rows, tile associations, evaluated and blended pixels, allocation peaks, unified memory, thermal state and GPU contention. Measure any counter overhead separately. Prefer an isolated improvement with end-to-end savings and no regression on the other scene. Keep MLX as fallback behind the existing API. Preserve checkpoint transactions, interrupted recovery and rollback.
+4. **Separate coverage from quality.** The repaired training map has 255/255 cameras twice. Its 255-step preview is blurry. The older development result remains 14/15. Before development scoring, require independent distributed training support for rank 300 and revalidate all 15 poses on the repaired map under the original gates. Keep all 41 final views sealed. No new data access is authorized here.
+5. **Evaluate changed objectives separately.** Match scene, split, calibration, initialization, seeds, resolution, population policy and objective except for the single declared change. Compare equal updates, equal time and time to matched quality across seeds. Record PSNR, SSIM and LPIPS where validated. Disclose missing metrics. Treat changed precision, sampling, appearance and optimizer state as distinct experiments with their own identities and recovery tests.
+6. **Respect existing boundaries.** Assign independent verification and use one guarded GPU queue. Retain admission, thermal, memory, timeout, interaction and replay limits. Keep payloads private. No release, default change, new hardware claim or cross-platform deployment follows from this plan.
+
+The advisory’s §10 targets remain planning goals. Its initial goals include 1.25× training throughput, 20% less time to matched quality, 10% lower peak memory, 15% higher renderer throughput and 15% lower QHD tail latency. Establish fresh baselines first. Larger learned populations, mobile deployment and a native Metal core remain longer-term possibilities subject to separate evidence.
+
+## Evidence by decision
+
+- [Two-scene compaction cost](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE373_COMPACTION_COST_RESULTS.md)
+- [Projection reuse cost decision](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE383_PROJECTION_QUALIFICATION_RESULTS.md)
+- [SplatX mechanism and ownership](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE401_KITCHEN_SUBGROUP_LIVENESS_CONTRACT.md)
+- [Sustained Kitchen subgroup savings](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE403_KITCHEN_SUSTAINED_TILES_RESULTS.md)
+- [Scene-specific attribution](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE417_418_FIXED_PROFILE_RESULTS.md)
+- [Two-bank rejection](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE422_PAIRED_COST_RESULTS.md)
+- [Kitchen timing spread, first seed](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE427_KITCHEN_CLOCK_RESULTS.md)
+- [Kitchen timing spread, second seed](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE428_KITCHEN_CLOCK_RESULTS.md)
+- [Room development witnesses](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE434_435_ROOM_HOLDOUT_RESULTS.md)
+- [Renderer endurance](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE437_440_RENDERER_RESULTS.md)
+- [Population simulation](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE442_445_POPULATION_RESULTS.md)
+- [Adjoint timing](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE447_SUSTAINED_ADJOINT_RESULTS.md)
+- [Adjoint recovery](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE448_449_COLD_ADJOINT_RESULTS.md)
+- [Memory readback](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE450_MEMORY_RESULTS.md)
+- [Private viewer qualification](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE490_CLOSURE_RESULTS.md)
+- [Observer and workflow baseline](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE468_475_RESULTS.md)
+- [Room reconstruction, replay and export](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE475E_G_RESULTS.md)
+- [Sorting decision](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/PHASE153_SORTING_OPTIMIZATION_DECISION.md)
+- [Historical dense controls](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/PHASE190_FINAL_ARCHITECTURAL_QUALIFICATION.md)
+- [Resident optimizer study](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1f86db522ceef04538dac6bee2f77304fe7e0c4d/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/PHASE198_GPU_RESIDENT_OPTIMIZER_AND_UPDATES.md)

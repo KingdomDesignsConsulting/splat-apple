@@ -1,5 +1,11 @@
 # Apple Silicon workflow handoff
 
+## December 14 · Research reconciliation after 475G
+
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
+
+Two mechanisms are established within tested limits, six have partial evidence, two comparisons remain open, nine require specific evidence and one depends on different hardware. [All 20 technology research decisions](../phase291_320/TECHNOLOGY_RESEARCH_RECONCILIATION_2026-12-14.md)
+
 The branch carries the opt-in corrected v3 workflow and a separate experimental v4 directional-mean trainer. The qualified package environment is Apple M4, macOS 26 arm64 and CPython 3.13. GitHub holds the exact source, contracts and source-safe verification. Original inputs, logs, checkpoints, PNGs and wheels remain private on the host.
 
 [Open qualification roadmap](APPLE_SILICON_QUALIFICATION_ROADMAP.md)
@@ -90,4 +96,4 @@ Room reached 255/255 training cameras in two fresh reconstructions from the same
 
 The registered Room workflow rebuilt 251 training images twice, verified poses against the existing sparse map and started from qualified step-121 geometry with fresh optimizer state. Recovery from step 239 reproduced step 241 exactly across 19 tensors, PLY and preview. Original map coverage remains 251/255. No held-out images were read. [Preparation](../phase291_320/PHASE461_467_RESULTS.md) · [Training and display](../phase291_320/PHASE468_475_RESULTS.md)
 
-Phase 491 starts production readiness. First isolate the observer imports that caused Python module reload warnings and compare against the qualified checkpoint and pixels. Continue through 500+ before broader hardware qualification (451–460). Announce each phase when it starts. The owner retains release and default decisions.
+Phase 491 is next and has not started. Isolate observer imports and confirm unchanged checkpoint and pixel results before timing. Then profile the current M4 paths and compare external designs before choosing one experiment. Keep broader hardware qualification (451–460) last. Announce each phase when it starts. Release and default decisions remain with the owner.
