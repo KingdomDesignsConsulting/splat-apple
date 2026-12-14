@@ -1,0 +1,11 @@
+# 475G · Supplemental reconstruction replay through the prepared workflow
+
+Only after two fresh geometric reconstructions pass the frozen A–G contract and independent audit. Keep both maps. Use the first passing refined map, authenticated via its registration and refinement receipts and binary readback. The original Phase 475 partial-map experiment, selected renderer and all historical artifacts remain unchanged.
+
+Use all 255 and only the original staged training roles. Pack corrected SH0 v3 at 384 × 256, seed 20402, normalized geometry from 4,096 eligible reconstructed landmarks with the Phase 358 initialization convention. Check every target, protocol, camera role, sampler permutation, nominal and padded initial work, depth spill and the unchanged two-million runtime interaction and replay bounds. No provider geometry, held-out pixels or warm-start tensors. Report any blockers separately from geometric coverage.
+
+On this authorized M4 only, require a frozen CPU receipt and independent clearance. Reuse the shared lease, legacy GPU exclusions, serial workers, two GPU confirmations at most 15% at least 2s apart, thermal and 20% free-memory guards, settling, 6 GiB cache setting, 13 GiB observed live plus cache limit and 240s process deadline. Four separate instrumented commands call the existing public entry points. Train steps 0–255 once, repeat 0–239 independently, cold-resume 239–255, render recovered train-0251. Require both population edits at steps 120 and 240, exact order covering all 255 cameras, identical checkpoint and all 19 tensors, same last loss, float frame and preview descriptor. Verify the recovered PNG and all PLY fields independently. No release, performance, held-out quality or production change.
+
+## Expanded geometry fallback
+
+The 4,364-pair experiment produced 243 and 30 registered cameras in separate models. Independently of registration, it also failed the disposable database header check. Keep the rejected run. Match every remaining training pair on a separate copy of the authenticated 4,364-pair graph. Require all 32,385 possible training pairs to be accounted for in both tables, unchanged originals, no exclusion placeholders and independent readback. Reuse the same fresh mapper, strict counter-only proof, triangulation, adjustment and audit thresholds on the new private graph.
