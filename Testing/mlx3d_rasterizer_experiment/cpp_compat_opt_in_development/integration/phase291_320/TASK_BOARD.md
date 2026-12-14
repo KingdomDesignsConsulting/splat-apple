@@ -170,3 +170,5 @@ P428 seed 20403 exact, timing INCOMPLETE. Withhold the speed claim on the second
 P429/430 diagnostic readback passed. No holdout access or change to the two inconclusive timing decisions.
 
 P431–433 independently reviewed. One omission fails distribution and sensitivity. Do not repeat this mechanism.
+
+P434/435 closed. Keep rank 300 blocked and 41 final views sealed. Additional work requires materially different evidence.

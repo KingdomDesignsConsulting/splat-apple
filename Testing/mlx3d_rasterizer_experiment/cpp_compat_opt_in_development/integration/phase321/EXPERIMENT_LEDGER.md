@@ -628,3 +628,8 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 - 431 · PASS. Reproduced both Phase 397 comparators. Investigate 384 eligible components.
 - 432 · INSUFFICIENT. Reject one-omission repair. The center gain is seven against a floor of 15.
 - 433 · INSUFFICIENT. Only one additional stable track. Preserve the map and all 14 poses.
+
+## [Phases 434–435 · Disjoint training cameras for Room](../phase291_320/PHASE434_435_ROOM_HOLDOUT_RESULTS.md)
+
+- 434 · SOURCE SCREEN PASS. Test the optimistic bound against the 12 reserved training cameras.
+- 435 · INSUFFICIENT. No additional validated midpoint tracks. Preserve the map and withhold development scoring.
