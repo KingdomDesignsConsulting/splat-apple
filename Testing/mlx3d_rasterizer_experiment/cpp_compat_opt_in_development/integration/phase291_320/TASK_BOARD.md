@@ -178,3 +178,5 @@ P436 controls independently authenticated. Only reference-bound renderer scope i
 P437–440 complete. All three installed schedules matched. Explore bounded physical row counts separately.
 
 P441 CPU projection and oracle controls passed. Native admission requires independent verification at every row count.
+
+P442–445 verified. 57,344 physical rows on Room case 2 only. No checkpoint expansion or change in supported training scale.

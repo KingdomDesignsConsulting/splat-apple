@@ -648,3 +648,10 @@ The private dev414 installed trainer reproduced the complete step-600 Kitchen ch
 ## [Phase 441 · Physical row bounds and tie controls](../phase291_320/PHASE441_POPULATION_RESULTS.md)
 
 - 441 · PASS. Check the equal-depth tiny raster in checkout and installed consumers before physical expansion.
+
+## [Phases 442–445 · Physical population and depth ties](../phase291_320/PHASE442_445_POPULATION_RESULTS.md)
+
+- 442 · PASS. Advance after the tiny oracle and stable ordering checks.
+- 443 · PASS. Four physical copies passed all four cases.
+- 444 · PASS. Twelve copies passed both native raster controls.
+- 445 · PASS. Fourteen copies passed case 2 only. Keep density and scale claims bounded.
