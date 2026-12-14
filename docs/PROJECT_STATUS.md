@@ -36,3 +36,7 @@ Phases 412–416 qualified the opt-in fixed forward filter on M4. The median pai
 ### Phases 417–450
 
 Phases 417–450 closed with the private dev414 package unchanged. The two-bank tile change missed its cost target. The new filter gradient passed four fixed-state tests and exact Kitchen and Room recovery. The sustained comparison and both Kitchen time-to-quality comparisons exceeded their timing spread limits. Room remains at 14/15 development poses with all 41 final views sealed. The installed renderer matched 12,288 frames across three schedules. Physical row simulations passed up to 57,344 rows on one Room camera using repeated 4,096-row fields. Learned training density remains unchanged. [Campaign decisions and evidence](https://github.com/KingdomDesignsConsulting/splat-apple/blob/1a504f47b731e3892d968532095c164fcfcc8e2b/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE450_CAMPAIGN_CHECKPOINT.md).
+
+## Campaign order after Phase 450
+
+Start with Phase 476, native macOS integration. Follow with end-to-end reconstruction (461–475), production readiness (491–500+), then broader Apple Silicon qualification (451–460). Keep the existing phase numbers and announce each phase when it starts. [Engineering roadmap](architect-transition/04-ADAPTIVE-ROADMAP-291-320.md)
