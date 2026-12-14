@@ -33,7 +33,8 @@ def selection(root, scene, index):
     check(spec["scene"] == scene and spec["phase394_case"] == f"case-{index}" and
           descriptor["camera"]["role"] == "train" and prior.GPU_CEILING == 15, "Invalid preview selection")
     job = dict(stage=STAGE, kind="real", workload="mac-preview", density=scene, mode=f"case-{index}",
-               block=0, scene=scene, case=index, gpu_ceiling=15, controls_sha256=PIN, spec=spec,
+               block=0, scene=scene, case=index, seed=coverage.SCENES[scene]["seed"], gpu_ceiling=15,
+               controls_sha256=PIN, spec=spec,
                wheel_sha256=control.compact.WHEEL, observer_sha256=digest(HERE / installed.OBSERVER_SOURCE))
     return job, descriptor, checkpoint
 

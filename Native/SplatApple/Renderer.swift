@@ -16,7 +16,7 @@ func render(_ record: Record, output: URL, live: Bool) throws -> Frame? {
     let fm = FileManager.default
     let base = URL(fileURLWithPath: fm.currentDirectoryPath, isDirectory: true)
     let script = base.appendingPathComponent("Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/run_phase485_preview_bridge.py")
-    _ = try checkedBytes(script, limit: 128 << 10, expected: "47a7513690f9d3b511e3c3cf1ec91e4331379b40a578514f8a2b3912381c678d")
+    _ = try checkedBytes(script, limit: 128 << 10, expected: "f0b0a3f0008348dc54b3a33bac69b96e4c1a01188007b7780d3e17643b000d7e")
     try fm.createDirectory(at: output, withIntermediateDirectories: false, attributes: [.posixPermissions: 0o700])
     let report = output.appendingPathComponent("render.json")
     let log = output.appendingPathComponent("launcher.log")
