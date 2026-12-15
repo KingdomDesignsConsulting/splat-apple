@@ -1,0 +1,7 @@
+# Phases 612–613 · Native coverage and local depth
+
+Use the exact private RC1 scene pins. Hold the trained model, published camera calibration and 48M work cap constant. The first native treatment changes only the viewport-aware capacity estimate and opacity-aware bounds. Compare against the signed scalar 1080p baseline, separate from the SIMD optimizer. Alternate fresh workers by scene, keep existing M4 admission and resource limits, and yield to Triangle Splatting between leases. Save equal 1920 × 1080 captures and report draw timing separately from display.
+
+Score the same prepared training crops at 1024 × 576. Require gains in both scenes with per-view PSNR and SSIM, visible improvements in close-ups and no budget exceedance. Keep 720p as a quality reference. The four anchors and captured motion are narrow diagnostics. No candidate is ready for a viewer upgrade unless it holds up on broader paths.
+
+For geometry, test calibrated positive depth from a bounded inverse-depth sweep near training tracks. Pick training source and validation views independently of photometric score. Detect poor or repetitive texture, verify reprojection and support in multiple cameras, and compare against unmodified sparse geometry. Preserve the 255-camera Room control, the 204 training update roles and the 51 reserved training score roles. Keep development and final images sealed. A sparse-depth pilot only advances the estimator until real scene assets pass independent image comparisons.
