@@ -881,3 +881,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 - 608 · PASS · OFFSCREEN. Verify 3840 by 2160 captured frames and resource bounds in both scenes.
 - 609 · REVIEWED. Reject interactive 4K promotion due to coverage loss and lower matched scores.
 - 610 · RC2 INSTALLED · DISPLAY PENDING. Install signed SIMD candidate and document the remaining display and coverage gates.
+
+## [Phase 611 · Visual quality triage](../phase291_320/PHASE611_RESULTS.md)
+
+- 611 · REVIEWED · TRAINING ONLY. The first 1080p fidelity review favored viewport-aware bounds over the current uniform work clamp. The narrow, compensated rim fade reduced the corrected straight-edge proxy by 14.4% against the clipped comparator while SSIM fell 0.0039, so keep it experimental. Photo-fit residuals are concentrated in a minority of pixels and associated with weak depth support. Next confirm the viewport-aware candidate in native captures and test localized multi-view geometry refinement before choosing another build.

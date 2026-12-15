@@ -4,6 +4,8 @@
 
 Improve Room and Kitchen at the captured views and during free flight. Start with matched 720p and 1080p crops on the existing training image references. The most urgent visible defects are block boundaries, gaps, soft glass and furniture edges in Room, and speckling, weak background geometry and unstable highlights in Kitchen. Keep 720p as the image-quality reference while improving 1080p coverage. Retain sustained 1080p at 30 FPS as an application constraint and use 60 FPS and higher resolutions after the visual results justify them.
 
+The first 1080p fidelity review favored viewport-aware bounds over the current uniform work clamp. The narrow, compensated rim fade reduced the corrected straight-edge proxy by 14.4% against the clipped comparator while SSIM fell 0.0039, so keep it experimental. Photo-fit residuals are concentrated in a minority of pixels and associated with weak depth support. Next confirm the viewport-aware candidate in native captures and test localized multi-view geometry refinement before choosing another build.
+
 1. **Rendering coverage.** Isolate viewport-aware footprint budgeting from smooth elliptical termination. Compare identical scene files, camera paths and work limits. Review edges, coverage, per-view scores and timing before selecting a native candidate.
 2. **Geometry.** Diagnose unsupported surfaces and missing background structure with training-only multi-view depth and color agreement. Compare localized refinements in the worst affected regions while preserving the complete Room training map.
 3. **Appearance.** Test regularized view-dependent color on the selected geometry, with matched constant-color controls. Prioritize glass and highlights in Room and coherent plastic and metal appearance in Kitchen.
