@@ -1,5 +1,9 @@
 # Lead architect transition
 
+## Phases 612–614 · Rendering coverage and geometry
+
+The experimental viewport-aware planner improved the four matched 1080p training views. The localized geometry pilot was rejected on both scenes. Keep private v0.66 RC2 and the 720p quality reference. Sustained displayed frame-rate qualification is pending. Resume with visibility diagnosis in the remaining artifacts. [Native coverage](https://github.com/KingdomDesignsConsulting/splat-apple/blob/714fe943d16315dfc99dd68482523330ec0f40db/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE612_RESULTS.md) · [Depth sweep](https://github.com/KingdomDesignsConsulting/splat-apple/blob/714fe943d16315dfc99dd68482523330ec0f40db/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE613_RESULTS.md) · [Geometry pilot](https://github.com/KingdomDesignsConsulting/splat-apple/blob/714fe943d16315dfc99dd68482523330ec0f40db/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE614_RESULTS.md)
+
 ## v0.66 RC2 · 1080p qualification
 
 Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available. [Evidence and build status](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f12e69f875c4d5f61bca31c32e91f03d1f42abd8/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE601_610_RESULTS.md).
