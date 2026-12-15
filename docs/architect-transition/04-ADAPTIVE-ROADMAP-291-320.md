@@ -1,5 +1,16 @@
 # 04 — Adaptive engineering roadmap through the v0.65 release candidate
 
+## Photorealism first · Phase 611 onward
+
+Improve Room and Kitchen at the captured views and during free flight. Start with matched 720p and 1080p crops on the existing training image references. The most urgent visible defects are block boundaries, gaps, soft glass and furniture edges in Room, and speckling, weak background geometry and unstable highlights in Kitchen. Keep 720p as the image-quality reference while improving 1080p coverage. Retain sustained 1080p at 30 FPS as an application constraint and use 60 FPS and higher resolutions after the visual results justify them.
+
+1. **Rendering coverage.** Isolate viewport-aware footprint budgeting from smooth elliptical termination. Compare identical scene files, camera paths and work limits. Review edges, coverage, per-view scores and timing before selecting a native candidate.
+2. **Geometry.** Diagnose unsupported surfaces and missing background structure with training-only multi-view depth and color agreement. Compare localized refinements in the worst affected regions while preserving the complete Room training map.
+3. **Appearance.** Test regularized view-dependent color on the selected geometry, with matched constant-color controls. Prioritize glass and highlights in Room and coherent plastic and metal appearance in Kitchen.
+4. **Evaluation.** Inspect paired images and representative close-up flights. Existing matched scores are training diagnostics. Keep Room development evaluation gated on verified spatial support. Keep all final roles sealed. Judge visually apparent gains and regression risk separately for each scene.
+
+Use bounded M4 tests with the existing shared GPU queue. Keep the installed candidates available for comparison. [Phase 601–610 baseline](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f12e69f875c4d5f61bca31c32e91f03d1f42abd8/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE601_610_RESULTS.md)
+
 ## v0.66 RC2 · 1080p qualification
 
 Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available. [Evidence and build status](https://github.com/KingdomDesignsConsulting/splat-apple/blob/f12e69f875c4d5f61bca31c32e91f03d1f42abd8/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE601_610_RESULTS.md).
