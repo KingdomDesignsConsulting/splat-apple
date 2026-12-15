@@ -4,6 +4,8 @@
 
 Improve Room and Kitchen at the captured views and during free flight. Start with matched 720p and 1080p crops on the existing training image references. The most urgent visible defects are block boundaries, gaps, soft glass and furniture edges in Room, and speckling, weak background geometry and unstable highlights in Kitchen. Keep 720p as the image-quality reference while improving 1080p coverage. Retain sustained 1080p at 30 FPS as an application constraint and use 60 FPS and higher resolutions after the visual results justify them.
 
+The first matched tests favored viewport-aware bounds for the next native comparison. A narrow fade softened some boundaries but traded away structural similarity. The residual audit also points to weak depth support as a priority for the next geometry experiments. [Phase 611 results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/94b5507c76f9bf3556cdaf451ad12f17fc4119cc/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE611_RESULTS.md)
+
 1. **Rendering coverage.** Isolate viewport-aware footprint budgeting from smooth elliptical termination. Compare identical scene files, camera paths and work limits. Review edges, coverage, per-view scores and timing before selecting a native candidate.
 2. **Geometry.** Diagnose unsupported surfaces and missing background structure with training-only multi-view depth and color agreement. Compare localized refinements in the worst affected regions while preserving the complete Room training map.
 3. **Appearance.** Test regularized view-dependent color on the selected geometry, with matched constant-color controls. Prioritize glass and highlights in Room and coherent plastic and metal appearance in Kitchen.
