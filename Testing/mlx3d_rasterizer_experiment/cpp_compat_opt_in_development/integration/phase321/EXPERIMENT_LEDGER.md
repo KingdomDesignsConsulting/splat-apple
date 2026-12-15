@@ -885,3 +885,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 ## [Phase 611 · Visual quality triage](../phase291_320/PHASE611_RESULTS.md)
 
 - 611 · REVIEWED · TRAINING ONLY. The first 1080p fidelity review favored viewport-aware bounds over the current uniform work clamp. The narrow, compensated rim fade reduced the corrected straight-edge proxy by 14.4% against the clipped comparator while SSIM fell 0.0039, so keep it experimental. Photo-fit residuals are concentrated in a minority of pixels and associated with weak depth support. Next confirm the viewport-aware candidate in native captures and test localized multi-view geometry refinement before choosing another build.
+
+## [Phase 612 · Native viewport-aware coverage](../phase291_320/PHASE612_RESULTS.md)
+
+- 612 · PASS · EXPERIMENT. The clipped-only native planner improved all four matched 1080p anchors under the same work bound. Retain it for quality follow-ups and keep 720p as the reference.

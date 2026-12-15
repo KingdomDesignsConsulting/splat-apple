@@ -2078,6 +2078,15 @@
         "PHASE611_RESULTS.md"
       ],
       "decision": "The first 1080p fidelity review favored viewport-aware bounds over the current uniform work clamp. The narrow, compensated rim fade reduced the corrected straight-edge proxy by 14.4% against the clipped comparator while SSIM fell 0.0039, so keep it experimental. Photo-fit residuals are concentrated in a minority of pixels and associated with weak depth support. Next confirm the viewport-aware candidate in native captures and test localized multi-view geometry refinement before choosing another build."
+    },
+    {
+      "phase": "612",
+      "source": "171e39bc41fc8517935977cd3b51c4fde3e1a9da",
+      "status": "PASS · EXPERIMENT",
+      "evidence": [
+        "PHASE612_RESULTS.md"
+      ],
+      "decision": "The clipped-only native planner improved all four matched 1080p anchors under the same work bound. Retain it for quality follow-ups and keep 720p as the reference."
     }
   ],
   "tasks": {
