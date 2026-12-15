@@ -1,5 +1,9 @@
 # Apple Silicon qualification roadmap
 
+## Phases 612–614 · Rendering coverage and geometry
+
+The viewport-aware planner improved all four matched 1080p images on native M4. The 720p captures still score higher on those views. The depth sweep improved reserved training patch agreement, and the one-splat relocation test lowered rendered scores for both scenes. Keep the current app and use the native planner for the next quality comparison. Check which splats actually contribute to each remaining defect before testing changes to surface coverage and appearance in separate matched experiments. [Phase 612](../phase291_320/PHASE612_RESULTS.md) · [Phase 613](../phase291_320/PHASE613_RESULTS.md) · [Phase 614](../phase291_320/PHASE614_RESULTS.md)
+
 ## Photorealism first · Phase 611 onward
 
 Improve Room and Kitchen at the captured views and during free flight. Start with matched 720p and 1080p crops on the existing training image references. The most urgent visible defects are block boundaries, gaps, soft glass and furniture edges in Room, and speckling, weak background geometry and unstable highlights in Kitchen. Keep 720p as the image-quality reference while improving 1080p coverage. Retain sustained 1080p at 30 FPS as an application constraint and use 60 FPS and higher resolutions after the visual results justify them.

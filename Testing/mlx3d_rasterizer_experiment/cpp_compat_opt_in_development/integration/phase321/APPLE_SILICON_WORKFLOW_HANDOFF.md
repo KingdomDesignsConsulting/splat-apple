@@ -1,5 +1,9 @@
 # Apple Silicon workflow handoff
 
+## Phases 612–614 · Rendering coverage and geometry
+
+The viewport-aware planner improved all four matched 1080p images on native M4. The 720p captures still score higher on those views. The depth sweep improved reserved training patch agreement, and the one-splat relocation test lowered rendered scores for both scenes. Keep the current app and use the native planner for the next quality comparison. Check which splats actually contribute to each remaining defect before testing changes to surface coverage and appearance in separate matched experiments. [Phase 612](../phase291_320/PHASE612_RESULTS.md) · [Phase 613](../phase291_320/PHASE613_RESULTS.md) · [Phase 614](../phase291_320/PHASE614_RESULTS.md)
+
 ## Phases 601–610 · 1080p Flight RC2
 
 Private v0.66 RC2 defaults to 1080p for Room and Kitchen. Signed M4 offscreen draws reached 150.90 and 146.51 FPS with byte-identical captures versus RC1. The display stayed locked, so 30 and 60 presented FPS remain pending. Both scenes produced 4K offscreen frames, with significant coverage and quality losses under the current work cap. Keep 4K experimental and 720p available. [Signed benchmark and qualification record](../phase291_320/PHASE601_610_RESULTS.md).

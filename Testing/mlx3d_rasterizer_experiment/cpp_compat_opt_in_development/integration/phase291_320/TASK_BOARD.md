@@ -270,3 +270,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 612 · Native results confirm higher 1080p quality from viewport awareness. 720p remains the quality reference.
 
 613 · Local depth estimates beat fixed controls on sampled training patches. Check real rendered images before moving geometry.
+
+- Phase 614 completed. Reject the one-splat movement in both scenes. Next quality test should isolate visible surface contribution, coverage and appearance using the Phase 612 planner as a separate native control.

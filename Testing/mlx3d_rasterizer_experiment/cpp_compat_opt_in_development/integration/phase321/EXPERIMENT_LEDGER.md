@@ -893,3 +893,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 ## [Phase 613 · Local training depth sweep](../phase291_320/PHASE613_RESULTS.md)
 
 - 613 · PASS · ESTIMATOR ONLY. Advance small photometrically checked depth candidates. No scene-asset promotion from the estimator.
+
+## [Phase 614 · Local interpolated splat relocation](../phase291_320/PHASE614_RESULTS.md)
+
+- 614 · REVIEWED · REJECT TREATMENT. Both scenes regressed on global and masked render metrics. Retain the parent models and diagnose visible splat contributions before another geometry mutation.
