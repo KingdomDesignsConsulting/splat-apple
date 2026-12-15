@@ -889,3 +889,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 ## [Phase 612 · Native viewport-aware coverage](../phase291_320/PHASE612_RESULTS.md)
 
 - 612 · PASS · EXPERIMENT. The clipped-only native planner improved all four matched 1080p anchors under the same work bound. Retain it for quality follow-ups and keep 720p as the reference.
+
+## [Phase 613 · Local training depth sweep](../phase291_320/PHASE613_RESULTS.md)
+
+- 613 · PASS · ESTIMATOR ONLY. Advance small photometrically checked depth candidates. No scene-asset promotion from the estimator.

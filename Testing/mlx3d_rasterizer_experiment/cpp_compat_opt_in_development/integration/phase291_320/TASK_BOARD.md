@@ -268,3 +268,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 611 · Restore the visual-quality priority. Use viewport-aware bounds for the native follow-up. Keep compensated rim fade experimental.
 
 612 · Native results confirm higher 1080p quality from viewport awareness. 720p remains the quality reference.
+
+613 · Local depth estimates beat fixed controls on sampled training patches. Check real rendered images before moving geometry.
