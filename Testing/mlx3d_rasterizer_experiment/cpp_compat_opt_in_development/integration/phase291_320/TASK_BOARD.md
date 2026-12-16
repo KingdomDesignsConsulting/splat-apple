@@ -274,3 +274,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 - Phase 614 completed. Reject the one-splat movement in both scenes. Next quality test should isolate visible surface contribution, coverage and appearance using the Phase 612 planner as a separate native control.
 
 615 · Complete. High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment. [Evidence](PHASE615_RESULTS.md)
+
+616 · Complete. The small shell-only fit passed both scene gates. Retain as evidence for a broader train-only fit with per-row multi-view support. Keep the installed assets. [Evidence](PHASE616_RESULTS.md)

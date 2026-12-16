@@ -18,3 +18,7 @@ The replay was byte-exact on all four anchors. Independent review authenticated 
 ## Decision
 
 High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment.
+
+## Native residual overlap
+
+An additional spatial check matched signed Phase 612 1080p residuals to the Phase 615 CPU weight maps on the common grid. Control strata included target gradient decile, luminance and distance from the image border. The high-minus-low shell-weight differences were +2.68 and +10.23 percentage points in Room and +14.78 and +8.12 points in Kitchen. The high residual groups had more coverage gaps in all four cases. The weight maps still describe the CPU path and the localized Room alignment has a subpixel offset. This is spatial association, not native weight extraction or a causal test. Receipt c73596abba4b23b52ffc8cb960ff542ddca881210d87be1631cec6942324a20d.

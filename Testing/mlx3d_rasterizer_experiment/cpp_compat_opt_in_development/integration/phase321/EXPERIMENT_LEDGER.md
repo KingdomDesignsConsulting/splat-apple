@@ -901,3 +901,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 ## [Phase 615 · Visible contribution audit](../phase291_320/PHASE615_RESULTS.md)
 
 High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment.
+
+## [Phase 616 · Bounded shell color](../phase291_320/PHASE616_RESULTS.md)
+
+The small shell-only fit passed both scene gates. Retain as evidence for a broader train-only fit with per-row multi-view support. Keep the installed assets.
