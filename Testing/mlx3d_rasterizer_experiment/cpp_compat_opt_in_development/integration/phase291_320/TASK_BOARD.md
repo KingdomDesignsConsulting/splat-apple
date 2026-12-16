@@ -335,3 +335,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 651 · Repeated 1080p qualification and private preview](PHASE651_RESULTS.md)
 
 - **651 · PASS · PRIVATE PREVIEW.** Verified 1080p 30 FPS repeat and relocated 720p navigation tour. Added the isolated signed 0.66 RC3 preview and kept all five prior builds.
+
+[Phase 654 · Kitchen depth-layer contributions](PHASE654_RESULTS.md)
+
+- **654 · PASS · DIAGNOSTIC.** Rear color reaches the bulldozer and tabletop through incomplete near-layer opacity. Follow with a small selected opacity test while protecting neighboring surfaces.
