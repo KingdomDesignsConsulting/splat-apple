@@ -4,6 +4,10 @@
 
 The visibility audit found that high-error pixels had more background shell contribution and lower coverage in both scenes. A small shell color pilot improved shell-heavy regions, but the broader multi-camera correction fell short of the pre-set thresholds. Keep private v0.66 RC2 and the 720p visual reference. Next isolate weak foreground coverage using calibrated multi-view support and paired renders. Use the Phase 612 viewport-aware planner as the separate 1080p comparison. [Visibility audit](../phase291_320/PHASE615_RESULTS.md) · [Color pilot](../phase291_320/PHASE616_RESULTS.md) · [Multi-camera result](../phase291_320/PHASE617_RESULTS.md)
 
+## Phases 651–655 · 1080p preview and opacity diagnosis
+
+Private `0.66-rc3-preview` passed repeated scripted 1080p presentation above 30 FPS in both scenes and a relocated 720p integrated tour. Both prior app baselines and scene assets remain usable. The Room wall and Kitchen diagonal tests did not yield an accepted repair. Kitchen layer tracing confirmed rear color in the bulldozer and table. The sealed localized opacity treatment passed CPU training-view gates and remains next for native quality and free-flight evaluation. [Preview evidence](../phase291_320/PHASE651_RESULTS.md) · [Opacity pilot](../phase291_320/PHASE655_RESULTS.md)
+
 ## Phase 650 campaign checkpoint
 
 Both foreground-opacity fits fell short. Viewport-aware 1080p improves the matched native images and retains 720p pixel parity, while 720p remains the fidelity reference. Both scenes exceeded 30 actual presented FPS in the first scripted pass. The reverse-order pass hit sustained GPU contention and started zero workers. Keep private v0.66 RC2. Resume the reversed pass, relocated tour and then the 60 FPS stretch tests under the shared guard. [Campaign dispositions](../phase291_320/PHASE636_650_RESULTS.md)

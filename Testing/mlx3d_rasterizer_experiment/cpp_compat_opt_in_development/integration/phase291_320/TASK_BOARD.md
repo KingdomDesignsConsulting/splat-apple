@@ -339,3 +339,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 654 · Kitchen depth-layer contributions](PHASE654_RESULTS.md)
 
 - **654 · PASS · DIAGNOSTIC.** Rear color reaches the bulldozer and tabletop through incomplete near-layer opacity. Follow with a small selected opacity test while protecting neighboring surfaces.
+
+[Phase 655 · Localized Kitchen opacity pilot](PHASE655_RESULTS.md)
+
+- **655 · PASS · CPU PILOT.** A localized opacity increment improves supported Kitchen surfaces and reduces rear color on four views while staying inside protected controls. Advance sealed assets to native comparison before any install.

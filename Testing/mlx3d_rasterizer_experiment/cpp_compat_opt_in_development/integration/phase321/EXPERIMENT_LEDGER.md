@@ -970,3 +970,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 654 · Kitchen depth-layer contributions](../phase291_320/PHASE654_RESULTS.md)
 
 - **654 · PASS · DIAGNOSTIC.** Rear color reaches the bulldozer and tabletop through incomplete near-layer opacity. Follow with a small selected opacity test while protecting neighboring surfaces.
+
+## [Phase 655 · Localized Kitchen opacity pilot](../phase291_320/PHASE655_RESULTS.md)
+
+- **655 · PASS · CPU PILOT.** A localized opacity increment improves supported Kitchen surfaces and reduces rear color on four views while staying inside protected controls. Advance sealed assets to native comparison before any install.
