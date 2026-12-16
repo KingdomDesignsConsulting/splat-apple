@@ -347,3 +347,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 656 · Native opacity qualification held](PHASE656_RESULTS.md)
 
 - **656 · BLOCKED · GPU CONTENTION.** CPU package and native parent passed. Two guarded candidate admissions ended with zero workers. Native quality/cadence/tour remain pending and no new preview was installed.
+
+[Phase 656 retry · Qualified Kitchen opacity preview](PHASE656_RETRY_RESULTS.md)
+
+- **656R · PASS · PRIVATE PREVIEW.** Native image gates, 1080p pacing and relocated navigation passed. Installed private RC4 separately with validated Kitchen opacity assets.

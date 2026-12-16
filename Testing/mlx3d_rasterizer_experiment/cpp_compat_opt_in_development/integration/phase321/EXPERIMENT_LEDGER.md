@@ -978,3 +978,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 656 · Native opacity qualification held](../phase291_320/PHASE656_RESULTS.md)
 
 - **656 · BLOCKED · GPU CONTENTION.** CPU package and native parent passed. Two guarded candidate admissions ended with zero workers. Native quality/cadence/tour remain pending and no new preview was installed.
+
+## [Phase 656 retry · Qualified Kitchen opacity preview](../phase291_320/PHASE656_RETRY_RESULTS.md)
+
+- **656R · PASS · PRIVATE PREVIEW.** Native image gates, 1080p pacing and relocated navigation passed. Installed private RC4 separately with validated Kitchen opacity assets.
