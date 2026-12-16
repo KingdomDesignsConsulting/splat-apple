@@ -2204,6 +2204,69 @@
         "PHASE625_632_RESULTS.md"
       ],
       "decision": "Prioritize visible coverage in mixed foreground and shell regions under the existing footprint and resource cap. Keep both baselines and document the CPU and training scope."
+    },
+    {
+      "phase": "618",
+      "source": "a6cab3a1ca42ef2273618c59e0393b4843d773fa",
+      "status": "PASS · DIAGNOSTIC",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Find 47,323 supported gap pixels across two Room anchors and 148,356 across the two Kitchen anchors."
+    },
+    {
+      "phase": "619",
+      "source": "9a5b17b323659914fb0f870386e5e5fc3a0f9d15",
+      "status": "PASS · FROZEN",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Seal 16 fit and 12 reserved scoring cameras per scene, the mask and thresholds before candidate scoring."
+    },
+    {
+      "phase": "620",
+      "source": "c67fcb66567ac43b7f1d7b74bb2228e7a5acb9da",
+      "status": "PASS · FIT",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Generate bounded existing-foreground opacity fits for 3,659 Room and 4,096 Kitchen interpolated rows."
+    },
+    {
+      "phase": "621",
+      "source": "c67fcb66567ac43b7f1d7b74bb2228e7a5acb9da",
+      "status": "PASS · CONTROL",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Generate equal-count disjoint shuffled controls within the same supported pool and verify exact increment count and unchanged footprints."
+    },
+    {
+      "phase": "622",
+      "source": "c67fcb66567ac43b7f1d7b74bb2228e7a5acb9da",
+      "status": "FAIL · EFFECT",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Room gains 0.0399303 dB and cuts masked MAE 1.79%. It misses both effect thresholds."
+    },
+    {
+      "phase": "623",
+      "source": "c67fcb66567ac43b7f1d7b74bb2228e7a5acb9da",
+      "status": "FAIL · EFFECT",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Kitchen gains 0.0363315 dB and cuts masked MAE 1.13%. Structural similarity also falls."
+    },
+    {
+      "phase": "624",
+      "source": "c67fcb66567ac43b7f1d7b74bb2228e7a5acb9da",
+      "status": "REVIEWED · REJECT TREATMENT",
+      "evidence": [
+        "PHASE618_624_RESULTS.md"
+      ],
+      "decision": "Retain the qualified models. A fixed opacity gain on supported interior splats is insufficient. Separate projection allocation from missing surface support for remaining errors."
     }
   ],
   "tasks": {

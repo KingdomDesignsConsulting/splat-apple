@@ -289,3 +289,13 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 - **630 · MEASURED.** Viewport-aware allocation improves 1080p on all 24 sampled views. The 1024 route still scores higher on every sampled view under the fixed budget.
 - **631 · PASS · PROXY.** Signed native versus CPU residual correlation exceeds 0.998 on all four anchors.
 - **632 · REVIEWED.** Prioritize visible coverage in mixed foreground and shell regions under the existing footprint and resource cap. Keep both baselines and document the CPU and training scope.
+
+[Phases 618–624 · Foreground opacity fit](PHASE618_624_RESULTS.md)
+
+- **618 · PASS · DIAGNOSTIC.** Find 47,323 supported gap pixels across two Room anchors and 148,356 across the two Kitchen anchors.
+- **619 · PASS · FROZEN.** Seal 16 fit and 12 reserved scoring cameras per scene, the mask and thresholds before candidate scoring.
+- **620 · PASS · FIT.** Generate bounded existing-foreground opacity fits for 3,659 Room and 4,096 Kitchen interpolated rows.
+- **621 · PASS · CONTROL.** Generate equal-count disjoint shuffled controls within the same supported pool and verify exact increment count and unchanged footprints.
+- **622 · FAIL · EFFECT.** Room gains 0.0399303 dB and cuts masked MAE 1.79%. It misses both effect thresholds.
+- **623 · FAIL · EFFECT.** Kitchen gains 0.0363315 dB and cuts masked MAE 1.13%. Structural similarity also falls.
+- **624 · REVIEWED · REJECT TREATMENT.** Retain the qualified models. A fixed opacity gain on supported interior splats is insufficient. Separate projection allocation from missing surface support for remaining errors.
