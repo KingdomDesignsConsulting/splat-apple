@@ -372,3 +372,8 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 663 · Full-resolution replacement photo audit](PHASE663_RESULTS.md)
 
 - **663 · PASS · LIMITED IMPROVEMENT.** Publish 15 independently better native 4K frames separately. They all remain in the blurred grade, and all 286 originals are preserved.
+
+[Phases 662 and 664 · Expanded Living Room geometry and evaluation gate](PHASE662_664_RESULTS.md)
+
+- **662 · PASS · ORIGINAL-CAMERA COVERAGE.** Registrations increased to 250 originals and 248 reached the original-only landmark support threshold. Verified expanded map saved separately.
+- **664 · INCOMPLETE · EVALUATION PREFLIGHT.** Only two of 12 train-control poses passed the frozen sanity gate. Leave flythrough sealed and do not generate image quality scores.
