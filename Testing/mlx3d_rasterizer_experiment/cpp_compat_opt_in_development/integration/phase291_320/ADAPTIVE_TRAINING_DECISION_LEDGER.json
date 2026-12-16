@@ -2132,6 +2132,78 @@
         "PHASE617_RESULTS.md"
       ],
       "decision": "Keep the qualified assets. The wider shell-only fit improves the direction of the error but falls below the frozen impact thresholds in both scenes. Next test whether limited, independently supported foreground coverage can improve the worst visible regions."
+    },
+    {
+      "phase": "625",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · DIAGNOSTIC",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Freeze 12 reserved views per scene in three pose-distance strata, disjoint from recent scoring and the foreground pilot."
+    },
+    {
+      "phase": "626",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · CALIBRATION",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Verify exact extrinsics, prepared crop and float32 corner offsets below 0.25 pixel."
+    },
+    {
+      "phase": "627",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · REPLAY",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Replay the 1024 parent and historical 1080 clipped anchors byte-exactly. Compare three arms on the diagnostic panel."
+    },
+    {
+      "phase": "628",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "MEASURED",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Mixed foreground and shell regions and low alpha recur among the error-heavy regions in both scenes."
+    },
+    {
+      "phase": "629",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "MEASURED",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Worst tile deciles concentrate 58.46% and 43.51% of clipped 1080 error in Room and Kitchen."
+    },
+    {
+      "phase": "630",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "MEASURED",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Viewport-aware allocation improves 1080p on all 24 sampled views. The 1024 route still scores higher on every sampled view under the fixed budget."
+    },
+    {
+      "phase": "631",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · PROXY",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Signed native versus CPU residual correlation exceeds 0.998 on all four anchors."
+    },
+    {
+      "phase": "632",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "REVIEWED",
+      "evidence": [
+        "PHASE625_632_RESULTS.md"
+      ],
+      "decision": "Prioritize visible coverage in mixed foreground and shell regions under the existing footprint and resource cap. Keep both baselines and document the CPU and training scope."
     }
   ],
   "tasks": {

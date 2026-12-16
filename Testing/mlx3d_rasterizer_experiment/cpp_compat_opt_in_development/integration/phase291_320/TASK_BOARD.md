@@ -278,3 +278,14 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 616 · Complete. The small shell-only fit passed both scene gates. Retain as evidence for a broader train-only fit with per-row multi-view support. Keep the installed assets. [Evidence](PHASE616_RESULTS.md)
 
 617 · Complete. Keep the qualified assets. The wider shell-only fit improves the direction of the error but falls below the frozen impact thresholds in both scenes. Next test whether limited, independently supported foreground coverage can improve the worst visible regions. [Evidence](PHASE617_RESULTS.md)
+
+[Phases 625–632 · Independent visual audit](PHASE625_632_RESULTS.md)
+
+- **625 · PASS · DIAGNOSTIC.** Freeze 12 reserved views per scene in three pose-distance strata, disjoint from recent scoring and the foreground pilot.
+- **626 · PASS · CALIBRATION.** Verify exact extrinsics, prepared crop and float32 corner offsets below 0.25 pixel.
+- **627 · PASS · REPLAY.** Replay the 1024 parent and historical 1080 clipped anchors byte-exactly. Compare three arms on the diagnostic panel.
+- **628 · MEASURED.** Mixed foreground and shell regions and low alpha recur among the error-heavy regions in both scenes.
+- **629 · MEASURED.** Worst tile deciles concentrate 58.46% and 43.51% of clipped 1080 error in Room and Kitchen.
+- **630 · MEASURED.** Viewport-aware allocation improves 1080p on all 24 sampled views. The 1024 route still scores higher on every sampled view under the fixed budget.
+- **631 · PASS · PROXY.** Signed native versus CPU residual correlation exceeds 0.998 on all four anchors.
+- **632 · REVIEWED.** Prioritize visible coverage in mixed foreground and shell regions under the existing footprint and resource cap. Keep both baselines and document the CPU and training scope.
