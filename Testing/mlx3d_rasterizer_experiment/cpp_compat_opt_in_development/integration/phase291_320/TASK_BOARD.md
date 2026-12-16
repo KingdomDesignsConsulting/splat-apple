@@ -343,3 +343,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 655 · Localized Kitchen opacity pilot](PHASE655_RESULTS.md)
 
 - **655 · PASS · CPU PILOT.** A localized opacity increment improves supported Kitchen surfaces and reduces rear color on four views while staying inside protected controls. Advance sealed assets to native comparison before any install.
+
+[Phase 656 · Native opacity qualification held](PHASE656_RESULTS.md)
+
+- **656 · BLOCKED · GPU CONTENTION.** CPU package and native parent passed. Two guarded candidate admissions ended with zero workers. Native quality/cadence/tour remain pending and no new preview was installed.
