@@ -364,3 +364,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 
 - **659 · PASS · PARTIAL CPU MODEL.** Fit and export a 42,390-splat model using 79 verified training-only cameras. A calibrated alternate did not broaden the usable subset.
 - **660 · INCOMPLETE · HELD-OUT POSES.** Two frozen localization methods certified zero of 24 separate flythrough frames. Record coverage failure and retain private training-view illustrations without claiming held-out quality.
+
+[Phase 661 · Living Room source sharpness and bridge intake](PHASE661_RESULTS.md)
+
+- **661 · PASS · DIAGNOSTIC.** Confirm extensive blur in the initial JPEGs. Preserve all original photos and stage 857 interleaved training-video frames for geometric registration only.
