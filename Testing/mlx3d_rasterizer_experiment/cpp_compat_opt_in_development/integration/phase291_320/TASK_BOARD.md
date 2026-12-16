@@ -389,3 +389,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 667 · Living Room flythrough camera matching](PHASE667_RESULTS.md)
 
 - **667 · INCOMPLETE · EVALUATION PREFLIGHT.** All-camera reference retrieval improved fixed train-control acceptance from 2 to 7 of 12. Every accepted pose cleared the exact-track and geometry checks. This fell one short of the predeclared 8/12 gate. The separate flythrough stayed sealed and no image scores were produced.
+
+[Phase 668 · Living Room flythrough qualification](PHASE668_RESULTS.md)
+
+- **668 · PASS · TRAINING GATE / LIMITED HELD-OUT.** The fixed training gate passed at 9/12 with all sanity checks. The separate 24-frame flythrough localized one frame. Its paired 640 × 360 CPU render scored 15.05 dB for the Phase 665 fit and 11.93 dB for its seed. Flythrough-wide appearance remains unqualified.
