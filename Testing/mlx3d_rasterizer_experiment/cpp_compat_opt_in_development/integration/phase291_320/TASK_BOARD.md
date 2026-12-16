@@ -351,3 +351,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 656 retry · Qualified Kitchen opacity preview](PHASE656_RETRY_RESULTS.md)
 
 - **656R · PASS · PRIVATE PREVIEW.** Native image gates, 1080p pacing and relocated navigation passed. Installed private RC4 separately with validated Kitchen opacity assets.
+
+[Phase 658 · Separate Living Room test preparation](PHASE658_RESULTS.md)
+
+- **658 · PASS · HOLDOUT PREPARATION.** Freeze 24 independent time samples from the separate flythrough with no training overlap or evaluation-driven selection.

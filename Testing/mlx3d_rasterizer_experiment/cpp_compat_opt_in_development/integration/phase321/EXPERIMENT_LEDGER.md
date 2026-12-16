@@ -982,3 +982,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 656 retry · Qualified Kitchen opacity preview](../phase291_320/PHASE656_RETRY_RESULTS.md)
 
 - **656R · PASS · PRIVATE PREVIEW.** Native image gates, 1080p pacing and relocated navigation passed. Installed private RC4 separately with validated Kitchen opacity assets.
+
+## [Phase 658 · Separate Living Room test preparation](../phase291_320/PHASE658_RESULTS.md)
+
+- **658 · PASS · HOLDOUT PREPARATION.** Freeze 24 independent time samples from the separate flythrough with no training overlap or evaluation-driven selection.
