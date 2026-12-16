@@ -962,3 +962,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 653 · Spot-specific render allocation](../phase291_320/PHASE653_RESULTS.md)
 
 - **653 · REVIEWED · REJECT TREATMENT.** Small local mean error gains fell short, edges worsened and four full-frame PSNR checks regressed. Keep preview and scene assets unchanged.
+
+## [Phase 651 · Repeated 1080p qualification and private preview](../phase291_320/PHASE651_RESULTS.md)
+
+- **651 · PASS · PRIVATE PREVIEW.** Verified 1080p 30 FPS repeat and relocated 720p navigation tour. Added the isolated signed 0.66 RC3 preview and kept all five prior builds.
