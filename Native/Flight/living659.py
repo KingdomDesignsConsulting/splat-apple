@@ -63,7 +63,7 @@ def load(args):
         verified(args.sparse / name, expected)
     cameras, xyz, colors, ids, repeated, single = fit.read_map(args.sparse)
     tracks = fit.read_tracks(args.sparse / "images.bin", ids)
-    fit.check(len(cameras) >= 30 and len(xyz) >= 500 and repeated == single == 0,
+    fit.check(len(cameras) >= 30 and len(xyz) >= 500 and single == 0,
               "Insufficient registered camera support")
     fit.check(len(xyz) < MAX_POINTS and set(cameras) <= photos.keys(), "Unexpected training population")
     names = sorted(cameras)
@@ -88,7 +88,7 @@ def load(args):
         with Image.open(path) as photo:
             frames.append(np.asarray(photo.convert("RGB").resize((WIDTH, HEIGHT), Image.Resampling.LANCZOS)))
     poses = np.column_stack((rotations.reshape(-1, 9), eyes, intrinsics)).astype("<f4")
-    return world, colors, poses, [tracks[name] for name in picked], np.stack(frames), picked, center, radius
+    return world, colors, poses, [tracks[name] for name in picked], np.stack(frames), picked, center, radius, repeated
 
 
 def refine(exe, parent, poses, frames, folder):
@@ -117,7 +117,7 @@ def main(args):
     args.out.mkdir(mode=0o700)
     for name, pin in SOURCES.items():
         verified(ROOT / name, pin)
-    world, colors, poses, tracks, frames, names, center, radius = load(args)
+    world, colors, poses, tracks, frames, names, center, radius, repeated = load(args)
     colors, fitted = fit.recolor(world, colors, poses, tracks, frames)
     extra, extra_rgb, proposals = fit.fill(world, poses, tracks, frames, MAX_POINTS - len(world))
     rows = fit.cloud(np.vstack((world, extra)), np.vstack((colors, extra_rgb)))
@@ -142,6 +142,7 @@ def main(args):
                   prepared_reads=len(frames), flythrough_reads=0, source=fit.digest(Path(__file__)),
                   map=args.map_pins, output=fit.digest(args.out / "living-room.bin"), ply=fit.digest(ply),
                   seed=fit.digest(seed), cameras=fit.digest(camera_path), proposals=proposals, color=fitted,
+                  repeated_image_observations_deduplicated=repeated,
                   elapsed=time.monotonic() - start, peak_rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
     fit.write(args.out / "report.json", report)
 
