@@ -1,5 +1,13 @@
 # Apple Silicon workflow handoff
 
+## Phase 666 · Living Room in the private three-scene preview
+
+Private `0.66-rc5-preview` adds the expanded 147,442-splat Living Room and 248 poses as a third selectable free-flight scene. In the guarded 720p native tour, Living Room displayed 120/120 frames at 30.10 FPS, Kitchen 120/120 at 29.67 FPS and Room 119/120 at 29.73 FPS. The signed preview was installed beside all seven earlier builds. Source blur and gaps in coverage remain visible. [Phase 666 qualification](https://github.com/KingdomDesignsConsulting/splat-apple/blob/3931055026879b5c6c1adcaef15abc7f8010dee7/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE666_RESULTS.md)
+
+## Phase 667 · Living Room flythrough localization
+
+All-camera reference retrieval improved train-only pose acceptance from 2/12 to 7/12. All seven accepted poses met the sanity checks. The fixed requirement is 8/12, so the separate 24-frame flythrough stays sealed and image quality remains unscored. [Phase 667 evaluation](https://github.com/KingdomDesignsConsulting/splat-apple/blob/743842a77e0d25780f2d4306659fbd9776156d75/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE667_RESULTS.md)
+
 ## Phases 615–617 · Background contribution and color
 
 The visibility audit found that high-error pixels had more background shell contribution and lower coverage in both scenes. A small shell color pilot improved shell-heavy regions, but the broader multi-camera correction fell short of the pre-set thresholds. Keep private v0.66 RC2 and the 720p visual reference. Next isolate weak foreground coverage using calibrated multi-view support and paired renders. Use the Phase 612 viewport-aware planner as the separate 1080p comparison. [Visibility audit](../phase291_320/PHASE615_RESULTS.md) · [Color pilot](../phase291_320/PHASE616_RESULTS.md) · [Multi-camera result](../phase291_320/PHASE617_RESULTS.md)
