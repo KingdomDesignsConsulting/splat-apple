@@ -936,3 +936,21 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 - **633 · PASS · PREFLIGHT.** Authorize exact signed M4 jobs only through the single shared guard. All 20 CPU inventories passed.
 - **634 · PASS · PIXEL PARITY.** Both scenes reproduced all six motion or anchor captures per scene byte-for-byte at 720p.
 - **635 · PASS · FIRST DISPLAY PASS.** Both signed packages exceeded 30 presented FPS overall and in every 150-slot window at rendered 1920 × 1080, in the first scripted pass.
+
+## [Phases 636–650 · Native qualification and private build checkpoint](../phase291_320/PHASE636_650_RESULTS.md)
+
+- **636 · BLOCKED · GPU CONTENTION.** Reverse-order repeat had twelve 91–93% admission readings. The guard closed without launching. Seven subsequent passive samples were still above the ceiling.
+- **637 · PARTIAL · FIRST PASS VERIFIED.** Both packages in both scenes exceeded 30 presented FPS overall and in all complete windows. Repeated 30 FPS qualification remains open.
+- **638 · DEFERRED · PREREQUISITE.** Room 60 FPS requires a completed reverse-order 30 FPS repeat and admissible GPU time.
+- **639 · DEFERRED · PREREQUISITE.** Kitchen 60 FPS requires a completed reverse-order 30 FPS repeat and admissible GPU time.
+- **640 · REVIEWED · REPEAT PENDING.** Verify eight executed jobs, shared-queue bounds and one zero-worker interruption. Speed ranking and repeated cadence remain open.
+- **641 · HOLD · CANDIDATE.** Keep the signed viewport-aware renderer in private scratch. Require the remaining repeat and staged runtime smoke test before Build promotion.
+- **642 · PASS · DECISION REVIEW.** Reject both opacity assets and identify one acceptable renderer for further qualification. Keep qualified baselines.
+- **643 · PASS · VISUAL REVIEW.** Four selected problem crops show less error at 1080p with viewport-aware allocation. Prominent geometry and background defects remain, and 720p still leads on those crops.
+- **644 · PASS · PROVENANCE.** Verify both package receipts, signed inventories, four exact model and camera files, and the single source difference in Engine.swift.
+- **645 · PASS · RELOCATION.** Reproduce the exact package and verify 350,000 splats and 255 camera poses in each scene in clean scratch.
+- **646 · PASS · CPU CONTROLS.** Verify navigation, 1080p/720p/360p mapping, rejected interactive 4K and recovery after a missing-library test.
+- **647 · BLOCKED · RUNTIME.** CPU smoke preflight passed for a guarded tour from the relocated app. No GPU tour ran.
+- **648 · PASS · PRESERVATION.** Verify all five historical signed app trees and the scope of lease release. No historical build changed.
+- **649 · HOLD · BUILD.** Keep v0.66 RC2 as the playable app. Do not install the held candidate.
+- **650 · REVIEWED · CAMPAIGN CHECKPOINT.** Record all 33 phase dispositions. Resume the reversed 1080p pass when the shared GPU admits it, then qualify the relocated entry point and evaluate the stretch targets.

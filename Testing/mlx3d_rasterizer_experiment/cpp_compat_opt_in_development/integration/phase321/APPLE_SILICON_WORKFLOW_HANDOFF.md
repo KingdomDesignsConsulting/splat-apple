@@ -4,6 +4,10 @@
 
 The visibility audit found that high-error pixels had more background shell contribution and lower coverage in both scenes. A small shell color pilot improved shell-heavy regions, but the broader multi-camera correction fell short of the pre-set thresholds. Keep private v0.66 RC2 and the 720p visual reference. Next isolate weak foreground coverage using calibrated multi-view support and paired renders. Use the Phase 612 viewport-aware planner as the separate 1080p comparison. [Visibility audit](../phase291_320/PHASE615_RESULTS.md) · [Color pilot](../phase291_320/PHASE616_RESULTS.md) · [Multi-camera result](../phase291_320/PHASE617_RESULTS.md)
 
+## Phase 650 campaign checkpoint
+
+Both foreground-opacity fits fell short. Viewport-aware 1080p improves the matched native images and retains 720p pixel parity, while 720p remains the fidelity reference. Both scenes exceeded 30 actual presented FPS in the first scripted pass. The reverse-order pass hit sustained GPU contention and started zero workers. Keep private v0.66 RC2. Resume the reversed pass, relocated tour and then the 60 FPS stretch tests under the shared guard. [Campaign dispositions](../phase291_320/PHASE636_650_RESULTS.md)
+
 ## Phases 612–614 · Rendering coverage and geometry
 
 The viewport-aware planner improved all four matched 1080p images on native M4. The 720p captures still score higher on those views. The depth sweep improved reserved training patch agreement, and the one-splat relocation test lowered rendered scores for both scenes. Keep the current app and use the native planner for the next quality comparison. Check which splats actually contribute to each remaining defect before testing changes to surface coverage and appearance in separate matched experiments. [Phase 612](../phase291_320/PHASE612_RESULTS.md) · [Phase 613](../phase291_320/PHASE613_RESULTS.md) · [Phase 614](../phase291_320/PHASE614_RESULTS.md)

@@ -2294,6 +2294,141 @@
         "PHASE633_635_RESULTS.md"
       ],
       "decision": "Both signed packages exceeded 30 presented FPS overall and in every 150-slot window at rendered 1920 × 1080, in the first scripted pass."
+    },
+    {
+      "phase": "636",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "BLOCKED · GPU CONTENTION",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Reverse-order repeat had twelve 91–93% admission readings. The guard closed without launching. Seven subsequent passive samples were still above the ceiling."
+    },
+    {
+      "phase": "637",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PARTIAL · FIRST PASS VERIFIED",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Both packages in both scenes exceeded 30 presented FPS overall and in all complete windows. Repeated 30 FPS qualification remains open."
+    },
+    {
+      "phase": "638",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "DEFERRED · PREREQUISITE",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Room 60 FPS requires a completed reverse-order 30 FPS repeat and admissible GPU time."
+    },
+    {
+      "phase": "639",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "DEFERRED · PREREQUISITE",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Kitchen 60 FPS requires a completed reverse-order 30 FPS repeat and admissible GPU time."
+    },
+    {
+      "phase": "640",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "REVIEWED · REPEAT PENDING",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Verify eight executed jobs, shared-queue bounds and one zero-worker interruption. Speed ranking and repeated cadence remain open."
+    },
+    {
+      "phase": "641",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "HOLD · CANDIDATE",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Keep the signed viewport-aware renderer in private scratch. Require the remaining repeat and staged runtime smoke test before Build promotion."
+    },
+    {
+      "phase": "642",
+      "source": "71035ff8ba90b24b0d15c1635976510f9c0198af",
+      "status": "PASS · DECISION REVIEW",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Reject both opacity assets and identify one acceptable renderer for further qualification. Keep qualified baselines."
+    },
+    {
+      "phase": "643",
+      "source": "71035ff8ba90b24b0d15c1635976510f9c0198af",
+      "status": "PASS · VISUAL REVIEW",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Four selected problem crops show less error at 1080p with viewport-aware allocation. Prominent geometry and background defects remain, and 720p still leads on those crops."
+    },
+    {
+      "phase": "644",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · PROVENANCE",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Verify both package receipts, signed inventories, four exact model and camera files, and the single source difference in Engine.swift."
+    },
+    {
+      "phase": "645",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · RELOCATION",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Reproduce the exact package and verify 350,000 splats and 255 camera poses in each scene in clean scratch."
+    },
+    {
+      "phase": "646",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "PASS · CPU CONTROLS",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Verify navigation, 1080p/720p/360p mapping, rejected interactive 4K and recovery after a missing-library test."
+    },
+    {
+      "phase": "647",
+      "source": "d15e779975e7bce81ad9565484bb6ef950244680",
+      "status": "BLOCKED · RUNTIME",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "CPU smoke preflight passed for a guarded tour from the relocated app. No GPU tour ran."
+    },
+    {
+      "phase": "648",
+      "source": "71035ff8ba90b24b0d15c1635976510f9c0198af",
+      "status": "PASS · PRESERVATION",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Verify all five historical signed app trees and the scope of lease release. No historical build changed."
+    },
+    {
+      "phase": "649",
+      "source": "71035ff8ba90b24b0d15c1635976510f9c0198af",
+      "status": "HOLD · BUILD",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Keep v0.66 RC2 as the playable app. Do not install the held candidate."
+    },
+    {
+      "phase": "650",
+      "source": "71035ff8ba90b24b0d15c1635976510f9c0198af",
+      "status": "REVIEWED · CAMPAIGN CHECKPOINT",
+      "evidence": [
+        "PHASE636_650_RESULTS.md"
+      ],
+      "decision": "Record all 33 phase dispositions. Resume the reversed 1080p pass when the shared GPU admits it, then qualify the relocated entry point and evaluate the stretch targets."
     }
   ],
   "tasks": {
