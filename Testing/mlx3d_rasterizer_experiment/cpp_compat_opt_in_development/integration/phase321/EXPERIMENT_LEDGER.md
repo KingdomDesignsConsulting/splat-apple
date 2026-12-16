@@ -930,3 +930,9 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 - **622 · FAIL · EFFECT.** Room gains 0.0399303 dB and cuts masked MAE 1.79%. It misses both effect thresholds.
 - **623 · FAIL · EFFECT.** Kitchen gains 0.0363315 dB and cuts masked MAE 1.13%. Structural similarity also falls.
 - **624 · REVIEWED · REJECT TREATMENT.** Retain the qualified models. A fixed opacity gain on supported interior splats is insufficient. Separate projection allocation from missing surface support for remaining errors.
+
+## [Phases 633–635 · Matched native qualification](../phase291_320/PHASE633_635_RESULTS.md)
+
+- **633 · PASS · PREFLIGHT.** Authorize exact signed M4 jobs only through the single shared guard. All 20 CPU inventories passed.
+- **634 · PASS · PIXEL PARITY.** Both scenes reproduced all six motion or anchor captures per scene byte-for-byte at 720p.
+- **635 · PASS · FIRST DISPLAY PASS.** Both signed packages exceeded 30 presented FPS overall and in every 150-slot window at rendered 1920 × 1080, in the first scripted pass.
