@@ -897,3 +897,7 @@ Private Splat Apple 0.6 (550) added native free flight, orbit and 255 captured c
 ## [Phase 614 · Local interpolated splat relocation](../phase291_320/PHASE614_RESULTS.md)
 
 - 614 · REVIEWED · REJECT TREATMENT. Both scenes regressed on global and masked render metrics. Retain the parent models and diagnose visible splat contributions before another geometry mutation.
+
+## [Phase 615 · Visible contribution audit](../phase291_320/PHASE615_RESULTS.md)
+
+High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment.

@@ -2105,6 +2105,15 @@
         "PHASE614_RESULTS.md"
       ],
       "decision": "Both scenes regressed on global and masked render metrics. Retain the parent models and diagnose visible splat contributions before another geometry mutation."
+    },
+    {
+      "phase": "615",
+      "source": "d58f7f9d374810edbbfd8858fe1a6976c2732a1a",
+      "status": "PASS · DIAGNOSTIC",
+      "evidence": [
+        "PHASE615_RESULTS.md"
+      ],
+      "decision": "High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment."
     }
   ],
   "tasks": {

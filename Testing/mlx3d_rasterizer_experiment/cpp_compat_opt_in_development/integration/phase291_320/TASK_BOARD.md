@@ -272,3 +272,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 613 · Local depth estimates beat fixed controls on sampled training patches. Check real rendered images before moving geometry.
 
 - Phase 614 completed. Reject the one-splat movement in both scenes. Next quality test should isolate visible surface contribution, coverage and appearance using the Phase 612 planner as a separate native control.
+
+615 · Complete. High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment. [Evidence](PHASE615_RESULTS.md)
