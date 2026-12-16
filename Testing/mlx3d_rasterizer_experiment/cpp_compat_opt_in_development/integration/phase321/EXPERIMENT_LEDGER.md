@@ -999,3 +999,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 661 · Living Room source sharpness and bridge intake](../phase291_320/PHASE661_RESULTS.md)
 
 - **661 · PASS · DIAGNOSTIC.** Confirm extensive blur in the initial JPEGs. Preserve all original photos and stage 857 interleaved training-video frames for geometric registration only.
+
+## [Phase 663 · Full-resolution replacement photo audit](../phase291_320/PHASE663_RESULTS.md)
+
+- **663 · PASS · LIMITED IMPROVEMENT.** Publish 15 independently better native 4K frames separately. They all remain in the blurred grade, and all 286 originals are preserved.

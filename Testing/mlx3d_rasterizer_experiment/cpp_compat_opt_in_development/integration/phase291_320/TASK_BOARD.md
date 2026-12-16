@@ -368,3 +368,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 661 · Living Room source sharpness and bridge intake](PHASE661_RESULTS.md)
 
 - **661 · PASS · DIAGNOSTIC.** Confirm extensive blur in the initial JPEGs. Preserve all original photos and stage 857 interleaved training-video frames for geometric registration only.
+
+[Phase 663 · Full-resolution replacement photo audit](PHASE663_RESULTS.md)
+
+- **663 · PASS · LIMITED IMPROVEMENT.** Publish 15 independently better native 4K frames separately. They all remain in the blurred grade, and all 286 originals are preserved.
