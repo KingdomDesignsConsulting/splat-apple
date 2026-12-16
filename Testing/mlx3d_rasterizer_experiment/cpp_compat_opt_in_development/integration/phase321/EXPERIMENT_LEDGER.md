@@ -1008,3 +1008,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 
 - **662 · PASS · ORIGINAL-CAMERA COVERAGE.** Registrations increased to 250 originals and 248 reached the original-only landmark support threshold. Verified expanded map saved separately.
 - **664 · INCOMPLETE · EVALUATION PREFLIGHT.** Only two of 12 train-control poses passed the frozen sanity gate. Leave flythrough sealed and do not generate image quality scores.
+
+## [Phase 665 · Expanded Living Room fit and PLY export](../phase291_320/PHASE665_RESULTS.md)
+
+- **665 · PASS · PRIVATE PLY.** Fit the 248 supported originals and verify a separate 147,442-splat expanded PLY.
