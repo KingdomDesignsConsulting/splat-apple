@@ -1012,3 +1012,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 665 · Expanded Living Room fit and PLY export](../phase291_320/PHASE665_RESULTS.md)
 
 - **665 · PASS · PRIVATE PLY.** Fit the 248 supported originals and verify a separate 147,442-splat expanded PLY.
+
+## [Phase 666 · Living Room free-flight preview](../phase291_320/PHASE666_RESULTS.md)
+
+- **666 · PASS · PRIVATE PREVIEW.** Installed private 0.66 RC5 preview with the expanded Living Room as the third free-flight scene. Signed package and navigation gates passed. Guarded 720p on-screen tour displayed 119/120 Room, 120/120 Kitchen and 120/120 Living Room frames. The two GPU leases closed and all seven prior builds were preserved.
