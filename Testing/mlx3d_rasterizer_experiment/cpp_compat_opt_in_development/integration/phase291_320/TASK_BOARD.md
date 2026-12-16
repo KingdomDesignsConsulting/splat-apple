@@ -355,3 +355,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 658 · Separate Living Room test preparation](PHASE658_RESULTS.md)
 
 - **658 · PASS · HOLDOUT PREPARATION.** Freeze 24 independent time samples from the separate flythrough with no training overlap or evaluation-driven selection.
+
+[Phase 657 · Initial Living Room sparse reconstruction](PHASE657_RESULTS.md)
+
+- **657 · REVIEWED · PARTIAL MAP.** Use the best verified train-only 79-camera component as the initial partial model and keep the separate flythrough out of matching and reconstruction.
