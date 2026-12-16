@@ -2510,6 +2510,24 @@
         "PHASE657_RESULTS.md"
       ],
       "decision": "Use the best verified train-only 79-camera component as the initial partial model and keep the separate flythrough out of matching and reconstruction."
+    },
+    {
+      "phase": "659",
+      "source": "0feaf126f4e43a8bad304387a8af8420b512d8f0",
+      "status": "PASS · PARTIAL CPU MODEL",
+      "evidence": [
+        "PHASE659_660_RESULTS.md"
+      ],
+      "decision": "Fit and export a 42,390-splat model using 79 verified training-only cameras. A calibrated alternate did not broaden the usable subset."
+    },
+    {
+      "phase": "660",
+      "source": "a795d465a1d9ed3c968f833247e1cd2cb6acf21d",
+      "status": "INCOMPLETE · HELD-OUT POSES",
+      "evidence": [
+        "PHASE659_660_RESULTS.md"
+      ],
+      "decision": "Two frozen localization methods certified zero of 24 separate flythrough frames. Record coverage failure and retain private training-view illustrations without claiming held-out quality."
     }
   ],
   "tasks": {

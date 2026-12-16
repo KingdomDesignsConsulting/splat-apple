@@ -990,3 +990,8 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 657 · Initial Living Room sparse reconstruction](../phase291_320/PHASE657_RESULTS.md)
 
 - **657 · REVIEWED · PARTIAL MAP.** Use the best verified train-only 79-camera component as the initial partial model and keep the separate flythrough out of matching and reconstruction.
+
+## [Phases 659–660 · Initial Living Room model and flythrough outcome](../phase291_320/PHASE659_660_RESULTS.md)
+
+- **659 · PASS · PARTIAL CPU MODEL.** Fit and export a 42,390-splat model using 79 verified training-only cameras. A calibrated alternate did not broaden the usable subset.
+- **660 · INCOMPLETE · HELD-OUT POSES.** Two frozen localization methods certified zero of 24 separate flythrough frames. Record coverage failure and retain private training-view illustrations without claiming held-out quality.
