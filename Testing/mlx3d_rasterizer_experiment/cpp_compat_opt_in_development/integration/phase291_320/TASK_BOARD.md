@@ -327,3 +327,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 652 · Localized source-photo support](PHASE652_RESULTS.md)
 
 - **652 · REVIEWED · NO GEOMETRY CANDIDATE.** Two source-photo probes found no depth proposals passing the fixed eligibility gates. Retain both assets and investigate coverage allocation separately.
+
+[Phase 653 · Spot-specific render allocation](PHASE653_RESULTS.md)
+
+- **653 · REVIEWED · REJECT TREATMENT.** Small local mean error gains fell short, edges worsened and four full-frame PSNR checks regressed. Keep preview and scene assets unchanged.

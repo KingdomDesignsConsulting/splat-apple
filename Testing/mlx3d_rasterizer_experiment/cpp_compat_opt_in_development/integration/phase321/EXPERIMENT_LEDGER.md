@@ -958,3 +958,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 652 · Localized source-photo support](../phase291_320/PHASE652_RESULTS.md)
 
 - **652 · REVIEWED · NO GEOMETRY CANDIDATE.** Two source-photo probes found no depth proposals passing the fixed eligibility gates. Retain both assets and investigate coverage allocation separately.
+
+## [Phase 653 · Spot-specific render allocation](../phase291_320/PHASE653_RESULTS.md)
+
+- **653 · REVIEWED · REJECT TREATMENT.** Small local mean error gains fell short, edges worsened and four full-frame PSNR checks regressed. Keep preview and scene assets unchanged.
