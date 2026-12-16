@@ -1,0 +1,257 @@
+"""Training-only camera replay and conditional evaluation with independent reference votes."""
+import argparse
+from collections import defaultdict, Counter
+from contextlib import closing
+import json
+import os
+from pathlib import Path
+import resource
+import math
+import signal
+import time
+import shutil
+
+import run_phase326_room_train_map as base
+from run_phase326_room_train_map import digest, require, write_stage
+
+TRAIN = "7e43a3e2cd3a9bb0cab7f1c5e622f143c4e82c912daa7ccb116cda24675411fa"
+BASE = "c7c0c65a487db4ee629c3b55ba15b05ad0c4c2e65187dd10b6ffeab559c81338"
+LOCAL = "f1fa35923d88398b61459102f6eb4d7217837fd2e491672e989739dbb5a6d8f9"
+EVAL = "afa5339c36c6f56357a4d2f6ab9ea1f72b2e7b8b356a479e96b705c117193be7"
+PREP = "af6dbee79b3580b3fb662d7d73b48f207c9f16922481e2b9639c82f0e42675a9"
+THREADS = ("OPENBLAS_NUM_THREADS","VECLIB_MAXIMUM_THREADS","OMP_NUM_THREADS","MKL_NUM_THREADS")
+SIZE = [3840,2160]
+
+
+def limit(folder):
+    require(shutil.disk_usage(folder).free >= 10<<30, "Disk")
+    require(resource.getrusage(resource.RUSAGE_SELF).ru_maxrss <= 13<<30, "RSS")
+
+
+def receipt(folder,pin):
+    path=folder/"report.json"
+    require(digest(path)==pin,"Parent receipt")
+    r=json.loads(path.read_bytes())
+    require(r["status"]=="PASS","Parent incomplete")
+    return r
+
+
+def freeze(a):
+    mapping=receipt(a.mapping,a.map_sha)
+    require(mapping["stage"]=="mapbridge" and not mapping["gpu"] and mapping["test_reads"]==0
+            and mapping["script"]=="5402fc03aeee4508d2cd1a234fffc06d5c832153615d18286e830532151f8fc0"
+            and mapping["helper"]=="d3e8776e7a1a3aad55e41089301a408dc14bcbddddf2e2978b80629c31daf31b"
+            and mapping["export"]=="e9c9e020832c9ba115f2473e8c7a9ab65abefe5bae924d0304c5f2eb6e65a085",
+            "Trim receipt")
+    model=a.mapping/"originals"
+    db=a.match/"training.db"
+    require({p.name:digest(p) for p in model.iterdir() if p.is_file()}==mapping["trim_files"],"Trim files")
+    matched=receipt(a.match,"edaa8208d6c3fe01e45545371fe590534fa2d6393213e7845715fa4b5bedca57")
+    require(digest(db)==matched["database"]=="191dd0664f620dad231f158851db09dd1f27d2a7f7549419084aba4c3659149b",
+            "Original training database")
+    mapping=dict(mapping["trimmed"],database=matched["database"])
+    require(mapping["eligible"]>79 and mapping["single_camera_tracks"]==0,"No expanded original support")
+    if a.stage=="validate":
+        require(a.evaluation is None and a.validation is None,"Training mode only")
+        return model,db,mapping,None,None
+    control=receipt(a.validation,a.validation_sha)
+    require(control["stage"]=="validate" and control["approved"] and control["script"]==digest(Path(__file__))
+            and control["map"]==a.map_sha and control["evaluation"] is None and control["total"]==12,
+            "Need accepted same-map training control")
+    ev=receipt(a.evaluation,EVAL)
+    folder=a.evaluation/"eval-only"
+    require(ev["eval_only"] and not ev["training_use"] and ev["size"]==SIZE,"Eval isolation")
+    files=ev["photos"]
+    require(sorted(files)==sorted(x.name for x in folder.iterdir())==
+            [f"Eval_{i:04d}.jpg" for i in range(1,25)],"Camera set")
+    for j,name in enumerate(sorted(files)):
+        require(digest(folder/name)==files[name]["sha256"] and
+                files[name]["source_frame"]==(2*j+1)*509//48,"Frame")
+    return model,db,mapping,folder,files
+
+
+def extract(pc,folder,names,camera,dest):
+    options=pc.FeatureExtractionOptions(max_image_size=1600,num_threads=1,use_gpu=False)
+    options.sift.max_num_features=4096
+    reader=pc.ImageReaderOptions(camera_model="PINHOLE",
+              camera_params=",".join(format(v,".17g") for v in camera.params))
+    pc.extract_features(str(dest),str(folder),image_names=names,camera_mode=pc.CameraMode.SINGLE,
+             camera_model="PINHOLE",reader_options=reader,extraction_options=options,device=pc.Device.cpu)
+
+
+def correspondences(api,db,query,views,owners):
+    # Exact mutual descriptor ratio matches only to observations of frozen points.
+    votes=defaultdict(list)
+    support=Counter()
+    def visit(image):
+        ref,points=api.triangulated(db,image)
+        for q,t,d in api.descriptor_candidates(query,ref):
+            point=int(points[t])
+            votes[q,point].append(d)
+            support[image.image_id]+=1
+    ids=[i.image_id for i in views]
+    lookup=dict(zip(ids,views))
+    distributed=[ids[(2*j+1)*len(ids)//48] for j in range(24)]
+    for i in distributed:
+        visit(lookup[i])
+    first=len(votes)
+    # Expand through co-visibility of matched train tracks. Never match queries to each other.
+    hits=Counter()
+    require(len(set(ids))==len(ids)>=24,"Unique camera references")
+    for point in sorted({p for _,p in votes}):
+        hits.update(owners[point])
+    more=sorted((i for i in ids if i not in distributed and hits[i]>0),
+                key=lambda i:(-hits[i],i))[:12]
+    for i in more:
+        visit(lookup[i])
+    # Mutual-rank matching permits a given feature at most one vote per camera.
+    # Require a repeat AND separation from the best competing voted track.
+    alternatives=defaultdict(dict)
+    for (q,p),distances in votes.items():
+        alternatives[q][p]=min(distances)
+    def distinct(k):
+        q,p=k
+        closest=min((d for point,d in alternatives[q].items() if point!=p),default=math.inf)
+        return len(votes[k])>=2 and min(votes[k])<.64*closest
+    ranking=sorted(filter(distinct,votes),key=lambda k:(-len(votes[k]),min(votes[k]),*k))
+    used_q,used_p=set(),set()
+    matches=[]
+    for q,p in ranking:
+        if q not in used_q and p not in used_p:
+            used_q.add(q)
+            used_p.add(p)
+            matches.append((q,p))
+    return matches,dict(distributed=distributed,initial_votes=first,expanded=more,
+                        expanded_votes=len(votes)-first,support=dict(support),
+                        repeated_matches=sum(len(votes[k])>=2 for k in matches))
+
+
+def sanity(np,pc,api,view,matches,xy,xyz,camera,pose,quality,diameter):
+    # Repeat the estimator with the fixed seed to audit the original inlier mask,
+    # never to seek a different pose. A mismatch invalidates the control.
+    opts=pc.AbsolutePoseEstimationOptions()
+    opts.ransac.max_error=api.MAX_ERROR
+    opts.ransac.random_seed=api.SEED
+    before=camera.params.copy()
+    fit=pc.estimate_and_refine_absolute_pose(xy,xyz,camera,opts,pc.AbsolutePoseRefinementOptions())
+    require(fit is not None and np.allclose(fit["cam_from_world"].matrix(),pose.matrix(),rtol=0,atol=1e-9)
+            and np.array_equal(camera.params,before),"PnP repeat")
+    inliers=np.flatnonzero(fit["inlier_mask"])
+    require(len(inliers)==quality["inliers"],"Inlier count")
+    exact=sum(view.points2D[matches[k][0]].point3D_id==matches[k][1] for k in inliers)
+    rotation=pose.matrix()[:,:3]
+    delta=rotation@view.cam_from_world().matrix()[:,:3].T
+    deg=float(np.degrees(np.arccos(np.clip((np.trace(delta)-1)/2,-1,1))))
+    center=-rotation.T@pose.matrix()[:,3]
+    offset=float(np.linalg.norm(center-view.projection_center())/diameter)
+    return dict(exact_inliers=int(exact),precision=float(exact/len(inliers)),degree_error=deg,
+                relative_center_error=offset,passed=bool(exact>=.9*len(inliers) and deg<=2 and offset<=.01))
+
+
+def main(a):
+    start=time.monotonic()
+    os.umask(0o077)
+    signal.alarm(1000)
+    require(all(os.environ.get(k)=="1" for k in THREADS),"Single CPU thread")
+    require(digest(Path(base.__file__))==BASE and
+            digest(Path(__file__).with_name("localize_phase326_room_dev.py"))==LOCAL,"Helpers")
+    base.authenticate_pycolmap(a.wheel)
+    import numpy as np
+    import pycolmap as pc
+    import localize_phase326_room_dev as api
+    # The historical module sets three environment variables on import.
+    for k in THREADS:
+        os.environ[k]="1"
+    require(pc.__version__=="3.13.0" and digest(Path(api.__file__))==LOCAL,"API")
+    pc.set_random_seed(326)
+    path,db,frozen,folder,files=freeze(a)
+    limit(a.out.parent)
+    a.out.mkdir(mode=0o700)
+    train=pc.Reconstruction(str(path))
+    require(train.num_cameras() in (1,2) and train.num_reg_images()==frozen["mapped"]>=24
+            and train.num_points3D()==frozen["points"],"Train map")
+    require({image.camera_id for image in train.images.values()}=={1},"Only original camera")
+    original=train.cameras[1]
+    require(original.params.tolist()==[3167.0783832398283,3155.8940711992773,1920.0,1080.0],"Frozen originals lens")
+    require(original.model==pc.CameraModelId.PINHOLE and
+            [original.width,original.height]==SIZE,"Shared native PINHOLE")
+    k=np.array(original.params,copy=True)
+    camera=pc.Camera(model="PINHOLE",width=SIZE[0],height=SIZE[1],params=k.tolist())
+    valid=a.stage=="validate"
+    dest=db if valid else a.out/"evaluation.db"
+    if not valid:
+        extract(pc,folder,sorted(files),camera,dest)
+    accepted=[]
+    rejected=[]
+    owners=defaultdict(list)
+    views=sorted(train.images.values(),key=lambda i:i.name)
+    if valid:
+        require(len(views)>=25,"Mapped reference count")
+        controls=[views[(2*j+1)*len(views)//24] for j in range(12)]
+        hold={i.name:i for i in controls}
+        candidates={name:{} for name in hold}
+        diameter=float(np.linalg.norm(np.ptp([v.projection_center() for v in views],axis=0)))
+        require(diameter>0,"Extent")
+    else:
+        candidates=files
+    with closing(api.open_db(db)) as references,closing(api.open_db(dest)) as queries:
+        train_ids=api.database_records(references)
+        query_ids=api.database_records(queries)
+        require(len(train_ids)==286 and (query_ids==train_ids if valid else
+                sorted(query_ids)==sorted(files) and set(train_ids).isdisjoint(query_ids)),"Image identity")
+        for image in views:
+            require(train_ids[image.name]==(image.image_id,image.camera_id),"Train IDs")
+            for pt in image.points2D:
+                if pt.has_point3D():
+                    owners[pt.point3D_id].append(image.image_id)
+        for name in sorted(candidates):
+            limit(a.out)
+            qid=query_ids[name][0]
+            xy=api.table_array(queries,"keypoints",qid,np.float32,{2,4,6})[:,:2]
+            desc=api.table_array(queries,"descriptors",qid,np.uint8,{128})
+            require(len(xy)==len(desc),"Query descriptors")
+            pool=[v for v in views if not valid or v.image_id!=qid]
+            matches,selection=correspondences(api,references,desc,pool,owners)
+            if valid:
+                require(len(pool)==len(views)-1 and qid not in selection["distributed"]+selection["expanded"],
+                        "Self-match")
+            uv=np.asarray([xy[i] for i,_ in matches],float)
+            xyz=np.asarray([train.points3D[p].xyz for _,p in matches],float)
+            pose,quality=api.localize(camera,uv,xyz)
+            require(np.array_equal(k,camera.params) and np.array_equal(k,original.params),"Calibration")
+            row=dict(name=name,**candidates[name],quality=quality,selection=selection)
+            if pose is None:
+                rejected.append(row)
+            else:
+                w=np.asarray(pose.matrix())
+                require(w.shape==(3,4) and np.isfinite(w).all() and
+                        abs(np.linalg.det(w[:,:3])-1)<1e-7,"Transform")
+                row["w2c"]=w.tolist()
+                if valid:
+                    row["sanity"]=sanity(np,pc,api,hold[name],matches,uv,xyz,camera,pose,quality,diameter)
+                accepted.append(row)
+            write_stage(a.out/(name+".json"),**row)
+            print(name,pose is not None,quality,flush=True)
+    require(freeze(a)==(path,db,frozen,folder,files),"Inputs drifted")
+    limit(a.out)
+    write_stage(a.out/"report.json",status="PASS",stage=a.stage,map=a.map_sha,
+                approved=(len(accepted)>=8 and all(r["sanity"]["passed"] for r in accepted)) if valid else None,
+                validation=a.validation_sha,
+                evaluation=None if valid else EVAL,script=digest(Path(__file__)),helper=LOCAL,base=BASE,
+                train_db=frozen["database"],eval_db=None if valid else digest(dest),wheel=base.WHEEL_SHA256,
+                pc=pc.__version__,numpy=np.__version__,size=SIZE,intrinsics=k.tolist(),
+                convention="COLMAP image corners at 0, pixel centers at .5; original training world to camera",
+                accepted=accepted,rejected=rejected,total=len(candidates),training_use=False,gpu=False,
+                elapsed=time.monotonic()-start,rss=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss)
+
+
+if __name__=="__main__":
+    p=argparse.ArgumentParser()
+    p.add_argument("stage",choices=["validate","localize"])
+    p.add_argument("--validation",type=Path)
+    p.add_argument("--validation-sha")
+    p.add_argument("--evaluation",type=Path)
+    for name in ("mapping","match","wheel","out"):
+        p.add_argument("--"+name,type=Path,required=True)
+    p.add_argument("--map-sha",required=True)
+    main(p.parse_args())
