@@ -905,3 +905,7 @@ High-residual pixels draw markedly more weight from the synthetic background she
 ## [Phase 616 · Bounded shell color](../phase291_320/PHASE616_RESULTS.md)
 
 The small shell-only fit passed both scene gates. Retain as evidence for a broader train-only fit with per-row multi-view support. Keep the installed assets.
+
+## [Phase 617 · Multi-camera shell color](../phase291_320/PHASE617_RESULTS.md)
+
+Keep the qualified assets. The wider shell-only fit improves the direction of the error but falls below the frozen impact thresholds in both scenes. Next test whether limited, independently supported foreground coverage can improve the worst visible regions.

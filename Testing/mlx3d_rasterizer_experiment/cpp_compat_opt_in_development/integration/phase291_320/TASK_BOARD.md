@@ -276,3 +276,5 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 615 · Complete. High-residual pixels draw markedly more weight from the synthetic background shell and have lower coverage at all four sampled anchors. Trace the shell’s visible color contribution first in a bounded, matched experiment. [Evidence](PHASE615_RESULTS.md)
 
 616 · Complete. The small shell-only fit passed both scene gates. Retain as evidence for a broader train-only fit with per-row multi-view support. Keep the installed assets. [Evidence](PHASE616_RESULTS.md)
+
+617 · Complete. Keep the qualified assets. The wider shell-only fit improves the direction of the error but falls below the frozen impact thresholds in both scenes. Next test whether limited, independently supported foreground coverage can improve the worst visible regions. [Evidence](PHASE617_RESULTS.md)
