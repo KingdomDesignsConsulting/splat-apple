@@ -1016,3 +1016,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 666 · Living Room free-flight preview](../phase291_320/PHASE666_RESULTS.md)
 
 - **666 · PASS · PRIVATE PREVIEW.** Installed private 0.66 RC5 preview with the expanded Living Room as the third free-flight scene. Signed package and navigation gates passed. Guarded 720p on-screen tour displayed 119/120 Room, 120/120 Kitchen and 120/120 Living Room frames. The two GPU leases closed and all seven prior builds were preserved.
+
+## [Phase 667 · Living Room flythrough camera matching](../phase291_320/PHASE667_RESULTS.md)
+
+- **667 · INCOMPLETE · EVALUATION PREFLIGHT.** All-camera reference retrieval improved fixed train-control acceptance from 2 to 7 of 12. Every accepted pose cleared the exact-track and geometry checks. This fell one short of the predeclared 8/12 gate. The separate flythrough stayed sealed and no image scores were produced.
