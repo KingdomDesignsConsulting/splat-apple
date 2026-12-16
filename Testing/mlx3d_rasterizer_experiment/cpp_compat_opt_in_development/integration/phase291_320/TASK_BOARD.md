@@ -323,3 +323,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 - **648 · PASS · PRESERVATION.** Verify all five historical signed app trees and the scope of lease release. No historical build changed.
 - **649 · HOLD · BUILD.** Keep v0.66 RC2 as the playable app. Do not install the held candidate.
 - **650 · REVIEWED · CAMPAIGN CHECKPOINT.** Record all 33 phase dispositions. Resume the reversed 1080p pass when the shared GPU admits it, then qualify the relocated entry point and evaluate the stretch targets.
+
+[Phase 652 · Localized source-photo support](PHASE652_RESULTS.md)
+
+- **652 · REVIEWED · NO GEOMETRY CANDIDATE.** Two source-photo probes found no depth proposals passing the fixed eligibility gates. Retain both assets and investigate coverage allocation separately.
