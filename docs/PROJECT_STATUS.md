@@ -8,6 +8,10 @@ The visibility audit found that high-error pixels had more background shell cont
 
 Private `0.66-rc5-preview` adds the expanded 147,442-splat Living Room and 248 poses as a third selectable free-flight scene. In the guarded 720p native tour, Living Room displayed 120/120 frames at 30.10 FPS, Kitchen 120/120 at 29.67 FPS and Room 119/120 at 29.73 FPS. The signed preview was installed beside all seven earlier builds. Source blur and gaps in coverage remain visible. [Phase 666 qualification](https://github.com/KingdomDesignsConsulting/splat-apple/blob/3931055026879b5c6c1adcaef15abc7f8010dee7/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE666_RESULTS.md)
 
+## Phase 671 · Living Room flythrough camera matching
+
+The independent-anchor method improved the known-pose control result from 4/12 to 6/12. Its CPU retest preserved all four Phase 670 poses and recovered no additional samples. Seventeen of the 20 unscored targets lacked a qualified anchor. The remaining three failed the tracking or pose gate. Existing paired scores remain the current flythrough evidence. [Phase 671 results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/4c6a097e892a470061a3804151f1d1d5b385e241/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE671_RESULTS.md)
+
 ## Phase 670 · Living Room flythrough camera matching
 
 Independently localized short-hop neighbors increased scored Living Room coverage from 2/24 to 4/24 on the same frozen flythrough. Both Phase 669 comparisons reproduced exactly. On the four qualified frames, pooled PSNR was 12.10 dB for the seed and 14.74 dB for the Phase 665 fit. Twenty samples remain without qualified poses. The work ran on CPU. [Phase 670 results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/60667576c5430c7a6ae74efd80ac163f6f4cff49/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE670_RESULTS.md)
