@@ -2,6 +2,7 @@
 import argparse
 from contextlib import closing
 import math
+import json
 import os
 from pathlib import Path
 import signal
@@ -13,6 +14,11 @@ from living668 import digest, receipt, require, write_stage
 SOURCE = "46381f169280712e6b43e54c24e457cf26cc9dbe828290638206a5f667282311"
 DIRECT = "633b3e378ff72f3c1ed8975e4a00a4de35b1f1e84765fecb5f86a89e591dbdb2"
 CONTROLS = "45a245761a7343c42f76ab199313d6c8411fc7390d63aa70d4a81acf0b88b8df"
+TRAIN_MANIFEST = "dcaa16afbeea4939c51eb1a09712593fcf4e8ce617833a69ab7a1174934fe85f"
+FFMPEG = "653dc524ca0e09194ccd449ad47bdb4a298b717af9b8463308ad76c71340eebc"
+TONEMAP = ("scale=out_primaries=bt709:out_transfer=linear,format=gbrpf32le,"
+           "tonemap=hable:desat=2,scale=out_primaries=bt709:out_transfer=srgb:"
+           "out_color_matrix=bt601:out_range=full,format=yuvj420p")
 WINDOW = 64
 CONTROL_IDS = (11, 32, 53, 73, 94, 115, 137, 158, 185, 205, 226, 256)
 MIN_TEMPORAL_CONTROLS = 4
@@ -81,6 +87,31 @@ def propagate(cv, np, camera, api, images, anchor, pose_for):
     return remaining
 
 
+
+def decode_training(args, pairs, manifest):
+    require(digest(args.train_video)==manifest["video_sha256"] and digest(args.ffmpeg)==FFMPEG,
+            "Exact training capture and decoder")
+    photos = manifest["photos"]
+    bounds = [(photos[a]["source_frame"],photos[b]["source_frame"]) for a,b in pairs]
+    require(all(0 <= first < last <= 5711 and last-first<=80 for first,last in bounds),
+            "Bounded training intervals")
+    frames = sorted({i for first,last in bounds for i in range(first,last+1)})
+    require(len(frames)<=972,"Bounded decoded frames")
+    work = args.out/"train-tracking-only"
+    work.mkdir(mode=0o700)
+    select = "+".join(f"between(n\\,{first}\\,{last})" for first,last in bounds)
+    cmd = [str(args.ffmpeg),"-nostdin","-hide_banner","-loglevel","error","-threads","2","-i",str(args.train_video),
+           "-map","0:v:0","-an","-sn","-dn","-filter_threads","2","-vf","select="+select+","+TONEMAP,
+           "-fps_mode","passthrough","-frames:v",str(len(frames)),"-c:v","mjpeg","-threads","2","-q:v","2",
+           "-map_metadata","-1","-n",str(work/"Train_%04d.jpg")]
+    subprocess.run(cmd,check=True,timeout=460)
+    decoded = dict(zip(frames,sorted(work.glob("Train_*.jpg")),strict=True))
+    for name in {name for pair in pairs for name in pair}:
+        metadata = photos[name]
+        require(digest(decoded[metadata["source_frame"]])==metadata["sha256"],"Exact decoded training endpoint")
+    require(digest(args.train_video)==manifest["video_sha256"], "Training source drift")
+    return decoded
+
 def main(args):
     os.umask(0o077)
     signal.alarm(600)
@@ -127,15 +158,20 @@ def main(args):
         require(args.evaluation is None and args.video is None and args.prior is None and
                 args.validation is None, "Controls must remain train-only")
         prepared = receipt(args.prepared, previous.PREP)
-        import json
         staged = args.prepared/"staged.json"
         require(digest(staged)==prepared["staged"] and not prepared["test_reads"], "Training pixels pin")
         hashes = {row["name"]:row["sha256"] for row in json.loads(staged.read_bytes())["training_views"]}
+        require(digest(args.train_manifest)==TRAIN_MANIFEST,"Training extraction receipt")
+        manifest = json.loads(args.train_manifest.read_bytes())
+        require(manifest["status"]=="PASS" and manifest["size"]==previous.SIZE and
+                {name:row["sha256"] for name,row in manifest["photos"].items()}==hashes,"Exact source timeline")
+        all_pairs=[(f"LivingRoom_{i-3:04d}.jpg",f"LivingRoom_{i:04d}.jpg") for i in CONTROL_IDS]
+        decoded=decode_training(args,all_pairs,manifest)
         diameter = float(np.linalg.norm(np.ptp([v.projection_center() for v in views.values()],axis=0)))
         reports = []
         with closing(api.open_db(db)) as connection:
             for index in CONTROL_IDS:
-                names = [f"LivingRoom_{i:04d}.jpg" for i in range(index-3,index+1)]
+                names = [f"LivingRoom_{i:04d}.jpg" for i in (index-3,index)]
                 first, target = views.get(names[0]), views[names[-1]]
                 if first is None:
                     reports.append(dict(target=target.name,passed=False,reason="Unmapped anchor"))
@@ -160,7 +196,8 @@ def main(args):
                     agreement = float(np.mean((err<=8)&(q[:,2]>0)))
                     return dict(angle_deg=angle,relative_center=center,true_projection_agreement=agreement,
                                 passed=bool(angle<=2 and center<=.01 and agreement>=.9))
-                images = ((names[-1] if i==3 else None,pixels(p)) for i,p in enumerate(inputs))
+                start,end=(manifest["photos"][name]["source_frame"] for name in names)
+                images=((names[-1] if i==end else None,pixels(decoded[i])) for i in range(start,end+1))
                 _,pose,quality,sanity = propagate(cv,np,camera,api,images,anchor,truth)[0]
                 reports.append(dict(target=target.name,anchor=first.name,pose=pose is not None,
                                     quality=quality,sanity=sanity,passed=bool(sanity and sanity["passed"])))
@@ -169,7 +206,7 @@ def main(args):
         write_stage(args.out/"report.json",status="PASS",stage="validate",script=digest(Path(__file__)),
                     map=args.map_sha,controls=CONTROLS,total=12,accepted=good,required=MIN_TEMPORAL_CONTROLS,
                     approved=good>=MIN_TEMPORAL_CONTROLS and all(not x.get("pose") or x["passed"] for x in reports),
-                    trials=reports,training_use=False,gpu=False,evaluation=None)
+                    trials=reports,transport="consecutive-native-frames",training_use=False,gpu=False,evaluation=None)
         return
 
     control=receipt(args.validation,args.validation_sha)
@@ -231,7 +268,7 @@ def main(args):
 if __name__ == "__main__":
     cli=argparse.ArgumentParser(description=__doc__)
     cli.add_argument("stage",choices=("validate","localize"))
-    for name in ("controls","mapping","match","wheel","out","prepared","validation","evaluation","prior","video","ffmpeg"):
+    for name in ("controls","mapping","match","wheel","out","prepared","validation","evaluation","prior","video","ffmpeg","train-video","train-manifest"):
         cli.add_argument("--"+name,type=Path,required=name in ("controls","mapping","match","wheel","out"))
     cli.add_argument("--map-sha",required=True)
     cli.add_argument("--validation-sha")
