@@ -393,3 +393,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 668 · Living Room flythrough qualification](PHASE668_RESULTS.md)
 
 - **668 · PASS · TRAINING GATE / LIMITED HELD-OUT.** The fixed training gate passed at 9/12 with all sanity checks. The separate 24-frame flythrough localized one frame. Its paired 640 × 360 CPU render scored 15.05 dB for the Phase 665 fit and 11.93 dB for its seed. Flythrough-wide appearance remains unqualified.
+
+[Phase 669 · Living Room temporal flythrough localization](PHASE669_RESULTS.md)
+
+- **669 · PASS · TWO SCORED FLYTHROUGH FRAMES.** Short-range temporal landmark tracking preserved the original pose and recovered one additional qualified pose. Paired CPU scoring now covers 2/24 fixed Living Room flythrough frames, up from 1/24. The Phase 665 fit improved pooled PSNR from 11.73 to 14.92 dB on those two adjacent frames. Flythrough-wide quality remains unqualified.
