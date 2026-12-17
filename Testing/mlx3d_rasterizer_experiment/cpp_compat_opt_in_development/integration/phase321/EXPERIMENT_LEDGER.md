@@ -1028,3 +1028,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 669 · Living Room temporal flythrough localization](../phase291_320/PHASE669_RESULTS.md)
 
 - **669 · PASS · TWO SCORED FLYTHROUGH FRAMES.** Short-range temporal landmark tracking preserved the original pose and recovered one additional qualified pose. Paired CPU scoring now covers 2/24 fixed Living Room flythrough frames, up from 1/24. The Phase 665 fit improved pooled PSNR from 11.73 to 14.92 dB on those two adjacent frames. Flythrough-wide quality remains unqualified.
+
+## [Phase 670 · Living Room flythrough camera matching](../phase291_320/PHASE670_RESULTS.md)
+
+- **670 · PASS · FOUR SCORED FLYTHROUGH FRAMES.** Independent short-hop anchors recovered two new poses toward the beginning and middle of the frozen Living Room clip. Paired CPU scoring increased from 2/24 to 4/24 samples, retaining both Phase 669 poses and per-frame scores exactly. Pooled PSNR improved from 12.10 dB for the seed to 14.74 dB for the Phase 665 fit on those four frames. Twenty samples remain unscored.
