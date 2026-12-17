@@ -401,3 +401,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 670 · Living Room flythrough camera matching](PHASE670_RESULTS.md)
 
 - **670 · PASS · FOUR SCORED FLYTHROUGH FRAMES.** Independent short-hop anchors recovered two new poses toward the beginning and middle of the frozen Living Room clip. Paired CPU scoring increased from 2/24 to 4/24 samples, retaining both Phase 669 poses and per-frame scores exactly. Pooled PSNR improved from 12.10 dB for the seed to 14.74 dB for the Phase 665 fit on those four frames. Twenty samples remain unscored.
+
+[Phase 671 · Living Room flythrough camera matching](PHASE671_RESULTS.md)
+
+- **671 · COMPLETE · NO ADDITIONAL FLYTHROUGH POSES.** The independent anchor method improved known-pose controls from 4/12 to 6/12 and completed the fixed flythrough retest. None of the 20 unscored samples qualified, so coverage stays at 4/24 with all Phase 670 poses and scores preserved. Seventeen targets lacked a qualified anchor and three lacked sufficient landmark support through the hop.
