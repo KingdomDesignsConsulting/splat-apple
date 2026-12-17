@@ -21,6 +21,10 @@ The visibility audit found that high-error pixels had more background shell cont
 
 Private `0.66-rc5-preview` adds the expanded 147,442-splat Living Room and 248 poses as a third selectable free-flight scene. In the guarded 720p native tour, Living Room displayed 120/120 frames at 30.10 FPS, Kitchen 120/120 at 29.67 FPS and Room 119/120 at 29.73 FPS. The signed preview was installed beside all seven earlier builds. Source blur and gaps in coverage remain visible. [Phase 666 qualification](https://github.com/KingdomDesignsConsulting/splat-apple/blob/3931055026879b5c6c1adcaef15abc7f8010dee7/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE666_RESULTS.md)
 
+## Phase 670 · Living Room flythrough camera matching
+
+Independently localized short-hop neighbors increased scored Living Room coverage from 2/24 to 4/24 on the same frozen flythrough. Both Phase 669 comparisons reproduced exactly. On the four qualified frames, pooled PSNR was 12.10 dB for the seed and 14.74 dB for the Phase 665 fit. Twenty samples remain without qualified poses. The work ran on CPU. [Phase 670 results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/60667576c5430c7a6ae74efd80ac163f6f4cff49/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE670_RESULTS.md)
+
 ## Phase 669 · Living Room temporal flythrough localization
 
 Bounded short-range landmark tracking cleared its known-pose gate and increased measurable Living Room flythrough coverage from 1/24 to 2/24. The Phase 665 fit improved pooled PSNR from 11.73 to 14.92 dB on those two adjacent frames. The remaining 22 frames still lack qualified poses. Tracking and scoring ran on CPU. [Phase 669 results](https://github.com/KingdomDesignsConsulting/splat-apple/blob/c5fd4783d282070fc16319980ee3aa8212a9a287/Testing/mlx3d_rasterizer_experiment/cpp_compat_opt_in_development/integration/phase291_320/PHASE669_RESULTS.md)
