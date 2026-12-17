@@ -1036,3 +1036,7 @@ Keep the qualified assets. The wider shell-only fit improves the direction of th
 ## [Phase 671 · Living Room flythrough camera matching](../phase291_320/PHASE671_RESULTS.md)
 
 - **671 · COMPLETE · NO ADDITIONAL FLYTHROUGH POSES.** The independent anchor method improved known-pose controls from 4/12 to 6/12 and completed the fixed flythrough retest. None of the 20 unscored samples qualified, so coverage stays at 4/24 with all Phase 670 poses and scores preserved. Seventeen targets lacked a qualified anchor and three lacked sufficient landmark support through the hop.
+
+## [Phase 672 · Living Room landmark support for camera matching](../phase291_320/PHASE672_RESULTS.md)
+
+- **672 · COMPLETE · NO ADDITIONAL FLYTHROUGH POSES.** Bridge-supported matching improved the fixed known-pose gate from 9/12 to 10/12. The frozen held-out retest recovered none of the 20 unscored targets, so the four Phase 670 poses and scores were preserved. Thirteen targets lacked 50 candidate pairs, and the remaining seven fell short of 50 valid inliers.
