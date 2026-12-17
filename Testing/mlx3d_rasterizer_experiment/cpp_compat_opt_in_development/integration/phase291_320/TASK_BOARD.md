@@ -409,3 +409,7 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 672 · Living Room landmark support for camera matching](PHASE672_RESULTS.md)
 
 - **672 · COMPLETE · NO ADDITIONAL FLYTHROUGH POSES.** Bridge-supported matching improved the fixed known-pose gate from 9/12 to 10/12. The frozen held-out retest recovered none of the 20 unscored targets, so the four Phase 670 poses and scores were preserved. Thirteen targets lacked 50 candidate pairs, and the remaining seven fell short of 50 valid inliers.
+
+[Phase 673 · Living Room bridge and tracking fusion](PHASE673_RESULTS.md)
+
+- **673 · COMPLETE · FUSION QUALIFICATION HELD.** Bridge-assisted auxiliary matching improved the fusion control count from 6/12 to 7/12. The additional pose also passed with bridge-aware descriptors alone, so the predeclared complementary-recovery gate did not open. The separate flythrough was left sealed for this arm and the four existing paired scores were preserved.
