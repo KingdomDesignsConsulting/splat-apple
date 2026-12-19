@@ -413,3 +413,33 @@ Phase 494 is next and has not started. Test two versus sixteen active-state Room
 [Phase 673 · Living Room bridge and tracking fusion](PHASE673_RESULTS.md)
 
 - **673 · COMPLETE · FUSION QUALIFICATION HELD.** Bridge-assisted auxiliary matching improved the fusion control count from 6/12 to 7/12. The additional pose also passed with bridge-aware descriptors alone, so the predeclared complementary-recovery gate did not open. The separate flythrough was left sealed for this arm and the four existing paired scores were preserved.
+
+[Phases 674–700 · Living Room engineering campaign](PHASE674_700_RESULTS.md)
+
+- **674 · PASS · METADATA AUDIT.** Independently traced the remaining twenty rejected samples to candidate and inlier scarcity. Thirteen never supplied fifty pairs; all twenty lacked fifty inliers. Six previous qualified auxiliary anchors could not transfer sufficient support.
+- **675 · PASS · WORLD-ATLAS AUDIT.** Verified 20,215 additional geometrically supported original-world landmarks, including 6,019 bridge-only; 83,637 observations across the connected reference set. Old 70,582 coordinates remain exact.
+- **676 · PASS · SOURCE AND MAP ADMISSION.** Frozen full-world matcher consumed the audited additional-landmark index. Independently verified exact original transforms, original-world descriptor linkage, and the additional-point and known-truth gates.
+- **677 · PASS · ADDITIONAL LANDMARK TRAIN GATE.** Ten of twelve controls passed, preserving nine. The recovered known pose had 53 inliers, four using additional world-point IDs, 3.1813 px p95 and 51/53 exact full-map track identities.
+- **678 · COMPLETE · NO NEW FLYTHROUGH POSES.** Ran the frozen full-world matcher on all twenty missing samples. Maximum inliers increased from 33 to 40, but zero new poses qualified. Four prior poses preserved.
+- **679 · PASS · SUPPORT COMPARISON.** Independent paired metadata comparison confirmed positive additional-world candidate support in 19/20 targets. Maximum candidate/inlier counts increased to 122/40; seven targets in each arm had fifty candidate pairs and none qualified.
+- **680 · PASS · SOURCE QUALIFICATION.** Full-world point-level matcher passed independent source, coordinate, exact ten baseline and truth-gate review; retained original world/poses and requires eleven accepted controls.
+- **681 · COMPLETE · POINT-LEVEL GATE HELD.** Ten prequalified controls reproduced; no added control reached the unchanged gate of eleven. Highest support for remaining controls was 32 and 22 inliers. No heldout retest.
+- **682 · PASS · LOCALIZATION CAMPAIGN DISPOSITION.** Revalidated all campaign evidence, both full and trim maps, additional index, Phase665 fit/seed/cameras, exact four prior poses/scores, and RC5 signature. New point-level gate held.
+- **683 · PASS · TRAIN APPEARANCE BASELINE.** Sixteen fixed original training comparisons measured 14.2363 dB at 384×216 and 12.8516 dB at 640×360. Ninety-six refinement and eight locked confirmation views fixed.
+- **684 · PASS · EXACT CPU REPLAY.** Reproduced all 147,442 Phase665 splat records byte for byte with the historical training packet and learner.
+- **685 · PASS · RGB-ONLY TRAIN ARM.** RGB-only refinement improved fixed 640×360 train-development PSNR from 12.85162 to 12.96709 dB; 137,610 RGB rows changed, with position, opacity, and covariance exact.
+- **686 · PASS · FULL LOW-RES TRAIN ARM.** Conservative RGB, opacity and covariance refinement improved 640×360 train-development PSNR to 13.13952 dB with exact positions and positive-definite covariance.
+- **687 · PASS · HIGH-RES TRAIN ARM.** Fixed high-resolution fitting improved 640×360 development PSNR to 13.412006 dB and SSIM to .528688, preserving original positions and SPD.
+- **688 · PASS · ROBUST TRAIN ARM.** Robust high-resolution refinement reached 13.326016 dB on the fixed train-development views while preserving original positions and SPD.
+- **689 · PASS · PRIVATE PLY EXPORT.** Fixed development ranking chose 687 and exported an independently roundtrippable 147,442-splat PLY preserving positions; exact candidate model and export hashes recorded.
+- **690 · PASS · LOCKED TRAIN CONFIRMATION.** Eight reserved incremental-training controls improved PSNR from 16.70960 to 17.50063 dB (+.79103), SSIM .58419 to .59845 and visibility .89771 to .91263. Prior P665 trained on these images; no heldout claim.
+- **691 · PASS · BASELINE CUSTODY.** Independently pinned previous map, fit, four accepted poses, their render outputs and both RC5 Living Room assets without opening evaluation images.
+- **692 · PASS · INDEPENDENT LOCALIZATION AUDIT.** Recomputed exact 12 geometry receipts, controls, full atlas comparisons and fixed 4/24 closure; no additional test beyond qualified run.
+- **693 · PASS · INDEPENDENT MODEL AUDIT.** Recomputed all eight appearance receipts and selection. All positions and cameras exact; all covariance eigenvalues positive; PLY independently roundtripped, and confirmation aggregates replicated.
+- **694 · PASS · INDEPENDENT RENDER REGRESSION.** Eight different original controls excluded from incremental fitting improved 640×360 pooled PSNR from 13.75694 to 14.24180 dB, SSIM .551421 to .570170 and coverage .827965 to .852081.
+- **695 · PASS · HISTORICAL APP INTEGRITY.** Eight installed historical previews, 102 non-Finder files and all strict deep signatures verified unchanged against sealed manifests.
+- **696 · PASS · INPUT NEGATIVES.** Relocated signed RC5 positive verification and ten expected input rejections passed. Installed assets unchanged; no GPU.
+- **697 · PASS · SIGNED STAGED PACKAGE.** Staged signed build 700, exactly updated Living Room model/pin and version. Clean verify/navigation and eight negatives passed; initial compiler cache failure recovered with a writable cache.
+- **698 · PASS · RELOCATED CANDIDATE.** Independent space-containing relocation verified signed three-scene entry, navigation, ten expected rejects and recovered verification; all installed and staged file bytes preserved.
+- **699 · PASS · GUARDED NATIVE QUALIFICATION.** 720p Living Room offscreen benchmark and actual 3-scene displayed tour pass. First tour admission closed with zero workers due to GPU busy; retry admitted 15/15%, all leases closed. Room 29.8058, Kitchen 29.5210, Living Room 29.7522 FPS.
+- **700 · PASS · QUALIFIED PRIVATE RC6 PREVIEW.** Four fixed matched flythrough views improved paired old fit to candidate PSNR 14.73861→15.30128 dB and SSIM .533164→.545042, with prior scores exactly reproduced. Installed private RC6 side-by-side after independent native and image evidence, preserving eight earlier builds.
